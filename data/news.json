@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-11-28T18:46:55.609638+00:00",
+ "updated": "2026-11-28T19:02:08.224115+00:00",
  "quotes": {
   "ABBV": {
    "price": 291.88,
@@ -70,6 +70,10 @@
    "price": 2.4,
    "change_pct": 0.84
   },
+  "GILD": {
+   "price": 177,
+   "change_pct": 0.15
+  },
   "GKOS": {
    "price": 264.06,
    "change_pct": 1.6
@@ -125,6 +129,10 @@
   "MDT": {
    "price": 95.41,
    "change_pct": -0.68
+  },
+  "MRK": {
+   "price": 141.32,
+   "change_pct": 0.73
   },
   "MRNA": {
    "price": 228.64,
@@ -805,7 +813,9 @@
    "source": "Yahoo",
    "published": "2026-11-28T17:20:20+00:00",
    "tickers": [
-    "JNJ"
+    "GILD",
+    "JNJ",
+    "MRK"
    ],
    "tag": "News",
    "sectors": [
@@ -837,12 +847,29 @@
    "tickers": [
     "CAH",
     "COR",
+    "LLY",
     "MCK",
     "PFE"
    ],
    "tag": "Earnings",
    "sectors": [
     "pharmacy"
+   ]
+  },
+  {
+   "id": "f202c110f71d",
+   "headline": "The Bull Case for Eli Lilly Stock Goes Beyond Zepbound and Mounjaro",
+   "summary": "Weight-loss blockbusters get the headlines, but Lilly's fastest growth is coming from drugs most investors never mention. A record high, a guidance raise, and a pricing squeeze set up a high-stakes question about what comes next.",
+   "url": "https://finnhub.io/api/news?id=65475f7a7598edf6930ee89e98644f57d52ef53ff9d2e33cbcb8a682b8fd2824",
+   "source": "Yahoo",
+   "published": "2026-11-28T16:37:42+00:00",
+   "tickers": [
+    "LLY",
+    "MRK"
+   ],
+   "tag": "GLP-1",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -34396,28 +34423,6 @@
    "sectors": [
     "pharma"
    ]
-  },
-  {
-   "id": "3c901f6f77a7",
-   "headline": "Health AI spend doubles as providers invest in clinical copilots, front-office AI",
-   "summary": "As healthcare AI spending increases, providers are investing in use cases outside ambient scribing and increasingly evaluating clinical and administrative tools from startups.",
-   "url": "https://www.medtechdive.com/news/health-ai-spend-doubles-as-providers-invest-in-clinical-copilots-front-off/875020/",
-   "source": "MedTech Dive",
-   "published": "2026-11-18T19:00:00+00:00",
-   "tickers": [],
-   "tag": "Health AI",
-   "sectors": []
-  },
-  {
-   "id": "ac6f7d0da40c",
-   "headline": "\u2018Selling and marketing snake oil\u2019: The debate over compounded GLP-1s",
-   "summary": "Proponents of compounding argue it increases access, lowers prices and helps patients who may need individualized versions of a drug. But there are serious concerns, experts said at the HLTH conference.",
-   "url": "https://www.biopharmadive.com/news/compounded-glp-1s-telehealth-debate-snake-oil-fda/875065/",
-   "source": "BioPharma Dive",
-   "published": "2026-11-18T18:51:00+00:00",
-   "tickers": [],
-   "tag": "GLP-1",
-   "sectors": []
   }
  ]
 }
