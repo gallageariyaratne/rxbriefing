@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-11-28T18:01:58.442630+00:00",
+ "updated": "2026-11-28T18:17:04.022393+00:00",
  "quotes": {
   "A": {
    "price": 180.05,
@@ -121,6 +121,10 @@
   "MDGL": {
    "price": 431.06,
    "change_pct": 0.3
+  },
+  "MDT": {
+   "price": 95.41,
+   "change_pct": -0.68
   },
   "MRNA": {
    "price": 228.64,
@@ -785,6 +789,36 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "958b734b8bc0",
+   "headline": "How Much Do You Need in a Taxable Account to Collect $4,425 a Month in Dividends and Pay $0 in Federal Tax?",
+   "summary": "A married couple can collect over $53,000 a year in dividends and still owe the IRS nothing, but one wrong kind of income quietly ends the deal. Here is why the flashy high yields often fail and the slower payers win.",
+   "url": "https://finnhub.io/api/news?id=d2b3621b6b9f25d8d494c526d82efdc6e1298ce9033ea4191545223859f14ba4",
+   "source": "Yahoo",
+   "published": "2026-11-28T17:12:59+00:00",
+   "tickers": [
+    "MDT"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
+   "id": "ef01c7e7e4e7",
+   "headline": "Eli Lilly vs. Pfizer: Which Healthcare Stock Is a Better Buy for 2027?",
+   "summary": "Eli Lilly's 45.5% revenue jump and Pfizer's 9.3x forward P/E frame a sharp contrast, with valuation doing much of the talking.",
+   "url": "https://finnhub.io/api/news?id=fe6e0eb90c76e2b3dca0c5cfb5fd6cfc14e5b4e0a245cafcca1b3a2d84c273c4",
+   "source": "Yahoo",
+   "published": "2026-11-28T17:02:02+00:00",
+   "tickers": [
+    "MCK"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "pharmacy"
+   ]
+  },
   {
    "id": "8c68c917bf43",
    "headline": "Our Pick Of The Best Insider Owned Growth Stocks In November 2026",
@@ -34391,83 +34425,6 @@
    "tag": "News",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "3e7a1e0b1437",
-   "headline": "Viking Therapeutics Eyes 2029 Obesity Drug Launch, Tests Less-Frequent Dosing",
-   "summary": "Viking Therapeutics (NASDAQ:VKTX) is preparing for a potential 2029 launch of its obesity drug candidate VK2735 while studying whether patients can maintain weight loss with less frequent injections or a daily oral tablet, CEO Brian Lian\u2026",
-   "url": "https://finnhub.io/api/news?id=acc8d62a93091f52995e43fbbd707299905fcf4d5ccef4a938c2d82bae2adedf",
-   "source": "Yahoo",
-   "published": "2026-11-18T18:14:37+00:00",
-   "tickers": [
-    "VKTX"
-   ],
-   "tag": "GLP-1",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "799a7b1acd94",
-   "headline": "Glaukos (GKOS) Has Investors Asking A Bigger Question",
-   "summary": "Glaukos (GKOS) is back on institutional radar after the iShares Russell 2000 Index Fund lifted its stake, adding roughly US$0.9 million of shares and keeping the ophthalmic specialist among its larger healthcare positions. Glaukos has\u2026",
-   "url": "https://finnhub.io/api/news?id=f2e258ff6d684794a24e79a662259d4241e1f1c0c9ccc13ad2f695d73ec7ab16",
-   "source": "Yahoo",
-   "published": "2026-11-18T18:12:59+00:00",
-   "tickers": [
-    "GKOS"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "3697e4644830",
-   "headline": "Bristol Myers vs. Merck: Which Big Pharma Stock Is the Better Buy?",
-   "summary": "MRK emerges as the stronger investment choice over BMY, backed by superior stock performance, oncology leadership, pipeline expansion and diversified growth drivers.",
-   "url": "https://finnhub.io/api/news?id=1f3080076402ed5eaa4c25398eb13ec379b3ab7c600838730e1cea514c349ea2",
-   "source": "Yahoo",
-   "published": "2026-11-18T18:11:00+00:00",
-   "tickers": [
-    "BMY",
-    "MRK"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "7f3b0ff4c951",
-   "headline": "Regeneron Wins EC Clearance for Libtayo Dosing Flexibility",
-   "summary": "REGN gains EC approval for flexible Libtayo dosing across six cancer indications, potentially improving patient convenience and strengthening its oncology business.",
-   "url": "https://finnhub.io/api/news?id=c89d274b329182f86668584d1fb0c98d5c72a55d89af43b3d367df3f0abe4f53",
-   "source": "Yahoo",
-   "published": "2026-11-18T18:10:00+00:00",
-   "tickers": [
-    "REGN",
-    "SNY"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "70c774247c39",
-   "headline": "S&P 500 Unusual Volume Movers: Nov. 18, 2026",
-   "summary": "S&P 500 unusual-volume list for Nov. 18, 2026, featured TJX, Target, UnitedHealth and AES trading above their 50-day average volume.",
-   "url": "https://finnhub.io/api/news?id=b0ff3df67aa52e03b00aa6c3b7ca76b84a41c3569de9a6224777ead20a1a73dd",
-   "source": "ChartMill",
-   "published": "2026-11-18T18:06:07+00:00",
-   "tickers": [
-    "UNH"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
    ]
   }
  ]
