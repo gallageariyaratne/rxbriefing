@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-11-28T20:02:12.398070+00:00",
+ "updated": "2026-11-28T20:16:52.138798+00:00",
  "quotes": {
   "ABBV": {
    "price": 291.88,
@@ -50,13 +50,13 @@
    "price": 82.61,
    "change_pct": 1.91
   },
+  "DXCM": {
+   "price": 85.15,
+   "change_pct": 0.37
+  },
   "ELV": {
    "price": 393.22,
    "change_pct": 0.9
-  },
-  "ENSG": {
-   "price": 185.24,
-   "change_pct": 1.78
   },
   "EW": {
    "price": 106,
@@ -153,10 +153,6 @@
   "PFE": {
    "price": 28.52,
    "change_pct": 0.21
-  },
-  "PODD": {
-   "price": 138.9,
-   "change_pct": -2.65
   },
   "REGN": {
    "price": 992.14,
@@ -797,6 +793,21 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "29fa020154a2",
+   "headline": "TJX Companies And 2 Other Best In Class Defensive Stocks",
+   "summary": "Corporate profits in the US now account for 13.4% of GDP, which concentrates market gains in fewer, often more cyclical companies. That kind of profit spike can fade quickly. Investors looking for a steadier footing may want to focus on\u2026",
+   "url": "https://finnhub.io/api/news?id=25d8e30906c4807e195c6d13a41d9fadda5a3b94aa81842beead13e92884efda",
+   "source": "Yahoo",
+   "published": "2026-11-28T18:08:43+00:00",
+   "tickers": [
+    "DXCM"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
+   ]
+  },
   {
    "id": "8505ba6fb612",
    "headline": "How Many Shares of Gilead Sciences, Merck or Johnson & Johnson Pay $1,000 a Month in Dividends?",
@@ -34267,58 +34278,6 @@
    "tag": "Earnings",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "51954fc1ab7a",
-   "headline": "Dow Jones Top Movers: Decliners Lead Nov. 18, 2026 Session",
-   "summary": "Dow Jones top movers for Nov. 18, 2026, led by UnitedHealth's 11.46% decline, with Chevron, Merck, Salesforce, Amgen, Nvidia and Caterpillar also down.",
-   "url": "https://finnhub.io/api/news?id=2abd5d9e4cff688e30ff4b848e241f61e108e2d06bb459686b30ff8fdb62db52",
-   "source": "ChartMill",
-   "published": "2026-11-18T20:11:18+00:00",
-   "tickers": [
-    "AMGN",
-    "MRK",
-    "UNH"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "6880a38d3432",
-   "headline": "Glaukos (GKOS) Stock May Be 33% Below Fair Value On Cash Flow",
-   "summary": "Glaukos has delivered a striking share price run in recent years, and the stock closed at US$243.25 most recently, which puts the focus squarely on whether that move lines up with the cash the business can generate over time. With a\u2026",
-   "url": "https://finnhub.io/api/news?id=5add377ca291d8e430be6cf9d6b6cd2afa048f63ed397a8f0bd9d744cdb801f8",
-   "source": "Yahoo",
-   "published": "2026-11-18T20:08:39+00:00",
-   "tickers": [
-    "GKOS"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "a40b0280a109",
-   "headline": "S&P 500 Top Movers: Today's US Session Gainers and Losers",
-   "summary": "S&P 500 top movers in today's US session, with OKTA, TJX and GNRC among the strongest gainers and HUM, UNH and ELV among the top losers.",
-   "url": "https://finnhub.io/api/news?id=2e6841d668bd7987172d96ddce82144520110dcd11ddea7545baf024178ca6af",
-   "source": "ChartMill",
-   "published": "2026-11-18T20:06:30+00:00",
-   "tickers": [
-    "CNC",
-    "CVS",
-    "DVA",
-    "ELV",
-    "HUM",
-    "UNH"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
    ]
   }
  ]
