@@ -1,7 +1,11 @@
 {
  "site": "RxBriefing",
- "updated": "2026-11-28T14:17:22.758720+00:00",
+ "updated": "2026-11-28T14:32:33.898794+00:00",
  "quotes": {
+  "A": {
+   "price": 180.05,
+   "change_pct": 0.9
+  },
   "ABBV": {
    "price": 291.88,
    "change_pct": -0.88
@@ -257,10 +261,6 @@
   "WAT": {
    "price": 460.88,
    "change_pct": 1.31
-  },
-  "ZBH": {
-   "price": 110.43,
-   "change_pct": 0.34
   },
   "ZTS": {
    "price": 82.45,
@@ -951,6 +951,7 @@
    "tickers": [
     "ABBV",
     "AZN",
+    "JNJ",
     "REGN"
    ],
    "tag": "News",
@@ -1566,6 +1567,21 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "bb0ab0415763",
+   "headline": "Here\u2019s How Much You Would Have Made Owning Agilent Technologies Stock In The Last 10 Years",
+   "summary": "Agilent Technologies (NYSE:A) has outperformed the market over the past 10 years by 2.6% on an annualized basis producing an average annual return of 15.34%. Currently, Agilent Technologies has a market capitalization",
+   "url": "https://finnhub.io/api/news?id=3368e06a566530501a59105a16dfcfb968dfec1f9035bd71413ce69e9df497a3",
+   "source": "Benzinga",
+   "published": "2026-11-27T18:45:21+00:00",
+   "tickers": [
+    "A"
+   ],
+   "tag": "News",
+   "sectors": [
+    "tools"
    ]
   },
   {
@@ -2838,6 +2854,21 @@
    ]
   },
   {
+   "id": "0f18b082dcf9",
+   "headline": "Vertex Stock Dips After FDA Delays PDUFA to 2027",
+   "summary": "Vertex Pharmaceuticals shares are dropping Friday after the FDA postponed its decision on the povetacicept application for IgA nephropathy.",
+   "url": "https://finnhub.io/api/news?id=fd982cc3da2445fe9d01f2fae68ac42b6990388d9346d80c9f7f9265524fac35",
+   "source": "Benzinga",
+   "published": "2026-11-27T13:24:02+00:00",
+   "tickers": [
+    "VRTX"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "08d7fccbb8fd",
    "headline": "UnitedHealth Keeps Raising Guidance. Here's What a $10,000 Investment Could Be Worth If the Turnaround Sticks.",
    "summary": "The stock has declined despite rosy guidance predictions from the health insurer.",
@@ -2923,6 +2954,21 @@
    "published": "2026-11-27T13:00:05+00:00",
    "tickers": [
     "LLY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "bb23b553e360",
+   "headline": "Gold Rises 3%; US Wholesale Inventories Increase In October",
+   "summary": "U.S. stocks climbed Friday, with Dow +0.99%, S&P 500 +1.19% and Nasdaq +1.62%. Energy led; silver jumped 8.5% as inventories beat estimates.",
+   "url": "https://finnhub.io/api/news?id=3414cea6e46f44e656eb0683375ee9e57fd6656fe386056ad145ac0539b38415",
+   "source": "Benzinga",
+   "published": "2026-11-27T13:00:02+00:00",
+   "tickers": [
+    "VRTX"
    ],
    "tag": "News",
    "sectors": [
@@ -3157,7 +3203,8 @@
    "source": "Benzinga",
    "published": "2026-11-27T12:00:23+00:00",
    "tickers": [
-    "ABBV"
+    "ABBV",
+    "JNJ"
    ],
    "tag": "News",
    "sectors": [
@@ -3224,6 +3271,21 @@
    "tag": "M&A",
    "sectors": [
     "biotech"
+   ]
+  },
+  {
+   "id": "eb32c2126544",
+   "headline": "Vertex Faces FDA Delay for Povetacicept, Analyst Sees Likely Approval",
+   "summary": "The FDA extends the PDUFA target action date for Vertex Pharmaceuticals' povetacicept BLA in IgA nephropathy.",
+   "url": "https://finnhub.io/api/news?id=dc85f8af2cdd6490b82305dd64ec2851011057b17631a95d4d267e13ff600ce2",
+   "source": "Benzinga",
+   "published": "2026-11-27T11:21:05+00:00",
+   "tickers": [
+    "VRTX"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -35554,143 +35616,6 @@
     "ABBV"
    ],
    "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "60dd6edacdea",
-   "headline": "Heidi Overton\u2019s FDA nomination pulled by White House: reports",
-   "summary": "The White House is reportedly pulling Heidi Overton\u2019s nomination to lead the FDA just hours before the Senate was scheduled to vote on her confirmation.",
-   "url": "https://www.fiercehealthcare.com/pharma/overtons-fda-nomination-has-been-pulled-white-house",
-   "source": "Fierce Healthcare",
-   "published": "2026-11-18T14:30:28.137874+00:00",
-   "tickers": [],
-   "tag": "FDA",
-   "sectors": []
-  },
-  {
-   "id": "3d2868132256",
-   "headline": "Longevity platform Hone Health nabs $228M to build out offerings",
-   "summary": "The investment, which includes equity and growth financing, will support Hone's expansion into more clinical programming, more diagnostics, its clinical AI and clinical trial infrastructure.",
-   "url": "https://www.fiercehealthcare.com/digital-health/longevity-platform-hone-health-nabs-228m-build-out-offerings",
-   "source": "Fierce Healthcare",
-   "published": "2026-11-18T14:30:28.135509+00:00",
-   "tickers": [],
-   "tag": "Clinical",
-   "sectors": []
-  },
-  {
-   "id": "7e21ab2d2d46",
-   "headline": "Hospital Command Center Operations Global Market Report 2026 | Capitalize on 14.4% CAGR to 2030 as Oracle Health, GE HealthCare, Siemens Healthineers and LeanTaaS Scale AI and Cloud",
-   "summary": "Boost ROI with AI-driven patient flow, real-time asset tracking, cloud platforms and workflow automation to optimize staffing, beds and resources while reducing delays and costs.Dublin, Nov. 18, 2026 (GLOBE NEWSWIRE) -- \"Hospital Command\u2026",
-   "url": "https://finnhub.io/api/news?id=7375e579281156fa6ae58fb2862b6edf3ca26ffefda5682fb983d53cf5982754",
-   "source": "Yahoo",
-   "published": "2026-11-18T14:28:00+00:00",
-   "tickers": [
-    "GEHC"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "058e5f482126",
-   "headline": "STAT+: Pharmalittle: We\u2019re reading about Overton FDA nomination being yanked, a Merck setback, and more",
-   "summary": "The Trump administration is pulling the nomination of Heidi Overton to lead the FDA over concerns she lacked support to get confirmed by the Senate",
-   "url": "https://www.statnews.com/pharmalot/2026/11/18/heidi-overton-fda-nomination-yanked-merck-cancer-drug-setback/?utm_campaign=rss",
-   "source": "STAT",
-   "published": "2026-11-18T14:26:04+00:00",
-   "tickers": [
-    "MRK"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "aa42ecba3f08",
-   "headline": "Becton, Dickinson and Company Stock Outlook: Is Wall Street Bullish or Bearish?",
-   "summary": "Becton, Dickinson and Company has outperformed the broader market over the past year, and analysts are moderately optimistic about the stock\u2019s prospects.",
-   "url": "https://finnhub.io/api/news?id=0dbf2034122410135427cecc8e8ee10b03c55f38cf78e1cacbf4286b324b3888",
-   "source": "Yahoo",
-   "published": "2026-11-18T14:26:04+00:00",
-   "tickers": [
-    "BDX"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "dc71d6ce1653",
-   "headline": "FDA publishes rejection letter for Summit drug; Nuvalent buyout pays more dividends for GSK",
-   "summary": "The FDA had several issues with ivonescimab, according to the letter. Elsewhere, Sellas shares rocketed on results for a leukemia vaccine and Biogen and Lilly struck up new R&D pacts.",
-   "url": "https://www.biopharmadive.com/news/summit-crl-sellas-data-nelkarmi-lilly-astrazeneca-biogen/874825/",
-   "source": "BioPharma Dive",
-   "published": "2026-11-18T14:21:00+00:00",
-   "tickers": [
-    "BIIB",
-    "GSK",
-    "LLY",
-    "NUVL"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "biotech",
-    "pharma"
-   ]
-  },
-  {
-   "id": "71f393706328",
-   "headline": "FDA publishes rejection letter for Summit drug; Nuvalent buyout pays more dividends for GSK",
-   "summary": "The FDA had several issues with ivonescimab, according to the letter. Elsewhere, Sellas shares rocketed on results for a leukemia vaccine and Biogen and Lilly struck up new R&D pacts.",
-   "url": "https://finnhub.io/api/news?id=834eb594b01e99a656f5345be8367df8e897a18d8836526a38a8f2769cf34863",
-   "source": "Yahoo",
-   "published": "2026-11-18T14:21:00+00:00",
-   "tickers": [
-    "AZN",
-    "BIIB",
-    "LLY",
-    "SMMT"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "09c8129aadb6",
-   "headline": "Florida Seniors and Primary Care Providers Agree that Prevention, Affordable Care and Comprehensive Coverage are Keys to Healthy Aging",
-   "summary": "LOUISVILLE, Ky., November 18, 2026--Florida seniors and primary care providers agree that prevention, affordable care and comprehensive coverage are keys to healthy aging.",
-   "url": "https://finnhub.io/api/news?id=9694666d804278d2e08b9d6b5490fb93e541abb8af7bc4f821007c54936112ee",
-   "source": "Yahoo",
-   "published": "2026-11-18T14:18:00+00:00",
-   "tickers": [
-    "HUM"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "8ff0f5402d89",
-   "headline": "Rhythm Pharma: Is AstraZeneca/Eli Lilly's Bidding War For Real? Don't Rule It Out",
-   "summary": "Rhythm Pharma's Imcivree generated $92.1 million in Q3; its estimated $8.25 billion market cap exceeds 20 times estimated 2026 revenue. I rate RYTM stock as Hold.",
-   "url": "https://finnhub.io/api/news?id=871b24e3da9a95ffef19a19ad39df08746dee82015be22de83957e1926822640",
-   "source": "SeekingAlpha",
-   "published": "2026-11-18T14:16:52+00:00",
-   "tickers": [
-    "AZN",
-    "LLY",
-    "VKTX",
-    "VRTX"
-   ],
-   "tag": "Earnings",
    "sectors": [
     "pharma"
    ]
