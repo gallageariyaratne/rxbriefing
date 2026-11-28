@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-11-28T16:46:57.415551+00:00",
+ "updated": "2026-11-28T17:02:01.379180+00:00",
  "quotes": {
   "A": {
    "price": 180.05,
@@ -70,17 +70,9 @@
    "price": 2.4,
    "change_pct": 0.84
   },
-  "GILD": {
-   "price": 177,
-   "change_pct": 0.15
-  },
   "GKOS": {
    "price": 264.06,
    "change_pct": 1.6
-  },
-  "HCA": {
-   "price": 500.97,
-   "change_pct": 2.03
   },
   "HSIC": {
    "price": 89.25,
@@ -89,10 +81,6 @@
   "HUM": {
    "price": 405.46,
    "change_pct": -0.26
-  },
-  "IDXX": {
-   "price": 719.23,
-   "change_pct": 1.38
   },
   "ILMN": {
    "price": 205.74,
@@ -133,14 +121,6 @@
   "MDGL": {
    "price": 431.06,
    "change_pct": 0.3
-  },
-  "MDT": {
-   "price": 95.41,
-   "change_pct": -0.68
-  },
-  "MRK": {
-   "price": 141.32,
-   "change_pct": 0.73
   },
   "MRNA": {
    "price": 228.64,
@@ -189,10 +169,6 @@
   "VRTX": {
    "price": 534.57,
    "change_pct": -5.24
-  },
-  "WAT": {
-   "price": 460.88,
-   "change_pct": 1.31
   },
   "ZTS": {
    "price": 82.45,
@@ -952,6 +928,21 @@
     "SNY"
    ],
    "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "e8c43aab5da4",
+   "headline": "Eli Lilly and Company Stock: Is LLY Outperforming the Healthcare Sector?",
+   "summary": "Eli Lilly stock has outpaced the healthcare sector over the past year, and analysts are bullish about its prospects.",
+   "url": "https://finnhub.io/api/news?id=4ae4ed86371f944dd774d422320ecfe486a9e3ffe66fc4418f699b4b3efe4d72",
+   "source": "Yahoo",
+   "published": "2026-11-28T08:18:05+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "tag": "Analyst",
    "sectors": [
     "pharma"
    ]
@@ -34730,106 +34721,6 @@
     "BMY"
    ],
    "tag": "Legal",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "015e02b39611",
-   "headline": "White House pulls nomination for FDA nominee Overton",
-   "summary": "The sudden end of Heidi Overton\u2019s candidacy likely ensures a Democrat-controlled Congress will choose the FDA\u2019s next leader \u2014 but shouldn\u2019t disrupt the agency, analysts say.",
-   "url": "https://www.biopharmadive.com/news/white-house-withdraw-heidi-overton-fda-commissioner-nomination/874961/",
-   "source": "BioPharma Dive",
-   "published": "2026-11-18T17:00:00+00:00",
-   "tickers": [],
-   "tag": "FDA",
-   "sectors": []
-  },
-  {
-   "id": "b59c1c786105",
-   "headline": "Here's Why You Should Retain OPK Stock in Your Portfolio for Now",
-   "summary": "OPKO Health's Global Products growth, partnered therapies and advancing pipeline support its outlook, but clinical risks and market headwinds pose challenges.",
-   "url": "https://finnhub.io/api/news?id=8e9eb43bc772935d23816d69980dbadd741886db908387c1534bae551adc7825",
-   "source": "Yahoo",
-   "published": "2026-11-18T16:57:00+00:00",
-   "tickers": [
-    "GKOS",
-    "ISRG"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "fbb38acef511",
-   "headline": "HNGE Stock Surges Nearly 146% YTD: Can Its Growth Story Continue?",
-   "summary": "Hinge Health stock soars 146% YTD, fueled by robust revenue growth, rising margins and new care programs. Can its momentum continue despite expansion risks?",
-   "url": "https://finnhub.io/api/news?id=6bdbda708cb62780d172be4251740cd526d46aff0a76616a4811cec72e8f6fe5",
-   "source": "Yahoo",
-   "published": "2026-11-18T16:56:00+00:00",
-   "tickers": [
-    "GMED"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "45cd081e152e",
-   "headline": "GE HealthCare Expands Global Research Network for Photon-Counting CT",
-   "summary": "GEHC expands its global research network for Photonova Spectra to advance photon-counting CT applications, clinical adoption and diagnostic capabilities.",
-   "url": "https://finnhub.io/api/news?id=3bc5d0373dd59b4af30ef213022fd0101b3dbf9ad27d6dae93638356e87d272a",
-   "source": "Yahoo",
-   "published": "2026-11-18T16:54:00+00:00",
-   "tickers": [
-    "GEHC",
-    "GKOS",
-    "ISRG"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "8fd53fde41d2",
-   "headline": "MiniMed Launches MiniMed Flex Pump in Europe to Expand Diabetes Care",
-   "summary": "MMED launches compact Flex insulin pump in Europe, combining app-based control and SmartGuard technology to expand diabetes care portfolio and reach.",
-   "url": "https://finnhub.io/api/news?id=f2ee3675e65118f4d43843badff7d28eed62215aa1d1dfd0f7d213cc8a7d8007",
-   "source": "Yahoo",
-   "published": "2026-11-18T16:50:00+00:00",
-   "tickers": [
-    "GMED"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "0890a9767870",
-   "headline": "CMS proposes sweeping reforms to curb healthcare fraud",
-   "summary": "The new rule would make it easier for the CMS to deny or revoke Medicare enrollment for providers suspected of fraud. It also places new restrictions on Medicaid and marketplace plans.",
-   "url": "https://www.healthcaredive.com/news/cms-proposes-sweeping-reforms-to-curb-healthcare-fraud/875059/",
-   "source": "Healthcare Dive",
-   "published": "2026-11-18T16:49:00+00:00",
-   "tickers": [],
-   "tag": "Policy",
-   "sectors": []
-  },
-  {
-   "id": "faaa9584d30b",
-   "headline": "FDA Approves Infilbray Tablets To Treat Neurological Symptoms Of Type 3 Gaucher Disease",
-   "summary": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease",
-   "url": "https://finnhub.io/api/news?id=6588414d4e8a80d62b0307271e6effb6feaad17a0dfc1326f08e2a6fda2caee5",
-   "source": "Benzinga",
-   "published": "2026-11-18T16:48:25+00:00",
-   "tickers": [
-    "SNY"
-   ],
-   "tag": "FDA",
    "sectors": [
     "pharma"
    ]
