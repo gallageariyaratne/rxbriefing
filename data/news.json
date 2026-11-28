@@ -1,11 +1,7 @@
 {
  "site": "RxBriefing",
- "updated": "2026-11-28T18:31:54.388937+00:00",
+ "updated": "2026-11-28T18:46:55.609638+00:00",
  "quotes": {
-  "A": {
-   "price": 180.05,
-   "change_pct": 0.9
-  },
   "ABBV": {
    "price": 291.88,
    "change_pct": -0.88
@@ -149,6 +145,14 @@
   "NVS": {
    "price": 154.08,
    "change_pct": -0.78
+  },
+  "PEN": {
+   "price": 322.57,
+   "change_pct": -0.3
+  },
+  "PFE": {
+   "price": 28.52,
+   "change_pct": 0.21
   },
   "PODD": {
    "price": 138.9,
@@ -831,8 +835,10 @@
    "source": "Yahoo",
    "published": "2026-11-28T17:02:02+00:00",
    "tickers": [
+    "CAH",
     "COR",
-    "MCK"
+    "MCK",
+    "PFE"
    ],
    "tag": "Earnings",
    "sectors": [
@@ -862,7 +868,8 @@
    "source": "Yahoo",
    "published": "2026-11-28T16:08:19+00:00",
    "tickers": [
-    "BSX"
+    "BSX",
+    "PEN"
    ],
    "tag": "News",
    "sectors": [
@@ -34411,38 +34418,6 @@
    "tickers": [],
    "tag": "GLP-1",
    "sectors": []
-  },
-  {
-   "id": "034bc85a02e4",
-   "headline": "Nasdaq Breaks Losing Streak As Dow And S&P Slide Again",
-   "summary": "Nvidia\u00e2\u0080\u0099s leadership question is now front and center. Interest rate hikes could be a done deal.",
-   "url": "https://finnhub.io/api/news?id=18ded968830f34e2f4495ea6b67d63eaede3d19741a104fd66fc6bb0a0f38ac9",
-   "source": "SeekingAlpha",
-   "published": "2026-11-18T18:45:00+00:00",
-   "tickers": [
-    "HUM",
-    "UNH"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "9753784f4905",
-   "headline": "Sector Update: Healthcare Stocks Decline in Afternoon Trading",
-   "summary": "Healthcare stocks were lower Wednesday afternoon, with the NYSE Healthcare Index dropping 1.6% and t",
-   "url": "https://finnhub.io/api/news?id=770162eccff15703636142908ab0eb8f83dee3d52898e726f6a72fd1a70be462",
-   "source": "Yahoo",
-   "published": "2026-11-18T18:43:57+00:00",
-   "tickers": [
-    "PFE",
-    "UNH"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
   }
  ]
 }
