@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-11-28T15:17:13.224746+00:00",
+ "updated": "2026-11-28T15:32:09.336717+00:00",
  "quotes": {
   "A": {
    "price": 180.05,
@@ -13,10 +13,6 @@
   "ABSI": {
    "price": 9.56,
    "change_pct": 6.28
-  },
-  "ABT": {
-   "price": 108.07,
-   "change_pct": 0.06
   },
   "ALGN": {
    "price": 165.97,
@@ -38,17 +34,9 @@
    "price": 183.69,
    "change_pct": -0.28
   },
-  "BIIB": {
-   "price": 264.2,
-   "change_pct": 1.06
-  },
   "BMY": {
    "price": 61.12,
    "change_pct": -0.71
-  },
-  "BSX": {
-   "price": 45.25,
-   "change_pct": 0.29
   },
   "CAH": {
    "price": 282.86,
@@ -58,9 +46,9 @@
    "price": 272.12,
    "change_pct": 0.26
   },
-  "CRL": {
-   "price": 337.39,
-   "change_pct": 1.6
+  "COR": {
+   "price": 354.34,
+   "change_pct": 0.08
   },
   "CVS": {
    "price": 82.61,
@@ -86,10 +74,6 @@
    "price": 2.4,
    "change_pct": 0.84
   },
-  "GEHC": {
-   "price": 84.62,
-   "change_pct": 1.55
-  },
   "GILD": {
    "price": 177,
    "change_pct": 0.15
@@ -97,10 +81,6 @@
   "GKOS": {
    "price": 264.06,
    "change_pct": 1.6
-  },
-  "GSK": {
-   "price": 50.95,
-   "change_pct": 0.37
   },
   "HCA": {
    "price": 500.97,
@@ -113,10 +93,6 @@
   "HUM": {
    "price": 405.46,
    "change_pct": -0.26
-  },
-  "IART": {
-   "price": 14.22,
-   "change_pct": 1.43
   },
   "IDXX": {
    "price": 719.23,
@@ -149,10 +125,6 @@
   "LEGN": {
    "price": 18.11,
    "change_pct": 2.66
-  },
-  "LH": {
-   "price": 370.42,
-   "change_pct": 0.4
   },
   "LLY": {
    "price": 1392.38,
@@ -222,10 +194,6 @@
    "price": 23.02,
    "change_pct": 0.04
   },
-  "TDOC": {
-   "price": 8,
-   "change_pct": 4.99
-  },
   "THC": {
    "price": 286.29,
    "change_pct": 2.01
@@ -233,10 +201,6 @@
   "TMO": {
    "price": 683.04,
    "change_pct": -0.36
-  },
-  "UHS": {
-   "price": 192.96,
-   "change_pct": 1.25
   },
   "UNH": {
    "price": 351.41,
@@ -931,6 +895,21 @@
    "tag": "Policy",
    "sectors": [
     "payers"
+   ]
+  },
+  {
+   "id": "b464fccf9901",
+   "headline": "Soci\u00e9t\u00e9 G\u00e9n\u00e9rale: French Political Risk Overshadows Improving Fundamentals",
+   "summary": "Soci\u00c3\u00a9t\u00c3\u00a9 G\u00c3\u00a9n\u00c3\u00a9rale is rated a Buy, seeing significant upside as Q3 net profit rose 24.1% and nine-month RoTE reached 12.3%.",
+   "url": "https://finnhub.io/api/news?id=09a2b302aa35d319f822b251b6885304c99de46fa3207b4729f582fa06762925",
+   "source": "SeekingAlpha",
+   "published": "2026-11-28T09:57:18+00:00",
+   "tickers": [
+    "COR"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "pharmacy"
    ]
   },
   {
@@ -3314,6 +3293,21 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "81158344e573",
+   "headline": "MHRA Approves Zanidatamab For Treatment Of Gastroesophageal Cancer",
+   "summary": "https://www.gov.uk/government/news/mhra-approves-zanidatamab-ziihera-for-the-treatment-of-gastroesophageal-cancer",
+   "url": "https://finnhub.io/api/news?id=e1da7be36c687e24b3496f251ca69f500385e557f96e49ff3bb52965aeb55981",
+   "source": "Benzinga",
+   "published": "2026-11-27T11:46:52+00:00",
+   "tickers": [
+    "JAZZ"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -35189,84 +35183,6 @@
     "GSK"
    ],
    "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "a6cb6bde7896",
-   "headline": "AstraZeneca gets Jefferies backing as broker sees $80bn sales target within reach",
-   "summary": "AstraZeneca PLC (LSE:AZN, NYSE:AZN), the FTSE 100 pharmaceuticals group, has received fresh backing from Jefferies, which believes its ambition to reach $80 billion in annual revenue by 2030 is increasingly achievable through its existing\u2026",
-   "url": "https://finnhub.io/api/news?id=1d3eb0fd6f7705b3cf8bc599041e806859b00b6053a259a838e3a399e7eabc06",
-   "source": "Yahoo",
-   "published": "2026-11-18T15:30:00+00:00",
-   "tickers": [
-    "AZN"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "e26b9e862ff0",
-   "headline": "Altria or Bristol Myers Squibb: The One Dividend Stock I\u2019d Hold for the Next 20 Years",
-   "summary": "Key TakeawaysAltria yields 5. 7% and Bristol Myers Squibb yields 4.",
-   "url": "https://finnhub.io/api/news?id=3b4be79bbc6bd0e70b50920e6d613f119232f8a864fb22b194e13ce7cdd1f081",
-   "source": "Yahoo",
-   "published": "2026-11-18T15:23:52+00:00",
-   "tickers": [
-    "BMY"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "6c383db85b7d",
-   "headline": "George Soros and 26 Other Big Funds Sold UnitedHealth Last Quarter, While 12 Bought. Who\u2019s Right?",
-   "summary": "Key TakeawaysOf the 460 big funds that have filed 13Fs for the quarter ended Sept. 30, 27 sold UnitedHealth, George Soros\u2019 fund among them, while 12 bought.",
-   "url": "https://finnhub.io/api/news?id=765b353db0216b6ecaa66481446c19c341c09099d119d6501df2ebeb64055993",
-   "source": "Yahoo",
-   "published": "2026-11-18T15:23:24+00:00",
-   "tickers": [
-    "CVS",
-    "ELV",
-    "UNH"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "2ed4ce2c301d",
-   "headline": "CVS Health Raised Its 2026 Outlook 3 Times, but Not Its Dividend",
-   "summary": "CVS has the cash, the earnings momentum, and a recovering Aetna, yet shareholders have collected the same payout for 12 straight quarters. Management has other priorities first, and a planned breakup could complicate the answer.",
-   "url": "https://finnhub.io/api/news?id=2f09e09af40af2a8f644ae76e712bd972191103e98a43e9513aaa8c0b97f80be",
-   "source": "Yahoo",
-   "published": "2026-11-18T15:17:13+00:00",
-   "tickers": [
-    "CVS",
-    "UNH"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "ff7c8598c827",
-   "headline": "Biogen (BIIB) Posts Positive Two Year Diranersen Results And Five Year Lecanemab Data",
-   "summary": "Biogen (NasdaqGS:BIIB) reported positive two year Phase 2 CELIA results for diranersen in early Alzheimer\u2019s disease. The firm released new five year data for lecanemab that showed sustained clinical benefit and reduced progression risk in\u2026",
-   "url": "https://finnhub.io/api/news?id=ddf5884ed970e272cf50796266f085450f7a6796a490609701f955426cdf895f",
-   "source": "Yahoo",
-   "published": "2026-11-18T15:16:04+00:00",
-   "tickers": [
-    "BIIB"
-   ],
-   "tag": "Clinical",
    "sectors": [
     "pharma"
    ]
