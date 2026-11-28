@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-11-28T14:47:22.722353+00:00",
+ "updated": "2026-11-28T15:05:31.192791+00:00",
  "quotes": {
   "A": {
    "price": 180.05,
@@ -22,6 +22,10 @@
    "price": 165.97,
    "change_pct": 0.34
   },
+  "ALNY": {
+   "price": 162.7,
+   "change_pct": -1.23
+  },
   "AMGN": {
    "price": 474.08,
    "change_pct": 1.03
@@ -37,10 +41,6 @@
   "BIIB": {
    "price": 264.2,
    "change_pct": 1.06
-  },
-  "BMRN": {
-   "price": 67.94,
-   "change_pct": -1.33
   },
   "BMY": {
    "price": 61.12,
@@ -222,6 +222,10 @@
    "price": 53.34,
    "change_pct": -1.93
   },
+  "SYK": {
+   "price": 334.27,
+   "change_pct": 0.41
+  },
   "TAK": {
    "price": 23.02,
    "change_pct": 0.04
@@ -245,10 +249,6 @@
   "UNH": {
    "price": 351.41,
    "change_pct": 1.51
-  },
-  "UTHR": {
-   "price": 597.72,
-   "change_pct": 1.19
   },
   "VKTX": {
    "price": 31.41,
@@ -965,9 +965,12 @@
    "published": "2026-11-28T08:50:23+00:00",
    "tickers": [
     "ABBV",
+    "ALNY",
     "AZN",
     "JNJ",
-    "REGN"
+    "MDGL",
+    "REGN",
+    "SNY"
    ],
    "tag": "News",
    "sectors": [
@@ -1706,6 +1709,21 @@
    ]
   },
   {
+   "id": "4e2e74ad4042",
+   "headline": "Here's How Much $1000 Invested In Stryker 20 Years Ago Would Be Worth Today",
+   "summary": "Stryker (NYSE:SYK) has outperformed the market over the past 20 years by 1.03% on an annualized basis producing an average annual return of 9.55%. Currently, Stryker has a market capitalization of $127.50 billion.",
+   "url": "https://finnhub.io/api/news?id=5047058880c8b3c54ef389753bd7469e2a92984c536a70e81763e01a3459f958",
+   "source": "Benzinga",
+   "published": "2026-11-27T17:30:20+00:00",
+   "tickers": [
+    "SYK"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
    "id": "ef03c1919a18",
    "headline": "Sector Update: Healthcare Stocks Edge Higher Friday Afternoon",
    "summary": "Healthcare stocks were slightly higher in Friday afternoon trading, with the NYSE Healthcare Index a",
@@ -1910,6 +1928,21 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "dc20503caaab",
+   "headline": "$1000 Invested In Edwards Lifesciences 10 Years Ago Would Be Worth This Much Today",
+   "summary": "Edwards Lifesciences (NYSE:EW) has outperformed the market over the past 10 years by 1.85% on an annualized basis producing an average annual return of 14.59%. Currently, Edwards Lifesciences has a market capitalization",
+   "url": "https://finnhub.io/api/news?id=2435aeef564ab834aa170c5937b0e6934372128a4025288a326f6159bab846fe",
+   "source": "Benzinga",
+   "published": "2026-11-27T16:15:34+00:00",
+   "tickers": [
+    "EW"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
    ]
   },
   {
@@ -3075,7 +3108,9 @@
    "source": "Benzinga",
    "published": "2026-11-27T12:39:29+00:00",
    "tickers": [
-    "INSM"
+    "INSM",
+    "LLY",
+    "SNY"
    ],
    "tag": "M&A",
    "sectors": [
@@ -3250,7 +3285,8 @@
    "published": "2026-11-27T12:00:23+00:00",
    "tickers": [
     "ABBV",
-    "JNJ"
+    "JNJ",
+    "LLY"
    ],
    "tag": "News",
    "sectors": [
@@ -3332,6 +3368,21 @@
    "tag": "FDA",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "979d841403e3",
+   "headline": "Here's How Much $100 Invested In Thermo Fisher Scientific 15 Years Ago Would Be Worth Today",
+   "summary": "Thermo Fisher Scientific (NYSE:TMO) has outperformed the market over the past 15 years by 7.19% on an annualized basis producing an average annual return of 19.5%. Currently, Thermo Fisher Scientific has a market",
+   "url": "https://finnhub.io/api/news?id=45d6e28318d2f80587b0543ad9f2e0e94bdeb8d77eece3f4bbeb433264d2b542",
+   "source": "Benzinga",
+   "published": "2026-11-27T11:15:15+00:00",
+   "tickers": [
+    "TMO"
+   ],
+   "tag": "News",
+   "sectors": [
+    "tools"
    ]
   },
   {
@@ -35277,137 +35328,6 @@
    "sectors": [
     "pharma"
    ]
-  },
-  {
-   "id": "c51cfee99766",
-   "headline": "Surgical Robotics for Gynecology Global Market Report 2026 | Capitalize on 14.5% CAGR as Intuitive Surgical, Medtronic and CMR Surgical Scale Single Port Systems",
-   "summary": "Boost ROI via regional assembly, local manufacturing, domestic service networks, surgeon training, and platforms that improve precision, efficiency, and recovery.Dublin, Nov. 18, 2026 (GLOBE NEWSWIRE) -- \"Surgical Robotics for Gynecology\u2026",
-   "url": "https://finnhub.io/api/news?id=fd51c05f54fcb592104a3b8e9dcd33b19722fc34d6eb7bf6fb816e0b9d7087d1",
-   "source": "Yahoo",
-   "published": "2026-11-18T15:02:00+00:00",
-   "tickers": [
-    "ISRG",
-    "MDT"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "1e4af0ca3891",
-   "headline": "FDA moves to yank Salerno's liquid cholesterol drug approval on missing reports",
-   "summary": "In a notice posted on the Federal Register Wednesday, the FDA said that it has proposed withdrawing the approval for Salerno\u2019s FloLipid, an oral suspension formulation of the long-approved cholesterol lowering medication simvastatin.",
-   "url": "https://www.fiercepharma.com/pharma/fda-moves-yank-salernos-liquid-cholesterol-med-approval-missing-reports",
-   "source": "Fierce Pharma",
-   "published": "2026-11-18T15:00:32.148174+00:00",
-   "tickers": [],
-   "tag": "FDA",
-   "sectors": []
-  },
-  {
-   "id": "c2d2df19cc36",
-   "headline": "Less than a year into the job, Everett Cunningham steps down as Quanterix CEO",
-   "summary": "Quanterix is on the lookout for a new chief executive once again as Everett Cunningham, who only started the top job back in January, hits the exit.",
-   "url": "https://www.fiercebiotech.com/medtech/less-year-job-everett-cunningham-steps-down-quanterix-ceo",
-   "source": "Fierce Biotech",
-   "published": "2026-11-18T15:00:32.023393+00:00",
-   "tickers": [],
-   "tag": "News",
-   "sectors": []
-  },
-  {
-   "id": "59cd539b7077",
-   "headline": "Global Magnetic Navigation Surgical Robot Market 2026 | Capitalize on 14.1% CAGR Through 2030 as Medtronic, Stereotaxis, Globus Medical, and MicroPort Advance Precision Surgery",
-   "summary": "Boost ROI via precision-focused innovation, technology partnerships, local manufacturing, and systems that reduce risk, recovery time, and infrastructure costs.Dublin, Nov. 18, 2026 (GLOBE NEWSWIRE) -- \"Magnetic Navigation Surgical Robot\u2026",
-   "url": "https://finnhub.io/api/news?id=b56014dd2d72093e0bfecc90305878be0107f59b909bfc26c7f5835a919a8822",
-   "source": "Yahoo",
-   "published": "2026-11-18T14:59:00+00:00",
-   "tickers": [
-    "GMED",
-    "MDT"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "ca19fcdec3eb",
-   "headline": "Micro-Surgical Robot Market Report 2026: Global Size, Trends, and Forecast to 2030 | Capitalize on 13% CAGR as Medtronic, Brainlab, and Distalmotion Advance AI-Guided Precision",
-   "summary": "Boost ROI via localized assembly and sourcing, distributor partnerships, advanced precision robotics, surgeon training, and targeting hospitals and specialty clinics.Dublin, Nov. 18, 2026 (GLOBE NEWSWIRE) -- \"Micro-Surgical Robot Market\u2026",
-   "url": "https://finnhub.io/api/news?id=0447f8057b6bbf8a6b309724c02e803ea6fca511f09b7d5a9730ad37658fd71f",
-   "source": "Yahoo",
-   "published": "2026-11-18T14:58:00+00:00",
-   "tickers": [
-    "MDT"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "7c770a93ec33",
-   "headline": "Global Multiport Surgical Robot Market 2026 Report: Trends and Forecast to 2030 | Capitalize on 19.1% CAGR as Intuitive Surgical, Medtronic, J&J and CMR Surgical Advance AI Surgery",
-   "summary": "Boost ROI with telesurgery and AI-assisted platforms, localized manufacturing to curb tariff costs, and acquisitions that expand product portfolios and global reach.Dublin, Nov. 18, 2026 (GLOBE NEWSWIRE) -- \"Multiport Surgical Robot\u2026",
-   "url": "https://finnhub.io/api/news?id=c806bcb7b4dc6acfaf64234640c6c68c3261e42cee99e340b7c5ec8d89f2d0b8",
-   "source": "Yahoo",
-   "published": "2026-11-18T14:57:00+00:00",
-   "tickers": [
-    "ISRG",
-    "JNJ",
-    "MDT"
-   ],
-   "tag": "Policy",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "7abd7151d3a2",
-   "headline": "Global Abdominal Surgical Robot Market Report 2026: Size, Trends, and Forecast to 2030 | Capitalize on 17.9% CAGR as Intuitive Surgical, Medtronic, J&J, and CMR Surgical Advance AI",
-   "summary": "Boost ROI through AI sensing, 3D visualization, force feedback and modular platforms; use acquisitions, local assembly and regional suppliers to cut costs and improve workflows.Dublin, Nov. 18, 2026 (GLOBE NEWSWIRE) -- \"Abdominal Surgical\u2026",
-   "url": "https://finnhub.io/api/news?id=c9e8e220876c302a0d44ce368403bdacff88417c95d653bac7e28133e2b12ca5",
-   "source": "Yahoo",
-   "published": "2026-11-18T14:56:00+00:00",
-   "tickers": [
-    "ISRG",
-    "JNJ",
-    "MDT"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "faa123d60e1f",
-   "headline": "Global Surgical Robots Market Report 2026 | Capitalize on AI-Guided Surgery as Intuitive Surgical, Medtronic, Stryker, and CMR Surgical Drive a $30.09B Market by 2030",
-   "summary": "ROI strategies: develop advanced robotic platforms, integrate AI and imaging, enter new specialties and outpatient care, and acquire capabilities to expand sales.Dublin, Nov. 18, 2026 (GLOBE NEWSWIRE) -- \"Surgical Robots Market Global\u2026",
-   "url": "https://finnhub.io/api/news?id=a4e55fa78eee63e1725060e3dc9761cf86111d73dda7b4c364fa62662cec6bea",
-   "source": "Yahoo",
-   "published": "2026-11-18T14:55:00+00:00",
-   "tickers": [
-    "ISRG",
-    "MDT",
-    "SYK"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "6f8792556924",
-   "headline": "Few payers are ready for looming electronic prior authorization deadline",
-   "summary": "Few payers are prepared to turn on prior authorization APIs by CMS\u2019 Jan. 1 deadline, as most struggle to connect their IT systems and adapt their workflows.",
-   "url": "https://www.healthcaredive.com/news/few-payers-are-ready-for-looming-electronic-prior-authorization-deadline/874879/",
-   "source": "Healthcare Dive",
-   "published": "2026-11-18T14:48:57+00:00",
-   "tickers": [],
-   "tag": "Policy",
-   "sectors": []
   }
  ]
 }
