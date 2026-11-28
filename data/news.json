@@ -1,7 +1,19 @@
 {
  "site": "RxBriefing",
- "updated": "2026-11-28T12:32:26.826637+00:00",
+ "updated": "2026-11-28T12:47:21.041036+00:00",
  "quotes": {
+  "ABBV": {
+   "price": 291.88,
+   "change_pct": -0.88
+  },
+  "ABSI": {
+   "price": 9.56,
+   "change_pct": 6.28
+  },
+  "ABT": {
+   "price": 108.07,
+   "change_pct": 0.06
+  },
   "ALGN": {
    "price": 165.97,
    "change_pct": 0.34
@@ -97,10 +109,6 @@
   "HCA": {
    "price": 500.97,
    "change_pct": 2.03
-  },
-  "HIMS": {
-   "price": 15,
-   "change_pct": 2.39
   },
   "HSIC": {
    "price": 89.25,
@@ -890,6 +898,21 @@
    "tag": "FDA",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "0dc5971fbdce",
+   "headline": "UnitedHealth (UNH) Stock Still Looks Like A Bargain Despite CMS Rule Fears",
+   "summary": "UnitedHealth Group has been through a rough stretch for shareholders over the last few years, with the stock price moving in ways that raise a clear question for anyone looking at the ticker today. Is the current valuation that the market\u2026",
+   "url": "https://finnhub.io/api/news?id=1164b05a02d51dc3c3721f5f570e73b7b0affecbcf0a5037941b82ad52fe8499",
+   "source": "Yahoo",
+   "published": "2026-11-28T10:08:08+00:00",
+   "tickers": [
+    "UNH"
+   ],
+   "tag": "Policy",
+   "sectors": [
+    "payers"
    ]
   },
   {
@@ -36287,26 +36310,6 @@
     "AZN"
    ],
    "tag": "Earnings",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "5d8d4ff5f3c5",
-   "headline": "Bristol Myers Stock's Dividends Couldn't Close The Gap",
-   "summary": "Today's big story: Anthropic IPO: Priced For 2031, Or 2036.",
-   "url": "https://finnhub.io/api/news?id=cbf629e1437f390398c55bdfcdb8bcdafbad313b47ec9bb29a0f53c3ec1c2504",
-   "source": "Yahoo",
-   "published": "2026-11-18T12:44:46+00:00",
-   "tickers": [
-    "ABBV",
-    "BMY",
-    "JNJ",
-    "LLY",
-    "MRK",
-    "PFE"
-   ],
-   "tag": "Financing",
    "sectors": [
     "pharma"
    ]
