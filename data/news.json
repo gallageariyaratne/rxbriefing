@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-11-29T17:16:40.083198+00:00",
+ "updated": "2026-11-29T17:31:36.935755+00:00",
  "quotes": {
   "A": {
    "price": 180.05,
@@ -34,13 +34,13 @@
    "price": 84.62,
    "change_pct": 1.55
   },
-  "GILD": {
-   "price": 177,
-   "change_pct": 0.15
-  },
   "GSK": {
    "price": 50.95,
    "change_pct": 0.37
+  },
+  "ICLR": {
+   "price": 201.87,
+   "change_pct": 1.55
   },
   "ILMN": {
    "price": 205.74,
@@ -101,6 +101,10 @@
   "SNY": {
    "price": 53.34,
    "change_pct": -1.93
+  },
+  "TECH": {
+   "price": 72.82,
+   "change_pct": 0.23
   },
   "TMO": {
    "price": 683.04,
@@ -880,7 +884,9 @@
    "source": "SeekingAlpha",
    "published": "2026-11-29T11:39:19+00:00",
    "tickers": [
-    "ELV"
+    "ELV",
+    "ICLR",
+    "TECH"
    ],
    "tag": "Earnings",
    "sectors": [
@@ -29267,117 +29273,6 @@
    "tag": "Health AI",
    "sectors": [
     "healthai"
-   ]
-  },
-  {
-   "id": "cda2d83d1f4b",
-   "headline": "A $467 Billion Fund Just Bought These 3 Stocks",
-   "summary": "Key TakeawaysA fund that manages $467 billion made Amazon, GE HealthCare and a third stock its three biggest new or added positions in the third quarter, per its 13F filed Nov. 13.",
-   "url": "https://finnhub.io/api/news?id=373f0fed176e10b987cd8f8442e9ef3de74bfb4a35138a5fb28756dd4b86ff4a",
-   "source": "Yahoo",
-   "published": "2026-11-19T17:23:56+00:00",
-   "tickers": [
-    "GEHC"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "35a0e2a1a2b4",
-   "headline": "PFE Inks $2.6B Licensing Deal With Chinese Biotech for CAR-T Therapies",
-   "summary": "Pfizer's $2.6 billion Starna deal adds three investigational CAR-T programs, strengthening its push into next-generation autoimmune treatments.",
-   "url": "https://finnhub.io/api/news?id=308fd906c230c04805662da12c581be700d65aba96c3d91baa92ebab3c25a388",
-   "source": "Yahoo",
-   "published": "2026-11-19T17:22:00+00:00",
-   "tickers": [
-    "ABBV",
-    "LLY",
-    "PFE"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "b94eb6c567bb",
-   "headline": "Abbott Laboratories (ABT) Starts VOYAGER CE Trial With New Encantor TAVI System",
-   "summary": "Abbott Laboratories (NYSE:ABT) has launched its software-guided, balloon-expandable Encantor TAVI system for structural heart procedures. The firm has begun the VOYAGER CE clinical trial, enrolling patients in Europe and Australia to\u2026",
-   "url": "https://finnhub.io/api/news?id=7334bdb0f5adeb7d0f2f8b4a24a7c060528ac84df8c22138d7bdb08b2687cd80",
-   "source": "Yahoo",
-   "published": "2026-11-19T17:21:47+00:00",
-   "tickers": [
-    "ABT"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "e37b11d8c6e6",
-   "headline": "INSM Stock On Track For Best Day In Over 3 Months After Sanofi Buyout Talks",
-   "summary": "Sanofi is talking to advisers and studying a potential deal for Insmed, Bloomberg reported, citing unnamed people familiar with the matter.",
-   "url": "https://finnhub.io/api/news?id=d6fb41c12835db45f8a916f657bfc7b1abd5ff0dbc042b7d310c7ecdcb230454",
-   "source": "Yahoo",
-   "published": "2026-11-19T17:19:03+00:00",
-   "tickers": [
-    "INSM",
-    "SNY"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "370d7c281bd1",
-   "headline": "Here's How Much $1000 Invested In Agilent Technologies 15 Years Ago Would Be Worth Today",
-   "summary": "Agilent Technologies (NYSE:A) has outperformed the market over the past 15 years by 1.24% on an annualized basis producing an average annual return of 14.12%. Currently, Agilent Technologies has a market capitalization",
-   "url": "https://finnhub.io/api/news?id=36f745ccf24ad1d95562a53ad67067ebd23d0e8f512dc280e0342baab6964f2b",
-   "source": "Benzinga",
-   "published": "2026-11-19T17:18:54+00:00",
-   "tickers": [
-    "A"
-   ],
-   "tag": "News",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "f7eb0665368c",
-   "headline": "Sanofi gains FDA clearance for Gaucher disease pill",
-   "summary": "The approval culminates a winding development journey for Infilbray, and provides Sanofi with a new source of income ahead of Dupixent\u2019s looming patent expiration.",
-   "url": "https://www.biopharmadive.com/news/sanofi-fda-infilbray-venglustat-approve-gaucher/875167/",
-   "source": "BioPharma Dive",
-   "published": "2026-11-19T17:17:00+00:00",
-   "tickers": [
-    "SNY"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "9c30ed99c18a",
-   "headline": "Moderna: Can the Vaccine Business Fund Its Next Phase of Growth?",
-   "summary": "MRNA's ambitious oncology investments and expanding vaccine portfolio drive growth, but rising costs and uncertain revenues test its financial recovery.",
-   "url": "https://finnhub.io/api/news?id=9561f126bb83fc673441719c63243c2280283009a2e8c15f7edb081e5ede90be",
-   "source": "Yahoo",
-   "published": "2026-11-19T17:17:00+00:00",
-   "tickers": [
-    "BNTX",
-    "MRK",
-    "MRNA",
-    "PFE"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
