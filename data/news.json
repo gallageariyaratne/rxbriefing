@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-11-29T16:46:37.695676+00:00",
+ "updated": "2026-11-29T17:01:43.203814+00:00",
  "quotes": {
   "A": {
    "price": 180.05,
@@ -29,6 +29,10 @@
   "DXCM": {
    "price": 85.15,
    "change_pct": 0.37
+  },
+  "ELV": {
+   "price": 393.22,
+   "change_pct": 0.9
   },
   "GEHC": {
    "price": 84.62,
@@ -874,6 +878,21 @@
    "tag": "M&A",
    "sectors": [
     "pharmacy"
+   ]
+  },
+  {
+   "id": "e222c8bfdcfc",
+   "headline": "Tracking Ruane, Cunniff, & Goldfarb's Sequoia Fund Portfolio - Q3 2026 Update",
+   "summary": "Ruane, Cunniff & Goldfarb\u00e2\u0080\u0099s Q3 2026 13F portfolio fell to $6.14B from $6.43B as holdings dropped from 54 to 47; Alphabet stayed largest at 12%.",
+   "url": "https://finnhub.io/api/news?id=62e3ede555c192958d7139abfa273cbb8f686485945c838214d043611fa7fa6b",
+   "source": "SeekingAlpha",
+   "published": "2026-11-29T11:39:19+00:00",
+   "tickers": [
+    "ELV"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "payers"
    ]
   },
   {
@@ -29500,54 +29519,6 @@
    "tag": "Earnings",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "26187737c172",
-   "headline": "Insmed Soars 18% on Report That Sanofi Is Weighing a Takeover",
-   "summary": "Key TakeawaysInsmed shares jumped 18% after Bloomberg reported that Sanofi is weighing an acquisition of the company. Sanofi is looking for growth to replace Dupixent, and Insmed\u2019s Brinsupri is tracking to $1.",
-   "url": "https://finnhub.io/api/news?id=754bdbe0f620abaf01717cc8f6bd3a9d46b7f67acbfed33a2308eda8ff2bf4a4",
-   "source": "Yahoo",
-   "published": "2026-11-19T17:00:34+00:00",
-   "tickers": [
-    "INSM",
-    "SNY"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "6e4c6096ca48",
-   "headline": "STAT+: Peptide market poised to explode with new Hims and Noom launches",
-   "summary": "Two telehealth giants rolled out peptide programs this week after HHS made it easier for compounding pharmacies to offer drugs like BPC-157.",
-   "url": "https://www.statnews.com/2026/11/19/hims-noom-enter-peptide-market-mainstream-products-health-risks/?utm_campaign=rss",
-   "source": "STAT",
-   "published": "2026-11-19T16:59:47+00:00",
-   "tickers": [
-    "HIMS"
-   ],
-   "tag": "Policy",
-   "sectors": [
-    "healthit"
-   ]
-  },
-  {
-   "id": "01059e57800d",
-   "headline": "GE HealthCare Wins FDA Nod for AI Feeding Tube Detection Software",
-   "summary": "GEHC secures FDA clearance for AI-powered feeding tube detection software, expanding bedside X-ray capabilities for adult and pediatric patients.",
-   "url": "https://finnhub.io/api/news?id=6e82a9bde5a7df1692b6c4740ee9d0c1ec45e78c69eaeab944e764fd571e7663",
-   "source": "Yahoo",
-   "published": "2026-11-19T16:50:00+00:00",
-   "tickers": [
-    "GEHC",
-    "GKOS",
-    "ISRG"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "medtech"
    ]
   }
  ]
