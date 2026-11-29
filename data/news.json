@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-11-29T12:01:48.453143+00:00",
+ "updated": "2026-11-29T12:16:34.982245+00:00",
  "quotes": {
   "A": {
    "price": 180.05,
@@ -66,6 +66,10 @@
    "price": 14.61,
    "change_pct": 0.9
   },
+  "LH": {
+   "price": 370.42,
+   "change_pct": 0.4
+  },
   "LLY": {
    "price": 1392.38,
    "change_pct": 0.01
@@ -81,10 +85,6 @@
   "MRK": {
    "price": 141.32,
    "change_pct": 0.73
-  },
-  "NTRA": {
-   "price": 304.03,
-   "change_pct": 0.9
   },
   "NVO": {
    "price": 41.07,
@@ -755,6 +755,21 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "0a1c6a8d50a2",
+   "headline": "3 AI Healthcare Stocks With Up To 24% Earnings Growth",
+   "summary": "Corporate profits in the US recently reached 13.4% of GDP, a level economists flag as hard to sustain, which puts more pressure on companies to use every tool possible to protect earnings. Few areas speak to that need like artificial\u2026",
+   "url": "https://finnhub.io/api/news?id=f8e69b2d9d73d5d8fbdf1892e12275735ff2177a18150c5d8d38d504971ffd71",
+   "source": "Yahoo",
+   "published": "2026-11-29T10:08:00+00:00",
+   "tickers": [
+    "LH"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "payers"
    ]
   },
   {
@@ -31752,169 +31767,6 @@
    "tag": "News",
    "sectors": [
     "tools"
-   ]
-  },
-  {
-   "id": "26c5c9c339b5",
-   "headline": "Are Wall Street Analysts Predicting Bio-Techne Stock Will Climb or Sink?",
-   "summary": "Bio-Techne has outperformed the broader market over the past year, but analysts are cautious about the stock\u2019s prospects.",
-   "url": "https://finnhub.io/api/news?id=3a62565852dc94e8682351528eb4da006a4ff7aef35e7aff1c0683695bfbf901",
-   "source": "Yahoo",
-   "published": "2026-11-19T12:15:49+00:00",
-   "tickers": [
-    "TECH"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "aa1dde488e18",
-   "headline": "Aetna unveils new program aimed at offering end-to-end support for moms and babies",
-   "summary": "Aetna is rolling out a new program that aims to provide key end-to-end care for pregnant women, new mothers and infants.",
-   "url": "https://www.fiercehealthcare.com/payers/aetna-unveils-new-program-aimed-offering-end-end-support-moms-and-babies",
-   "source": "Fierce Healthcare",
-   "published": "2026-11-19T12:15:20.247331+00:00",
-   "tickers": [],
-   "tag": "News",
-   "sectors": []
-  },
-  {
-   "id": "97b494ddf31c",
-   "headline": "BioMarin Pharmaceutical Bets on Amicus Growth as VOXZOGO Competition Concerns Mount",
-   "summary": "BioMarin Pharmaceutical (NASDAQ:BMRN) is betting that a growing rare-disease pipeline and its integration of Amicus will help sustain growth, as executives seek to address investor concerns about competition for its VOXZOGO treatment. The\u2026",
-   "url": "https://finnhub.io/api/news?id=ab34beb0e40663bb7a8140c669331a0c396a2344989e98560960788ac65c3b36",
-   "source": "Yahoo",
-   "published": "2026-11-19T12:14:29+00:00",
-   "tickers": [
-    "BMRN"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "eb097e3a367d",
-   "headline": "What Is Behind The Move In Elevance Health Stock?",
-   "summary": "Today's big story: Could Anthropic Stock Fall 25.",
-   "url": "https://finnhub.io/api/news?id=0c7bfa893866d54df857d53eac82ba2bc4a7b6b7660ef6fd68555bf630a2c7b6",
-   "source": "Yahoo",
-   "published": "2026-11-19T12:12:25+00:00",
-   "tickers": [
-    "CI",
-    "CNC",
-    "CVS",
-    "ELV",
-    "HUM",
-    "UNH"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "42bab446a08c",
-   "headline": "Twist Bioscience (TWST) Stock Looks Pricey Next To Its Sales Growth Story",
-   "summary": "Twist Bioscience has seen its share price move sharply in recent years, which puts a spotlight on a simple question for anyone looking at the stock today. Is the current market value backed up by the sales the business is generating? Over\u2026",
-   "url": "https://finnhub.io/api/news?id=f2f8a69da7e65d2cad6cab235826dc00cc5aa7e9fb43942a5b145c7e534e7388",
-   "source": "Yahoo",
-   "published": "2026-11-19T12:12:00+00:00",
-   "tickers": [
-    "TWST"
-   ],
-   "tag": "News",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "d2c235306daf",
-   "headline": "Which Dates Could Move Bristol Myers Squibb Stock Most?",
-   "summary": "Today's big story: Could Anthropic Stock Fall 25.",
-   "url": "https://finnhub.io/api/news?id=adb0e9141f536effdd12b620e75f1d3c2dd010ab089e9b0720a82567d4a3504d",
-   "source": "Yahoo",
-   "published": "2026-11-19T12:08:04+00:00",
-   "tickers": [
-    "ABBV",
-    "BMY",
-    "JNJ",
-    "LLY",
-    "MRK",
-    "PFE"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "ae9454734e7b",
-   "headline": "Innovative Health Receives FDA Clearance to Reprocess OCTARAY Mapping Catheter",
-   "summary": "Company becomes the only reprocessor cleared to reprocess the advanced mapping catheter from Johnson & Johnson MedTech SCOTTSDALE, Ariz., Nov. 19, 2026 /PRNewswire/ -- Innovative Health, Inc. today announced that it has received its 52nd\u2026",
-   "url": "https://www.prnewswire.com/news-releases/innovative-health-receives-fda-clearance-to-reprocess-octaray-mapping-catheter-302944723.html",
-   "source": "PR Newswire",
-   "published": "2026-11-19T12:05:00+00:00",
-   "tickers": [
-    "JNJ"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "e506c4ca9877",
-   "headline": "Anaconda Biomed Names Omar Azanki Chief Technology Officer",
-   "summary": "BARCELONA, Spain & MARIN, Calif., November 19, 2026--Anaconda Biomed, a medical technology company developing a next-generation portfolio of novel thrombectomy catheters based on its core funnel catheter technology platform, has announced\u2026",
-   "url": "https://finnhub.io/api/news?id=b06289976d34b19b1692a8dfc0a338928f67088642158f412ebd474f7873c7c8",
-   "source": "Yahoo",
-   "published": "2026-11-19T12:05:00+00:00",
-   "tickers": [
-    "EW"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "28465f0d8402",
-   "headline": "How Much Did Medtronic Stock Really Pay Its Holders?",
-   "summary": "Today's big story: Could Anthropic Stock Fall 25.",
-   "url": "https://finnhub.io/api/news?id=b18a9c1f9ce3f56d14afcb6e9e5a4c0417ecadc9d1599cb5c2066b97089946a9",
-   "source": "Yahoo",
-   "published": "2026-11-19T12:03:57+00:00",
-   "tickers": [
-    "ABT",
-    "BSX",
-    "ISRG",
-    "JNJ",
-    "MDT",
-    "SYK"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "979d3f1eb98c",
-   "headline": "Is This the Right Time to Retain Omnicell Stock in Your Portfolio?",
-   "summary": "OMCL advances its growth strategy through Titan XT, OmniSphere and recurring revenues, while cost discipline boosts profitability.",
-   "url": "https://finnhub.io/api/news?id=f5e1ba4d60f9642dccec74aead16df4f34d618528c36b7f6b703424b1f86b3a1",
-   "source": "Yahoo",
-   "published": "2026-11-19T12:02:00+00:00",
-   "tickers": [
-    "IDXX",
-    "OMCL",
-    "PODD"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
    ]
   }
  ]
