@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-11-29T19:31:42.049740+00:00",
+ "updated": "2026-11-29T19:46:42.583548+00:00",
  "quotes": {
   "ABBV": {
    "price": 291.88,
@@ -33,6 +33,10 @@
   "CAH": {
    "price": 282.86,
    "change_pct": -0.02
+  },
+  "CI": {
+   "price": 272.12,
+   "change_pct": 0.26
   },
   "ELV": {
    "price": 393.22,
@@ -741,6 +745,21 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "c2fac630f9f3",
+   "headline": "Cigna Group Foundation making $31.5M in grants available to community organizations in 10 states",
+   "summary": "Cigna is making $31.5 million in grant funding available over the next three years to nonprofits in 10 states that are aiming to tackle several key community health priorities.",
+   "url": "https://www.fiercehealthcare.com/payers/cigna-group-foundation-making-315m-grants-available-community-organizations-10-states",
+   "source": "Fierce Healthcare",
+   "published": "2026-11-29T19:45:24.245978+00:00",
+   "tickers": [
+    "CI"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
+   ]
+  },
   {
    "id": "fdc85fb90f8d",
    "headline": "2 Pharmaceutical ETFs Rose Up to 24.62% Over the Past Year, and One Has Gained 75.8% Over Five",
@@ -28668,23 +28687,6 @@
    "tag": "News",
    "sectors": [
     "payers"
-   ]
-  },
-  {
-   "id": "935ef8376272",
-   "headline": "Natera vs. Tempus AI: Which Blood Test Pioneer Has the Better Stock Buy for 2027?",
-   "summary": "Natera's revenue growth tops 37%, but Tempus AI trades at a lower forward multiple, and the balance sheets and cash flow stories diverge sharply.",
-   "url": "https://finnhub.io/api/news?id=80e11a0944355d574a43f7c340ee02387570924e260aff1b475f7d448a04f577",
-   "source": "Yahoo",
-   "published": "2026-11-19T19:40:02+00:00",
-   "tickers": [
-    "ILMN",
-    "NTRA",
-    "TEM"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "tools"
    ]
   }
  ]
