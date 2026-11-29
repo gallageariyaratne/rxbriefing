@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-11-29T14:46:41.647655+00:00",
+ "updated": "2026-11-29T15:04:30.386916+00:00",
  "quotes": {
   "A": {
    "price": 180.05,
@@ -81,6 +81,10 @@
   "MRK": {
    "price": 141.32,
    "change_pct": 0.73
+  },
+  "MRNA": {
+   "price": 228.64,
+   "change_pct": 3.53
   },
   "NVO": {
    "price": 41.07,
@@ -784,6 +788,9 @@
    "published": "2026-11-29T12:37:20+00:00",
    "tickers": [
     "JNJ",
+    "LLY",
+    "MRK",
+    "TMO",
     "UNH"
    ],
    "tag": "M&A",
@@ -1002,6 +1009,22 @@
     "JNJ"
    ],
    "tag": "Earnings",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "c754aa6376db",
+   "headline": "Moderna Soars 17% in a Week as Money Rotates Into Biotech. Now Comes the Kidney Cancer Test",
+   "summary": "Key TakeawaysModerna shares rose 17% in the past week, more than double the Nasdaq 100\u2019s gain, on a market rally and a rotation into biotech. Kidney cancer data on intismeran, the vaccine Moderna shares with Merck, could come as soon as\u2026",
+   "url": "https://finnhub.io/api/news?id=3bb3f1f49f0acc71af21c1d6c595ab7364b39094412bddaa3250185e059665e7",
+   "source": "Yahoo",
+   "published": "2026-11-28T21:20:16+00:00",
+   "tickers": [
+    "MRK",
+    "MRNA"
+   ],
+   "tag": "News",
    "sectors": [
     "pharma"
    ]
@@ -30302,139 +30325,6 @@
    "tickers": [],
    "tag": "Financing",
    "sectors": []
-  },
-  {
-   "id": "34a00e620a1b",
-   "headline": "3 standout drug launches of 2026 and what comes next",
-   "summary": "New drugs from Revolution, J&J and Vera are off to the races, putting different commercial strategies to the test.",
-   "url": "https://finnhub.io/api/news?id=04ab1fd8701482d0708fa0561573abd6130ba188d6090f9c0240e581a912a1eb",
-   "source": "Yahoo",
-   "published": "2026-11-19T15:02:13+00:00",
-   "tickers": [
-    "SMMT"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "e589552eb73d",
-   "headline": "Isomorphic adds Merck to AI drug discovery roster days after $5B raise",
-   "summary": "Isomorphic Labs\u2019 big week just got bigger. Days after raising $5 billion, the AI-powered biotech has added Merck & Co. to a list of partners that now includes three of the top four drugmakers by revenue.",
-   "url": "https://www.fiercebiotech.com/biotech/isomorphic-labs-adds-merck-ai-drug-discovery-roster-days-after-5b-raise",
-   "source": "Fierce Biotech",
-   "published": "2026-11-19T15:00:29.993998+00:00",
-   "tickers": [
-    "MRK"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "17d782aa3626",
-   "headline": "GeneDx appoints Everett Cunningham as CEO",
-   "summary": "Analysts hailed Cunningham\u2019s experience as a boost to GeneDx as the company tries to enter new markets and maintain its leadership in a competitive sector.",
-   "url": "https://www.medtechdive.com/news/genedx-appoints-everett-cunningham-as-ceo/875157/",
-   "source": "MedTech Dive",
-   "published": "2026-11-19T15:00:00+00:00",
-   "tickers": [],
-   "tag": "Analyst",
-   "sectors": []
-  },
-  {
-   "id": "3aae8c7aea32",
-   "headline": "AB Artea bankas signed an Agreement with the EIB for the Third Multi-Apartment Building Modernization Fund",
-   "summary": "On 18 November 2026, AB Artea bankas signed an agreement with the European Investment Bank (EIB) to establish and manage its third fund dedicated to the modernization of multi-apartment buildings in Lithuania. The agreement follows Artea\u2026",
-   "url": "https://finnhub.io/api/news?id=2e70374a974df9cf26f786a55915d91391b180644cb83c26e47bd50b89b337b3",
-   "source": "Yahoo",
-   "published": "2026-11-19T15:00:00+00:00",
-   "tickers": [
-    "NVS"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "1a42075ca901",
-   "headline": "JP Morgan Maintains Neutral on BioNTech, Raises Price Target to $93",
-   "summary": "JP Morgan analyst Jessica Fye maintains BioNTech (NASDAQ:BNTX) with a Neutral and raises the price target from $92 to $93.",
-   "url": "https://finnhub.io/api/news?id=eda29c03d213c05f9083cabfbef25e0dc204dd466e95e2985b689602e17046d6",
-   "source": "Benzinga",
-   "published": "2026-11-19T14:57:58+00:00",
-   "tickers": [
-    "BNTX"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "ccacbc1d2322",
-   "headline": "With Dupixent's Patent Clock Ticking, Sanofi Circles Insmed",
-   "summary": "Insmed (INSM) stock surges over 18% after reports that French pharma giant Sanofi (SNY) is exploring a potential takeover.",
-   "url": "https://finnhub.io/api/news?id=a1a8d423f7d320e1a997d8914fea9df130abdaccc6168a5bec4c6b49182d5421",
-   "source": "Benzinga",
-   "published": "2026-11-19T14:57:22+00:00",
-   "tickers": [
-    "INSM",
-    "SNY"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "1da5baf447c8",
-   "headline": "Nerve Repair and Regeneration Devices - Global Strategic Business Report: Secure Share of a $17.6B Market by 2030 as Abbott, Boston Scientific, Collagen Matrix and Inspire Medical Accelerate",
-   "summary": "Identify revenue opportunities with insights into tariffs, regional shifts, competitive positioning, and innovations in biomaterials, stem cells, and 3D printing.Dublin, Nov. 19, 2026 (GLOBE NEWSWIRE) -- \"Nerve Repair and Regeneration\u2026",
-   "url": "https://finnhub.io/api/news?id=1e5f846a3b5e9f2646ae490fda2fb4796c0cc4cab533642874ad79f353e12082",
-   "source": "Yahoo",
-   "published": "2026-11-19T14:49:00+00:00",
-   "tickers": [
-    "ABT",
-    "BSX"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "0c0fac86aae4",
-   "headline": "Anthropic initiated, MongoDB upgraded: Wall Street's top analyst calls",
-   "summary": "Anthropic initiated, MongoDB upgraded: Wall Street's top analyst calls",
-   "url": "https://finnhub.io/api/news?id=4474e2578d5a3dfa3aabf6c4b4476e5a61f8e26b2bbea8f81101ccb96c909e35",
-   "source": "Yahoo",
-   "published": "2026-11-19T14:48:16+00:00",
-   "tickers": [
-    "ABT"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "4db0c6fccb24",
-   "headline": "Eisai And Biogen Present Findings From Analysis Of Lecanemab-Irmb Treatment And \u03b1-Syn Co-Pathology In Cerebrospinal Fluid Substudy Of Clarity AD In Early Alzheimer\u2019s Disease, At CTAD Conference",
-   "summary": "Lecanemab showed favorable results on clinical assessment scores at 18 months, including among individuals with early Alzheimer\u2019s disease (AD) who were \u03b1-synuclein positive, a subgroup associated with higher amyloid",
-   "url": "https://finnhub.io/api/news?id=0486a41055322d45fdf5f4cbf30081682e51152a86279f70ec1faba16c61a64d",
-   "source": "Benzinga",
-   "published": "2026-11-19T14:46:15+00:00",
-   "tickers": [
-    "BIIB"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
   }
  ]
 }
