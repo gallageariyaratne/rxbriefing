@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-11-29T20:01:47.629385+00:00",
+ "updated": "2026-11-29T20:16:36.823270+00:00",
  "quotes": {
   "ABBV": {
    "price": 291.88,
@@ -37,6 +37,10 @@
   "CI": {
    "price": 272.12,
    "change_pct": 0.26
+  },
+  "DHR": {
+   "price": 228.89,
+   "change_pct": 0.68
   },
   "ELV": {
    "price": 393.22,
@@ -758,6 +762,21 @@
    "tag": "News",
    "sectors": [
     "payers"
+   ]
+  },
+  {
+   "id": "5c217f895cb6",
+   "headline": "Billionaire Stephen Mandel\u2019s Lone Pine Opened a $1.39 Billion Amazon Stake That Ranks as Its Largest",
+   "summary": "A concentrated hedge fund went from zero to its biggest holding in a single quarter, and the company behind it is spending more than it earns. Does the bet make sense for investors who need income?",
+   "url": "https://finnhub.io/api/news?id=b369fa1eaa971e831b6f6cafa53c2e8e4613164875464190912621a2c510d319",
+   "source": "Yahoo",
+   "published": "2026-11-29T19:18:24+00:00",
+   "tickers": [
+    "DHR"
+   ],
+   "tag": "News",
+   "sectors": [
+    "tools"
    ]
   },
   {
@@ -28577,116 +28596,6 @@
    "tag": "News",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "84249678ce0e",
-   "headline": "Biogen unblurs life with Friedreich ataxia in patient-centered Skyclarys campaign",
-   "summary": "The company\u2019s visual-forward campaign depicts real Friedreich ataxia patients enjoying some favorite activities while fast-moving life blurs around them, reminding prospective Skyclarys users that while \u201clife moves fast, progression\u2026",
-   "url": "https://www.fiercepharma.com/marketing/biogen-unblurs-life-friedreich-ataxia-patient-centered-skyclarys-campaign",
-   "source": "Fierce Pharma",
-   "published": "2026-11-19T20:15:22.915101+00:00",
-   "tickers": [
-    "BIIB"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "d6786f5ef15d",
-   "headline": "Can Zimmer Biomet Holdings (ZBH) Stay Cheap If Cash Flow Delivers?",
-   "summary": "Zimmer Biomet Holdings has delivered a 16.7% gain over the past year, even as longer term returns have been weaker. This puts fresh attention on whether the current share price lines up with the cash the business can generate. With new\u2026",
-   "url": "https://finnhub.io/api/news?id=8a7fe789cb4e3f11ac8e8fdb71d8eec8e8edb125dd14f0d8fe282ac4a55959bc",
-   "source": "Yahoo",
-   "published": "2026-11-19T20:12:51+00:00",
-   "tickers": [
-    "ZBH"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "316d890c7c33",
-   "headline": "Novartis Says AI Is Speeding Drug Discovery and Trials, but Clinical Payoff Remains Unproven",
-   "summary": "Novartis (NYSE:NVS) is applying artificial intelligence across drug research and clinical development, with executives reporting faster trial enrollment and drug candidate selection while cautioning that evidence of improved clinical\u2026",
-   "url": "https://finnhub.io/api/news?id=c17bc19b5d3ff82741a21dd93cbe32f4acaef58cfa3e4ffbd097532323b7c2d2",
-   "source": "Yahoo",
-   "published": "2026-11-19T20:12:11+00:00",
-   "tickers": [
-    "NVS"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "7eb23af748d7",
-   "headline": "Insmed Stock Is a Winner With or Without a Sanofi Buyout, Analysts Say",
-   "summary": "Insmed stock jumps following a report saying Sanofi is eyeing a takeover of the biopharma company.",
-   "url": "https://finnhub.io/api/news?id=5501d84b7d32c96242bce8886251a1afde01266fc7372b2232ba95df7bb14e6e",
-   "source": "Yahoo",
-   "published": "2026-11-19T20:12:00+00:00",
-   "tickers": [
-    "INSM",
-    "PFE",
-    "SNY"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "7d91770797b8",
-   "headline": "Does AbbVie (ABBV) Need This New Solid Tumor Cancer Partnership?",
-   "summary": "AbbVie (NYSE:ABBV) and DISCO Pharmaceuticals announced a new collaboration to develop bispecific cancer therapies for solid tumors. The agreement focuses on applying DISCO Pharmaceuticals' proprietary bispecific technology platform to\u2026",
-   "url": "https://finnhub.io/api/news?id=9a7e4729dcec55932965efd4bce692996ca887dc536a968c1bdf56098da36468",
-   "source": "Yahoo",
-   "published": "2026-11-19T20:11:41+00:00",
-   "tickers": [
-    "ABBV"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "1a10e3b977c8",
-   "headline": "Dow Jones Losers Today: NIKE and UnitedHealth Lead Declines",
-   "summary": "Dow Jones losers in today's session were led by NIKE and UnitedHealth, with all ten decliners down between 2.21% and 5.77%.",
-   "url": "https://finnhub.io/api/news?id=764a49d7747e3d89111c720cc2e3ed6b4fcd0e72e6268381837376f4b640bb41",
-   "source": "ChartMill",
-   "published": "2026-11-19T20:10:56+00:00",
-   "tickers": [
-    "JNJ",
-    "MRK",
-    "UNH"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "ef8046e61b85",
-   "headline": "S&P 500 Top Movers: Gainers and Losers Today",
-   "summary": "S&P 500 top movers today include Williams-Sonoma as the largest decliner at 15.64% and Everpure as the top gainer at 7.53%, based on percentage change.",
-   "url": "https://finnhub.io/api/news?id=73102896dfce0d758ab6d7d074ae4353ca7cd484765354ede458640651daee15",
-   "source": "ChartMill",
-   "published": "2026-11-19T20:06:06+00:00",
-   "tickers": [
-    "UHS",
-    "UNH"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
    ]
   }
  ]
