@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-11-29T14:01:58.512570+00:00",
+ "updated": "2026-11-29T14:16:37.032091+00:00",
  "quotes": {
   "A": {
    "price": 180.05,
@@ -101,6 +101,10 @@
   "PTCT": {
    "price": 62.13,
    "change_pct": 0.13
+  },
+  "REGN": {
+   "price": 992.14,
+   "change_pct": 1.05
   },
   "SDGR": {
    "price": 24.51,
@@ -746,6 +750,51 @@
  },
  "stories": [
   {
+   "id": "89f57bb504d7",
+   "headline": "Medtronic (MDT) Completed The First Restoria Pacemaker Implant At A UK Hospital",
+   "summary": "Medtronic (NYSE:MDT) reported the first implantation of its Restoria conduction system pacing pacemaker at a UK hospital. The procedure marks the initial clinical use of Restoria for physiologic pacing in a real-world hospital setting.\u2026",
+   "url": "https://finnhub.io/api/news?id=230d0e95537670952cbce68a3cebf1d19369a6a242c2ef58b7d90d9dc39caedb",
+   "source": "Yahoo",
+   "published": "2026-11-29T13:06:33+00:00",
+   "tickers": [
+    "MDT"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
+   "id": "b4948688d025",
+   "headline": "Medtronic\u2019s Reported Profit Doubled With a One-Time Boost After Jim Cramer\u2019s October Call",
+   "summary": "We just published the list of 10 Best Healthcare Stocks to Buy According to Jim Cramer and Hedge Funds, and Medtronic plc (NYSE:MDT) ranked 6th on this list. U.S. healthcare spending kept rising in 2026 as federal policy changed insurance\u2026",
+   "url": "https://finnhub.io/api/news?id=aaa0d52ab719ed2016e682177f6360f56fd89469822dc7f9a8c0f8a51d5cb09e",
+   "source": "Yahoo",
+   "published": "2026-11-29T12:36:40+00:00",
+   "tickers": [
+    "MDT"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
+   "id": "f84e2676a360",
+   "headline": "Regeneron\u2019s Revenue Rose 36% With One Weak Spot in Jim Cramer\u2019s Biotech Pick",
+   "summary": "We just published the list of 10 Best Healthcare Stocks to Buy According to Jim Cramer and Hedge Funds, and Regeneron Pharmaceuticals, Inc. (NASDAQ:REGN) ranked 8th on this list. U.S. healthcare spending kept rising in 2026 as federal\u2026",
+   "url": "https://finnhub.io/api/news?id=39a802662340d04398f81c8d3eb86a184072e3d1dbf36a620e8f10e27237b23a",
+   "source": "Yahoo",
+   "published": "2026-11-29T12:36:19+00:00",
+   "tickers": [
+    "REGN"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "dca501d8c82a",
    "headline": "With flu season in full swing, vaccine makers GSK, CSL Sequiris and Sanofi take a shot at boosting US uptake",
    "summary": "Flu season is here, bringing with it vaccine messaging pushes from Sanofi, GSK and CSL Sequiris as the world's major flu vaccine makers look to increase vaccine uptake from historically low levels in the U.S.",
@@ -800,7 +849,8 @@
    "source": "SeekingAlpha",
    "published": "2026-11-29T08:20:00+00:00",
    "tickers": [
-    "CAH"
+    "CAH",
+    "NVO"
    ],
    "tag": "Analyst",
    "sectors": [
@@ -30699,63 +30749,6 @@
    "tag": "Health AI",
    "sectors": [
     "tools"
-   ]
-  },
-  {
-   "id": "f99764aa8ec4",
-   "headline": "Halozyme Stock Slides, European Patent Fight With Merck Spurs Fresh Pressure",
-   "summary": "Halozyme Therapeutics shares drop after a German court overturns a preliminary injunction blocking Merck\u2019s Keytruda SC.",
-   "url": "https://finnhub.io/api/news?id=255d4554b14a1e915e2b072475e84fe3946da88bcf9435b3727c9da2f5b61228",
-   "source": "Benzinga",
-   "published": "2026-11-19T14:15:46+00:00",
-   "tickers": [
-    "HALO"
-   ],
-   "tag": "Legal",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "fcc95a0f9456",
-   "headline": "CDMO Lotte inks commercial production deal as work on South Korean plant wraps",
-   "summary": "Lotte Biologics, which was established in 2022, inked a major manufacturing deal with an unnamed pharmaceutical company as the South Korean CDMO gears up for commercial production at its new multi-billion-dollar Songdo Bio Campus near\u2026",
-   "url": "https://www.fiercepharma.com/manufacturing/lotte-inks-production-deal-cdmo-preps-open-33b-south-korean-plant",
-   "source": "Fierce Pharma",
-   "published": "2026-11-19T14:15:20.068815+00:00",
-   "tickers": [],
-   "tag": "News",
-   "sectors": []
-  },
-  {
-   "id": "e4ff85b69c26",
-   "headline": "Before the Bell: Rate-Hike Signals, Health Insurer Losses and Cyber Gains",
-   "summary": "Equity Insider News Commentary - U.S. stocks head into Thursday's session after a midweek split. The S&P 500 fell 0.23% on Wednesday to 7,323.63 for a fifth straight loss, its longest losing streak since June, the Dow Jones Industrial\u2026",
-   "url": "https://finnhub.io/api/news?id=4203198d812eaea050e1ec0c11c9f29b45782e5643ed928a11ea1ed474072797",
-   "source": "Yahoo",
-   "published": "2026-11-19T14:15:00+00:00",
-   "tickers": [
-    "HUM",
-    "UNH"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "567127b67c9d",
-   "headline": "Zoetis (ZTS) Stock Still Looks Cheap Following Fresh Dog Allergy Treatment News",
-   "summary": "Zoetis has seen its share price fall a long way over the past few years, even as it continues to lean on its earnings power in animal health, so the obvious question now is whether the current valuation still lines up with what the\u2026",
-   "url": "https://finnhub.io/api/news?id=c3b3144bfb1e202cd22bf4fd4152f76dbfb97e46b462b27117e76dbe673816ef",
-   "source": "Yahoo",
-   "published": "2026-11-19T14:14:41+00:00",
-   "tickers": [
-    "ZTS"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
