@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-11-29T02:16:46.365176+00:00",
+ "updated": "2026-11-29T02:32:04.157895+00:00",
  "quotes": {
   "A": {
    "price": 180.05,
@@ -21,6 +21,10 @@
   "AMGN": {
    "price": 474.08,
    "change_pct": 1.03
+  },
+  "ASND": {
+   "price": 279.48,
+   "change_pct": 0.97
   },
   "AZN": {
    "price": 183.69,
@@ -145,6 +149,10 @@
   "UNH": {
    "price": 351.41,
    "change_pct": 1.51
+  },
+  "VKTX": {
+   "price": 31.41,
+   "change_pct": 0.1
   },
   "VRTX": {
    "price": 534.57,
@@ -773,6 +781,7 @@
    "source": "Yahoo",
    "published": "2026-11-29T00:15:49+00:00",
    "tickers": [
+    "ASND",
     "LFST"
    ],
    "tag": "News",
@@ -870,7 +879,8 @@
    "published": "2026-11-28T16:37:42+00:00",
    "tickers": [
     "LLY",
-    "MRK"
+    "MRK",
+    "VKTX"
    ],
    "tag": "GLP-1",
    "sectors": [
