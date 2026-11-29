@@ -1,10 +1,14 @@
 {
  "site": "RxBriefing",
- "updated": "2026-11-29T18:05:10.994389+00:00",
+ "updated": "2026-11-29T18:16:36.639528+00:00",
  "quotes": {
   "A": {
    "price": 180.05,
    "change_pct": 0.9
+  },
+  "ABBV": {
+   "price": 291.88,
+   "change_pct": -0.88
   },
   "ALGN": {
    "price": 165.97,
@@ -25,10 +29,6 @@
   "CAH": {
    "price": 282.86,
    "change_pct": -0.02
-  },
-  "DXCM": {
-   "price": 85.15,
-   "change_pct": 0.37
   },
   "ELV": {
    "price": 393.22,
@@ -741,6 +741,21 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "fdc85fb90f8d",
+   "headline": "2 Pharmaceutical ETFs Rose Up to 24.62% Over the Past Year, and One Has Gained 75.8% Over Five",
+   "summary": "Two pharma funds crushed the S&P 500 this year, yet only one kept pace over the long haul. The split comes down to how each fund treats Eli Lilly and a crowd of smaller drug developers.",
+   "url": "https://finnhub.io/api/news?id=0f7941c19a5afdd9dd97d44104e44a4ff856ded1c9810d84861a95ad69bb7d0b",
+   "source": "Yahoo",
+   "published": "2026-11-29T17:23:26+00:00",
+   "tickers": [
+    "ABBV"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
   {
    "id": "52396a460ecb",
    "headline": "A Mortgage Payoff Could Deliver Something Dividend Stocks Can\u2019t: Predictable Interest Savings",
@@ -29026,81 +29041,6 @@
    "tag": "Earnings",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "e141ec6885c7",
-   "headline": "Zimmer Biomet Eyes Faster Growth in 2027, Targets Earlier Robotics Launch",
-   "summary": "Zimmer Biomet (NYSE:ZBH) expects revenue growth to improve in 2027 after exceeding its own expectations in each of the first three quarters of 2026, CEO Ivan Tornos said during a Jefferies fireside chat. Tornos pointed to a diminishing\u2026",
-   "url": "https://finnhub.io/api/news?id=1d3aa107a976749ed4a38f2e3d6894023a4ce9db99df882e4d44ffeb7dbdae79",
-   "source": "Yahoo",
-   "published": "2026-11-19T18:15:50+00:00",
-   "tickers": [
-    "ZBH"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "a5cae511af9d",
-   "headline": "What Guardant Health (GH)'s Raised Guidance Means For Shareholders",
-   "summary": "Guardant Health reported third quarter 2026 revenue of US$360.98 million and a net loss of US$124.36 million, then raised its full year 2026 revenue outlook to US$1.36 to US$1.37 billion. The company also completed a US$500 million zero\u2026",
-   "url": "https://finnhub.io/api/news?id=ecfbcedf72f03f99253a1be28a2d3421d7ee9c43a14fd1a746d8bea805debe54",
-   "source": "Yahoo",
-   "published": "2026-11-19T18:13:42+00:00",
-   "tickers": [
-    "GH"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "41ad7f135d7d",
-   "headline": "How Investors Are Reacting To Zimmer Biomet Stock After Earnings Beat",
-   "summary": "Zimmer Biomet Holdings announced its Surgeon-Guided Autonomy concept and related Surgeon-Guided AutonoMe campaign, outlining a Predict, Perform, Recover framework that links pre operative planning, intra operative execution and post\u2026",
-   "url": "https://finnhub.io/api/news?id=5be3b58ea549759b71941b92cf4c454114dbcea694dd1fc24b0f6d708bbd59d1",
-   "source": "Yahoo",
-   "published": "2026-11-19T18:12:30+00:00",
-   "tickers": [
-    "ZBH"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "aacdebf8bd23",
-   "headline": "Exelixis (EXEL) Stock May Be Below Fair Value After Cancer Study Data",
-   "summary": "Exelixis has delivered a powerful share price run over the past few years, which now puts a spotlight on whether its earnings are doing enough heavy lifting to support the current valuation. After that kind of climb, the key issue for you\u2026",
-   "url": "https://finnhub.io/api/news?id=ca80a7d3d4607ad9a59c15e8a8dfd8715036be459fd35d7b71f40c15226b6ddb",
-   "source": "Yahoo",
-   "published": "2026-11-19T18:11:27+00:00",
-   "tickers": [
-    "EXEL"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "08787484e584",
-   "headline": "S&P 500 Unusual Volume Movers for Nov. 19, 2026",
-   "summary": "S&P 500 unusual volume on Nov. 19, 2026: AES, TTWO, UNH and WSM traded above average volume, with price moves from a slight gain to a sharp decline.",
-   "url": "https://finnhub.io/api/news?id=6f0860b66dfca3675047e5b2ae727534759a3f05989e0929caec9be7adf5f767",
-   "source": "ChartMill",
-   "published": "2026-11-19T18:05:52+00:00",
-   "tickers": [
-    "UNH"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
    ]
   }
  ]
