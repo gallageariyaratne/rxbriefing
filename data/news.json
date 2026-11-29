@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-11-29T09:31:37.309151+00:00",
+ "updated": "2026-11-29T09:46:44.464067+00:00",
  "quotes": {
   "A": {
    "price": 180.05,
@@ -97,6 +97,10 @@
   "PTCT": {
    "price": 62.13,
    "change_pct": 0.13
+  },
+  "SDGR": {
+   "price": 24.51,
+   "change_pct": 0.53
   },
   "SNY": {
    "price": 53.34,
@@ -757,6 +761,21 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "38e6fe247d74",
+   "headline": "Schr\u00f6dinger (SDGR) Stock Looks Expensive Even After Its New Deal",
+   "summary": "Schr\u00f6dinger has had a mixed share price journey, with strong gains over the past year sitting alongside deeper multi year drawdowns, which naturally raises the question of whether the current market value lines up with the sales the\u2026",
+   "url": "https://finnhub.io/api/news?id=0121219b18aec784c2503161cb178e75c86332e82534eeea3179acd306351a4c",
+   "source": "Yahoo",
+   "published": "2026-11-29T03:13:50+00:00",
+   "tickers": [
+    "SDGR"
+   ],
+   "tag": "News",
+   "sectors": [
+    "healthai"
    ]
   },
   {
@@ -32763,51 +32782,6 @@
    "tag": "Analyst",
    "sectors": [
     "medtech"
-   ]
-  },
-  {
-   "id": "f49eaaeeac41",
-   "headline": "Boston Scientific Files Preliminary Prospectus Supplement For Four-Tranche Senior Notes Offering To Fund Penumbra Acquisition; Size Not Disclosed",
-   "summary": "https://www.sec.gov/Archives/edgar/data/885725/000110465926129952/tm2630016-1_424b5.htm",
-   "url": "https://finnhub.io/api/news?id=93fe68aaad979791908ba829cbad65738f55dc1be31ff32dc75dc6d65f7576af",
-   "source": "Benzinga",
-   "published": "2026-11-19T09:42:42+00:00",
-   "tickers": [
-    "BSX"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "a8171ad146c2",
-   "headline": "Jacobs Scores Key Role in Sanofi's New Insulin Factory in Germany",
-   "summary": "Jacobs Solutions (NYSE: J) wins a Sanofi contract for a new insulin facility in Frankfurt, Germany, ahead of Nov. 23 earnings.",
-   "url": "https://finnhub.io/api/news?id=ad3aa5e85568e5cb8343bc845d7a5efb9fa528782bfc3af842094075a4c4049c",
-   "source": "Benzinga",
-   "published": "2026-11-19T09:35:33+00:00",
-   "tickers": [
-    "SNY"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "c0643d58f104",
-   "headline": "FDA clears Masimo\u2019s brain function monitor",
-   "summary": "To facilitate clinical evaluation, the system utilises DSA features and computes a PSi metric by analysing EEG power.",
-   "url": "https://finnhub.io/api/news?id=a7c0d6e17f0b6fcd2317295c93c2aa4a3e8af0c4cf7605ba3a5878e89c5fefad",
-   "source": "Yahoo",
-   "published": "2026-11-19T09:31:33+00:00",
-   "tickers": [
-    "DHR"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "tools"
    ]
   }
  ]
