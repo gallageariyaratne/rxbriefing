@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-11-29T18:31:38.020787+00:00",
+ "updated": "2026-11-29T18:46:42.711301+00:00",
  "quotes": {
   "A": {
    "price": 180.05,
@@ -10,9 +10,17 @@
    "price": 291.88,
    "change_pct": -0.88
   },
+  "ABT": {
+   "price": 108.07,
+   "change_pct": 0.06
+  },
   "ALGN": {
    "price": 165.97,
    "change_pct": 0.34
+  },
+  "AMGN": {
+   "price": 474.08,
+   "change_pct": 1.03
   },
   "ASND": {
    "price": 279.48,
@@ -749,9 +757,25 @@
    "source": "Yahoo",
    "published": "2026-11-29T17:23:26+00:00",
    "tickers": [
-    "ABBV"
+    "ABBV",
+    "ABT"
    ],
    "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "5e3eb3f52b80",
+   "headline": "2 Stocks to Buy if a Market Crash Is Coming and Hold for 10 Years",
+   "summary": "These healthcare leaders can carry a portfolio through a downturn.",
+   "url": "https://finnhub.io/api/news?id=cae10aa8879f2969879dcf8effe9db3b8c73d9be39843bae9c02cea08680fc11",
+   "source": "Yahoo",
+   "published": "2026-11-29T17:14:02+00:00",
+   "tickers": [
+    "AMGN"
+   ],
+   "tag": "M&A",
    "sectors": [
     "pharma"
    ]
@@ -28878,88 +28902,6 @@
    "tickers": [
     "JNJ",
     "LLY"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "3fb67e6773ea",
-   "headline": "Florida court tosses Tampa General Hospital's suit against Eli Lilly over 340B discounts",
-   "summary": "The hospital initially sued the pharmaceutical company over a policy it implemented that requires providers to submit claims-level data on pharmacy and medical dispensing if they participate in 340B.",
-   "url": "https://www.fiercehealthcare.com/providers/tampa-general-hospital-sues-eli-lilly-over-pulled-340b-discounts",
-   "source": "Fierce Healthcare",
-   "published": "2026-11-19T18:45:22.933825+00:00",
-   "tickers": [
-    "LLY"
-   ],
-   "tag": "Legal",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "b4fff8f53f85",
-   "headline": "Novo Nordisk: A Return To Growth May Be Just Around The Corner",
-   "summary": "Analyst rates Novo Nordisk A/S a Buy, calling its 10\u00e2\u0080\u009311x forward P/E inexpensive; stronger-than-expected 2027 guidance could restore momentum.",
-   "url": "https://finnhub.io/api/news?id=7fa6a8b70cdd3b3543d3e6aff0cf5d9ea78eb09c276c085ffda63679cb2d6736",
-   "source": "SeekingAlpha",
-   "published": "2026-11-19T18:41:34+00:00",
-   "tickers": [
-    "LLY",
-    "NVO",
-    "SNY"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "59f141a093fa",
-   "headline": "Clarity AD CSF Substudy Findings on Lecanemab Treatment and \u03b1-Synuclein Co-Pathology Presented at CTAD 2026",
-   "summary": "Lecanemab showed favorable results on clinical assessment scores at 18 months, including among individuals with early Alzheimer\u2019s disease (AD) who were \u03b1-synuclein positive, a subgroup associated with higher amyloid burden and faster\u2026",
-   "url": "https://finnhub.io/api/news?id=a87aa14258a01026ee758a136971ec50ddd56b21c144e35617d575ed7ce8b6d8",
-   "source": "Yahoo",
-   "published": "2026-11-19T18:35:00+00:00",
-   "tickers": [
-    "BIIB"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "1db0f7e77556",
-   "headline": "Stock Market Today: Major Indexes, AI Players Slide After Anthropic's Debut (Live Coverage)",
-   "summary": "The Dow Jones index rises Thursday even as Walmart slides on earnings. The Anthropic IPO is set to soar 25%.",
-   "url": "https://finnhub.io/api/news?id=422c90ba772818c79ba97a5fef6bd8e998e777547d45577c26d0ac7d0f70f663",
-   "source": "Yahoo",
-   "published": "2026-11-19T18:33:53+00:00",
-   "tickers": [
-    "HUM",
-    "UNH"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "5c5b353b1820",
-   "headline": "Sector Update: Healthcare Stocks Softer in Afternoon Trading",
-   "summary": "Healthcare stocks declined Thursday afternoon, with the NYSE Healthcare Index falling 2.1% and the S",
-   "url": "https://finnhub.io/api/news?id=9b3285df69666ca3b7acf443ee1b4322e9e8d7c4c1e4119793c0ca5ee1b52fa1",
-   "source": "Yahoo",
-   "published": "2026-11-19T18:32:11+00:00",
-   "tickers": [
-    "HALO",
-    "INSM",
-    "JNJ",
-    "MRK",
-    "SNY"
    ],
    "tag": "News",
    "sectors": [
