@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-11-29T11:46:39.546193+00:00",
+ "updated": "2026-11-29T12:01:48.453143+00:00",
  "quotes": {
   "A": {
    "price": 180.05,
@@ -109,6 +109,10 @@
   "SNY": {
    "price": 53.34,
    "change_pct": -1.93
+  },
+  "TMO": {
+   "price": 683.04,
+   "change_pct": -0.36
   },
   "UNH": {
    "price": 351.41,
@@ -766,6 +770,21 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "085ac93b5b37",
+   "headline": "Cathie Wood Just Sold $19 Million of Illumina",
+   "summary": "Key TakeawaysCathie Wood\u2019s ARK Invest sold 93,123 Illumina shares from its ARK Innovation ETF on Friday, about $19 million at Friday\u2019s close. The stock is down 25% since Sept.",
+   "url": "https://finnhub.io/api/news?id=390255231ed13c640eb3108f4fe9b46f9a9cf028c0893a43ce2c07050dfb24eb",
+   "source": "Yahoo",
+   "published": "2026-11-29T07:22:57+00:00",
+   "tickers": [
+    "TMO"
+   ],
+   "tag": "News",
+   "sectors": [
+    "tools"
    ]
   },
   {
@@ -31896,181 +31915,6 @@
    "tag": "News",
    "sectors": [
     "medtech"
-   ]
-  },
-  {
-   "id": "be3a13b062aa",
-   "headline": "Technology Only Sector Higher Thursday As Defensives Fall",
-   "summary": "Thursday's regular session has one sector higher and 10 lower, with growth sectors holding two of the top three positions. The leaders are separated rather than clustered, with Technology sitting above the rest of the table by a wider\u2026",
-   "url": "https://finnhub.io/api/news?id=c2d0ed79402b603b1933ec7d5676be176638b0c1f8766f2b349bde17519a2bb0",
-   "source": "Benzinga",
-   "published": "2026-11-19T12:00:20+00:00",
-   "tickers": [
-    "JNJ",
-    "MRK",
-    "UNH"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "a165a9cd90ea",
-   "headline": "Corporate America demands a stronger voice on AI",
-   "summary": "Seven corporate giants are joining forces to give the businesses using AI a bigger voice in writing the rules around its deployment.",
-   "url": "https://finnhub.io/api/news?id=603d810f27f5ba5b495d6b1cc7a03c09af581ab34323d778c83808d3f3629964",
-   "source": "Yahoo",
-   "published": "2026-11-19T12:00:09+00:00",
-   "tickers": [
-    "PFE"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "a12609744d9a",
-   "headline": "Axsome Therapeutics to Participate in Upcoming Investor Conferences",
-   "summary": "NEW YORK, Nov. 19, 2026 (GLOBE NEWSWIRE) -- Axsome Therapeutics, Inc. (NASDAQ: AXSM), a biopharmaceutical company leading a new era in the treatment of central nervous system (CNS) disorders, today announced that it will participate in\u2026",
-   "url": "https://finnhub.io/api/news?id=831edffd32e905ef06a3f4481fd1073dd30988a2019183ff166eb5a61b314f5e",
-   "source": "Yahoo",
-   "published": "2026-11-19T12:00:00+00:00",
-   "tickers": [
-    "AXSM"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "62a6ee3ac48a",
-   "headline": "Alnylam Collaborator Regeneron Secures FDA Approval of Livsayis\u2122 (cemdisiran), the Seventh FDA-Approved Therapeutic from Alnylam's RNAi Platform in Less Than Nine Years",
-   "summary": "CAMBRIDGE, Mass., November 19, 2026--Alnylam Pharmaceuticals, Inc. (Nasdaq: ALNY), the leading RNAi therapeutics company, announced that the U.S. Food and Drug Administration (FDA) has approved Livsayis\u2122 (cemdisiran), an\u2026",
-   "url": "https://finnhub.io/api/news?id=c964281093d2672097240da1b7450283a3e4c65dd0258ec36dec5989cdc5923b",
-   "source": "Yahoo",
-   "published": "2026-11-19T12:00:00+00:00",
-   "tickers": [
-    "ALNY",
-    "REGN"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "22c5073fb7ee",
-   "headline": "Regeneron Highlights New Data Across Malignant and Classical Hematology Programs at American Society of Hematology (ASH)",
-   "summary": "Primary analysis from a potentially pivotal trial of Ordspono\u00ae (odronextamab) in patients with R/R marginal zone lymphoma (MZL) to be shared in an oral presentation, part of a clinical development program evaluating Ordspono across a\u2026",
-   "url": "https://finnhub.io/api/news?id=fa2ac28d4999d3baa15d94cd8fae45c7d5d0e11fa7ca3110433b5f6517fa5a7b",
-   "source": "Yahoo",
-   "published": "2026-11-19T12:00:00+00:00",
-   "tickers": [
-    "REGN"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "4001e12d22a0",
-   "headline": "Aetna Commits to Connecting 90% of Members to Essential, End-to-End Maternal and Infant Care by 2032 with Launch of the Aetna For You & Baby Initiative",
-   "summary": "Aetna\u00ae, a CVS Health\u00ae company (NYSE: CVS), today launched Aetna For You & Baby, a five-year initiative to connect 90% of Aetna's expecting mothers and their babies to essential, end-to-end care, representing a 30-percentage-point\u2026",
-   "url": "https://finnhub.io/api/news?id=d9bf10c63fe7e37d24d0462d4a4e1564e090c4fb2f9431181d16492c26309be4",
-   "source": "Yahoo",
-   "published": "2026-11-19T12:00:00+00:00",
-   "tickers": [
-    "CVS"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "b2e42f9a2b70",
-   "headline": "Sonesitatug vedotin granted Priority Review in the US for 2nd and later-line treatment of patients with CLDN18.2-positive advanced gastric/GEJ cancers",
-   "summary": "WILMINGTON, Del., November 19, 2026--AstraZeneca\u2019s Biologics License Application (BLA) for sonesitatug vedotin (Sone-Ve) has been accepted and granted Priority Review in the US for the 2nd and later-line treatment of patients with locally\u2026",
-   "url": "https://finnhub.io/api/news?id=28e501c450c69113f7dc6c2956d0416cfcab4200588191191ad4694d809007bc",
-   "source": "Yahoo",
-   "published": "2026-11-19T12:00:00+00:00",
-   "tickers": [
-    "AZN"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "6dc286e3961a",
-   "headline": "Bristol Myers Squibb Demonstrates Breadth and Clinical Momentum Across Blood Cancers and Rare Hematologic Disorders at ASH 2026",
-   "summary": "PRINCETON, N.J., November 19, 2026--Bristol Myers Squibb Demonstrates Breadth and Clinical Momentum Across Blood Cancers and Rare Hematologic Disorders at ASH 2026",
-   "url": "https://finnhub.io/api/news?id=2d2b2afa524749b2257dbdedcede0b4767d0d4cb6768a935aaf36df8ebc1ac25",
-   "source": "Yahoo",
-   "published": "2026-11-19T11:59:00+00:00",
-   "tickers": [
-    "BMY"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "bf80acad66b5",
-   "headline": "Illumina Stock Surges 74.8% in a Year: What's Fueling the Drive?",
-   "summary": "ILMN's 74.8% stock rally reflects strong clinical sequencing demand, NovaSeq X adoption and expansion into multiomics, AI and data-driven solutions.",
-   "url": "https://finnhub.io/api/news?id=327247f7c93e99da28ad3f35d0e276165ee0d0ba23f9e667765e7e272e02d54e",
-   "source": "Yahoo",
-   "published": "2026-11-19T11:58:00+00:00",
-   "tickers": [
-    "IDXX",
-    "ILMN",
-    "PODD"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "cdcb0b1a3622",
-   "headline": "If You Ran Abbott, What Would You Do?",
-   "summary": "Today's big story: Could Anthropic Stock Fall 25.",
-   "url": "https://finnhub.io/api/news?id=c26e1c63cb339ddf11eb960410abfbc9877a7f14a78cebca3e32e6c927fd55ef",
-   "source": "Yahoo",
-   "published": "2026-11-19T11:51:28+00:00",
-   "tickers": [
-    "ABT",
-    "BSX",
-    "DHR",
-    "JNJ",
-    "MDT",
-    "TMO"
-   ],
-   "tag": "News",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "09aa5577cc87",
-   "headline": "AstraZeneca PLC (NYSE:AZN) as a GARP Case Study: Growth at a Reasonable Price",
-   "summary": "AstraZeneca passes Peter Lynch GARP screens with steady EPS growth, a PEG near 1, strong ROE, but narrow liquidity and limited leverage headroom.",
-   "url": "https://finnhub.io/api/news?id=d339767e3ee50348bb8431684a53c4e037d1a5596a2685ad0962f424d8684c2b",
-   "source": "ChartMill",
-   "published": "2026-11-19T11:50:47+00:00",
-   "tickers": [
-    "AZN"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
