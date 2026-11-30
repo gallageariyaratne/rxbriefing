@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-11-30T10:46:49.122150+00:00",
+ "updated": "2026-11-30T11:01:57.562971+00:00",
  "quotes": {
   "A": {
    "price": 180.05,
@@ -70,6 +70,10 @@
    "price": 719.23,
    "change_pct": 1.38
   },
+  "IQV": {
+   "price": 249.39,
+   "change_pct": -0.69
+  },
   "JNJ": {
    "price": 275.51,
    "change_pct": 0.57
@@ -105,6 +109,10 @@
   "OMCL": {
    "price": 35.57,
    "change_pct": 2.8
+  },
+  "PFE": {
+   "price": 28.52,
+   "change_pct": 0.21
   },
   "REGN": {
    "price": 992.14,
@@ -746,6 +754,36 @@
  },
  "stories": [
   {
+   "id": "bec144608676",
+   "headline": "Pfizer rebuked over COVID-19 vaccine ad after being \u2018let down\u2019 by publisher",
+   "summary": "A banner ad for Pfizer\u2019s COVID-19 vaccine broke the rules against advertising prescription-only products to the public, the PMCPA found.",
+   "url": "https://www.fiercepharma.com/marketing/pfizer-rebuked-over-covid-19-vaccine-ad-after-being-let-down-publisher",
+   "source": "Fierce Pharma",
+   "published": "2026-11-30T11:00:29.805428+00:00",
+   "tickers": [
+    "PFE"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "a70439f58db7",
+   "headline": "Phase 1 trial starts dip as China attains \u2018dominant position\u2019 for clinical studies: report",
+   "summary": "Starts of industry-sponsored phase 1 studies have fallen amid near-record levels of overall clinical trial activity, according to a report by EFPIA and IQVIA.",
+   "url": "https://www.fiercebiotech.com/biotech/phase-1-trial-starts-fall-amid-vc-shift-and-fda-dosing-reforms",
+   "source": "Fierce Biotech",
+   "published": "2026-11-30T11:00:29.689845+00:00",
+   "tickers": [
+    "IQV"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "tools"
+   ]
+  },
+  {
    "id": "3b1d88e0c484",
    "headline": "FDA delays Vertex kidney disease drug decision by 3 months, but analysts remain bullish",
    "summary": "The FDA has delayed its approval decision for Vertex Pharmaceuticals\u2019 kidney disease treatment povetacicept by three months, although analysts remain bullish about the drug\u2019s prospects.",
@@ -792,6 +830,22 @@
    "tickers": [],
    "tag": "News",
    "sectors": []
+  },
+  {
+   "id": "cf2528ad18f9",
+   "headline": "What Is Eli Lilly Doing With Its Enormous Weight Loss Drug Profits?",
+   "summary": "Lilly isn't resting on its laurels as champion of the GLP-1 drug market.",
+   "url": "https://finnhub.io/api/news?id=7dcd09101add1f25615d93a9afabfa69c3fa803463bcba719b3e10b9d6bf103d",
+   "source": "Yahoo",
+   "published": "2026-11-30T09:50:02+00:00",
+   "tickers": [
+    "LLY",
+    "MRK"
+   ],
+   "tag": "GLP-1",
+   "sectors": [
+    "pharma"
+   ]
   },
   {
    "id": "1116712165f9",
@@ -862,6 +916,21 @@
    "tickers": [],
    "tag": "News",
    "sectors": []
+  },
+  {
+   "id": "06f77b0a2ab9",
+   "headline": "Ironwood: Maintaining 'Sell' Linzess Patent Issues And Apraglutide Risks",
+   "summary": "Analyst rates Ironwood Pharmaceuticals a Sell: 2026 LINZESS guidance of $1.20B-$1.25B faces generics; apraglutide approval may come in 2029 or later.",
+   "url": "https://finnhub.io/api/news?id=f609361fbfbf52e1a6259b819d298785d3486b1763cc79e4b0827da74c660f8b",
+   "source": "SeekingAlpha",
+   "published": "2026-11-30T05:07:05+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "pharma"
+   ]
   },
   {
    "id": "31ea1caa5157",
@@ -27406,67 +27475,6 @@
    "tag": "News",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "66d059221469",
-   "headline": "Barclays Maintains Overweight on Celldex Therapeutics, Lowers Price Target to $50",
-   "summary": "Barclays analyst Etzer Darout maintains Celldex Therapeutics (NASDAQ:CLDX) with a Overweight and lowers the price target from $53 to $50.",
-   "url": "https://finnhub.io/api/news?id=a84252cacc09851ddfeae21817e3dd12bf9a59afc3f69fa2f1c2cb40a90f05bc",
-   "source": "Benzinga",
-   "published": "2026-11-20T10:53:59+00:00",
-   "tickers": [
-    "CLDX"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "4f715187b0ee",
-   "headline": "RBC Capital Maintains Sector Perform on Centene, Raises Price Target to $73",
-   "summary": "RBC Capital analyst Ben Hendrix maintains Centene (NYSE:CNC) with a Sector Perform and raises the price target from $71 to $73.",
-   "url": "https://finnhub.io/api/news?id=d2506cf877d74135ce5651e7667c98ab4b535c3c2d13254b1d579ab4fb04b7a6",
-   "source": "Benzinga",
-   "published": "2026-11-20T10:53:54+00:00",
-   "tickers": [
-    "CNC"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "a00b7b7bf0f9",
-   "headline": "Erasca: 'Buy' On Expanded KRAS Targeting ERAS-4001 And Bristol-Myers Squibb Collaboration Tie-Up",
-   "summary": "Analyst rates Erasca a Buy as ERAS-0015 shows unconfirmed 50% pancreatic and 64% lung responses; Erasca targets three registrational trials for 2027\u00e2\u0080\u00932028.",
-   "url": "https://finnhub.io/api/news?id=39292d300a8d9dd6d42c1ae529679cc5acd458210c807e14dc94e32cdd4f1cf0",
-   "source": "SeekingAlpha",
-   "published": "2026-11-20T10:53:08+00:00",
-   "tickers": [
-    "BMY",
-    "RVMD"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "682946c1e9ec",
-   "headline": "RBC Capital Initiates Coverage On Bruker with Sector Perform Rating, Announces Price Target of $66",
-   "summary": "RBC Capital analyst Dan Leonard initiates coverage on Bruker (NASDAQ:BRKR) with a Sector Perform rating and announces Price Target of $66.",
-   "url": "https://finnhub.io/api/news?id=9f5554020b8608c0ad2b97ff2a5b6f081cf8e7c188e918bb80f383fda81d3ba9",
-   "source": "Benzinga",
-   "published": "2026-11-20T10:51:26+00:00",
-   "tickers": [
-    "BRKR"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "tools"
    ]
   }
  ]
