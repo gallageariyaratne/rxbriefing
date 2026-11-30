@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-11-30T01:31:45.073038+00:00",
+ "updated": "2026-11-30T01:46:48.389618+00:00",
  "quotes": {
   "ABBV": {
    "price": 291.88,
@@ -109,6 +109,10 @@
   "NVS": {
    "price": 154.08,
    "change_pct": -0.78
+  },
+  "OMCL": {
+   "price": 35.57,
+   "change_pct": 2.8
   },
   "PFE": {
    "price": 28.52,
@@ -922,6 +926,21 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "ce9122c92dfd",
+   "headline": "Omnicell: 3 Key Takeaways for Long-Term Investors",
+   "summary": "Disciplined cost management is expanding margins faster than revenue growth, potentially positioning the company for earnings acceleration as equipment shipments ramp.",
+   "url": "https://finnhub.io/api/news?id=bf859d9395ad48bc11423fd325c608696070c03ac4e496029fd38f23c9ae3478",
+   "source": "Yahoo",
+   "published": "2026-11-29T18:41:02+00:00",
+   "tickers": [
+    "OMCL"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "healthit"
    ]
   },
   {
@@ -28043,51 +28062,6 @@
    "tickers": [],
    "tag": "M&A",
    "sectors": []
-  },
-  {
-   "id": "96b7fa0497ef",
-   "headline": "Boston Scientific announces pricing of $3.0 billion and \u20ac4.25 billion offerings of senior notes",
-   "summary": "MARLBOROUGH, Mass., Nov. 19, 2026 /PRNewswire/ -- Boston Scientific Corporation (the \"Company\") (NYSE: BSX) announced today that it has priced a public offering of $3,000,000,000 aggregate principal amount of U.S. dollar-denominated notes\u2026",
-   "url": "https://www.prnewswire.com/news-releases/boston-scientific-announces-pricing-of-3-0-billion-and-4-25-billion-offerings-of-senior-notes-302946308.html",
-   "source": "PR Newswire",
-   "published": "2026-11-20T01:45:00+00:00",
-   "tickers": [
-    "BSX"
-   ],
-   "tag": "Financing",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "58753ff1312b",
-   "headline": "Boston Scientific announces pricing of $3.0 billion and \u20ac4.25 billion offerings of senior notes",
-   "summary": "Boston Scientific Corporation (the \"Company\") (NYSE: BSX) announced today that it haspriced a public offering of $3,000,000,000 aggregate principal amount of U.S. dollar-denominated notes (the \"USD Offering\"), consisting of $1,000,000,000\u2026",
-   "url": "https://finnhub.io/api/news?id=0a9a1247cef72d6810b2dcb1c1006260d349c04697e401e7244d1bedde94540c",
-   "source": "Yahoo",
-   "published": "2026-11-20T01:45:00+00:00",
-   "tickers": [
-    "BSX"
-   ],
-   "tag": "Financing",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "a444e3d68385",
-   "headline": "Reported Earlier, Revolution Medicines\u2019 RASONQUE Plus Chemotherapy Shows 60.7% Confirmed ORR, 8.2% Complete Responses In 61 First-Line Metastatic Pancreatic Cancer Patients At 18.3-Month Median Follow-Up; Supports Phase 3 RASolute 303",
-   "summary": "With additional patients and longer follow-up, the combination of RASONQUE plus gemcitabine and nab-paclitaxel demonstrated deep and durable responses in the first-line treatment settingResults support the ongoing Phase",
-   "url": "https://finnhub.io/api/news?id=07955449818b53917dfd402e970727ae4fd2960347704ba65b1aab1526820f11",
-   "source": "Benzinga",
-   "published": "2026-11-20T01:38:48+00:00",
-   "tickers": [
-    "RVMD"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "biotech"
-   ]
   }
  ]
 }
