@@ -1,7 +1,31 @@
 {
  "site": "RxBriefing",
- "updated": "2026-11-30T12:31:44.627890+00:00",
+ "updated": "2026-11-30T12:46:36.040021+00:00",
  "quotes": {
+  "A": {
+   "price": 180.05,
+   "change_pct": 0.9
+  },
+  "ABBV": {
+   "price": 291.88,
+   "change_pct": -0.88
+  },
+  "ABT": {
+   "price": 108.07,
+   "change_pct": 0.06
+  },
+  "AMGN": {
+   "price": 474.08,
+   "change_pct": 1.03
+  },
+  "BMRN": {
+   "price": 67.94,
+   "change_pct": -1.33
+  },
+  "BMY": {
+   "price": 61.12,
+   "change_pct": -0.71
+  },
   "CI": {
    "price": 272.12,
    "change_pct": 0.26
@@ -58,10 +82,6 @@
    "price": 228.64,
    "change_pct": 3.53
   },
-  "NTRA": {
-   "price": 304.03,
-   "change_pct": 0.9
-  },
   "NVO": {
    "price": 41.07,
    "change_pct": 0.24
@@ -74,17 +94,9 @@
    "price": 28.52,
    "change_pct": 0.21
   },
-  "REGN": {
-   "price": 992.14,
-   "change_pct": 1.05
-  },
   "TAK": {
    "price": 23.02,
    "change_pct": 0.04
-  },
-  "TMO": {
-   "price": 683.04,
-   "change_pct": -0.36
   },
   "UNH": {
    "price": 351.41,
@@ -714,6 +726,36 @@
  },
  "stories": [
   {
+   "id": "5bdd15dd9c67",
+   "headline": "Johnson & Johnson announces positive topline results for investigational bispecific antibody JNJ-7528 in atopic dermatitis",
+   "summary": "Study met its primary endpoint of EASI-75, showing JNJ-7528-treated patients achieved statistically significant and clinically meaningful improvement in the extent and severity of their atopic dermatitis at Week 12 Positive Phase 2b\u2026",
+   "url": "https://www.prnewswire.com/news-releases/johnson--johnson-announces-positive-topline-results-for-investigational-bispecific-antibody-jnj-7528-in-atopic-dermatitis-302952274.html",
+   "source": "PR Newswire",
+   "published": "2026-11-30T12:30:00+00:00",
+   "tickers": [
+    "JNJ"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "6773fd1bbbf3",
+   "headline": "BioNTech Announces Hesham A. Abdullah, M.D. to Join as Chief Research & Development Officer and Chief Medical Officer",
+   "summary": "Mainz, Germany, November 30, 2026 (GLOBE NEWSWIRE) \u2013 BioNTech SE (Nasdaq: BNTX, \u201cBioNTech\u201d or \u201cthe Company\u201d) announced today that Hesham Ahmed Abdullah, M.D., will join BioNTech US Inc. as President, Chief Research & Development Officer\u2026",
+   "url": "https://finnhub.io/api/news?id=8ae17f62875a2b9f5405a92fd66b08b00749ee9ef7d54b836105bd3483f67980",
+   "source": "Yahoo",
+   "published": "2026-11-30T11:45:00+00:00",
+   "tickers": [
+    "AMGN"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "bec144608676",
    "headline": "Pfizer rebuked over COVID-19 vaccine ad after being \u2018let down\u2019 by publisher",
    "summary": "A banner ad for Pfizer\u2019s COVID-19 vaccine broke the rules against advertising prescription-only products to the public, the PMCPA found.",
@@ -921,6 +963,36 @@
    "tickers": [],
    "tag": "News",
    "sectors": []
+  },
+  {
+   "id": "5564db49e44f",
+   "headline": "Amgen: Blockbusters And MariTide Strengthen The Bull Case",
+   "summary": "The bull case for Amgen: Blincyto sales rose 26.5% to $496 million, and Evenity grew 38.8% to $751 million, supporting an attractive risk/reward profile.",
+   "url": "https://finnhub.io/api/news?id=f7c637c59de36c9a3634a928af3dc64827e44857f90d2e403d01e3353c11cb79",
+   "source": "SeekingAlpha",
+   "published": "2026-11-30T07:15:53+00:00",
+   "tickers": [
+    "AMGN"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "999eaba31b84",
+   "headline": "Abbott Laboratories: A Dividend Aristocrat Entering Its Next Growth Chapter",
+   "summary": "Analyst rates Abbott Laboratories a Buy at 19.6x forward earnings and a 2.3% yield, with potential annual total returns of 10% to 12%.",
+   "url": "https://finnhub.io/api/news?id=c78313317bf811dfab3212c27209c4647136161ef9debba30ae41d2e8d88c5b3",
+   "source": "SeekingAlpha",
+   "published": "2026-11-30T07:15:00+00:00",
+   "tickers": [
+    "ABT"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "medtech"
+   ]
   },
   {
    "id": "08dd2b1dced8",
@@ -26874,51 +26946,6 @@
    "tag": "News",
    "sectors": [
     "payers"
-   ]
-  },
-  {
-   "id": "5b03741dda81",
-   "headline": "Danaher Unveils Microsoft AI Partnership to Accelerate Scientific Experiments",
-   "summary": "Danaher partners with Microsoft to build AI scientific instruments on Azure and Foundry, cutting lab experiment times by up to 83%.",
-   "url": "https://finnhub.io/api/news?id=99afd6d802e4ad8ab5968afcea366b39b300ac4ab643582bd8caa91bf6ccbf0f",
-   "source": "Benzinga",
-   "published": "2026-11-20T12:45:39+00:00",
-   "tickers": [
-    "DHR"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "9de06bdfe84a",
-   "headline": "This STMicroelectronics Analyst Begins Coverage On A Bullish Note; Here Are Top 5 Initiations For Friday",
-   "summary": "Analysts initiated coverage: Neutral on Anthropic; Buy on Praxis ($713) and STMicro ($58); Overweight MSG Rangers ($310); Sector Perform Bruker ($66).",
-   "url": "https://finnhub.io/api/news?id=e1f3084cc019a629010f9acf504d2ca358ec07c98f618a520bdf54f38a0dd235",
-   "source": "Benzinga",
-   "published": "2026-11-20T12:38:10+00:00",
-   "tickers": [
-    "BRKR"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "5bbbfec10856",
-   "headline": "Novartis CEO leans on surge of pipeline readouts to quell growth fears",
-   "summary": "Novartis has earmarked pipeline assets with multi-billion-dollar sale peaks as it tackles a wave of patent expirations.",
-   "url": "https://finnhub.io/api/news?id=81a5fdd9c7fdfe3882fe6f5117f911cfb4a42920183dc5275e35af2b02ec760a",
-   "source": "Yahoo",
-   "published": "2026-11-20T12:37:45+00:00",
-   "tickers": [
-    "NVS"
-   ],
-   "tag": "Legal",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
