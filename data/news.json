@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-11-30T12:46:36.040021+00:00",
+ "updated": "2026-11-30T13:01:52.890780+00:00",
  "quotes": {
   "A": {
    "price": 180.05,
@@ -29,6 +29,10 @@
   "CI": {
    "price": 272.12,
    "change_pct": 0.26
+  },
+  "CNC": {
+   "price": 65.78,
+   "change_pct": 1.61
   },
   "CVS": {
    "price": 82.61,
@@ -82,6 +86,10 @@
    "price": 228.64,
    "change_pct": 3.53
   },
+  "NTRA": {
+   "price": 304.03,
+   "change_pct": 0.9
+  },
   "NVO": {
    "price": 41.07,
    "change_pct": 0.24
@@ -105,6 +113,10 @@
   "VRTX": {
    "price": 534.57,
    "change_pct": -5.24
+  },
+  "WAT": {
+   "price": 460.88,
+   "change_pct": 1.31
   },
   "ZTS": {
    "price": 82.45,
@@ -741,6 +753,66 @@
    ]
   },
   {
+   "id": "55561d6d8f6c",
+   "headline": "Eli Lilly & Co (NYSE:LLY): Dividend Quality and Growth for Dividend Investors",
+   "summary": "Eli Lilly clears ChartMill\u2019s Best Dividend Stocks screen with strong dividend growth, high profitability and solid health, despite a low 0.75% yield.",
+   "url": "https://finnhub.io/api/news?id=7886c2b310758818024452475d4dd4f039335eb29e2e6dbf0045460ea6b9117d",
+   "source": "ChartMill",
+   "published": "2026-11-30T12:11:11+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "d269b6cae17d",
+   "headline": "Natera to Present 17 Abstracts at the 2026 San Antonio Breast Cancer Symposium",
+   "summary": "AUSTIN, Texas, November 30, 2026--Natera, Inc. (NASDAQ: NTRA), a global leader in cell-free DNA and precision medicine, today announced that 17 abstracts featuring its oncology portfolio will be presented at the 2026 San Antonio Breast\u2026",
+   "url": "https://finnhub.io/api/news?id=9753e3472873cc82333a8c1b8170f3ca3b6812dd5483199df7a7c0d6f977c999",
+   "source": "Yahoo",
+   "published": "2026-11-30T12:00:00+00:00",
+   "tickers": [
+    "NTRA"
+   ],
+   "tag": "News",
+   "sectors": [
+    "tools"
+   ]
+  },
+  {
+   "id": "28fbed1936b4",
+   "headline": "Honeywell Technologies Appoints Udit Batra to Board of Directors",
+   "summary": "CHARLOTTE, N.C., November 30, 2026--Honeywell Technologies (NASDAQ: HON) announced today that its Board of Directors has appointed Dr. Udit Batra, 55, President and Chief Executive Officer of Waters Corporation, to its Board of Directors\u2026",
+   "url": "https://finnhub.io/api/news?id=f75e63208e19ca8b9e586c31a52f7386c6b06b3fdd4ef430062bb6bb2e7a07d8",
+   "source": "Yahoo",
+   "published": "2026-11-30T12:00:00+00:00",
+   "tickers": [
+    "WAT"
+   ],
+   "tag": "News",
+   "sectors": [
+    "tools"
+   ]
+  },
+  {
+   "id": "05a4914884d9",
+   "headline": "Centene (CNC) Trades Below 12.5 Times Earnings Outlook. Is Einhorn\u2019s Recovery Thesis Taking Shape?",
+   "summary": "We recently published David Einhorn Stock Portfolio: Top 10 Stock Picks for 2027. Centene Corporation (NYSE:CNC) ranked eighth among the stocks featured. David Einhorn, who co-founded Greenlight Capital in 1996, has built his investing\u2026",
+   "url": "https://finnhub.io/api/news?id=b69952023126e6e8e86ce0bc6cf3acd247c2f80c134689f041e2cad085cc4647",
+   "source": "Yahoo",
+   "published": "2026-11-30T11:54:31+00:00",
+   "tickers": [
+    "CNC"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
    "id": "6773fd1bbbf3",
    "headline": "BioNTech Announces Hesham A. Abdullah, M.D. to Join as Chief Research & Development Officer and Chief Medical Officer",
    "summary": "Mainz, Germany, November 30, 2026 (GLOBE NEWSWIRE) \u2013 BioNTech SE (Nasdaq: BNTX, \u201cBioNTech\u201d or \u201cthe Company\u201d) announced today that Hesham Ahmed Abdullah, M.D., will join BioNTech US Inc. as President, Chief Research & Development Officer\u2026",
@@ -751,6 +823,21 @@
     "AMGN"
    ],
    "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "cb61bcdbaba0",
+   "headline": "Eli Lilly (LLY) Set To Unveil Late Breaking Breast Cancer Trial Data",
+   "summary": "Eli Lilly (NYSE: LLY) plans to present new breast cancer data at the San Antonio Breast Cancer Symposium in December 2026. The firm will share late breaking Phase 3 EMBER-3 trial results for Inluriyo in hormone receptor positive breast\u2026",
+   "url": "https://finnhub.io/api/news?id=4d5bcea09fa505f18ebdbda3bb74d317d60ffc5b0b5c4471c3d0606a5f29598a",
+   "source": "Yahoo",
+   "published": "2026-11-30T11:07:38+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "tag": "Clinical",
    "sectors": [
     "pharma"
    ]
@@ -26811,141 +26898,6 @@
    "tag": "News",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "143f58cbff04",
-   "headline": "Investors Heavily Search Pfizer Inc. (PFE): Here is What You Need to Know",
-   "summary": "Pfizer (PFE) has received quite a bit of attention from Zacks.com users lately. Therefore, it is wise to be aware of the facts that can impact the stock's prospects.",
-   "url": "https://finnhub.io/api/news?id=d4e51c28e10c489fb5d33602cdfa148f2c33521a7ee6f8f3e898100440b9233c",
-   "source": "Yahoo",
-   "published": "2026-11-20T13:00:04+00:00",
-   "tickers": [
-    "PFE"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "1f5bfd2537fd",
-   "headline": "Investors Heavily Search Amgen Inc. (AMGN): Here is What You Need to Know",
-   "summary": "Recently, Zacks.com users have been paying close attention to Amgen (AMGN). This makes it worthwhile to examine what the stock has in store.",
-   "url": "https://finnhub.io/api/news?id=f7d32677883ae8b0bef6c67bdd8d8af76d6ed099186017d114010cc00daa9f6c",
-   "source": "Yahoo",
-   "published": "2026-11-20T13:00:03+00:00",
-   "tickers": [
-    "AMGN"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "a720d16c7229",
-   "headline": "AbbVie to Present at the Piper Sandler 38th Annual Healthcare Conference",
-   "summary": "NORTH CHICAGO, Ill., Nov. 20, 2026 /PRNewswire/ -- AbbVie (NYSE: ABBV) will participate in the Piper Sandler 38th Annual Healthcare Conference on Wednesday, December 2, 2026. Management will participate in a fireside chat at 7:30 a.m.\u2026",
-   "url": "https://www.prnewswire.com/news-releases/abbvie-to-present-at-the-piper-sandler-38th-annual-healthcare-conference-302944450.html",
-   "source": "PR Newswire",
-   "published": "2026-11-20T13:00:00+00:00",
-   "tickers": [
-    "ABBV"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "270f4273c9d3",
-   "headline": "Johnson & Johnson data in psoriatic arthritis (PsA) shows TREMFYA (guselkumab) is the only advanced therapy to demonstrate MRI-confirmed improvements in spinal pain and stiffness",
-   "summary": "TREMFYA showed statistically significant improvement in disease activity on the BASDAI score versus placebo, reflecting meaningful reductions in pain, stiffness, swelling and fatigue in a Phase 4 study TREMFYA demonstrated more than 2\u2026",
-   "url": "https://www.prnewswire.com/news-releases/johnson--johnson-data-in-psoriatic-arthritis-psa-shows-tremfya-guselkumab-is-the-only-advanced-therapy-to-demonstrate-mri-confirmed-improvements-in-spinal-pain-and-stiffness-302946249.html",
-   "source": "PR Newswire",
-   "published": "2026-11-20T13:00:00+00:00",
-   "tickers": [
-    "JNJ"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "2ad0b3457d01",
-   "headline": "Johnson & Johnson data in psoriatic arthritis (PsA) shows TREMFYA (guselkumab) is the only advanced therapy to demonstrate MRI-confirmed improvements in spinal pain and stiffness",
-   "summary": "Johnson & Johnson (NYSE:JNJ) today announced late-breaking results from the Phase 4 STAR study of TREMFYA (guselkumab) in biologic-na\u00efve adults with active psoriatic arthritis and axial involvement (axial PsA). TREMFYA met primary and\u2026",
-   "url": "https://finnhub.io/api/news?id=55fd302cf291b16cc69eb3c0b826b1dc6bf51488d9d1a6bf79446aef158d0f12",
-   "source": "Yahoo",
-   "published": "2026-11-20T13:00:00+00:00",
-   "tickers": [
-    "JNJ"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "67d53db86c62",
-   "headline": "Alnylam to Webcast Presentations at Upcoming December Investor Conferences",
-   "summary": "CAMBRIDGE, Mass., November 20, 2026--Alnylam Pharmaceuticals, Inc. (Nasdaq: ALNY), the leading RNAi therapeutics company, announced today that management will present company overviews at the following upcoming investor conferences:",
-   "url": "https://finnhub.io/api/news?id=6086627a33f9ae14ea1cafe584914fae2a03742a3f51583041e73c053fca6768",
-   "source": "Yahoo",
-   "published": "2026-11-20T13:00:00+00:00",
-   "tickers": [
-    "ALNY"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "2b14a0b2fc24",
-   "headline": "AbbVie to Present at the Piper Sandler 38th Annual Healthcare Conference",
-   "summary": "AbbVie (NYSE: ABBV) will participate in the Piper Sandler 38th Annual Healthcare Conference on Wednesday, December 2, 2026. Management will participate in a fireside chat at 7:30 a.m. Central time.",
-   "url": "https://finnhub.io/api/news?id=2d8c733e94d2c8cba85f266624cde0be87fa041a25c51efcc7e74be0a934abb8",
-   "source": "Yahoo",
-   "published": "2026-11-20T13:00:00+00:00",
-   "tickers": [
-    "ABBV"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "943be077062d",
-   "headline": "Allogene Therapeutics to Host Events at American Society of Hematology Annual Meeting 2026 Highlighting the Potential of Allogeneic CAR T to Expand Patient Access",
-   "summary": "Company to Host In-Person Event at ASH 2026 Featuring New Market Research and a Physician Panel Discussion on Barriers to CAR T Access, Community Adoption in Large B-Cell Lymphoma (LBCL), and the Potential Role of Cemacabtagene\u2026",
-   "url": "https://finnhub.io/api/news?id=b738735fad9ef2b175bddb7537232135dd622f01edb46df41a8d314cf5c5e9cd",
-   "source": "Yahoo",
-   "published": "2026-11-20T13:00:00+00:00",
-   "tickers": [
-    "NTRA"
-   ],
-   "tag": "News",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "6aa1f2524e79",
-   "headline": "Trade Tracker: Stephanie Link buys more Zscaler and UnitedHealth",
-   "summary": "Stephanie Link, CIO at Hightower, joins CNBC's 'Halftime Report' to detail her latest portfolio moves.",
-   "url": "https://finnhub.io/api/news?id=2ae6620756f72fe042e8bf6341e87ee70313cdc5d8a7485f6ffd7e9b7412d490",
-   "source": "CNBC",
-   "published": "2026-11-20T12:52:49+00:00",
-   "tickers": [
-    "UNH"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
    ]
   }
  ]
