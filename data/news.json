@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-11-30T13:46:43.814688+00:00",
+ "updated": "2026-11-30T14:02:05.713580+00:00",
  "quotes": {
   "A": {
    "price": 180.05,
@@ -57,10 +57,6 @@
   "DXCM": {
    "price": 85.15,
    "change_pct": 0.37
-  },
-  "GEHC": {
-   "price": 84.62,
-   "change_pct": 1.55
   },
   "GKOS": {
    "price": 264.06,
@@ -125,6 +121,10 @@
   "SMMT": {
    "price": 10.63,
    "change_pct": 0.38
+  },
+  "SNY": {
+   "price": 53.34,
+   "change_pct": -1.93
   },
   "SOPH": {
    "price": 6.51,
@@ -788,6 +788,21 @@
    "sectors": []
   },
   {
+   "id": "1d68be1419b0",
+   "headline": "S&P 500 Premarket Movers on Nov. 30, 2026: Chip Stocks Rise as Healthcare and Casino Names Fall",
+   "summary": "S&P 500 premarket movers for Nov. 30, 2026, included gains in STX, SNDK, WDC, COHR, MU and declines in RMD, NVDA, LVS, MRK and DGX.",
+   "url": "https://finnhub.io/api/news?id=e0c478051e0e3fd2a7144f85a7bdb45b1d4bbf627d595b087b10b5615cabe975",
+   "source": "ChartMill",
+   "published": "2026-11-30T13:36:40+00:00",
+   "tickers": [
+    "MRK"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "4a57d329e2f9",
    "headline": "How subcutaneous delivery is reshaping biologic treatment",
    "summary": "Dr. Charles Theuer explores how subcutaneous drug delivery could reduce treatment time and improve the patient experience.",
@@ -894,6 +909,36 @@
    ]
   },
   {
+   "id": "5d538cd79936",
+   "headline": "Diakonos Oncology Appoints Kaan Certel, Ph.D., as Chief Business Officer",
+   "summary": "Dr. Certel brings more than 20 years of biopharmaceutical leadership experience spanning oncology, strategic partnerships, and drug discoveryDiakonos management, including Dr. Certel, to participate in BIO Partnering\u2122 @JPM Week and the\u2026",
+   "url": "https://finnhub.io/api/news?id=898c85dea6c2d36d7a8c68217280d909731a77e225745abaa0be038b9d22e77f",
+   "source": "Yahoo",
+   "published": "2026-11-30T13:00:00+00:00",
+   "tickers": [
+    "SNY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "cce7a10840ac",
+   "headline": "SOPHiA GENETICS and MGI Tech Bring a Streamlined Sequencing Workflow to Haemalab for Patients with Blood Cancers",
+   "summary": "SOPHiA GENETICS (NASDAQ: SOPH) and MGI Tech (688114.SH) today announced the launch of a streamlined genomic workflow at Haemalab. Haemalab now offers patients and clinicians a simpler path to genomic answers in hematologic oncology,\u2026",
+   "url": "https://finnhub.io/api/news?id=057056ed963014184ff37682ba446c77582c48708e1102584d4841f768b8fbd3",
+   "source": "Yahoo",
+   "published": "2026-11-30T13:00:00+00:00",
+   "tickers": [
+    "SOPH"
+   ],
+   "tag": "News",
+   "sectors": [
+    "healthai"
+   ]
+  },
+  {
    "id": "a071c3c7e092",
    "headline": "Premarket movers: Microchip, Circle and Globus Medical gain",
    "summary": "Investing.com - U.S. stock index futures advanced on Monday, extending gains from the Asian session as renewed optimism around the artificial intelligence trade lifted technology shares. Rallies in Japan, South Korea and Taiwan helped\u2026",
@@ -906,6 +951,21 @@
    "tag": "Health AI",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "7b9ee468eda3",
+   "headline": "Citi upgrades Sanofi as Insmed deal helps plug looming Dupixent patent cliff",
+   "summary": "Investing.com -- Sanofi SA (EPA:SASY) shares rose about 13% since announcing its $41 billion Insmed takeover, with Citi upgrading the French drugmaker to \"buy\" from \"neutral\" on Monday, saying the deal helps offset the looming loss of\u2026",
+   "url": "https://finnhub.io/api/news?id=fcdbd7f8c71e166225750986d209c29efbdfa92abab935c3388b99daeb80ab03",
+   "source": "Yahoo",
+   "published": "2026-11-30T12:41:52+00:00",
+   "tickers": [
+    "SNY"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -930,6 +990,21 @@
    "url": "https://finnhub.io/api/news?id=7886c2b310758818024452475d4dd4f039335eb29e2e6dbf0045460ea6b9117d",
    "source": "ChartMill",
    "published": "2026-11-30T12:11:11+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "747da952f8a4",
+   "headline": "Is Eli Lilly (LLY) Undervalued After Its Recent Deal Spree?",
+   "summary": "Eli Lilly has delivered a very large 5 year return, and with the stock recently closing at US$1,392.38 the real question now is whether that price is supported by the cash flows the business can generate. The share price has returned\u2026",
+   "url": "https://finnhub.io/api/news?id=1c077bb361afd14898bbf844298ef572e15e2a5e56e1617d503a488b0fe3b671",
+   "source": "Yahoo",
+   "published": "2026-11-30T12:09:34+00:00",
    "tickers": [
     "LLY"
    ],
@@ -1071,6 +1146,21 @@
     "LLY"
    ],
    "tag": "Clinical",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "a716f45576c5",
+   "headline": "What Is Merck (MRK) Signaling By Scrapping Nemtabrutinib And Fighting In Europe?",
+   "summary": "Merck (NYSE:MRK) halted its nemtabrutinib (MK-1026) clinical program after an external data monitoring review raised concerns about the asset. The company is involved in ongoing litigation affecting distribution and commercialization of\u2026",
+   "url": "https://finnhub.io/api/news?id=47f85fe5cb71e6fd2bc58c7bbfdd5740d2724365b3c9faaa7bbd64ee4400e6e1",
+   "source": "Yahoo",
+   "published": "2026-11-30T11:06:54+00:00",
+   "tickers": [
+    "MRK"
+   ],
+   "tag": "Legal",
    "sectors": [
     "pharma"
    ]
@@ -26679,139 +26769,6 @@
    "tickers": [],
    "tag": "Clinical",
    "sectors": []
-  },
-  {
-   "id": "4808a3df33b8",
-   "headline": "GE HealthCare introduces new Imaging 360 features to simplify protocol management and support radiology workflows",
-   "summary": "CHICAGO, November 20, 2026--GE HealthCare (Nasdaq: GEHC) today announced two new capabilities for Imaging 360, AI assistant and AI-assisted protocoling. The Imaging 360 AI assistant and AI-assist protocoling are designed to help imaging\u2026",
-   "url": "https://finnhub.io/api/news?id=1c16748518103b3adf8091bb7ab9a5b6fe44ad4eac8ee3797d79bf31542d34e1",
-   "source": "Yahoo",
-   "published": "2026-11-20T14:00:00+00:00",
-   "tickers": [
-    "GEHC"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "82aaff19f8cc",
-   "headline": "Wall Street Analysts Think Montes Archimedes Acquisition (ROIV) Could Surge 29.62%: Read This Before Placing a Bet",
-   "summary": "The mean of analysts' price targets for Montes Archimedes Acquisition (ROIV) points to a 29.6% upside in the stock. While this highly sought-after metric has not proven reasonably effective, strong agreement among analysts in raising\u2026",
-   "url": "https://finnhub.io/api/news?id=5a385b43cf81e216519a7d70fa26bf1d9380bcd8380f04c7a7091aa8f46e276d",
-   "source": "Yahoo",
-   "published": "2026-11-20T13:55:03+00:00",
-   "tickers": [
-    "ROIV"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "9f3b3a3935bb",
-   "headline": "Does LifeStance Health (LFST) Have the Potential to Rally 25.94% as Wall Street Analysts Expect?",
-   "summary": "The consensus price target hints at a 25.9% upside potential for LifeStance Health (LFST). While empirical research shows that this sought-after metric is hardly effective, an upward trend in earnings estimate revisions could mean that\u2026",
-   "url": "https://finnhub.io/api/news?id=bb1dd06d7a6e39e125e00932dd7fd2977510ce94353e75b6307e95aed149a948",
-   "source": "Yahoo",
-   "published": "2026-11-20T13:55:02+00:00",
-   "tickers": [
-    "LFST"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "healthit"
-   ]
-  },
-  {
-   "id": "89f3d4bf770d",
-   "headline": "Researchers explore possibility of a CTE blood test",
-   "summary": "21 football players donated blood while they were alive and then gave their brains to CTE research after death. Here's what scientists found.",
-   "url": "https://www.statnews.com/2026/11/20/health-news-researchers-explore-possibility-of-cte-blood-test/?utm_campaign=rss",
-   "source": "STAT",
-   "published": "2026-11-20T13:53:10+00:00",
-   "tickers": [],
-   "tag": "News",
-   "sectors": []
-  },
-  {
-   "id": "7f27776d5e62",
-   "headline": "JP Morgan Maintains Overweight on Cytokinetics, Lowers Price Target to $100",
-   "summary": "JP Morgan analyst Tessa Romero maintains Cytokinetics (NASDAQ:CYTK) with a Overweight and lowers the price target from $103 to $100.",
-   "url": "https://finnhub.io/api/news?id=2b0094d86ebec7724e8b6ddce4118a9c9a0d499dcb246967f1296afe0d64b4f4",
-   "source": "Benzinga",
-   "published": "2026-11-20T13:52:52+00:00",
-   "tickers": [
-    "CYTK"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "c23648690ffe",
-   "headline": "Quest Diagnostics Stock Gains 49.3% YTD: What's Behind the Rally?",
-   "summary": "DGX rises 49.3% YTD, fueled by strong physician and hospital revenues, expanding diagnostics services, strategic acquisitions and higher earnings guidance.",
-   "url": "https://finnhub.io/api/news?id=6e8db98f3322501214184d6893ac3171606998edd35284baf34d2d92a9affb4f",
-   "source": "Yahoo",
-   "published": "2026-11-20T13:52:00+00:00",
-   "tickers": [
-    "DGX",
-    "IDXX",
-    "PODD"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "01bb075bea4d",
-   "headline": "Danaher Teams Up With Microsoft To Develop AI-Powered Scientific Instruments, First Applications Expected This Year",
-   "summary": "The first commercial applications are expected to reach Danaher customers in 2026, with additional agent-enabled instruments planned for 2027.",
-   "url": "https://finnhub.io/api/news?id=822e431833e77a8bc641484c3c0565a3d0c200eb1852ad4edd105c84661e0f42",
-   "source": "Yahoo",
-   "published": "2026-11-20T13:51:36+00:00",
-   "tickers": [
-    "DHR"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "969904873012",
-   "headline": "Forget the Headlines: Novo Nordisk's (NVO) 4.6% Dividend Yield Is the Real Story for Patient Investors",
-   "summary": "The dividend is hefty -- and it's been growing briskly, too.",
-   "url": "https://finnhub.io/api/news?id=10dffbb7cbd20e57ee0978c154a13a08a86b1955827f1c0eec8176cb48aa1cc4",
-   "source": "Yahoo",
-   "published": "2026-11-20T13:49:00+00:00",
-   "tickers": [
-    "NVO"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "36e2d6aecac3",
-   "headline": "This $8 pharma stock is up 52%\u2014and still trades at 1.6x earnings",
-   "summary": "Investing.com and Yahoo Finance LLC may earn commission or revenue on some items through the links below.",
-   "url": "https://finnhub.io/api/news?id=86917336587724a29f1cf7cc907823f8212e7444fdd366348cd965f2318798fa",
-   "source": "Yahoo",
-   "published": "2026-11-20T13:48:58+00:00",
-   "tickers": [
-    "MRNA"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "pharma"
-   ]
   }
  ]
 }
