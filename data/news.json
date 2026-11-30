@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-11-30T14:02:05.713580+00:00",
+ "updated": "2026-11-30T14:16:59.583235+00:00",
  "quotes": {
   "A": {
    "price": 180.05,
@@ -34,6 +34,10 @@
    "price": 61.12,
    "change_pct": -0.71
   },
+  "BNTX": {
+   "price": 88.65,
+   "change_pct": -1.96
+  },
   "CI": {
    "price": 272.12,
    "change_pct": 0.26
@@ -57,6 +61,10 @@
   "DXCM": {
    "price": 85.15,
    "change_pct": 0.37
+  },
+  "GDRX": {
+   "price": 2.4,
+   "change_pct": 0.84
   },
   "GKOS": {
    "price": 264.06,
@@ -86,9 +94,17 @@
    "price": 14.61,
    "change_pct": 0.9
   },
+  "LH": {
+   "price": 370.42,
+   "change_pct": 0.4
+  },
   "LLY": {
    "price": 1392.38,
    "change_pct": 0.01
+  },
+  "MCK": {
+   "price": 1075.66,
+   "change_pct": -0.15
   },
   "MRK": {
    "price": 141.32,
@@ -766,6 +782,21 @@
  },
  "stories": [
   {
+   "id": "16c4daf67018",
+   "headline": "Zenas\u2019 BMS-partnered autoimmune antibody fails phase 2 lupus trial",
+   "summary": "A phase 2 study of Zenas BioPharma\u2019s obexelimab in systemic lupus erythematosus has missed its primary endpoint, denting efforts to broaden the use of the Bristol Myers Squibb-partnered antibody.",
+   "url": "https://www.fiercebiotech.com/biotech/zenas-bms-partnered-autoimmune-antibody-fails-phase-2-lupus-trial",
+   "source": "Fierce Biotech",
+   "published": "2026-11-30T14:15:20.997169+00:00",
+   "tickers": [
+    "BMY"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "dedb258cc046",
    "headline": "Doctors shape hospital reputations. AI barely registers, a global survey finds.",
    "summary": "A survey of 2,500 clinicians in 30 countries ranks AI 18th of 20 reputation drivers. Here's what actually moves a hospital's standing with peers.",
@@ -834,6 +865,21 @@
    "tickers": [],
    "tag": "News",
    "sectors": []
+  },
+  {
+   "id": "b1ae0a463341",
+   "headline": "Merck Is Up 37% This Year, but AbbVie Could Be the Better Income Investment",
+   "summary": "Two drugmakers, one identical yield, and a Keytuda-sized question hanging over retirement paychecks. Dividend growth, price, and patent risk each point somewhere different, and only one of these stocks has already survived its own cliff.",
+   "url": "https://finnhub.io/api/news?id=fabde1499626dcdbc13835f900620cadf63032e23e3fcb3a97ad10b313a766cb",
+   "source": "Yahoo",
+   "published": "2026-11-30T13:17:08+00:00",
+   "tickers": [
+    "ABBV"
+   ],
+   "tag": "Legal",
+   "sectors": [
+    "pharma"
+   ]
   },
   {
    "id": "9099bc5fa90d",
@@ -969,6 +1015,21 @@
    ]
   },
   {
+   "id": "8a5f10b6418c",
+   "headline": "Reasons to Add Cardinal Health Stock to Your Portfolio Now",
+   "summary": "CAH's specialty growth, long-term customer renewals and raised fiscal 2027 earnings outlook support its momentum, while pricing and GMPD pressures pose risks.",
+   "url": "https://finnhub.io/api/news?id=78c1ffa40b3960709d8359c5ad1d831606f0bb89e46d9e8dfabd8830d4a2c1ba",
+   "source": "Yahoo",
+   "published": "2026-11-30T12:31:00+00:00",
+   "tickers": [
+    "MCK"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "pharmacy"
+   ]
+  },
+  {
    "id": "5bdd15dd9c67",
    "headline": "Johnson & Johnson announces positive topline results for investigational bispecific antibody JNJ-7528 in atopic dermatitis",
    "summary": "Study met its primary endpoint of EASI-75, showing JNJ-7528-treated patients achieved statistically significant and clinically meaningful improvement in the extent and severity of their atopic dermatitis at Week 12 Positive Phase 2b\u2026",
@@ -981,6 +1042,21 @@
    "tag": "Clinical",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "61a327fb9178",
+   "headline": "Cigna Stock Trades at a Discount: Should Investors Hold or Buy?",
+   "summary": "CI's discounted valuation, rising earnings estimates and specialty pharmacy growth support its outlook, but rising healthcare costs and debt remain key risks.",
+   "url": "https://finnhub.io/api/news?id=3a9a21ff1d6068e77ee22ab458f2c3166c7982f8817c211a2c63d2fa31938ec7",
+   "source": "Yahoo",
+   "published": "2026-11-30T12:22:00+00:00",
+   "tickers": [
+    "CI"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "payers"
    ]
   },
   {
@@ -1113,7 +1189,8 @@
    "published": "2026-11-30T11:45:00+00:00",
    "tickers": [
     "AMGN",
-    "AZN"
+    "AZN",
+    "BNTX"
    ],
    "tag": "News",
    "sectors": [
@@ -1133,6 +1210,21 @@
    "tag": "Clinical",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "556d0adb07c5",
+   "headline": "Beat the Market Like Zacks: McKesson, Accenture, Walmart in Focus",
+   "summary": "Zacks highlights how its research strategies have delivered strong returns, with ACN, MCK and WMT among the standout performers.",
+   "url": "https://finnhub.io/api/news?id=e5270585b91208d2c89f51683255c6a839c85b52a123bcc567833c230cfeaf37",
+   "source": "Yahoo",
+   "published": "2026-11-30T11:21:00+00:00",
+   "tickers": [
+    "MCK"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharmacy"
    ]
   },
   {
@@ -1289,6 +1381,36 @@
    "sectors": []
   },
   {
+   "id": "45f8cef5519b",
+   "headline": "This Synchrony Financial Analyst Turns Bearish; Here Are Top 5 Downgrades For Monday",
+   "summary": "Analysts downgraded Logitech, Synchrony Financial, and more, with mixed price-target changes.",
+   "url": "https://finnhub.io/api/news?id=431c0f302dee7aaec4f772cbc44f130f248ea8175e2acb9b157e21ba15391d4f",
+   "source": "Benzinga",
+   "published": "2026-11-30T09:56:21+00:00",
+   "tickers": [
+    "GDRX"
+   ],
+   "tag": "Analyst",
+   "sectors": [
+    "pharmacy"
+   ]
+  },
+  {
+   "id": "ffe79517ed81",
+   "headline": "Labcorp To Acquire Certain MAKO Medical Assets For Exposure To Comprehensive Diagnostic Testing and Laboratory Services; Terms Not Disclosed",
+   "summary": "Through this transaction, the organizations aim to provide broader access to comprehensive testing and laboratory services for physicians and their patients while continuing the high standard of care and service that",
+   "url": "https://finnhub.io/api/news?id=cbd31d726e5c701ce60f8c71c2c45db3e6ddb26626750ee361e51683010042e2",
+   "source": "Benzinga",
+   "published": "2026-11-30T09:53:21+00:00",
+   "tickers": [
+    "LH"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
    "id": "cf2528ad18f9",
    "headline": "What Is Eli Lilly Doing With Its Enormous Weight Loss Drug Profits?",
    "summary": "Lilly isn't resting on its laurels as champion of the GLP-1 drug market.",
@@ -1302,6 +1424,21 @@
    "tag": "GLP-1",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "16e5ee225b76",
+   "headline": "Wells Fargo Downgrades GoodRx Holdings to Equal-Weight, Lowers Price Target to $2.5",
+   "summary": "Wells Fargo analyst Stan Berenshteyn downgrades GoodRx Holdings (NASDAQ:GDRX) from Overweight to Equal-Weight and lowers the price target from $5 to $2.5.",
+   "url": "https://finnhub.io/api/news?id=a7e0363cf7578e14c3dbaac5ef9ec7e0a2030983db5fa75ed900e76f05957e73",
+   "source": "Benzinga",
+   "published": "2026-11-30T09:44:52+00:00",
+   "tickers": [
+    "GDRX"
+   ],
+   "tag": "Analyst",
+   "sectors": [
+    "pharmacy"
    ]
   },
   {
@@ -1397,6 +1534,7 @@
    "source": "SeekingAlpha",
    "published": "2026-11-30T08:00:22+00:00",
    "tickers": [
+    "AZN",
     "JNJ"
    ],
    "tag": "Earnings",
@@ -26680,95 +26818,6 @@
     "biotech",
     "pharma"
    ]
-  },
-  {
-   "id": "6d9e5b03de80",
-   "headline": "Cigna (CI) Stock Looks Reasonable On Its 42% Five Year Run",
-   "summary": "Cigna Group has pulled back in the short term, yet over a longer stretch the stock has still delivered a solid gain, which puts a fresh spotlight on whether its current share price is properly supported by the earnings behind it. With the\u2026",
-   "url": "https://finnhub.io/api/news?id=5ca730e7406e6f686c03ecc9bfec692ddd14f96a9623383803b9bac6a0c01198",
-   "source": "Yahoo",
-   "published": "2026-11-20T14:15:46+00:00",
-   "tickers": [
-    "CI"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "d75dbf6709d0",
-   "headline": "Is IDEXX Laboratories (IDXX) Cheap Or Fully Valued On Its Recent Rebound?",
-   "summary": "ETF activity is back in focus for IDEXX Laboratories (IDXX) after the Invesco S&P 500 Equal Weight ETF trimmed about $0.4 million worth of shares on November 18, 2026, as part of broad portfolio reductions. IDEXX Laboratories shares trade\u2026",
-   "url": "https://finnhub.io/api/news?id=d4d3fb0b8011a72c759b3fd6150cce815e5b105be4c78e4a69c90c470a75c5ad",
-   "source": "Yahoo",
-   "published": "2026-11-20T14:13:51+00:00",
-   "tickers": [
-    "IDXX"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "e7943508a013",
-   "headline": "Sanofi Maps Vaccine Pipeline With Flu-COVID and Pneumococcal Trial Results Ahead",
-   "summary": "Sanofi (NASDAQ:SNY) is advancing a slate of vaccine candidates targeting respiratory infections, pneumococcal disease and acne, with several clinical readouts expected over the next 18 months, according to its head of vaccines research\u2026",
-   "url": "https://finnhub.io/api/news?id=c756204dd6481e8c370fdf61b4a3820dc84556b0d9aa89f4769feeffc9ea0f65",
-   "source": "Yahoo",
-   "published": "2026-11-20T14:12:27+00:00",
-   "tickers": [
-    "SNY"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "de34e1eae03a",
-   "headline": "HALO Faces Legal Setback in Germany Over MRK's Keytruda SC, Stock Down",
-   "summary": "Halozyme faces a legal setback in Germany as a court overturns an injunction against Merck's Keytruda SC, prompting a new patent lawsuit.",
-   "url": "https://finnhub.io/api/news?id=ba8bc8a9bae2a3435ad703fee87d9d0cfef8e82e13541ea4cae2130d773bf595",
-   "source": "Yahoo",
-   "published": "2026-11-20T14:10:00+00:00",
-   "tickers": [
-    "ARGX",
-    "HALO",
-    "JNJ",
-    "MRK"
-   ],
-   "tag": "Legal",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "6fba6b60f8a8",
-   "headline": "Novartis CEO: AI Could Cut Drug Development Time by Years",
-   "summary": "Novartis CEO Vasant Narasimhan says artificial intelligence could help cut drug-development times from 12 years to eight and significantly improve the odds of bringing new medicines to market. Narasimhan, who also sits on Anthropic's\u2026",
-   "url": "https://finnhub.io/api/news?id=99a22cf2f21ee4a633bb83e2e17441a08951a98763f9329d4c73222e726cd234",
-   "source": "Yahoo",
-   "published": "2026-11-20T14:04:14+00:00",
-   "tickers": [
-    "NVS"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "248bbd91d814",
-   "headline": "STAT+: Early results for Alterome\u2019s KRAS drug for pancreas, lung and colon cancer arrive",
-   "summary": "Alterome presented preliminary Phase 1 results of its drug \u201cselectively\u201d targeting a range of KRAS mutations \u2014 drivers of cancers in the pancreas, lung and colon:",
-   "url": "https://www.statnews.com/2026/11/20/biotech-news-early-results-for-alterome-kras-drug-arrive/?utm_campaign=rss",
-   "source": "STAT",
-   "published": "2026-11-20T14:01:41+00:00",
-   "tickers": [],
-   "tag": "Clinical",
-   "sectors": []
   }
  ]
 }
