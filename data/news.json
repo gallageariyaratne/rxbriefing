@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-11-30T09:32:04.539969+00:00",
+ "updated": "2026-11-30T09:46:50.237595+00:00",
  "quotes": {
   "A": {
    "price": 180.05,
@@ -57,6 +57,10 @@
   "GEHC": {
    "price": 84.62,
    "change_pct": 1.55
+  },
+  "GKOS": {
+   "price": 264.06,
+   "change_pct": 1.6
   },
   "GSK": {
    "price": 50.95,
@@ -761,6 +765,65 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "1116712165f9",
+   "headline": "STAT+: The U.S. wants faster clinical trials. But first, it needs more willing patients",
+   "summary": "Advocates want to improve the U.S. clinical trial infrastructure. But do Americans trust the U.S. health care system enough to take part?",
+   "url": "https://www.statnews.com/2026/11/30/faster-clinical-trials-act-operation-trialblazer-increase-patient-trust/?utm_campaign=rss",
+   "source": "STAT",
+   "published": "2026-11-30T09:30:00+00:00",
+   "tickers": [],
+   "tag": "Clinical",
+   "sectors": []
+  },
+  {
+   "id": "58d48a9a4e8c",
+   "headline": "Opinion: In blocking deramiocel, the FDA betrayed the rare disease community",
+   "summary": "FDA\u2019s recent actions appear to contradict its Rare Disease Framework Initiative, writes Duchenne advocate Catherine Jayasuriya.",
+   "url": "https://www.statnews.com/2026/11/30/deramiocel-capricor-duchenne-muscular-dystrophy-fda-betrayal/?utm_campaign=rss",
+   "source": "STAT",
+   "published": "2026-11-30T09:30:00+00:00",
+   "tickers": [],
+   "tag": "FDA",
+   "sectors": []
+  },
+  {
+   "id": "a9d0c800c2ed",
+   "headline": "Opinion: California is banning AI doctors. Instead, it should follow Utah\u2019s lead",
+   "summary": "\u201cIn many ways, California is better placed to run the clinical AI experiment than any state in the country,\u201d writes Alon Bergman.",
+   "url": "https://www.statnews.com/2026/11/30/california-ai-doctor-ban-research-doctronic-utah/?utm_campaign=rss",
+   "source": "STAT",
+   "published": "2026-11-30T09:30:00+00:00",
+   "tickers": [],
+   "tag": "Health AI",
+   "sectors": []
+  },
+  {
+   "id": "5db1cb2ab1f0",
+   "headline": "STAT+: From slashed quality scores to \u2018Medicare for All,\u2019 Medicare Advantage faces regulatory tidal wave",
+   "summary": "The Medicare Advantage industry is staring down a future that could cut tens of billions of dollars annually from budgets.",
+   "url": "https://www.statnews.com/2026/11/30/medicare-advantage-2027-forecast-audits-cuts-political-pressure/?utm_campaign=rss",
+   "source": "STAT",
+   "published": "2026-11-30T09:30:00+00:00",
+   "tickers": [],
+   "tag": "Policy",
+   "sectors": []
+  },
+  {
+   "id": "b9d8a081e2e1",
+   "headline": "GLAUKOS CORP (NYSE:GKOS) Meets Minervini Trend Template With High-Growth Momentum",
+   "summary": "GKOS meets Minervini Trend Template criteria with strong relative strength and high-growth momentum, though extended price action calls for patience.",
+   "url": "https://finnhub.io/api/news?id=ea9c97ca6799d32cceab875a754ffb9fa84c8770a97835c4283983f9a0c1cede",
+   "source": "ChartMill",
+   "published": "2026-11-30T09:20:56+00:00",
+   "tickers": [
+    "GKOS"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
+   ]
+  },
   {
    "id": "d26e2b23810f",
    "headline": "Lab-grown human organs to support treatment research in new \u00a320M Cambridge hub",
@@ -27526,55 +27589,6 @@
    "tag": "Earnings",
    "sectors": [
     "payers"
-   ]
-  },
-  {
-   "id": "ec4f2f3446b6",
-   "headline": "Forget UnitedHealth: Humana Has More to Lose From CMS\u2019s Medicare Advantage Audit Crackdown",
-   "summary": "Key TakeawaysUnitedHealth fell 5% on Tuesday after CMS proposed applying Medicare Advantage audit findings to whole contracts, going back to payment year 2018. Humana and CVS Health fell with it, and Humana dropped another 13% on Wednesday.",
-   "url": "https://finnhub.io/api/news?id=3ae616607580bc984f6a969ef11aa61ebfb2ca4b796fe9431ac2a919227b80ce",
-   "source": "Yahoo",
-   "published": "2026-11-20T09:45:57+00:00",
-   "tickers": [
-    "ALHC",
-    "CVS",
-    "HUM",
-    "UNH"
-   ],
-   "tag": "Policy",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "f55f4c040a53",
-   "headline": "AbbVie Is Near Its High. Piper Sandler Sees Another 23%",
-   "summary": "Key TakeawaysPiper Sandler raised its AbbVie price target to $349 from $303 and kept its Overweight rating, 23% above the Nov. 19 close of $283.",
-   "url": "https://finnhub.io/api/news?id=a69fc3bb5645414440b561e7b2dfa47e539dea5a4ecd7737e0301d0af67072dd",
-   "source": "Yahoo",
-   "published": "2026-11-20T09:37:50+00:00",
-   "tickers": [
-    "ABBV",
-    "JNJ"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "33266cf419b7",
-   "headline": "Stifel Maintains Hold on TransMedics Group, Raises Price Target to $80",
-   "summary": "Stifel analyst Tom Stephan maintains TransMedics Group (NASDAQ:TMDX) with a Hold and raises the price target from $70 to $80.",
-   "url": "https://finnhub.io/api/news?id=a976515f1f8164c15d7d39a8c06f570f1792873462a0057bf5be0ab9c87deab4",
-   "source": "Benzinga",
-   "published": "2026-11-20T09:32:52+00:00",
-   "tickers": [
-    "TMDX"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "medtech"
    ]
   }
  ]
