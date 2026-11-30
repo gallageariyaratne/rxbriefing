@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-11-30T13:01:52.890780+00:00",
+ "updated": "2026-11-30T13:16:50.204930+00:00",
  "quotes": {
   "A": {
    "price": 180.05,
@@ -17,6 +17,14 @@
   "AMGN": {
    "price": 474.08,
    "change_pct": 1.03
+  },
+  "AZN": {
+   "price": 183.69,
+   "change_pct": -0.28
+  },
+  "BDX": {
+   "price": 219.36,
+   "change_pct": -0.85
   },
   "BMRN": {
    "price": 67.94,
@@ -37,6 +45,10 @@
   "CVS": {
    "price": 82.61,
    "change_pct": 1.91
+  },
+  "CYTK": {
+   "price": 60.51,
+   "change_pct": -0.12
   },
   "DHR": {
    "price": 228.89,
@@ -70,13 +82,13 @@
    "price": 348.5,
    "change_pct": 0.94
   },
+  "LFST": {
+   "price": 14.61,
+   "change_pct": 0.9
+  },
   "LLY": {
    "price": 1392.38,
    "change_pct": 0.01
-  },
-  "MDT": {
-   "price": 95.41,
-   "change_pct": -0.68
   },
   "MRK": {
    "price": 141.32,
@@ -101,6 +113,14 @@
   "PFE": {
    "price": 28.52,
    "change_pct": 0.21
+  },
+  "SMMT": {
+   "price": 10.63,
+   "change_pct": 0.38
+  },
+  "SOPH": {
+   "price": 6.51,
+   "change_pct": 3.75
   },
   "TAK": {
    "price": 23.02,
@@ -738,6 +758,49 @@
  },
  "stories": [
   {
+   "id": "9099bc5fa90d",
+   "headline": "Built for the Wild: Developing Field Force Continuity in Contract Sales Teams",
+   "summary": "Flexibility is why you build a contract field team. Continuity is how it delivers. Learn how to get both.",
+   "url": "https://www.fiercepharma.com/sponsored/built-wild-developing-field-force-continuity-contract-sales-teams",
+   "source": "Fierce Pharma",
+   "published": "2026-11-30T13:15:23.593412+00:00",
+   "tickers": [],
+   "tag": "News",
+   "sectors": []
+  },
+  {
+   "id": "99a6ec5349fe",
+   "headline": "STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
+   "summary": "Summit Therapeutics said its experimental drug ivonescimab beat Merck\u2019s megablockbuster Keytruda for the first time in a head-to-head lung cancer study conducted outside of China.",
+   "url": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/?utm_campaign=rss",
+   "source": "STAT",
+   "published": "2026-11-30T13:05:02+00:00",
+   "tickers": [
+    "MRK",
+    "SMMT"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech",
+    "pharma"
+   ]
+  },
+  {
+   "id": "76c53abb9398",
+   "headline": "SOPHiA GENETICS and MGI Tech Bring a Streamlined Sequencing Workflow to Haemalab for Patients with Blood Cancers",
+   "summary": "FREISING, Germany and ROLLE, Switzerland, Nov. 30, 2026 /PRNewswire/ -- SOPHiA GENETICS (NASDAQ: SOPH) and MGI Tech (688114.SH) today announced the launch of a streamlined genomic workflow at Haemalab. Haemalab now offers patients and\u2026",
+   "url": "https://www.prnewswire.com/news-releases/sophia-genetics-and-mgi-tech-bring-a-streamlined-sequencing-workflow-to-haemalab-for-patients-with-blood-cancers-302952578.html",
+   "source": "PR Newswire",
+   "published": "2026-11-30T13:00:00+00:00",
+   "tickers": [
+    "SOPH"
+   ],
+   "tag": "News",
+   "sectors": [
+    "healthai"
+   ]
+  },
+  {
    "id": "5bdd15dd9c67",
    "headline": "Johnson & Johnson announces positive topline results for investigational bispecific antibody JNJ-7528 in atopic dermatitis",
    "summary": "Study met its primary endpoint of EASI-75, showing JNJ-7528-treated patients achieved statistically significant and clinically meaningful improvement in the extent and severity of their atopic dermatitis at Week 12 Positive Phase 2b\u2026",
@@ -790,11 +853,27 @@
    "source": "Yahoo",
    "published": "2026-11-30T12:00:00+00:00",
    "tickers": [
+    "BDX",
     "WAT"
    ],
    "tag": "News",
    "sectors": [
     "tools"
+   ]
+  },
+  {
+   "id": "8a1f7c9cd124",
+   "headline": "Savolitinib plus TAGRISSO\u00ae (osimertinib) granted Priority Review in the US for patients with MET-driven EGFR-mutated lung cancer after progression on TAGRISSO",
+   "summary": "WILMINGTON, Del., November 30, 2026--AstraZeneca\u2019s New Drug Application (NDA) for savolitinib plus TAGRISSO\u00ae (osimertinib) has been accepted and granted Priority Review in the US for the treatment of adult patients with locally advanced\u2026",
+   "url": "https://finnhub.io/api/news?id=823440042878a72c2a2d3fc7c22b79fc24b4bd9eb8d49ea93ab4e56b89fc59a6",
+   "source": "Yahoo",
+   "published": "2026-11-30T12:00:00+00:00",
+   "tickers": [
+    "AZN"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -813,6 +892,21 @@
    ]
   },
   {
+   "id": "cf30cbf659f5",
+   "headline": "LifeStance Health Group Announces Launch of Secondary Public Offering",
+   "summary": "SCOTTSDALE, Ariz., Nov. 30, 2026 (GLOBE NEWSWIRE) -- LifeStance Health Group, Inc. (\u201cLifeStance\u201d or the \u201cCompany\u201d) (Nasdaq: LFST), one of the nation\u2019s largest providers of virtual and in-person outpatient mental health care, today\u2026",
+   "url": "https://finnhub.io/api/news?id=6a15e7b0493104683f2e70668ba9a1b43139c28dd038fc4cee69182a8a87f0fd",
+   "source": "Yahoo",
+   "published": "2026-11-30T11:51:00+00:00",
+   "tickers": [
+    "LFST"
+   ],
+   "tag": "Financing",
+   "sectors": [
+    "healthit"
+   ]
+  },
+  {
    "id": "6773fd1bbbf3",
    "headline": "BioNTech Announces Hesham A. Abdullah, M.D. to Join as Chief Research & Development Officer and Chief Medical Officer",
    "summary": "Mainz, Germany, November 30, 2026 (GLOBE NEWSWIRE) \u2013 BioNTech SE (Nasdaq: BNTX, \u201cBioNTech\u201d or \u201cthe Company\u201d) announced today that Hesham Ahmed Abdullah, M.D., will join BioNTech US Inc. as President, Chief Research & Development Officer\u2026",
@@ -820,7 +914,8 @@
    "source": "Yahoo",
    "published": "2026-11-30T11:45:00+00:00",
    "tickers": [
-    "AMGN"
+    "AMGN",
+    "AZN"
    ],
    "tag": "News",
    "sectors": [
@@ -1052,6 +1147,36 @@
    "sectors": []
   },
   {
+   "id": "2b84bdc5a66b",
+   "headline": "Thriving in Big Pharma\u2019s orbit at Scandinavia\u2019s gateway",
+   "summary": "Pharmaceutical Technology visited Gothenburg where for many pharma executives AstraZeneca is far more than a rite of passage \u2013 it is the centre of a far-reaching sphere of influence.",
+   "url": "https://finnhub.io/api/news?id=8f4eec8e1fded360c625600b515cabb6395a1194ea8bd6bc886e54d2ec9ab674",
+   "source": "Yahoo",
+   "published": "2026-11-30T08:00:00+00:00",
+   "tickers": [
+    "AZN"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "bf064c07617a",
+   "headline": "Cytokinetics: A Stronger Business, But Less Upside",
+   "summary": "Analyst rates Cytokinetics a Hold: MYQORZO's commercial momentum lacks a margin of safety, while nHCM could roughly double its addressable market.",
+   "url": "https://finnhub.io/api/news?id=c663a1789d4656b015980145d84065e2df5da13a44130b5f48a43e63277fd37c",
+   "source": "SeekingAlpha",
+   "published": "2026-11-30T07:16:19+00:00",
+   "tickers": [
+    "CYTK"
+   ],
+   "tag": "Analyst",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "5564db49e44f",
    "headline": "Amgen: Blockbusters And MariTide Strengthen The Bull Case",
    "summary": "The bull case for Amgen: Blincyto sales rose 26.5% to $496 million, and Evenity grew 38.8% to $751 million, supporting an attractive risk/reward profile.",
@@ -1059,7 +1184,8 @@
    "source": "SeekingAlpha",
    "published": "2026-11-30T07:15:53+00:00",
    "tickers": [
-    "AMGN"
+    "AMGN",
+    "AZN"
    ],
    "tag": "News",
    "sectors": [
@@ -26715,189 +26841,6 @@
    "tag": "M&A",
    "sectors": [
     "healthai"
-   ]
-  },
-  {
-   "id": "cc41bdd2a450",
-   "headline": "Potential Sanofi-Insmed Deal: Analysts Split on Financial Strain Versus Pipeline Gains",
-   "summary": "Sanofi weighs potential Insmed acquisition to offset Dupixent patent loss, prompting analysts to weigh respiratory synergy against deal cost and capacity.",
-   "url": "https://finnhub.io/api/news?id=2087169d1412914cc0aebff8e269d043a84c36b6c3eca5719e24e641a2c61abf",
-   "source": "Benzinga",
-   "published": "2026-11-20T13:14:18+00:00",
-   "tickers": [
-    "INSM",
-    "SNY"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "1e66d654b0a9",
-   "headline": "IDEXX Laboratories (IDXX) Stock May Be Overvalued Following Its 44% Run",
-   "summary": "IDEXX Laboratories has ridden a powerful multi year upswing, which naturally raises the question of whether the current share price lines up with the cash the business can generate. With the stock recently closing at US$689.65, investors\u2026",
-   "url": "https://finnhub.io/api/news?id=25946f415d55875d7451668000581876e80e6f36171713d8e91fcf691b1a00bd",
-   "source": "Yahoo",
-   "published": "2026-11-20T13:13:58+00:00",
-   "tickers": [
-    "IDXX"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "055c0ef84800",
-   "headline": "Ionis Pharmaceuticals Pushes TRYNGOLZA Access as Insurer Requirements Slow Launch",
-   "summary": "Ionis Pharmaceuticals (NASDAQ:IONS) is working to accelerate prescriptions for TRYNGOLZA as physicians gain experience with the drug and patients navigate insurance requirements, CEO Brett Monia said at the Jefferies Global Healthcare\u2026",
-   "url": "https://finnhub.io/api/news?id=e177381a53d49ee706ccd9e37ada0c60121f1a23ecf3c120d7fc8ea3afc8d93c",
-   "source": "Yahoo",
-   "published": "2026-11-20T13:12:10+00:00",
-   "tickers": [
-    "IONS"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "b0dfcd4bcd1e",
-   "headline": "US Stock Market Today: S&P 500 Futures Slip As Hawkish Fed And Strong Dollar Bite",
-   "summary": "The Morning Bull - US Market Morning Update Friday, Nov, 20 2026 US stocks look set to open weaker, with the Fed\u2019s hawkish message and a stronger dollar setting the tone. Futures selling points to risk appetite being reined in as\u2026",
-   "url": "https://finnhub.io/api/news?id=74983902ec1ef715243aeab2083312188acba90889955a5a0d417a2c61b8c389",
-   "source": "Yahoo",
-   "published": "2026-11-20T13:10:41+00:00",
-   "tickers": [
-    "INSM"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "8a992695d8d9",
-   "headline": "Gold Falls Sharply; US Consumer Sentiment Rises In November",
-   "summary": "U.S. stocks fell Friday: Dow -0.5%, S&P 500 -2.0%, Nasdaq -3.4%. Tech led losses; consumer staples rose. Gold, silver and global markets also declined.",
-   "url": "https://finnhub.io/api/news?id=65cff58ba1a7fc7b1ecb384d1e6241dbfc902a7f42bed63198c90e4bfee1e970",
-   "source": "Benzinga",
-   "published": "2026-11-20T13:08:58+00:00",
-   "tickers": [
-    "EVH"
-   ],
-   "tag": "News",
-   "sectors": [
-    "healthit"
-   ]
-  },
-  {
-   "id": "90431ef110a7",
-   "headline": "Which Merck ETF Best Balances Its Drug Upside And Risks?",
-   "summary": "Owning Merck stock outright means you feel every bump in its specific issues yourself. Simply Wall St flags that Merck\u2019s profit margins of 3.6% are far lower than last year\u2019s 29.6%, and it notes the risk that blockbuster cancer drug\u2026",
-   "url": "https://finnhub.io/api/news?id=76eebe0e16d1b91b66b6dd540c96edc886322c279b98656f7bda6853eb88aa27",
-   "source": "Yahoo",
-   "published": "2026-11-20T13:08:53+00:00",
-   "tickers": [
-    "MRK"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "622e9dda30ec",
-   "headline": "12 Health Care Stocks Moving In Friday's Intraday Session",
-   "summary": "Gainers DataMEDS AI (NASDAQ:MEDS) shares increased by 44.3% to $1.05 during Friday's regular session. The market value of their outstanding shares is at $4.1 million. Akanda (NASDAQ:AKAN) stock moved upwards by",
-   "url": "https://finnhub.io/api/news?id=76be48bbd257e97aca4373a8872091c199c0d7e00d996099b7225572406fa0a6",
-   "source": "Benzinga",
-   "published": "2026-11-20T13:05:33+00:00",
-   "tickers": [
-    "EVH"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "healthit"
-   ]
-  },
-  {
-   "id": "62cc11b18b97",
-   "headline": "Celldex drug stumbles in eczema; Epigenetic editing startup cuts staff",
-   "summary": "Wall Street analysts rushed to Celldex\u2019s defense following the setback. Elsewhere, Isomorphic Labs cut a cancer-focused deal with Merck and Teva\u2019s research chief accepted a new job.",
-   "url": "https://www.biopharmadive.com/news/celldex-eczema-nchroma-layoffs-isomorphic-merck-teva-vitrivax/875241/",
-   "source": "BioPharma Dive",
-   "published": "2026-11-20T13:03:00+00:00",
-   "tickers": [
-    "CLDX",
-    "MRK"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "biotech",
-    "pharma"
-   ]
-  },
-  {
-   "id": "60aadaee2c40",
-   "headline": "Humana and Sprouts Farmers Market have been highlighted as Zacks Bull and Bear of the Day",
-   "summary": "Humana and Sprouts Farmers Market have been highlighted as Zacks Bull and Bear of the Day",
-   "url": "https://finnhub.io/api/news?id=f2dfa21814ac6c0d7bf317749211e735931c0a42b4be0a658d15477b9c0049f8",
-   "source": "Yahoo",
-   "published": "2026-11-20T13:03:00+00:00",
-   "tickers": [
-    "HUM"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "c032f82a7b6c",
-   "headline": "Celldex drug stumbles in eczema; Epigenetic editing startup cuts staff",
-   "summary": "Wall Street analysts rushed to Celldex\u2019s defense following the setback. Elsewhere, Isomorphic Labs cut a cancer-focused deal with Merck and Teva\u2019s research chief accepted a new job.",
-   "url": "https://finnhub.io/api/news?id=85f6b53a10c762fd916dbfb3aee053180d1d02ea05fddbd63916dbe9e3121f88",
-   "source": "Yahoo",
-   "published": "2026-11-20T13:03:00+00:00",
-   "tickers": [
-    "CLDX"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "5565e607d946",
-   "headline": "Want Reliable Dividend Passive Income? These 5 Stocks Raise Their Payouts Year After Year",
-   "summary": "Your dividends can buy more shares, but they also send a tax bill for cash you never touched. Two simple tools show whether your income is truly compounding, and five payers put them to the test.",
-   "url": "https://finnhub.io/api/news?id=1ee1e416565da11d21001a381a3cbb8ce3d518095f2c6ac861dc9ded62d31189",
-   "source": "Yahoo",
-   "published": "2026-11-20T13:02:25+00:00",
-   "tickers": [
-    "JNJ"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "0185529d790e",
-   "headline": "Dividend Investing When Things Go South",
-   "summary": "Rising yields have pressured some dividend portfolios. Yields are not the only thing that could throw a wrench in the works for dividend investors.",
-   "url": "https://finnhub.io/api/news?id=fdecd3c27e18e4569aed5d8f0fea3595f8a59bcce79b8e815585a2fab21ae3ad",
-   "source": "SeekingAlpha",
-   "published": "2026-11-20T13:01:54+00:00",
-   "tickers": [
-    "AMGN"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
