@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-01T10:32:38.669672+00:00",
+ "updated": "2026-12-01T10:47:35.356147+00:00",
  "quotes": {
   "A": {
    "price": 181.25,
@@ -33,6 +33,10 @@
   "BDX": {
    "price": 216.79,
    "change_pct": -1.17
+  },
+  "BEAM": {
+   "price": 25.59,
+   "change_pct": 6.45
   },
   "BIIB": {
    "price": 260.89,
@@ -297,10 +301,6 @@
   "VEEV": {
    "price": 264.85,
    "change_pct": -2.49
-  },
-  "VKTX": {
-   "price": 32.59,
-   "change_pct": 3.76
   },
   "VRTX": {
    "price": 517.73,
@@ -1009,6 +1009,21 @@
    ]
   },
   {
+   "id": "6c4ff155b786",
+   "headline": "RQ Bio Appoints Dr Elaine Thomas as Head of R&D to Advance Lead Programme RQB01 into Clinical Development for Flu Prevention",
+   "summary": "Dr Elaine Thomas Dr Elaine Thomas, Head of R&D Appointment brings extensive experience in respiratory virology and antiviral drug development, gained through senior roles at Pfizer and ReViral Further strengthens RQ Bio\u2019s scientific and\u2026",
+   "url": "https://finnhub.io/api/news?id=f8dfbc2b4bc0bea2347b4b2e4006c805d156552ddd9ce906bebe92db97872934",
+   "source": "Yahoo",
+   "published": "2026-12-01T08:00:00+00:00",
+   "tickers": [
+    "PFE"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "a46a4b6a5734",
    "headline": "India's Zydus maintains M&A state of mind with $226M deal for Swiss hospital injectables maker Sintetica",
    "summary": "Indian pharma juggernaut Zydus Lifesciences is ramping up its ambitions in sterile injectables, striking a deal for hospital drug developer Sintetica that will immediately bolster its presence in Germany, Austria and Switzerland, while\u2026",
@@ -1027,7 +1042,9 @@
    "source": "Yahoo",
    "published": "2026-12-01T07:40:00+00:00",
    "tickers": [
-    "IDXX"
+    "GKOS",
+    "IDXX",
+    "ISRG"
    ],
    "tag": "News",
    "sectors": [
@@ -1187,6 +1204,7 @@
    "source": "Yahoo",
    "published": "2026-12-01T02:40:33+00:00",
    "tickers": [
+    "BEAM",
     "CRSP",
     "TEM"
    ],
@@ -27918,38 +27936,6 @@
    "tag": "Earnings",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "a5c2b24b9386",
-   "headline": "A $4.3 Billion Fund Dumps These 3 Stocks",
-   "summary": "Key TakeawaysPrana Capital Management, which manages $4. 31 billion, sold all of its HCA Healthcare, Berkshire Hathaway and PulteGroup stock in the third quarter.",
-   "url": "https://finnhub.io/api/news?id=b3e4b90326fd628bac64a9d0ef53cfeacb825483de24a6fc884df9af70683ec6",
-   "source": "Yahoo",
-   "published": "2026-11-21T10:43:58+00:00",
-   "tickers": [
-    "HCA"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "e6e4f7b514df",
-   "headline": "A $5.5 Billion Fund Dumps These 3 Stocks",
-   "summary": "Key TakeawaysVestal Point Capital, a firm managing $5. 47 billion, held none of its Abbott Laboratories, Revolution Medicines or BioCryst Pharmaceuticals shares by Sept.",
-   "url": "https://finnhub.io/api/news?id=b581996b61b53b1603b79364671e2b76cbc6e64c538b8fba03e4df008266fd75",
-   "source": "Yahoo",
-   "published": "2026-11-21T10:43:24+00:00",
-   "tickers": [
-    "ABT",
-    "NBIX",
-    "RVMD"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
    ]
   }
  ]
