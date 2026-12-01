@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-01T11:47:32.179917+00:00",
+ "updated": "2026-12-01T12:02:49.987679+00:00",
  "quotes": {
   "A": {
    "price": 181.25,
@@ -21,10 +21,6 @@
   "AMGN": {
    "price": 466.52,
    "change_pct": -1.59
-  },
-  "ARWR": {
-   "price": 51.01,
-   "change_pct": 2.12
   },
   "AZN": {
    "price": 182.13,
@@ -314,13 +310,13 @@
    "price": 517.73,
    "change_pct": -3.15
   },
-  "WAT": {
-   "price": 470.91,
-   "change_pct": 2.18
-  },
   "ZBH": {
    "price": 108.7,
    "change_pct": -1.57
+  },
+  "ZTS": {
+   "price": 81.35,
+   "change_pct": -1.33
   }
  },
  "tickers": {
@@ -938,6 +934,17 @@
  },
  "stories": [
   {
+   "id": "9ef180bbdf03",
+   "headline": "Biopharma layoffs are easing, but will it last?",
+   "summary": "Funding challenges, interest rate uncertainty and rising competition from China could impact the sector\u2019s layoff picture in the coming months.",
+   "url": "https://www.biopharmadive.com/news/pharma-layoffs-biotech-drug-jobs-newmark/875940/",
+   "source": "BioPharma Dive",
+   "published": "2026-12-01T11:48:00+00:00",
+   "tickers": [],
+   "tag": "News",
+   "sectors": []
+  },
+  {
    "id": "9db58ab57002",
    "headline": "Johnson & Johnson gets FDA green light for atrial fibrillation treatment platform",
    "summary": "Johnson & Johnson has picked up FDA approval for its VARIPULSE Pro Platform.",
@@ -1250,7 +1257,8 @@
    "source": "Yahoo",
    "published": "2026-12-01T05:12:07+00:00",
    "tickers": [
-    "RXRX"
+    "RXRX",
+    "SNY"
    ],
    "tag": "FDA",
    "sectors": [
@@ -1352,6 +1360,7 @@
    "tickers": [
     "BEAM",
     "CRSP",
+    "NTRA",
     "RXRX",
     "TEM",
     "TWST"
@@ -28027,17 +28036,6 @@
    "sectors": [
     "biotech"
    ]
-  },
-  {
-   "id": "5da827f3cf5b",
-   "headline": "Opinion: When should medical school start?",
-   "summary": "STAT readers weigh in on shortening medical school, fixing pediatric emergency care, and more.",
-   "url": "https://www.statnews.com/2026/11/21/stat-letters-to-editor-medical-school-pediatric-emergency-care/?utm_campaign=rss",
-   "source": "STAT",
-   "published": "2026-11-21T12:00:00+00:00",
-   "tickers": [],
-   "tag": "News",
-   "sectors": []
   }
  ]
 }
