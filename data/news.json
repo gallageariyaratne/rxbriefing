@@ -1,14 +1,14 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-01T21:02:54.092736+00:00",
+ "updated": "2026-12-01T21:17:37.143737+00:00",
  "quotes": {
   "ABBV": {
-   "price": 284.93,
-   "change_pct": -2.12
+   "price": 284.83,
+   "change_pct": -2.15
   },
   "ABT": {
-   "price": 104.87,
-   "change_pct": -1.28
+   "price": 104.85,
+   "change_pct": -1.3
   },
   "ALNY": {
    "price": 164.53,
@@ -75,12 +75,12 @@
    "change_pct": -0.23
   },
   "DGX": {
-   "price": 263.76,
-   "change_pct": 0.29
+   "price": 263.85,
+   "change_pct": 0.33
   },
   "DHR": {
-   "price": 224.92,
-   "change_pct": -1.77
+   "price": 224.79,
+   "change_pct": -1.83
   },
   "DXCM": {
    "price": 84.82,
@@ -139,8 +139,8 @@
    "change_pct": -2.53
   },
   "IQV": {
-   "price": 252.72,
-   "change_pct": -0.77
+   "price": 252.39,
+   "change_pct": -0.9
   },
   "ISRG": {
    "price": 416.49,
@@ -154,9 +154,13 @@
    "price": 265.81,
    "change_pct": -1.9
   },
+  "LH": {
+   "price": 371.84,
+   "change_pct": 0.38
+  },
   "LLY": {
-   "price": 1378.1,
-   "change_pct": -1.16
+   "price": 1376.94,
+   "change_pct": -1.25
   },
   "MCK": {
    "price": 1044.68,
@@ -171,8 +175,8 @@
    "change_pct": -2.14
   },
   "MRK": {
-   "price": 141.19,
-   "change_pct": -0.68
+   "price": 141.1,
+   "change_pct": -0.75
   },
   "MRNA": {
    "price": 238.53,
@@ -203,8 +207,8 @@
    "change_pct": -7.46
   },
   "PFE": {
-   "price": 28.29,
-   "change_pct": -1.07
+   "price": 28.27,
+   "change_pct": -1.12
   },
   "PODD": {
    "price": 137.17,
@@ -235,8 +239,8 @@
    "change_pct": 0.91
   },
   "SYK": {
-   "price": 315.81,
-   "change_pct": -3.36
+   "price": 315.59,
+   "change_pct": -3.43
   },
   "TAK": {
    "price": 22.25,
@@ -902,6 +906,51 @@
  },
  "stories": [
   {
+   "id": "86eef5c1c69c",
+   "headline": "Boston Scientific announces completion of $3 billion and \u20ac4.25 billion offerings of senior notes",
+   "summary": "MARLBOROUGH, Mass., Dec. 1, 2026 /PRNewswire/ -- Boston Scientific Corporation (the \"Company\") (NYSE: BSX) announced today that it has completed a public offering of $3,000,000,000 aggregate principal amount of U.S. dollar-denominated\u2026",
+   "url": "https://www.prnewswire.com/news-releases/boston-scientific-announces-completion-of-3-billion-and-4-25-billion-offerings-of-senior-notes-302954536.html",
+   "source": "PR Newswire",
+   "published": "2026-12-01T21:10:00+00:00",
+   "tickers": [
+    "BSX"
+   ],
+   "tag": "Financing",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
+   "id": "3e07ddf19477",
+   "headline": "Medtronic recommends rejection of below-market mini-tender offer by New York Stock and Bond LLC",
+   "summary": "GALWAY, Ireland, Dec. 1, 2026 /PRNewswire/ -- Medtronic plc (NYSE: MDT) recently became aware that New York Stock and Bond LLC has made an unsolicited mini-tender offer to purchase up to 50,000 Medtronic ordinary shares, representing\u2026",
+   "url": "https://www.prnewswire.com/news-releases/medtronic-recommends-rejection-of-below-market-mini-tender-offer-by-new-york-stock-and-bond-llc-302954511.html",
+   "source": "PR Newswire",
+   "published": "2026-12-01T21:05:00+00:00",
+   "tickers": [
+    "MDT"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
+   "id": "850e9664be9a",
+   "headline": "Labcorp inks deal to buy select assets of Mako Medical",
+   "summary": "The deal positions Labcorp to combine Mako\u2019s laboratory services and customer relationships with its national scale.",
+   "url": "https://www.medtechdive.com/news/labcorp-inks-deal-to-buy-select-assets-of-mako-medical/875947/",
+   "source": "MedTech Dive",
+   "published": "2026-12-01T20:59:00+00:00",
+   "tickers": [
+    "LH"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
    "id": "b5215e9655b0",
    "headline": "Opinion: Our new research shows there is a path out of distrust in public health",
    "summary": "\u201cThere is a path for public health officials to rebuild trust, however tenuous and conditional,\u201d write Patrick Ruffini and J. Stephen Morrison.",
@@ -1193,6 +1242,21 @@
     "PFE"
    ],
    "tag": "M&A",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "f9896bb3a9b7",
+   "headline": "Does Strong AD Drug Data Strengthen Kymera's Investment Case?",
+   "summary": "KYMR's KT-621 shows potential as an oral alternative to injectable eczema biologics, with positive phase IIb data supporting plans for late-stage development.",
+   "url": "https://finnhub.io/api/news?id=923f7660daad6651deaaf3a00497a54ac81d1a8b74ffdb341e9cc05a09875c26",
+   "source": "Yahoo",
+   "published": "2026-12-01T17:46:00+00:00",
+   "tickers": [
+    "REGN"
+   ],
+   "tag": "News",
    "sectors": [
     "pharma"
    ]
@@ -30445,21 +30509,6 @@
     "ZBH"
    ],
    "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "fc08c782601e",
-   "headline": "Top 3 Undervalued Stocks To Watch In November 2026",
-   "summary": "AI stocks have just suffered a sharp rout, wiping out the Nasdaq\u2019s gains for the year and shaking confidence in high\u2011growth stories. When sentiment swings this hard, solid businesses that quietly generate cash can get marked down with\u2026",
-   "url": "https://finnhub.io/api/news?id=e6759e844ba379d67508dfa71300c52f985db3b6685c1d5a89012842882df918",
-   "source": "Yahoo",
-   "published": "2026-11-21T21:10:41+00:00",
-   "tickers": [
-    "RMD"
-   ],
-   "tag": "Health AI",
    "sectors": [
     "medtech"
    ]
