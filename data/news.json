@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-01T02:02:49.195853+00:00",
+ "updated": "2026-12-01T02:17:37.107054+00:00",
  "quotes": {
   "A": {
    "price": 181.25,
@@ -13,6 +13,10 @@
   "ABT": {
    "price": 106.23,
    "change_pct": -1.7
+  },
+  "ACAD": {
+   "price": 18.06,
+   "change_pct": -1.58
   },
   "AMGN": {
    "price": 466.52,
@@ -1302,6 +1306,21 @@
    "sectors": []
   },
   {
+   "id": "40f1eb433867",
+   "headline": "Sector Update: Healthcare Stocks Edge Higher Late Afternoon",
+   "summary": "Healthcare stocks were edging higher late Monday afternoon, with the NYSE Healthcare Index and the S",
+   "url": "https://finnhub.io/api/news?id=e974b3082c308a37833ebec77d3101b504fe07c5a39415674feed99d0f7b440e",
+   "source": "Yahoo",
+   "published": "2026-11-30T20:53:03+00:00",
+   "tickers": [
+    "GDRX"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharmacy"
+   ]
+  },
+  {
    "id": "1931f96879ef",
    "headline": "5 Stocks That Will Make You Rich in 10 Years",
    "summary": "The advice from a number of Wall Street\u2019s most prominent investment strategists lately has been pretty much the same: don\u2019t let the short-term market noise get the better of you. UBS\u2019 Chief Investment Office is telling investors to stick\u2026",
@@ -1529,6 +1548,21 @@
    ]
   },
   {
+   "id": "fb0e1b143e30",
+   "headline": "Sector Update: Healthcare Stocks Decline Monday Afternoon",
+   "summary": "Healthcare stocks fell Monday afternoon with the NYSE Healthcare Index decreasing 0.6% and the State",
+   "url": "https://finnhub.io/api/news?id=1c8f28795741385915bb60be8957ceef09acfef3029a00a05b422727c84582c9",
+   "source": "Yahoo",
+   "published": "2026-11-30T18:50:53+00:00",
+   "tickers": [
+    "LFST"
+   ],
+   "tag": "News",
+   "sectors": [
+    "healthit"
+   ]
+  },
+  {
    "id": "67aa445c4587",
    "headline": "AbbVie: A Drug Portfolio Priced Like A Bond",
    "summary": "Analyst rates AbbVie a Sell: its $235.98 target implies 19.1% downside, while 20.9x forward earnings tops its 14.9x five-year average.",
@@ -1587,6 +1621,21 @@
    "tag": "Clinical",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "f4b8f0be11a8",
+   "headline": "LifeStance Health stock falls after pricing 50.5M share secondary offering",
+   "summary": "Investing.com -- Lifestance Health Group Inc (NASDAQ:LFST) stock fell around 5% Monday after the company announced the pricing of a secondary underwritten public offering of 50,543,956 shares of common stock at $13.98 per share.",
+   "url": "https://finnhub.io/api/news?id=5caa6ef3c7951b85e93163d871dab6fba16ddbbc92764f5012a0c23c966794de",
+   "source": "Yahoo",
+   "published": "2026-11-30T18:11:50+00:00",
+   "tickers": [
+    "LFST"
+   ],
+   "tag": "Financing",
+   "sectors": [
+    "healthit"
    ]
   },
   {
@@ -1964,6 +2013,21 @@
    ]
   },
   {
+   "id": "1c42ad074fe9",
+   "headline": "European Equities Traded in the US as American Depositary Receipts Decline in Monday Trading",
+   "summary": "European equities traded in the US as American depositary receipts started the week lower late Monda",
+   "url": "https://finnhub.io/api/news?id=1f3a4fdcf88a485ec5e2689331709da88f17b2829b610489470461ba64a95871",
+   "source": "Yahoo",
+   "published": "2026-11-30T16:13:28+00:00",
+   "tickers": [
+    "NVO"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "64429e7d50a0",
    "headline": "Hims & Hers Health (HIMS) After New Launches And The Valuation Debate",
    "summary": "Hims & Hers Health (HIMS) is in focus after rolling out testosterone care in the UK and launching Peptides+ in the US, widening its telehealth menu while gross margins come under pressure from lower margin international offerings. For all\u2026",
@@ -2181,7 +2245,8 @@
    "source": "Yahoo",
    "published": "2026-11-30T15:52:00+00:00",
    "tickers": [
-    "GILD"
+    "GILD",
+    "NVO"
    ],
    "tag": "Clinical",
    "sectors": [
@@ -2348,7 +2413,8 @@
    "source": "Yahoo",
    "published": "2026-11-30T15:31:00+00:00",
    "tickers": [
-    "MDGL"
+    "MDGL",
+    "NVO"
    ],
    "tag": "GLP-1",
    "sectors": [
@@ -2478,6 +2544,21 @@
    "tag": "News",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "1a9e2d310ce9",
+   "headline": "LifeStance Health Group Announces Pricing of Secondary Public Offering",
+   "summary": "SCOTTSDALE, Ariz., Nov. 30, 2026 (GLOBE NEWSWIRE) -- LifeStance Health Group, Inc. (\u201cLifeStance\u201d or the \u201cCompany\u201d) (Nasdaq: LFST), one of the nation\u2019s largest providers of virtual and in-person outpatient mental health care, today\u2026",
+   "url": "https://finnhub.io/api/news?id=c962507886510373466a5f11320e5fa3a3554159751e1e0aeecdec4d12fcb5cc",
+   "source": "Yahoo",
+   "published": "2026-11-30T15:21:00+00:00",
+   "tickers": [
+    "LFST"
+   ],
+   "tag": "Financing",
+   "sectors": [
+    "healthit"
    ]
   },
   {
@@ -2896,7 +2977,8 @@
    "published": "2026-11-30T14:29:05+00:00",
    "tickers": [
     "HIMS",
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "News",
    "sectors": [
@@ -3066,6 +3148,21 @@
    ]
   },
   {
+   "id": "bf87c4a9a809",
+   "headline": "Acadia Pharmaceuticals Appoints Anna Windle, PhD, as EVP, Chief Science Officer and Head of R&D",
+   "summary": "SAN DIEGO, Calif., November 30, 2026--Acadia Pharmaceuticals Inc. (Nasdaq: ACAD) today announced the appointment of Anna Windle, PhD, as Executive Vice President, Chief Science Officer and Head of Research & Development, effective\u2026",
+   "url": "https://finnhub.io/api/news?id=2ae6af9f22c395eb12e2f10bb14fd4fe4ba4de41a70f9fa2777d5de432eac20a",
+   "source": "Yahoo",
+   "published": "2026-11-30T14:04:00+00:00",
+   "tickers": [
+    "ACAD"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "0a75d2a265f0",
    "headline": "Global Epigenetic Biological Age Diagnostic Market Report 2026 | Capitalize on 15.6% CAGR Through 2030 as Illumina, Zymo Research, TruDiagnostic and Deep Longevity Scale AI Testing",
    "summary": "Players: Illumina, Zymo Research, TruDiagnostic, Chronomics, Deep Longevity. Profiled: epigenetic age tests, platforms, services, trends and competitive positioning.Dublin, Nov. 30, 2026 (GLOBE NEWSWIRE) -- \"Epigenetic Biological Age\u2026",
@@ -3210,6 +3307,21 @@
    ]
   },
   {
+   "id": "f31a29ac5f01",
+   "headline": "Are Investors Undervaluing GoodRx (GDRX) Right Now?",
+   "summary": "Here at Zacks, our focus is on the proven Zacks Rank system, which emphasizes earnings estimates and estimate revisions to find great stocks. Nevertheless, we are always paying attention to the latest value, growth, and momentum trends to\u2026",
+   "url": "https://finnhub.io/api/news?id=3e52138ac64dd17e7c8042512d1b95a5cc943f03df6c72b3a75715c4b1bbb2f6",
+   "source": "Yahoo",
+   "published": "2026-11-30T13:40:04+00:00",
+   "tickers": [
+    "GDRX"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "pharmacy"
+   ]
+  },
+  {
    "id": "1d68be1419b0",
    "headline": "S&P 500 Premarket Movers on Nov. 30, 2026: Chip Stocks Rise as Healthcare and Casino Names Fall",
    "summary": "S&P 500 premarket movers for Nov. 30, 2026, included gains in STX, SNDK, WDC, COHR, MU and declines in RMD, NVDA, LVS, MRK and DGX.",
@@ -3224,6 +3336,21 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "1cfd78bf6794",
+   "headline": "GoodRx (GDRX) Loses 31.2% in 4 Weeks, Here's Why a Trend Reversal May be Around the Corner",
+   "summary": "GoodRx (GDRX) is technically in oversold territory now, so the heavy selling pressure might have exhausted. This along with strong agreement among Wall Street analysts in raising earnings estimates could lead to a trend reversal for the\u2026",
+   "url": "https://finnhub.io/api/news?id=3068da28d10f9dfe63e9d091ab9700e3b29eff22ad182dd6edeedd9a72066da2",
+   "source": "Yahoo",
+   "published": "2026-11-30T13:35:02+00:00",
+   "tickers": [
+    "GDRX"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "pharmacy"
    ]
   },
   {
@@ -27641,51 +27768,6 @@
    "tag": "Analyst",
    "sectors": [
     "medtech"
-   ]
-  },
-  {
-   "id": "95658f5d1f25",
-   "headline": "Insulet (PODD) Stock May Look Reasonable On Long Term Cash Flow",
-   "summary": "Insulet has seen its share price fall sharply over the past year, which puts the focus squarely on whether the current market value lines up with the cash the business is expected to generate. With a Discounted Cash Flow (DCF) intrinsic\u2026",
-   "url": "https://finnhub.io/api/news?id=23438a4fb7f28978a3e4db168dfe179040a6e1a32e19a4f5be737fda0232ed85",
-   "source": "Yahoo",
-   "published": "2026-11-21T02:14:40+00:00",
-   "tickers": [
-    "PODD"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "b26eb0c3f623",
-   "headline": "Incyte Maps Post-JAKAFI Growth as Key Drug Data and 2027 Launch Loom",
-   "summary": "Incyte (NASDAQ:INCY) is counting on growth from its existing medicines and a pipeline of late-stage treatments to support the company after JAKAFI loses exclusivity at the end of 2028, executives said at the UBS Global Biopharma\u2026",
-   "url": "https://finnhub.io/api/news?id=dce005d06f0fa27eae19d88cb5d6bb51bb59ab1e02a344a039f634dc78379154",
-   "source": "Yahoo",
-   "published": "2026-11-21T02:12:06+00:00",
-   "tickers": [
-    "INCY"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "df3cc7cde763",
-   "headline": "Is DaVita (DVA) Cheap After Its Expanded HD Rollout Reached All U.S. Centers?",
-   "summary": "DaVita (DVA) just hit a kidney care milestone, rolling out its Expanded hemodialysis therapy across all U.S. centers, with physicians quickly prescribing it for most eligible patients. DaVita\u2019s latest product roll out comes after a strong\u2026",
-   "url": "https://finnhub.io/api/news?id=59723eb3b81117d2b03df7b761c42cd4d48ac0084d180dc2f4e0a7d22ea2fb0d",
-   "source": "Yahoo",
-   "published": "2026-11-21T02:10:01+00:00",
-   "tickers": [
-    "DVA"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
    ]
   }
  ]
