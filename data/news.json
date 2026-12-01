@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-01T22:17:46.676160+00:00",
+ "updated": "2026-12-01T22:32:40.267056+00:00",
  "quotes": {
   "ABBV": {
    "price": 284.83,
@@ -57,6 +57,10 @@
   "CNC": {
    "price": 63.83,
    "change_pct": -4.09
+  },
+  "COR": {
+   "price": 344.33,
+   "change_pct": -1.3
   },
   "CRL": {
    "price": 344.8,
@@ -909,9 +913,25 @@
    "source": "Yahoo",
    "published": "2026-12-01T21:36:02+00:00",
    "tickers": [
-    "ABBV"
+    "ABBV",
+    "JNJ"
    ],
    "tag": "M&A",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "949155978d80",
+   "headline": "He Settles His Mesothelioma Case for $250,000 at 76. Before He Sees His Share, Medicare Will Take Back About $48,000 for the Cancer Care It Paid For",
+   "summary": "A single date from 1980 can erase Medicare's claim on an asbestos settlement, and a missed 30-day deadline can cost thousands. Before a mesothelioma family spends a dollar, these overlooked details decide who keeps the money.",
+   "url": "https://finnhub.io/api/news?id=229017e3abd845ddf36639a32adce38821e7c35eecd743d3eefceb0b04c5aecf",
+   "source": "Yahoo",
+   "published": "2026-12-01T21:33:04+00:00",
+   "tickers": [
+    "JNJ"
+   ],
+   "tag": "Legal",
    "sectors": [
     "pharma"
    ]
@@ -922,6 +942,21 @@
    "summary": "MARLBOROUGH, Mass., Dec. 1, 2026 /PRNewswire/ -- Boston Scientific Corporation (the \"Company\") (NYSE: BSX) announced today that it has completed a public offering of $3,000,000,000 aggregate principal amount of U.S. dollar-denominated\u2026",
    "url": "https://www.prnewswire.com/news-releases/boston-scientific-announces-completion-of-3-billion-and-4-25-billion-offerings-of-senior-notes-302954536.html",
    "source": "PR Newswire",
+   "published": "2026-12-01T21:10:00+00:00",
+   "tickers": [
+    "BSX"
+   ],
+   "tag": "Financing",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
+   "id": "6470795c1c39",
+   "headline": "Boston Scientific announces completion of $3 billion and \u20ac4.25 billion offerings of senior notes",
+   "summary": "Boston Scientific Corporation (the \"Company\") (NYSE: BSX) announced today that it has completed a public offering of $3,000,000,000 aggregate principal amount of U.S. dollar-denominated notes (the \"USD Offering\"), consisting of\u2026",
+   "url": "https://finnhub.io/api/news?id=853e36faa2544bdf0183c21ee10f099e4e07ad8400cfca7147606d9889a7d000",
+   "source": "Yahoo",
    "published": "2026-12-01T21:10:00+00:00",
    "tickers": [
     "BSX"
@@ -999,7 +1034,8 @@
    "source": "Yahoo",
    "published": "2026-12-01T20:32:04+00:00",
    "tickers": [
-    "ABBV"
+    "ABBV",
+    "JNJ"
    ],
    "tag": "News",
    "sectors": [
@@ -1014,6 +1050,8 @@
    "source": "Yahoo",
    "published": "2026-12-01T20:17:21+00:00",
    "tickers": [
+    "COR",
+    "CVS",
     "MCK"
    ],
    "tag": "News",
@@ -1031,6 +1069,21 @@
    "tickers": [],
    "tag": "News",
    "sectors": []
+  },
+  {
+   "id": "9bf3398a504a",
+   "headline": "Protagonist Therapeutics' Icotyde Crohn's Disease Potential Intact, Truist Says",
+   "summary": "Protagonist Therapeutics (PTGX) retains potential in Crohn's disease with Icotyde because the drug's",
+   "url": "https://finnhub.io/api/news?id=9bcc0f1b1621d3f1ed57d71a3ae7c9f9c1fdec2f8aa7a95eee3db3c3afca9b49",
+   "source": "Yahoo",
+   "published": "2026-12-01T19:51:12+00:00",
+   "tickers": [
+    "JNJ"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
   },
   {
    "id": "78696a9e4438",
