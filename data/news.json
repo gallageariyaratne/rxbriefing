@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-01T02:47:38.668569+00:00",
+ "updated": "2026-12-01T03:02:57.629633+00:00",
  "quotes": {
   "A": {
    "price": 181.25,
@@ -162,6 +162,10 @@
    "price": 170.55,
    "change_pct": 0.06
   },
+  "IONS": {
+   "price": 28.93,
+   "change_pct": -0.79
+  },
   "IQV": {
    "price": 254.69,
    "change_pct": 2.13
@@ -317,10 +321,6 @@
   "WAT": {
    "price": 470.91,
    "change_pct": 2.18
-  },
-  "ZBH": {
-   "price": 108.7,
-   "change_pct": -1.57
   }
  },
  "tickers": {
@@ -958,6 +958,21 @@
    "tickers": [],
    "tag": "FDA",
    "sectors": []
+  },
+  {
+   "id": "ed77cc4b6fcc",
+   "headline": "S&P 500, Nasdaq Gain As AI Trade Steams Ahead, But Drop For Second Straight Month \u2014 ANT, NVDA, HOOD, BE In Focus",
+   "summary": "The S&P 500, Nasdaq and Dow Jones stock indices ended November in the red in a month in which all three benchmarks fell into correction territory.",
+   "url": "https://finnhub.io/api/news?id=048707699622a234a3c35d44d2fb69307ae2de19f8bf1fd7b718e1e2593a0422",
+   "source": "Yahoo",
+   "published": "2026-11-30T23:49:26+00:00",
+   "tickers": [
+    "MRK"
+   ],
+   "tag": "Health AI",
+   "sectors": [
+    "pharma"
+   ]
   },
   {
    "id": "a2975ae500ef",
@@ -1775,6 +1790,7 @@
    "source": "Yahoo",
    "published": "2026-11-30T17:58:00+00:00",
    "tickers": [
+    "IONS",
     "NVS"
    ],
    "tag": "Clinical",
@@ -2845,6 +2861,21 @@
     "SMMT"
    ],
    "tag": "Clinical",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "32fd73e7f71c",
+   "headline": "British Columbia and Quebec Reimburse Dupixent\u00ae For Eligible Patients Across Four Dermatology and Respiratory Indications",
+   "summary": "British Columbia and Quebec have become the first provinces in Canada to add Dupixent\u00ae (dupilumab injection) to their provincial formularies for four additional indications: atopic dermatitis (AD) in pediatric patients, adult patients\u2026",
+   "url": "https://finnhub.io/api/news?id=bcd4f73783a76931cb4bf90a50c3ce603966bb31ad2661a72e3c68d8e45106e9",
+   "source": "Yahoo",
+   "published": "2026-11-30T15:01:00+00:00",
+   "tickers": [
+    "SNY"
+   ],
+   "tag": "News",
    "sectors": [
     "pharma"
    ]
@@ -3988,6 +4019,21 @@
    "tag": "FDA",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "5bb7689d7794",
+   "headline": "Legend Biotech Announces First Patient Dosed in Investigator-Initiated Trial of LB2505, an Investigational BCMA-Targeted In Vivo CAR-T Therapy",
+   "summary": "First-in-human trial evaluating LB2505 in patients with relapsed or refractory multiple myeloma in ChinaProgram advances Legend Biotech\u2019s development of next-generation in vivo CAR-T therapies with the potential to simplify treatment\u2026",
+   "url": "https://finnhub.io/api/news?id=cb511f7c608c5f9d65ac4c156e9210aa5e944a125fcd102ba66cc948fe15b881",
+   "source": "Yahoo",
+   "published": "2026-11-30T13:00:00+00:00",
+   "tickers": [
+    "LEGN"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "biotech"
    ]
   },
   {
