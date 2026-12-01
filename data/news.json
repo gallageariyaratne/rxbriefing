@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-01T14:03:02.492609+00:00",
+ "updated": "2026-12-01T14:17:39.619686+00:00",
  "quotes": {
   "A": {
    "price": 181.25,
@@ -13,10 +13,6 @@
   "ABT": {
    "price": 106.23,
    "change_pct": -1.7
-  },
-  "ACAD": {
-   "price": 18.06,
-   "change_pct": -1.58
   },
   "AMGN": {
    "price": 466.52,
@@ -38,10 +34,6 @@
    "price": 260.89,
    "change_pct": -1.25
   },
-  "BMY": {
-   "price": 62.15,
-   "change_pct": 1.69
-  },
   "BNTX": {
    "price": 91.69,
    "change_pct": 3.43
@@ -57,6 +49,10 @@
   "CERT": {
    "price": 11.04,
    "change_pct": 0.73
+  },
+  "CI": {
+   "price": 271.29,
+   "change_pct": -0.3
   },
   "CRL": {
    "price": 346.64,
@@ -105,10 +101,6 @@
   "HIMS": {
    "price": 15.42,
    "change_pct": 2.8
-  },
-  "HQY": {
-   "price": 94.63,
-   "change_pct": -2.23
   },
   "HUM": {
    "price": 413.08,
@@ -902,6 +894,54 @@
  },
  "stories": [
   {
+   "id": "585f2f964569",
+   "headline": "Alkem handed FDA warning letter citing failed dissolution issues",
+   "summary": "In the wake of recall issues last year linked to failed dissolution of tablets, Alkem Laboratories earned a rebuke from the FDA in the form of a warning letter.",
+   "url": "https://www.fiercepharma.com/manufacturing/failed-dissolution-issues-earn-alkem-fda-warning-letter-rebuke",
+   "source": "Fierce Pharma",
+   "published": "2026-12-01T14:15:25.261614+00:00",
+   "tickers": [],
+   "tag": "FDA",
+   "sectors": []
+  },
+  {
+   "id": "ef6458665313",
+   "headline": "Epilepsy med from Lundbeck\u2019s $2.5B buyout of Longboard reduces seizures in phase 3",
+   "summary": "Lundbeck\u2019s epilepsy med has reduced seizures in a phase 3 study, validating the company\u2019s $2.5 billion buyout of Longboard Pharmaceuticals.",
+   "url": "https://www.fiercebiotech.com/biotech/epilepsy-med-center-lundbecks-225b-buyout-londboard-reduces-seizures-phase-3",
+   "source": "Fierce Biotech",
+   "published": "2026-12-01T14:15:25.161965+00:00",
+   "tickers": [],
+   "tag": "M&A",
+   "sectors": []
+  },
+  {
+   "id": "9915684ee804",
+   "headline": "STAT+: FDA sees Candel\u2019s prostate cancer data as insufficient",
+   "summary": "The FDA told Candel Therapeutics that the company's proposed application for its prostate cancer drug is insufficient. Here's why.",
+   "url": "https://www.statnews.com/2026/12/01/biotech-news-fda-sees-candel-prostate-cancer-data-as-insufficient/?utm_campaign=rss",
+   "source": "STAT",
+   "published": "2026-12-01T14:09:06+00:00",
+   "tickers": [],
+   "tag": "FDA",
+   "sectors": []
+  },
+  {
+   "id": "576dc0c83a35",
+   "headline": "Abbott receives FDA approval for next-generation Amulet\u2122 360 device to treat people with atrial fibrillation at risk of stroke",
+   "summary": "Abbott's next-generation Amulet\u2122 360 Left Atrial Appendage Occluder is designed to reduce stroke risk in appropriate patients with atrial fibrillation and may provide an alternative to long-term blood-thinning medication One-year clinical\u2026",
+   "url": "https://www.prnewswire.com/news-releases/abbott-receives-fda-approval-for-next-generation-amulet-360-device-to-treat-people-with-atrial-fibrillation-at-risk-of-stroke-302953188.html",
+   "source": "PR Newswire",
+   "published": "2026-12-01T14:00:00+00:00",
+   "tickers": [
+    "ABT"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
    "id": "1791c6c22731",
    "headline": "AbbVie Plans to Advance Bretisilocin to Phase 3 Development in Major Depressive Disorder Following Results from Phase 2 Study",
    "summary": "New findings reinforce bretisilocin's previously reported rapid and sustained antidepressant effects1 and provide additional insights into its clinical profile Bretisilocin was well tolerated, with a brief in-clinic treatment experience:\u2026",
@@ -914,6 +954,21 @@
    "tag": "Clinical",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "2acec6926371",
+   "headline": "Retirees: 4 Unstoppable Dividend King Healthcare Stocks That Have Raised Dividends for 50+ Years",
+   "summary": "The first dividend checks from these healthcare giants look small, yet each company has raised its payout through recessions, patent cliffs, and even a corporate breakup. One of these streaks quietly began inside another company on the\u2026",
+   "url": "https://finnhub.io/api/news?id=e62a6ad2c4c38228e18da0afcc8ed07df695c53057d47664c7a8102abc41d659",
+   "source": "Yahoo",
+   "published": "2026-12-01T13:55:54+00:00",
+   "tickers": [
+    "BDX"
+   ],
+   "tag": "Legal",
+   "sectors": [
+    "medtech"
    ]
   },
   {
@@ -958,6 +1013,36 @@
    "sectors": []
   },
   {
+   "id": "8b0b904486eb",
+   "headline": "Patrick's Story: Flipping the Script on High Blood Pressure",
+   "summary": "NORTHAMPTON, MA / ACCESS Newswire / December 1, 2026 / After years of uncontrolled hypertension, he found a different treatment - and a new outlook on the future.For Patrick, high blood pressure has been part of his life since just before\u2026",
+   "url": "https://finnhub.io/api/news?id=242656fe11af1d694b4daaed1096bcbadaadf838af785ca2651c3463b4084fbc",
+   "source": "Yahoo",
+   "published": "2026-12-01T13:30:00+00:00",
+   "tickers": [
+    "MDT"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
+   "id": "a4d3104166f2",
+   "headline": "Becton, Dickinson and Company Enters into Underwriting Agreement for \u20ac500 Million Offering of 3.901% Notes due 2029",
+   "summary": "",
+   "url": "https://finnhub.io/api/news?id=a7740e84c86753fc2f7adcd0643dadcdefa7ae9b11baaa2148f9016874a38229",
+   "source": "Fintel",
+   "published": "2026-12-01T13:20:01+00:00",
+   "tickers": [
+    "BDX"
+   ],
+   "tag": "Financing",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
    "id": "9a1d2ee9ae4f",
    "headline": "NeoGenomics secures Medicare coverage for RaDaR ST in colorectal cancer",
    "summary": "NeoGenomics has obtained Centers for Medicare & Medicaid Services coverage for its RaDaR ST molecular residual disease (MRD) assay in colorectal cancer (CRC).",
@@ -967,6 +1052,36 @@
    "tickers": [],
    "tag": "Policy",
    "sectors": []
+  },
+  {
+   "id": "2f4531d90a2b",
+   "headline": "CVS Expects Weak Health Services Earnings in 2027: Can Growth Return?",
+   "summary": "CVS expects Health Services earnings to hit a trough in 2027 before returning to growth, supported by specialty pharmacy and Health Care Delivery improvements.",
+   "url": "https://finnhub.io/api/news?id=355ac7fc4462b8c7cdce03f1e59d44148cbaf5f9273ca089f3b023f1d66f178a",
+   "source": "Yahoo",
+   "published": "2026-12-01T12:50:00+00:00",
+   "tickers": [
+    "CI"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
+   "id": "c0ef8d72d8ed",
+   "headline": "Here's How Much a $1000 Investment in McKesson Made 10 Years Ago Would Be Worth Today",
+   "summary": "Why investing for the long run, especially if you buy certain popular stocks, could reap huge rewards.",
+   "url": "https://finnhub.io/api/news?id=3c63323df681ca959282cfb5444cc9df22cde138f8c8a38a25a30cb1376f16c9",
+   "source": "Yahoo",
+   "published": "2026-12-01T12:30:04+00:00",
+   "tickers": [
+    "MCK"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharmacy"
+   ]
   },
   {
    "id": "0883dcc2ef2c",
@@ -1011,6 +1126,21 @@
    "tag": "GLP-1",
    "sectors": [
     "healthit"
+   ]
+  },
+  {
+   "id": "1ac6e5f60de7",
+   "headline": "ELAHERE\u00ae Now Publicly Listed in Qu\u00e9bec and Saskatchewan for Eligible Patients with Platinum-Resistant Ovarian Cancer",
+   "summary": "AbbVie is pleased to announce that ELAHERE\u00ae (mirvetuximab soravtansine for injection) is now listed on the Qu\u00e9bec and Saskatchewan public drug insurance plans, along with coverage through Veterans Affairs Canada, providing eligible\u2026",
+   "url": "https://finnhub.io/api/news?id=a4cc71c3838ba73bcb2ba5a1fc2baa6839b74c7e19ea16d6c316650cbd27fb57",
+   "source": "Yahoo",
+   "published": "2026-12-01T12:01:00+00:00",
+   "tickers": [
+    "ABBV"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -1183,6 +1313,21 @@
    "sectors": []
   },
   {
+   "id": "14761a95c478",
+   "headline": "Best Growth Stocks to Buy for December 1st",
+   "summary": "INGM, LRN and MCK made it to the Zacks Rank #1 (Strong Buy) growth stocks list on December 1, 2026.",
+   "url": "https://finnhub.io/api/news?id=658702f3b7a33c064302eed857f250a38dfe08ef18e042026295cb7ec9b896d5",
+   "source": "Yahoo",
+   "published": "2026-12-01T10:59:00+00:00",
+   "tickers": [
+    "MCK"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "pharmacy"
+   ]
+  },
+  {
    "id": "380c59a0f80b",
    "headline": "FDA approves Medtronic\u2019s hypertension catheter",
    "summary": "The catheter operates in conjunction with the Medtronic Symplicity Spyral RDN system.",
@@ -1257,6 +1402,21 @@
    "sectors": []
   },
   {
+   "id": "54663d0c3425",
+   "headline": "This Stryker Analyst Turns Bearish; Here Are Top 5 Downgrades For Tuesday",
+   "summary": "Analysts downgraded GSK, ZBH, ASH, NVO and SYK; Ashland\u2019s price target was cut to $74.",
+   "url": "https://finnhub.io/api/news?id=700619d3f791e329ab3f928a56dd1ff682777f4f8a2fdffc2ab56076bb08008d",
+   "source": "Benzinga",
+   "published": "2026-12-01T09:06:31+00:00",
+   "tickers": [
+    "NVO"
+   ],
+   "tag": "Analyst",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "f3f4aada4d84",
    "headline": "Broadcom and Eli Lilly\u2019s Market Caps Are \u201cNow Converging.\u201d Only One Is Priced Like a Cyclical",
    "summary": "Key TakeawaysBroadcom\u2019s market value, about $1. 55 trillion, has slid toward Eli Lilly\u2019s, about $1.",
@@ -1289,6 +1449,21 @@
    ]
   },
   {
+   "id": "09af8c6fa95f",
+   "headline": "B of A Securities Downgrades Novo Nordisk to Underperform",
+   "summary": "B of A Securities analyst Sachin Jain downgrades Novo Nordisk (NYSE:NVO) from Neutral to Underperform.",
+   "url": "https://finnhub.io/api/news?id=34378d981b439c7e705e5a5d42ab37957982897bf6584cb248510a8fae0bd18c",
+   "source": "Benzinga",
+   "published": "2026-12-01T08:50:15+00:00",
+   "tickers": [
+    "NVO"
+   ],
+   "tag": "Analyst",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "d6faa55673fb",
    "headline": "Stock Market Today: Tech Rebound Rolls On and the Musk Merger Talk Heats Up, but November Still Ends in the Red",
    "summary": "The Nasdaq added 1.5% on the last day of November as AI, chip and cybersecurity stocks kept recovering. Tesla rose on a report that a SpaceX merger is near, Anthropic jumped despite delaying a new model, and all three major indices still\u2026",
@@ -1314,6 +1489,21 @@
     "VRTX"
    ],
    "tag": "Analyst",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "668ee1e4124d",
+   "headline": "AbbVie Announces Public Reimbursement Of ELAHERE In Qu\u00e9bec And Saskatchewan, Expanding Access For Patients With FR\u03b1-Positive Platinum-Resistant Ovarian Cancer",
+   "summary": "Public reimbursement in Qu\u00e9bec and Saskatchewan, along with coverage through Veterans Affairs Canada (VAC), represents an important step toward broader access to ELAHERE\u00ae across Canada.ELAHERE\u00aeis a targeted monotherapy",
+   "url": "https://finnhub.io/api/news?id=d5956e059714a6ed1f442680130da69e703f9531ffa1905dadfefd8e82236341",
+   "source": "Benzinga",
+   "published": "2026-12-01T08:08:05+00:00",
+   "tickers": [
+    "ABBV"
+   ],
+   "tag": "News",
    "sectors": [
     "pharma"
    ]
@@ -1538,6 +1728,21 @@
    "tickers": [],
    "tag": "News",
    "sectors": []
+  },
+  {
+   "id": "57f279fec90c",
+   "headline": "Elizabeth Warren Warns Trump-Era Mergers Are Leaving Americans With Fewer Options, Higher Prices: \u2018Choice Is Becoming an Illusion\u2019",
+   "summary": "Elizabeth Warren said corporate giants have swallowed their rivals under President Donald Trump.",
+   "url": "https://finnhub.io/api/news?id=b1832d9a99390c0cece1aff54795380594201b31f5416b48faa93e7874f9e30c",
+   "source": "Benzinga",
+   "published": "2026-12-01T04:04:20+00:00",
+   "tickers": [
+    "CI"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
+   ]
   },
   {
    "id": "c24565a78d60",
@@ -2719,6 +2924,21 @@
    "tag": "FDA",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "b322d1f51edb",
+   "headline": "Michael Burry Shorts Apple, Costco, JPMorgan and 7 Other 'Safe' Stocks He Calls the 'Generals'",
+   "summary": "Michael Burry shorts 10 \u201csafe\u201d stocks, including Apple and Costco, citing high valuations, while adding longs in Lululemon, Adobe and others.",
+   "url": "https://finnhub.io/api/news?id=0a7768baedbe7666e7210e8be9452d0108249f27724d8d36d71fc5c7e408a9f3",
+   "source": "Benzinga",
+   "published": "2026-11-30T17:01:56+00:00",
+   "tickers": [
+    "MOH"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
    ]
   },
   {
@@ -5013,6 +5233,36 @@
    "tag": "News",
    "sectors": [
     "biotech"
+   ]
+  },
+  {
+   "id": "ec9d2e410b2d",
+   "headline": "Growth Leads Sectors In Monday Trading As Defensives Trail",
+   "summary": "Four sectors are higher and seven are lower in Monday\u2019s regular session, with growth sectors holding two of the top three positions. The leaders are separated rather than clustered, with no single gap clearly standing apart from the other\u2026",
+   "url": "https://finnhub.io/api/news?id=536da3a6e484029fc6eae0d9ba0921ad35efe628fd7b24c7b8bce7db25f22a1d",
+   "source": "Benzinga",
+   "published": "2026-11-30T12:00:23+00:00",
+   "tickers": [
+    "ABBV"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "e1baf748b8fc",
+   "headline": "Revolution Medicines Short Interest Climbs As Bears Add To Bets",
+   "summary": "Revolution Medicines Inc. (NASDAQ:RVMD) saw short sellers add to their positions.Short interest rose 5.05% to 13.74 million shares as of the Nov. 13 settlement date, from 13.08 million at the Oct. 30 report. That is",
+   "url": "https://finnhub.io/api/news?id=4e52ff0bad0b12e1e150e9155d5d6ea711748cbc4b1327c3500cee1bb139c9e3",
+   "source": "Benzinga",
+   "published": "2026-11-30T12:00:14+00:00",
+   "tickers": [
+    "ABBV"
+   ],
+   "tag": "Legal",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -28162,37 +28412,6 @@
    "tag": "News",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "6d2900d71db7",
-   "headline": "Eli Lilly Is Near Its High. Bank of America Sees Another 19%",
-   "summary": "Key TakeawaysBank of America raised its Eli Lilly price target to $1,600 from $1,557 on Nov. 19 and kept its Buy rating.",
-   "url": "https://finnhub.io/api/news?id=fb6d3882da5f01e49b6b105ed87d00585fbb1a51a73aaade7dbe5bfab56ffb85",
-   "source": "Yahoo",
-   "published": "2026-11-21T14:09:54+00:00",
-   "tickers": [
-    "LLY",
-    "NVO"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "8698ae82f0cc",
-   "headline": "RxSight (RXST) Stock Sees Fair Value Cut After Analysts Flag Execution Risks",
-   "summary": "The average fair value estimate for RxSight has been cut from about US$7.57 to roughly US$6.10, a decline of around 19% that reflects a more cautious stance in current models. Recent analyst commentary links these lower price targets to\u2026",
-   "url": "https://finnhub.io/api/news?id=bd150e3d4097f2de22e07a8dac022e71246840f52277c35d30d7ec3156e6ebff",
-   "source": "Yahoo",
-   "published": "2026-11-21T14:07:55+00:00",
-   "tickers": [
-    "RXST"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "medtech"
    ]
   }
  ]
