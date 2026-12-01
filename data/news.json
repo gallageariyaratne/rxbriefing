@@ -1,11 +1,7 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-01T12:17:31.076163+00:00",
+ "updated": "2026-12-01T12:32:47.127144+00:00",
  "quotes": {
-  "A": {
-   "price": 181.25,
-   "change_pct": 0.67
-  },
   "ABBV": {
    "price": 291.1,
    "change_pct": -0.27
@@ -58,10 +54,6 @@
    "price": 11.04,
    "change_pct": 0.73
   },
-  "CI": {
-   "price": 271.29,
-   "change_pct": -0.3
-  },
   "CNC": {
    "price": 66.55,
    "change_pct": 1.17
@@ -89,10 +81,6 @@
   "DHR": {
    "price": 228.98,
    "change_pct": 0.04
-  },
-  "DVA": {
-   "price": 165.31,
-   "change_pct": 0.5
   },
   "EXEL": {
    "price": 67.38,
@@ -225,6 +213,10 @@
   "NVS": {
    "price": 150.6,
    "change_pct": -2.26
+  },
+  "OSCR": {
+   "price": 27.2,
+   "change_pct": 0.52
   },
   "PFE": {
    "price": 28.59,
@@ -957,6 +949,51 @@
    "tag": "FDA",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "6be0dcc48ab4",
+   "headline": "Johnson & Johnson Announces New Manufacturing and R&D Investments as Part of its Unprecedented $55B U.S. Commitment",
+   "summary": "NEW BRUNSWICK, N.J., December 01, 2026--Johnson & Johnson (NYSE: JNJ) (the \"Company\") today announced more than $850 million in new investments across sites in California and Puerto Rico, advancing its $55 billion investment in United\u2026",
+   "url": "https://finnhub.io/api/news?id=cfb3fc24bf497301bf016276332c3e5917ff4bbc55876a94ce1d0dc76073ba58",
+   "source": "Yahoo",
+   "published": "2026-12-01T11:45:00+00:00",
+   "tickers": [
+    "JNJ"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "ef4f175e35d1",
+   "headline": "J&J\u2019s bispecific secures Phase II eczema win as competition mounts",
+   "summary": "J&J hopes to address AD across a wide range of clinical presentations as patients continue to face significant unmet needs.",
+   "url": "https://finnhub.io/api/news?id=f9a848dc1ac060a5fc0e54e3e97db4a585d45fd877ddd4386a94d232f9af6c81",
+   "source": "Yahoo",
+   "published": "2026-12-01T11:30:58+00:00",
+   "tickers": [
+    "JNJ"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "b4a9c6091e54",
+   "headline": "Oscar Health, Inc. Announces Participation in the Piper Sandler 38th Annual Healthcare Conference",
+   "summary": "",
+   "url": "https://finnhub.io/api/news?id=f910e28df4fa9aa789f1ed1f14b08824050f4748b3e0552389e72b83ef4eaa9d",
+   "source": "Fintel",
+   "published": "2026-12-01T11:29:27+00:00",
+   "tickers": [
+    "OSCR"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
    ]
   },
   {
@@ -28005,36 +28042,6 @@
    "tag": "M&A",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "34d4d431eb4e",
-   "headline": "How Retirees Can Turn $450,000 Into Passive Income With These 5 Dividend Stocks",
-   "summary": "Selling shares in a downturn can turn a temporary loss into a permanent one for retirees. Five dividend payers from five sectors might offer a way out, but each hides a risk worth knowing before you commit a dollar.",
-   "url": "https://finnhub.io/api/news?id=d96cc822f5db7dda2d25fb8416f73688e1f0f2e3a7f67c6aca93259bf6f4fb27",
-   "source": "Yahoo",
-   "published": "2026-11-21T12:30:52+00:00",
-   "tickers": [
-    "JNJ"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "7c99d357132c",
-   "headline": "Alnylam Pharmaceuticals (NASDAQ:ALNY) Screens as a Balanced Affordable Growth Candidate",
-   "summary": "ALNY is an affordable growth biotech with strong revenue and EPS expansion, a low P/E versus peers, and adequate financial health and profitability.",
-   "url": "https://finnhub.io/api/news?id=ebd1c8bab4eefaa8660080fcfc5f16b5b602658c1b4f2b0b7d3e4e2d19893379",
-   "source": "ChartMill",
-   "published": "2026-11-21T12:21:06+00:00",
-   "tickers": [
-    "ALNY"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "biotech"
    ]
   }
  ]
