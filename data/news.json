@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-01T10:47:35.356147+00:00",
+ "updated": "2026-12-01T11:02:54.465768+00:00",
  "quotes": {
   "A": {
    "price": 181.25,
@@ -253,6 +253,10 @@
   "ROIV": {
    "price": 44.57,
    "change_pct": 3.05
+  },
+  "RXRX": {
+   "price": 3.04,
+   "change_pct": 12.18
   },
   "RXST": {
    "price": 5.81,
@@ -934,6 +938,17 @@
  },
  "stories": [
   {
+   "id": "cbf637ff42be",
+   "headline": "FDA scolds Arcutis over Simone Biles\u2019 \u2018Good Morning America\u2019 slot",
+   "summary": "The FDA has rebuked Arcutis Biotherapeutics over a \u201cGood Morning America\u201d segment featuring its celebrity Zoryve spokesperson Simone Biles.",
+   "url": "https://www.fiercepharma.com/marketing/fda-scolds-arcutis-over-simone-biles-good-morning-america-slot",
+   "source": "Fierce Pharma",
+   "published": "2026-12-01T11:00:29.795418+00:00",
+   "tickers": [],
+   "tag": "FDA",
+   "sectors": []
+  },
+  {
    "id": "06579ae5b6bf",
    "headline": "Opinion: Doctors in training have to get out of the classroom and into the living room",
    "summary": "\u201c\u2018Community-engaged medical education\u2019 is the way to train, and forge, a new kind of 21st-century doctor,\u201d writes medical school dean Jeffrey Boscamp.",
@@ -965,6 +980,21 @@
    "tickers": [],
    "tag": "News",
    "sectors": []
+  },
+  {
+   "id": "200990d06202",
+   "headline": "Moderna Stock Is Up More Than 700% in 12 Months. Where Will It Be in 5 Years?",
+   "summary": "Moderna is showing it can expand beyond the coronavirus vaccine.",
+   "url": "https://finnhub.io/api/news?id=7dba7e7a49f0bb3ef9bfe7c7671fa73aa3d7b60593b5b8bc2df423ef85d87b90",
+   "source": "Yahoo",
+   "published": "2026-12-01T09:22:02+00:00",
+   "tickers": [
+    "MRNA"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
   },
   {
    "id": "6379892678e7",
@@ -1127,6 +1157,21 @@
    ]
   },
   {
+   "id": "968b94d99c35",
+   "headline": "Recursion Pharmaceuticals Targets 2027 Phase 3 Trial After FDA Alignment on Key Endpoint",
+   "summary": "Recursion Pharmaceuticals (NASDAQ:RXRX) plans to start a registrational study in 2027 for REC-4881 in familial adenomatous polyposis, or FAP, after reaching agreement with the U.S. Food and Drug Administration on a key trial endpoint, CEO\u2026",
+   "url": "https://finnhub.io/api/news?id=66bce44900d9b26b9c38c37c4b1628b682387e1dc1ab062744c516d171d70694",
+   "source": "Yahoo",
+   "published": "2026-12-01T05:12:07+00:00",
+   "tickers": [
+    "RXRX"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "healthai"
+   ]
+  },
+  {
    "id": "5b423853ec69",
    "headline": "VillageMD enters agreement to sell \u2018substantially\u2019 all operations to strategic partners, including Harbor Health",
    "summary": "Some transactions have already closed, with the remainder expected to close in 2026 or 2027.",
@@ -1206,6 +1251,7 @@
    "tickers": [
     "BEAM",
     "CRSP",
+    "RXRX",
     "TEM"
    ],
    "tag": "Analyst",
@@ -27920,22 +27966,6 @@
    "tag": "Clinical",
    "sectors": [
     "biotech"
-   ]
-  },
-  {
-   "id": "1fa11486d007",
-   "headline": "Dell, HP Earnings In Focus In A Muted Week For Markets",
-   "summary": "Dell may beat Q3 earnings consensus of $6.55 EPS and $49.27B revenue, with GF Securities expecting AI server sales to hit $85B.",
-   "url": "https://finnhub.io/api/news?id=92da1ec299545be0fb2d9d313a1a2597f32f8dc9e01d453aace9579265fbf16f",
-   "source": "SeekingAlpha",
-   "published": "2026-11-21T11:00:00+00:00",
-   "tickers": [
-    "JNJ",
-    "MDT"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
