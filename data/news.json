@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-01T11:32:45.956099+00:00",
+ "updated": "2026-12-01T11:47:32.179917+00:00",
  "quotes": {
   "A": {
    "price": 181.25,
@@ -290,6 +290,10 @@
    "price": 687.9,
    "change_pct": 0.71
   },
+  "TWST": {
+   "price": 116.55,
+   "change_pct": 6.07
+  },
   "TXG": {
    "price": 58.21,
    "change_pct": 2.97
@@ -317,10 +321,6 @@
   "ZBH": {
    "price": 108.7,
    "change_pct": -1.57
-  },
-  "ZTS": {
-   "price": 81.35,
-   "change_pct": -1.33
   }
  },
  "tickers": {
@@ -938,6 +938,21 @@
  },
  "stories": [
   {
+   "id": "9db58ab57002",
+   "headline": "Johnson & Johnson gets FDA green light for atrial fibrillation treatment platform",
+   "summary": "Johnson & Johnson has picked up FDA approval for its VARIPULSE Pro Platform.",
+   "url": "https://www.fiercebiotech.com/medtech/johnson-johnson-gets-fda-green-light-atrial-fibrillation-treatment-platform",
+   "source": "Fierce Biotech",
+   "published": "2026-12-01T11:45:22.447207+00:00",
+   "tickers": [
+    "JNJ"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "4b1dd632defa",
    "headline": "The GLP-1 Bridge program has an awareness problem, survey finds",
    "summary": "The GLP-1 Bridge program offers a path to coverage for seniors, but many still are unaware that it's available, according to a new survey.",
@@ -1032,6 +1047,21 @@
    "tag": "Health AI",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "d6faa55673fb",
+   "headline": "Stock Market Today: Tech Rebound Rolls On and the Musk Merger Talk Heats Up, but November Still Ends in the Red",
+   "summary": "The Nasdaq added 1.5% on the last day of November as AI, chip and cybersecurity stocks kept recovering. Tesla rose on a report that a SpaceX merger is near, Anthropic jumped despite delaying a new model, and all three major indices still\u2026",
+   "url": "https://finnhub.io/api/news?id=0e0796e1fc3983c4aec46943864280d1e322b58cc18c7e73ffc8ad9877c13e78",
+   "source": "ChartMill",
+   "published": "2026-12-01T08:35:02+00:00",
+   "tickers": [
+    "SMMT"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -1323,7 +1353,8 @@
     "BEAM",
     "CRSP",
     "RXRX",
-    "TEM"
+    "TEM",
+    "TWST"
    ],
    "tag": "Analyst",
    "sectors": [
