@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-01T00:17:29.326758+00:00",
+ "updated": "2026-12-01T00:32:36.094774+00:00",
  "quotes": {
   "A": {
    "price": 181.25,
@@ -166,10 +166,6 @@
    "price": 270.96,
    "change_pct": -1.65
   },
-  "KRYS": {
-   "price": 349.03,
-   "change_pct": 0.15
-  },
   "LEGN": {
    "price": 17.7,
    "change_pct": -2.26
@@ -237,6 +233,10 @@
   "RXRX": {
    "price": 3.04,
    "change_pct": 12.18
+  },
+  "RXST": {
+   "price": 5.81,
+   "change_pct": 0.35
   },
   "SMMT": {
    "price": 20.41,
@@ -947,7 +947,8 @@
    "source": "Yahoo",
    "published": "2026-11-30T22:47:08+00:00",
    "tickers": [
-    "ABBV"
+    "ABBV",
+    "JNJ"
    ],
    "tag": "News",
    "sectors": [
@@ -967,6 +968,21 @@
    "tag": "Earnings",
    "sectors": [
     "healthit"
+   ]
+  },
+  {
+   "id": "0d843393cf95",
+   "headline": "Johnson & Johnson (JNJ) Stock Slides as Market Rises: Facts to Know Before You Trade",
+   "summary": "Johnson & Johnson (JNJ) closed the most recent trading day at $270.96, moving 1.65% from the previous trading session.",
+   "url": "https://finnhub.io/api/news?id=59c457cc2728f0eaf48ab3b53e5d65209ef7a6d88c9a6ff8b989d0342d76c96d",
+   "source": "Yahoo",
+   "published": "2026-11-30T21:45:02+00:00",
+   "tickers": [
+    "JNJ"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -1740,6 +1756,21 @@
    "tag": "FDA",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "ad9c17f1e579",
+   "headline": "RxSight (RXST): Fading Adoption and Ongoing Losses Prompt Position Exit",
+   "summary": "Brown Capital Management, an investment management company, released its third-quarter 2026 investor letter for \u201cThe Brown Capital Management Small Company Strategy.\u201d The letter can be downloaded here. During the quarter, the strategy\u2026",
+   "url": "https://finnhub.io/api/news?id=a53d277a7e726211d76ef5105bbec61d5816ce4845474af5d621bfe8ba696290",
+   "source": "Yahoo",
+   "published": "2026-11-30T16:04:44+00:00",
+   "tickers": [
+    "RXST"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
    ]
   },
   {
@@ -27333,21 +27364,6 @@
    "tag": "Legal",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "41f6adb91ba7",
-   "headline": "Agilent Technologies, Inc. Announces Retirement of Board Member George A. Scangos, Ph.D.",
-   "summary": "",
-   "url": "https://finnhub.io/api/news?id=03d91f988b1b2c3f2ebc542cdaf2fa412aa2d4b920e7927f1bd3d404648b2c2d",
-   "source": "Fintel",
-   "published": "2026-11-21T00:20:07+00:00",
-   "tickers": [
-    "A"
-   ],
-   "tag": "News",
-   "sectors": [
-    "tools"
    ]
   }
  ]
