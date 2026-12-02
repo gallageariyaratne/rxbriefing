@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-02T01:17:25.059314+00:00",
+ "updated": "2026-12-02T01:32:33.904563+00:00",
  "quotes": {
   "ABBV": {
    "price": 284.83,
@@ -257,6 +257,10 @@
   "TEM": {
    "price": 61.83,
    "change_pct": 3.27
+  },
+  "THC": {
+   "price": 272.07,
+   "change_pct": -3.39
   },
   "TMO": {
    "price": 676.96,
@@ -929,6 +933,21 @@
    ]
   },
   {
+   "id": "a0633fb0c642",
+   "headline": "Johnson & Johnson Updates Full Year 2026 Guidance Due to Pending Ollin Biosciences Acquisition",
+   "summary": "",
+   "url": "https://finnhub.io/api/news?id=52964be83a268a35c873a7a48ecac38a5513cfe622b63b9a1a7dab29f9718c65",
+   "source": "Fintel",
+   "published": "2026-12-02T00:09:28+00:00",
+   "tickers": [
+    "JNJ"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "c893a0ae52d8",
    "headline": "Dengue fever infections have jumped since 2000, new report shows",
    "summary": "The viral infection dengue is spreading more rapidly \u2014 and widely \u2014 as the world warms and urbanizes, a worrisome trend.",
@@ -1099,6 +1118,21 @@
    "tickers": [],
    "tag": "FDA",
    "sectors": []
+  },
+  {
+   "id": "39a2052f3315",
+   "headline": "Tenet Healthcare: 3 Key Takeaways for Long-Term Investors",
+   "summary": "Cost discipline and high-acuity surgery are insulating margins even as insurance coverage shifts reshape the broader healthcare landscape.",
+   "url": "https://finnhub.io/api/news?id=acbfc681a95751cf69fc89ea973714ff69ab2d8502b7bd417e60331112dad171",
+   "source": "Yahoo",
+   "published": "2026-12-01T22:22:31+00:00",
+   "tickers": [
+    "THC"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
+   ]
   },
   {
    "id": "31c0196f2f6a",
@@ -2856,7 +2890,8 @@
    "published": "2026-12-01T14:04:00+00:00",
    "tickers": [
     "CNC",
-    "MOH"
+    "MOH",
+    "OSCR"
    ],
    "tag": "Earnings",
    "sectors": [
