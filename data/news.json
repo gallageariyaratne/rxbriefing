@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-02T14:02:55.865809+00:00",
+ "updated": "2026-12-02T14:17:23.605825+00:00",
  "quotes": {
   "ABBV": {
    "price": 284.83,
@@ -90,10 +90,6 @@
    "price": 174.36,
    "change_pct": -0.4
   },
-  "GKOS": {
-   "price": 265.37,
-   "change_pct": 1.21
-  },
   "GMED": {
    "price": 73.82,
    "change_pct": 0.76
@@ -105,10 +101,6 @@
   "HCA": {
    "price": 466.23,
    "change_pct": -4.98
-  },
-  "HIMS": {
-   "price": 15.51,
-   "change_pct": 0.58
   },
   "HQY": {
    "price": 94.27,
@@ -166,10 +158,6 @@
    "price": 93.11,
    "change_pct": -1.72
   },
-  "MOH": {
-   "price": 204.04,
-   "change_pct": -2.14
-  },
   "MRK": {
    "price": 141.1,
    "change_pct": -0.75
@@ -185,10 +173,6 @@
   "NVS": {
    "price": 148.81,
    "change_pct": -1.19
-  },
-  "OSCR": {
-   "price": 25.17,
-   "change_pct": -7.46
   },
   "PFE": {
    "price": 28.27,
@@ -894,6 +878,36 @@
  },
  "stories": [
   {
+   "id": "9753b53bee8f",
+   "headline": "STAT+: Pharmalittle: We\u2019re reading about mixed results for an AbbVie drug, Capricor challenging the FDA, and more",
+   "summary": "AbbVie reported mixed efficacy signals from a mid-stage study of its experimental psychedelic depression drug bretisilocin",
+   "url": "https://www.statnews.com/pharmalot/2026/12/02/abbvie-psychedelic-mixed-results-capricor-challenges-fda/?utm_campaign=rss",
+   "source": "STAT",
+   "published": "2026-12-02T14:14:49+00:00",
+   "tickers": [
+    "ABBV"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "57a90a7a8e34",
+   "headline": "Pfizer Yields 6%, but AbbVie Has the Edge in Dividend Growth and Coverage",
+   "summary": "One pharma giant pays nearly three times the yield of its rival, yet its free cash flow fell short of the dividend last year. We tested both payouts for a retiree who needs income that lasts 20 years.",
+   "url": "https://finnhub.io/api/news?id=6bbbe06546360a45554f8997a398443903c9f22bb6aefa0d2c5d91a6c2511e7f",
+   "source": "Yahoo",
+   "published": "2026-12-02T13:17:54+00:00",
+   "tickers": [
+    "ABBV"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "8bd1609a91b6",
    "headline": "Quantum-focused biotech Qubit Pharma shuts down after 6 years",
    "summary": "Quantum computing may eventually become the future of drug development, but one biotech won\u2019t be around to see that world come into being.",
@@ -920,6 +934,21 @@
    ]
   },
   {
+   "id": "d596a8a926bd",
+   "headline": "Sequel and Dexcom Announce Partnership to Integrate Dexcom G7 CGM Systems and the twiist AID System",
+   "summary": "Partnership expands automated insulin delivery options for people living with type 1 and type 2 diabetes, bringing together Sequel\u2019s innovative twiist\u2122 AID System with Dexcom\u2019s life changing glucose biosensing technologyMANCHESTER, N.H.\u2026",
+   "url": "https://finnhub.io/api/news?id=3be5a10aed63d460151bf8c630be45f56baf273f7d036baff8f0126d7404a591",
+   "source": "Yahoo",
+   "published": "2026-12-02T13:00:00+00:00",
+   "tickers": [
+    "DXCM"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
    "id": "aefbc69ff4ef",
    "headline": "Bipartisan group of lawmakers oppose Medicare pay cut for doctors",
    "summary": "A bipartisan group of senators is pushing to stop a scheduled Medicare pay cut for doctors, according to a draft letter reviewed by STAT.",
@@ -929,6 +958,21 @@
    "tickers": [],
    "tag": "Policy",
    "sectors": []
+  },
+  {
+   "id": "616821c7b7fa",
+   "headline": "Inlexzo, Icotyde and Imaavy: J&J's Next Major Growth Drivers?",
+   "summary": "J&J's Inlexzo, Icotyde and Imaavy are gaining commercial traction, with strong uptake and significant label expansion opportunities fueling growth prospects.",
+   "url": "https://finnhub.io/api/news?id=7d7419a3342ae96b421924dadec28ecb587d68275752564ec67b36bf37a372b2",
+   "source": "Yahoo",
+   "published": "2026-12-02T12:27:00+00:00",
+   "tickers": [
+    "ABBV"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
   },
   {
    "id": "7b298fb1635a",
@@ -1161,6 +1205,21 @@
    ]
   },
   {
+   "id": "79663e61f360",
+   "headline": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Trade Mixed as Trump Hails \u2018Most Significant Bipartisan Victory\u2019 After Permitting Reform Bill\u2014 MRVL, OKTA, CRDO in Focus (UPDATED)",
+   "summary": "U.S. stocks were mixed on Wednesday, as the Dow Jones, S&P 500, and Nasdaq 100 index futures advanced, following Tuesday's higher close.",
+   "url": "https://finnhub.io/api/news?id=49eb60c716998e1ef0cf84fc834dad0634771b4c6e18d641061d4d155dfb8656",
+   "source": "Benzinga",
+   "published": "2026-12-02T09:32:44+00:00",
+   "tickers": [
+    "ARGX"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "5a97a3141e9a",
    "headline": "STAT+: How Shaq\u2019s company piggybacked onto a $16 million Medicaid contract",
    "summary": "States are bypassing standard bidding practices and using piggyback contracts in their race to develop new compliance systems for Medicaid work.",
@@ -1245,6 +1304,21 @@
     "ARGX"
    ],
    "tag": "FDA",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
+   "id": "db0c75273e8f",
+   "headline": "12 Health Care Stocks Moving In Wednesday's Pre-Market Session",
+   "summary": "Gainers Pasithea Therapeutics (NASDAQ:KTTA) stock rose 18.9% to $0.55 during Wednesday's pre-market session. The market value of their outstanding shares is at $17.0 million. MapLight Therapeutics (NASDAQ:MPLT)",
+   "url": "https://finnhub.io/api/news?id=76b8fc438c83e599d4016a3cadb39312a8d29b1844c45b1be70efc40e85489f0",
+   "source": "Benzinga",
+   "published": "2026-12-02T08:05:35+00:00",
+   "tickers": [
+    "ARGX"
+   ],
+   "tag": "News",
    "sectors": [
     "biotech"
    ]
@@ -3218,7 +3292,8 @@
    "source": "Benzinga",
    "published": "2026-12-01T15:32:04+00:00",
    "tickers": [
-    "CNC"
+    "CNC",
+    "HCA"
    ],
    "tag": "Policy",
    "sectors": [
@@ -3960,7 +4035,8 @@
    "source": "Benzinga",
    "published": "2026-12-01T13:49:23+00:00",
    "tickers": [
-    "CNC"
+    "CNC",
+    "HCA"
    ],
    "tag": "News",
    "sectors": [
@@ -4651,7 +4727,8 @@
    "source": "Benzinga",
    "published": "2026-12-01T12:28:47+00:00",
    "tickers": [
-    "SNY"
+    "SNY",
+    "TEM"
    ],
    "tag": "Analyst",
    "sectors": [
@@ -4701,6 +4778,21 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "78ae9810907c",
+   "headline": "Twist Bioscience Short Interest Rises As Bears Move Toward September Peak",
+   "summary": "Twist Bioscience Corp. (NASDAQ:TWST) saw short sellers add to their positions following the company\u2019s Q4 2026 report.Short interest rose 15.27% to 11.34 million shares as of the Nov. 13 settlement date, from 9.84",
+   "url": "https://finnhub.io/api/news?id=b81b8304de773a621dd28fb4270876a7b4cc088113958c763a83247a016cfa91",
+   "source": "Benzinga",
+   "published": "2026-12-01T12:00:16+00:00",
+   "tickers": [
+    "KRYS"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -4791,6 +4883,21 @@
    ]
   },
   {
+   "id": "ffaa893f5ef5",
+   "headline": "Elon Musk Just Helped Nancy Pelosi Make 2.87x Her Congressional Salary With One SpaceX Announcement",
+   "summary": "Nancy Pelosi is among the investors in Bloom Energy celebrating a higher share price Tuesday. Here's how Elon Musk helped.",
+   "url": "https://finnhub.io/api/news?id=05ca653a949257c2ce8b0cab4b35f7e697a4af84a44311b96847d66e3f6f8119",
+   "source": "Benzinga",
+   "published": "2026-12-01T11:34:57+00:00",
+   "tickers": [
+    "TEM"
+   ],
+   "tag": "News",
+   "sectors": [
+    "healthai"
+   ]
+  },
+  {
    "id": "ef4f175e35d1",
    "headline": "J&J\u2019s bispecific secures Phase II eczema win as competition mounts",
    "summary": "J&J hopes to address AD across a wide range of clinical presentations as patients continue to face significant unmet needs.",
@@ -4843,7 +4950,8 @@
    "source": "Benzinga",
    "published": "2026-12-01T11:28:52+00:00",
    "tickers": [
-    "CNC"
+    "CNC",
+    "HCA"
    ],
    "tag": "News",
    "sectors": [
@@ -4873,8 +4981,11 @@
    "source": "Benzinga",
    "published": "2026-12-01T11:25:03+00:00",
    "tickers": [
+    "CI",
     "CLOV",
-    "CNC"
+    "CNC",
+    "HCA",
+    "MOH"
    ],
    "tag": "Policy",
    "sectors": [
@@ -4924,6 +5035,21 @@
    "sectors": []
   },
   {
+   "id": "8172e65e03d8",
+   "headline": "JP Morgan Maintains Overweight on Guardant Health, Lowers Price Target to $190",
+   "summary": "JP Morgan analyst Casey Woodring maintains Guardant Health (NASDAQ:GH) with a Overweight and lowers the price target from $195 to $190.",
+   "url": "https://finnhub.io/api/news?id=0b3d33066bdf18b76075324b54965b7121897438bbf98a14f8e60e7e852d233f",
+   "source": "Benzinga",
+   "published": "2026-12-01T11:10:47+00:00",
+   "tickers": [
+    "GH"
+   ],
+   "tag": "Analyst",
+   "sectors": [
+    "tools"
+   ]
+  },
+  {
    "id": "cbf637ff42be",
    "headline": "FDA scolds Arcutis over Simone Biles\u2019 \u2018Good Morning America\u2019 slot",
    "summary": "The FDA has rebuked Arcutis Biotherapeutics over a \u201cGood Morning America\u201d segment featuring its celebrity Zoryve spokesperson Simone Biles.",
@@ -4933,6 +5059,22 @@
    "tickers": [],
    "tag": "FDA",
    "sectors": []
+  },
+  {
+   "id": "00715cf7a73c",
+   "headline": "BrightSpring Health Short Interest Falls As Bears Retreat From September Peak",
+   "summary": "BrightSpring Health Services Inc. (NASDAQ:BTSG) short sellers pulled back from their positions.Short interest fell 3.06% to 11.25 million shares as of the Nov. 13 settlement date, from 11.61 million at the Oct. 30",
+   "url": "https://finnhub.io/api/news?id=499c9cd2fabe5cd821afd4a0991b63db90b34d75f7aa3184243aebde3a055891",
+   "source": "Benzinga",
+   "published": "2026-12-01T11:00:20+00:00",
+   "tickers": [
+    "CI",
+    "LH"
+   ],
+   "tag": "Legal",
+   "sectors": [
+    "payers"
+   ]
   },
   {
    "id": "14761a95c478",
