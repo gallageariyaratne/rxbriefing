@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-02T02:17:31.640024+00:00",
+ "updated": "2026-12-02T02:32:40.332059+00:00",
  "quotes": {
   "ABBV": {
    "price": 284.83,
@@ -113,6 +113,10 @@
   "GKOS": {
    "price": 265.37,
    "change_pct": 1.21
+  },
+  "GMED": {
+   "price": 73.82,
+   "change_pct": 0.76
   },
   "GSK": {
    "price": 49.58,
@@ -297,6 +301,10 @@
   "VEEV": {
    "price": 265.71,
    "change_pct": 0.32
+  },
+  "VKTX": {
+   "price": 32.83,
+   "change_pct": 0.74
   },
   "VRTX": {
    "price": 519.73,
@@ -930,6 +938,21 @@
  },
  "stories": [
   {
+   "id": "92010ab14aa7",
+   "headline": "Is Globus Medical (GMED) Reasonable Given Its Future Cash Flow?",
+   "summary": "Globus Medical has had a mixed share price journey, with a strong multi\u2011year gain sitting alongside recent pullbacks. That puts the spotlight on one key question for investors: Are the cash flows that the business can generate over time\u2026",
+   "url": "https://finnhub.io/api/news?id=4425f26eb2dc9259521adededffdf6d5e0193c805519be53d866bc41ea52ca0a",
+   "source": "Yahoo",
+   "published": "2026-12-02T00:17:03+00:00",
+   "tickers": [
+    "GMED"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
    "id": "f59eb87bdb2f",
    "headline": "HealthEquity Q3 Earnings Call Highlights",
    "summary": "HealthEquity (NASDAQ:HQY) raised its fiscal 2027 outlook after reporting 9% year-over-year revenue growth and record adjusted earnings in the third quarter, as sales of new health savings accounts rose and service costs declined. New HSAs\u2026",
@@ -1144,6 +1167,21 @@
    "tag": "News",
    "sectors": [
     "payers"
+   ]
+  },
+  {
+   "id": "8a58d9ce8232",
+   "headline": "Viking Therapeutics Now Has an Injection and a Pill in Phase 3. Is the Stock a Buy Near Its 52-Week Low?",
+   "summary": "A lot depends on medium-term sales projections for Viking\u2019s leading candidate.",
+   "url": "https://finnhub.io/api/news?id=4a7f2cee63201b389cf95b985581eb3232b74673a076fc5364636791f6c55dd4",
+   "source": "Yahoo",
+   "published": "2026-12-01T22:20:02+00:00",
+   "tickers": [
+    "VKTX"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -1469,6 +1507,21 @@
    "tag": "News",
    "sectors": [
     "pharmacy"
+   ]
+  },
+  {
+   "id": "980a01d6627c",
+   "headline": "Vertex Pharmaceuticals Incorporated (VRTX) Presents at 9th Annual Evercore ISI HealthCONx Conference Transcript",
+   "summary": "Vertex Pharmaceuticals Incorporated (VRTX) 9th Annual Evercore ISI HealthCONx Conference December 1, 2026 4:15 PM ESTCompany ParticipantsReshma Kewalramani...",
+   "url": "https://finnhub.io/api/news?id=74dab0e88a0b06112b82e452ac2208f7046a6d3f064f6f21c6af245a778163d3",
+   "source": "SeekingAlpha",
+   "published": "2026-12-01T20:11:18+00:00",
+   "tickers": [
+    "VRTX"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -2551,7 +2604,8 @@
     "BMY",
     "EXEL",
     "MRK",
-    "PFE"
+    "PFE",
+    "TAK"
    ],
    "tag": "News",
    "sectors": [
@@ -2712,7 +2766,8 @@
    "source": "Yahoo",
    "published": "2026-12-01T15:00:00+00:00",
    "tickers": [
-    "LLY"
+    "LLY",
+    "VKTX"
    ],
    "tag": "GLP-1",
    "sectors": [
