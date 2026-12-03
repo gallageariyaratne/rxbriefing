@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-03T01:17:35.466141+00:00",
+ "updated": "2026-12-03T01:32:38.487859+00:00",
  "quotes": {
   "A": {
    "price": 183.92,
@@ -202,6 +202,10 @@
    "price": 41.21,
    "change_pct": 1.05
   },
+  "NVS": {
+   "price": 153.46,
+   "change_pct": 3.12
+  },
   "PEN": {
    "price": 322.69,
    "change_pct": 0.1
@@ -242,6 +246,10 @@
    "price": 315.97,
    "change_pct": 0.12
   },
+  "TAK": {
+   "price": 22.38,
+   "change_pct": 0.58
+  },
   "TECH": {
    "price": 72.99,
    "change_pct": 0.15
@@ -265,6 +273,10 @@
   "VEEV": {
    "price": 272.2,
    "change_pct": 2.44
+  },
+  "VKTX": {
+   "price": 34.63,
+   "change_pct": 5.48
   },
   "VRTX": {
    "price": 539.87,
@@ -894,11 +906,56 @@
  },
  "stories": [
   {
+   "id": "b5e59b652dfd",
+   "headline": "Does National IsoPSA Rollout Change The Bull Case For Quest Diagnostics (DGX)?",
+   "summary": "Cleveland Diagnostics reported a collaboration with Quest Diagnostics to run the FDA approved IsoPSA Assay in Quest laboratories nationwide for men aged 50+ with elevated PSA. The partnership aims to support more informed prostate biopsy\u2026",
+   "url": "https://finnhub.io/api/news?id=b52cd390b1e58170d913373a7d9e02cb43b4e3aa4d28f2886e5b48688fa1b1e8",
+   "source": "Yahoo",
+   "published": "2026-12-03T00:19:59+00:00",
+   "tickers": [
+    "DGX"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
+   "id": "35f4b668cd92",
+   "headline": "A 70-Year-Old With $500,000 in Extra Space Storage, Spire and Bristol Myers Squibb Collects $1,678 a Month in Dividends. How Safe Is Each Check?",
+   "summary": "Key TakeawaysA hypothetical $500,000 portfolio split evenly across Extra Space Storage, Spire and Bristol Myers Squibb pays about $20,100 a year in dividends at today\u2019s prices, a 4. 0% yield.",
+   "url": "https://finnhub.io/api/news?id=41fd73f0b519fb3fad70f0fdadc4d4dfbee4900f03e652f2c7c6f472041cdea9",
+   "source": "Yahoo",
+   "published": "2026-12-03T00:09:36+00:00",
+   "tickers": [
+    "BMY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "f11a620c78e4",
    "headline": "Johnson & Johnson reports 24-month data for INLEXZO (gemcitabine intravesical system) in BCG-unresponsive papillary-only high-risk NMIBC",
    "summary": "24-month DFS rate was 60% overall and consistent across disease stages 71.8% of patients required no subsequent bladder cancer intervention at 24 months DFS rate was 74.1% at 12 months and 60% at 24 months, demonstrating durable response\u2026",
    "url": "https://www.prnewswire.com/news-releases/johnson--johnson-reports-24-month-data-for-inlexzo-gemcitabine-intravesical-system-in-bcg-unresponsive-papillary-only-high-risk-nmibc-302956031.html",
    "source": "PR Newswire",
+   "published": "2026-12-03T00:09:00+00:00",
+   "tickers": [
+    "JNJ"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "d89446c6f00f",
+   "headline": "Johnson & Johnson reports 24-month data for INLEXZO (gemcitabine intravesical system) in BCG-unresponsive papillary-only high-risk NMIBC",
+   "summary": "Johnson & Johnson (NYSE: JNJ) today announced new two-year results from Cohort 4 of the Phase 2b SunRISe-1 study evaluating INLEXZO (gemcitabine intravesical system) in patients with Bacillus Calmette-Gu\u00e9rin (BCG)-unresponsive, high-risk,\u2026",
+   "url": "https://finnhub.io/api/news?id=1a8354f9ae633f55b54f3cce5207ce707f0b6b3b2c260fbbc8c6b3842d11e2d7",
+   "source": "Yahoo",
    "published": "2026-12-03T00:09:00+00:00",
    "tickers": [
     "JNJ"
@@ -1079,6 +1136,21 @@
    ]
   },
   {
+   "id": "9a66f3a460ba",
+   "headline": "EMS Chemie Holding (SWX:EMSN) Stock Could Be 21% Overvalued On Steady Cash Flow",
+   "summary": "EMS-CHEMIE HOLDING has delivered a 54.5% share price gain over the past year, which puts fresh attention on whether the current price lines up with the cash the business is expected to generate. With a Discounted Cash Flow (DCF) framework\u2026",
+   "url": "https://finnhub.io/api/news?id=42ed3e2ee8f6538b78fe8daa53e59f77205230738dbecef3d5b8792d816d8f95",
+   "source": "Yahoo",
+   "published": "2026-12-02T22:15:13+00:00",
+   "tickers": [
+    "NVS"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "3cb71774aa1d",
    "headline": "Kennedy\u2019s definition of ultra-processed foods is here at last",
    "summary": "After false starts and fierce opposition from the food industry, the Trump administration released the federal government\u2019s first-ever definition of ultra-processed foods.",
@@ -1147,6 +1219,21 @@
    "tag": "News",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "64ca689d1e6d",
+   "headline": "Serina Therapeutics Appoints Edward A. Sturchio as General Counsel and Corporate Secretary",
+   "summary": "Seasoned life sciences legal executive brings more than 20 years of public-company, capital markets and strategic transaction experience, including GC roles at Immatics, Abeona Therapeutics and Advanced Accelerator Applications, a\u2026",
+   "url": "https://finnhub.io/api/news?id=9018d9c02557a89aa02ae56f8284899e3dfffcdea9c15d6c4dc19e249bcda4ef",
+   "source": "Yahoo",
+   "published": "2026-12-02T21:16:00+00:00",
+   "tickers": [
+    "NVS"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -1248,6 +1335,21 @@
     "PFE"
    ],
    "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "8a3c2b1805cc",
+   "headline": "Gossan Resources Announces Proposed Shares for Debt Settlement",
+   "summary": "Winnipeg, Manitoba--(Newsfile Corp. - December 2, 2026) - Gossan Resources Limited (TSXV: GSS) (FSE: GSR) (XETRA: GSR) (\"Gossan\" or the \"Company\") proposes to issue 3,164,590 common shares at a deemed price of $0.05 per share to settle\u2026",
+   "url": "https://finnhub.io/api/news?id=6d2dfb45d7200a8296eb268789eea6b631edcd0a6ebfde4a2d06692e3bcc0a2b",
+   "source": "Yahoo",
+   "published": "2026-12-02T20:41:00+00:00",
+   "tickers": [
+    "NVS"
+   ],
+   "tag": "Legal",
    "sectors": [
     "pharma"
    ]
@@ -2320,6 +2422,21 @@
    ]
   },
   {
+   "id": "a86454202d40",
+   "headline": "NVS vs. RHHBY: Which Stock Is the Better Value Option?",
+   "summary": "NVS vs. RHHBY: Which Stock Is the Better Value Option?",
+   "url": "https://finnhub.io/api/news?id=277340a05a2e2c7da646c14fd29ba5b3ff7a63b2a64e485f2dee5280a36640a4",
+   "source": "Yahoo",
+   "published": "2026-12-02T15:40:02+00:00",
+   "tickers": [
+    "NVS"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "8c6706c73056",
    "headline": "Bristol Myers Squibb vs. Eli Lilly: Which Pharma Stock Is a Better Buy for 2027?",
    "summary": "Eli Lilly's obesity drugs are fueling growth at a pace Bristol Myers Squibb can't match, but the cheaper stock may hold the edge for patient investors.",
@@ -2459,6 +2576,21 @@
    ]
   },
   {
+   "id": "380a8cace0a4",
+   "headline": "Why Is CRISPR Therapeutics (CRSP) Down 8.8% Since Last Earnings Report?",
+   "summary": "CRISPR Therapeutics (CRSP) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
+   "url": "https://finnhub.io/api/news?id=252d32d8c6870f537631f2c69b30fa053a5bf18099cdc143fd71036c351001d0",
+   "source": "Yahoo",
+   "published": "2026-12-02T15:30:09+00:00",
+   "tickers": [
+    "VKTX"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "26fda39dbc90",
    "headline": "BioMarin (BMRN) Up 16.6% Since Last Earnings Report: Can It Continue?",
    "summary": "BioMarin (BMRN) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
@@ -2543,6 +2675,21 @@
    "tickers": [
     "HIMS",
     "LLY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "8586d90214ff",
+   "headline": "Jungfraubahn Holding (SWX:JFN) Stock May Be Reasonable As Tender Offer Looms",
+   "summary": "Jungfraubahn Holding has delivered a powerful 5 year share price run, and with the stock now around CHF 258, the question is whether the cash it can generate over time supports that market value. With a Discounted Cash Flow (DCF) estimate\u2026",
+   "url": "https://finnhub.io/api/news?id=7e6ba921f83ab9b898e8e59a8077b75542b26874308eee2bd9d30718ad21becc",
+   "source": "Yahoo",
+   "published": "2026-12-02T15:16:48+00:00",
+   "tickers": [
+    "NVS"
    ],
    "tag": "News",
    "sectors": [
@@ -2754,7 +2901,8 @@
    "published": "2026-12-02T14:45:00+00:00",
    "tickers": [
     "GILD",
-    "MRK"
+    "MRK",
+    "NVS"
    ],
    "tag": "News",
    "sectors": [
@@ -2773,6 +2921,21 @@
     "GILD"
    ],
    "tag": "Analyst",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "521761c0b155",
+   "headline": "argenx Soars 17% on Positive Phase 3 Nerve Disease Trial Results: \u201cTruly Transformational\u201d",
+   "summary": "Key Takeawaysargenx shares jumped 17% after empasiprubart beat IVIg in a Phase 3 trial in multifocal motor neuropathy (MMN). The win puts empasiprubart in line to become argenx\u2019s second medicine.",
+   "url": "https://finnhub.io/api/news?id=0a18b657b6862681515e5fa29a9a14ca3e6cfeb225477385843ec0b9c7171581",
+   "source": "Yahoo",
+   "published": "2026-12-02T14:39:24+00:00",
+   "tickers": [
+    "TAK"
+   ],
+   "tag": "Clinical",
    "sectors": [
     "pharma"
    ]
@@ -3145,6 +3308,36 @@
    ]
   },
   {
+   "id": "d2611bbb8c0f",
+   "headline": "RealSenseID Launches as Independent Company With up to $19 Million in Funding",
+   "summary": "CUPERTINO, Calif., December 02, 2026--RealSenseID\u2122, an independent Vision AI company developing facial authentication and intelligent biometric access solutions, today announced its launch following its spin-off from RealSense\u00ae Inc., with\u2026",
+   "url": "https://finnhub.io/api/news?id=a46eed755e9b1b1837bc9e260e8705f047d71b4d4b8ad8e9fd88316e486ed81d",
+   "source": "Yahoo",
+   "published": "2026-12-02T14:06:00+00:00",
+   "tickers": [
+    "NVS"
+   ],
+   "tag": "Health AI",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "893a7e23054c",
+   "headline": "Is Another Share Sale Coming For Viking Therapeutics?",
+   "summary": "If you own Viking Therapeutics (VKTX), its obesity drug trials decide most of what the stock is worth. Cash decides how much of the company you still own when the results arrive. Viking held about $960 million at the end of September, and\u2026",
+   "url": "https://finnhub.io/api/news?id=461155b583e88f219e25bd88cb09d60f0db485153c3d87e1d7c21f5517ff93e0",
+   "source": "Yahoo",
+   "published": "2026-12-02T14:03:31+00:00",
+   "tickers": [
+    "VKTX"
+   ],
+   "tag": "GLP-1",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "4a8a72106e0b",
    "headline": "4 \u201cUnstoppable\u201d Dividend Stocks Wall Street Is Quietly Loading Up On for 2027",
    "summary": "Four dividend payers have analysts leaning Buy and institutions owning over 72% of each. But the risks Wall Street is underweighting differ sharply, and only two names pair real upside with payouts that look truly safe. Which ones?",
@@ -3393,6 +3586,21 @@
    "tickers": [],
    "tag": "News",
    "sectors": []
+  },
+  {
+   "id": "4fcf49ecedfd",
+   "headline": "St. Galler Kantonalbank (SWX:SGKN) Stock May Be 12% Undervalued On Capital Returns",
+   "summary": "St. Galler Kantonalbank has delivered a strong share price run in recent years, which puts a spotlight on what investors are really paying for today. With the stock now reflecting years of gains, the key issue is whether the returns it\u2026",
+   "url": "https://finnhub.io/api/news?id=e708fb35bb86327663386188b1bd04fff520d9483fb54721ddbcb0e716aef258",
+   "source": "Yahoo",
+   "published": "2026-12-02T13:15:07+00:00",
+   "tickers": [
+    "NVS"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
   },
   {
    "id": "99038980bfa6",
@@ -3728,6 +3936,21 @@
    "tickers": [],
    "tag": "Financing",
    "sectors": []
+  },
+  {
+   "id": "37e032b4ecb6",
+   "headline": "Alterome Therapeutics Secures up to $140M in Oversubscribed Series C Financing to Advance Clinical Development of KRAS-Selective Pan-Mutant Pipeline",
+   "summary": "SAN DIEGO, December 02, 2026--Alterome Therapeutics, Inc., a clinical-stage precision oncology company focused on discovering and developing alteration-specific therapeutics to address oncogenic drivers, today announced an oversubscribed\u2026",
+   "url": "https://finnhub.io/api/news?id=521f643eac7352f48ca7b9719caff25c3080dec6b13e9513d5ef06d9f152b4b4",
+   "source": "Yahoo",
+   "published": "2026-12-02T12:00:00+00:00",
+   "tickers": [
+    "NVS"
+   ],
+   "tag": "Financing",
+   "sectors": [
+    "pharma"
+   ]
   },
   {
    "id": "b2b09ce8b9b8",
