@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-03T01:47:27.898049+00:00",
+ "updated": "2026-12-03T02:02:43.906946+00:00",
  "quotes": {
   "A": {
    "price": 183.92,
@@ -90,6 +90,10 @@
    "price": 269.43,
    "change_pct": 2.11
   },
+  "DNLI": {
+   "price": 21.74,
+   "change_pct": 1.05
+  },
   "DVA": {
    "price": 160.52,
    "change_pct": 0.12
@@ -166,6 +170,10 @@
    "price": 353.1,
    "change_pct": 2.44
   },
+  "LEGN": {
+   "price": 18.82,
+   "change_pct": 4.09
+  },
   "LH": {
    "price": 381.01,
    "change_pct": 2.47
@@ -238,6 +246,14 @@
    "price": 236.41,
    "change_pct": 0.55
   },
+  "RVMD": {
+   "price": 184.56,
+   "change_pct": 3.51
+  },
+  "RXRX": {
+   "price": 3.44,
+   "change_pct": 3.3
+  },
   "SMMT": {
    "price": 27.69,
    "change_pct": 17.93
@@ -261,6 +277,10 @@
   "TEM": {
    "price": 63.14,
    "change_pct": 2.12
+  },
+  "TGTX": {
+   "price": 70.4,
+   "change_pct": 2.83
   },
   "THC": {
    "price": 269.25,
@@ -909,6 +929,21 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "f4d712a6cfdf",
+   "headline": "Bezos Backed a Brain Shuttle. Is Denali (DNLI) His Next Big Biotech Win?",
+   "summary": "We recently published our list of Jeff Bezos Stock Portfolio: 10 Best Stock Picks, and Denali Therapeutics Inc. (NASDAQ:DNLI) came in at No. 9. Since stepping down as CEO of the company he founded in 2021, Jeff Bezos has spent much of his\u2026",
+   "url": "https://finnhub.io/api/news?id=662fef450772d9bc10a8c9614c2b20af46c228ca714c6c9ef9f15842c07f548d",
+   "source": "Yahoo",
+   "published": "2026-12-03T01:02:11+00:00",
+   "tickers": [
+    "DNLI"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
   {
    "id": "b5e59b652dfd",
    "headline": "Does National IsoPSA Rollout Change The Bull Case For Quest Diagnostics (DGX)?",
@@ -2525,6 +2560,7 @@
    "published": "2026-12-02T15:30:16+00:00",
    "tickers": [
     "BIIB",
+    "RXRX",
     "SNY"
    ],
    "tag": "Earnings",
@@ -2602,6 +2638,7 @@
    "source": "Yahoo",
    "published": "2026-12-02T15:30:09+00:00",
    "tickers": [
+    "CRSP",
     "VKTX"
    ],
    "tag": "Earnings",
@@ -3904,6 +3941,21 @@
    ]
   },
   {
+   "id": "513c972ed605",
+   "headline": "Is CRISPR Therapeutics (CRSP) Reasonable Or Stretched After Pipeline Progress?",
+   "summary": "CRISPR Therapeutics has been a volatile stock, and after several years of mixed share-price performance, the question is whether the current valuation still lines up with what its balance sheet can support. With expectations around gene\u2026",
+   "url": "https://finnhub.io/api/news?id=02bfa84eab3307b905df51f5aa36a8e5b6147e812a8085c7663b62f604af5dea",
+   "source": "Yahoo",
+   "published": "2026-12-02T12:11:37+00:00",
+   "tickers": [
+    "CRSP"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "b671414dc536",
    "headline": "Here's Why You Should Retain Baxter Stock in Your Portfolio for Now",
    "summary": "BAX's broad-based sales growth, strength in Advanced Surgery and Drug Compounding, and raised 2026 guidance support its recovery, but key challenges remain.",
@@ -3932,6 +3984,21 @@
    "tag": "Analyst",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "31d3558c8f78",
+   "headline": "TG Therapeutics Shares Rise on 61% Sales Jump, $1 Billion Revenue Guidance",
+   "summary": "TG Therapeutics reported a 61% year-over-year revenue gain to about $260 million in Q3 fiscal 2026.",
+   "url": "https://finnhub.io/api/news?id=fbf57f0313508fd0eb2f5b4a2e0a38fdb9bcf930bd638043b3df0979b175d58f",
+   "source": "Yahoo",
+   "published": "2026-12-02T12:05:49+00:00",
+   "tickers": [
+    "TGTX"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -3969,6 +4036,21 @@
    "tag": "Financing",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "cf21a8de0e8f",
+   "headline": "Alterome banks $140M in search of a better KRAS drug",
+   "summary": "The biotech firm is developing a medicine it sees as potentially more precise and broadly effective than existing cancer drugs targeting KRAS mutations.",
+   "url": "https://finnhub.io/api/news?id=708600ef81dd173bd202276be0515cb95a65dd5fdaafa4fea7c3fbdec1464224",
+   "source": "Yahoo",
+   "published": "2026-12-02T12:00:00+00:00",
+   "tickers": [
+    "RVMD"
+   ],
+   "tag": "Financing",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -4210,6 +4292,21 @@
    "tag": "News",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "b01b9bf3552d",
+   "headline": "A $1.5 Billion Hedge Fund Bought These 3 Stocks Last Quarter",
+   "summary": "Key TakeawaysA $1. 5 billion fund ended the third quarter with PDD Holdings, Alibaba and Legend Biotech as its three biggest US positions, after adding to all three.",
+   "url": "https://finnhub.io/api/news?id=6413cb33d50d301412c23e5c54a9dbef7cfc40d4c2146778ea88906677e775c5",
+   "source": "Yahoo",
+   "published": "2026-12-02T09:49:58+00:00",
+   "tickers": [
+    "LEGN"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
    ]
   },
   {
