@@ -1,7 +1,15 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-03T12:32:40.566784+00:00",
+ "updated": "2026-12-03T12:47:38.635928+00:00",
  "quotes": {
+  "A": {
+   "price": 183.92,
+   "change_pct": 2.29
+  },
+  "ABBV": {
+   "price": 286.2,
+   "change_pct": 0.48
+  },
   "ABT": {
    "price": 106.08,
    "change_pct": 1.17
@@ -922,11 +930,41 @@
  },
  "stories": [
   {
+   "id": "04dd7fa64e78",
+   "headline": "Ambetter Health Adds Amazon Prime Membership Opportunity to Rewards for Healthy Activities",
+   "summary": "ST. LOUIS, Dec. 3, 2026 /PRNewswire/ -- Ambetter Health, the Health Insurance Marketplace product of Centene Corporation (NYSE: CNC), today announced a first-of-its-kind collaboration with Amazon Prime to encourage members to take a more\u2026",
+   "url": "https://www.prnewswire.com/news-releases/ambetter-health-adds-amazon-prime-membership-opportunity-to-rewards-for-healthy-activities-302955963.html",
+   "source": "PR Newswire",
+   "published": "2026-12-03T12:30:00+00:00",
+   "tickers": [
+    "CNC"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
    "id": "c856063084b4",
    "headline": "STAT+: Biogen reports mixed outcomes from trials of lupus drug",
    "summary": "Biogen reported mixed outcomes from late-stage clinical trials evaluating an experimental immunology drug seen as an important growth driver.",
    "url": "https://www.statnews.com/2026/12/03/biogen-lupus-drug-litifilimab-trial-mixed-results/?utm_campaign=rss",
    "source": "STAT",
+   "published": "2026-12-03T11:55:00+00:00",
+   "tickers": [
+    "BIIB"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "334e71f6f2c7",
+   "headline": "Biogen Announces Topline Phase 3 Results from the Litifilimab Program in Both Cutaneous Lupus Erythematosus and Systemic Lupus Erythematosus",
+   "summary": "Positive Phase 3 in CLE with Highly Statistically Significant Results: AMETHYST met its primary efficacy endpoint (p=0.0001; CLASI-70 at Week 24) and all key secondary endpoints, marking the first-ever positive registrational study in\u2026",
+   "url": "https://finnhub.io/api/news?id=84894cbca7666928c3c1eabc8d718f478fd3acb5066b3c0c4ae484af547f5cdf",
+   "source": "Yahoo",
    "published": "2026-12-03T11:55:00+00:00",
    "tickers": [
     "BIIB"
@@ -976,6 +1014,21 @@
    "tag": "FDA",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "bb81ec33436c",
+   "headline": "Wes Moss Explains How One Stock Can Sink the Dow on a Good Market Day",
+   "summary": "The Dow dropped hard while the broader market barely flinched, and one company explained about half the damage. Wes Moss says the quirk behind that gap could change how retirees read every market headline.",
+   "url": "https://finnhub.io/api/news?id=e0a7c1388302e3b4cb5f7b9a5eabb7c6b06ec19c5e0b05c0b251a5de141846f8",
+   "source": "Yahoo",
+   "published": "2026-12-03T11:17:15+00:00",
+   "tickers": [
+    "UNH"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
    ]
   },
   {
@@ -1040,6 +1093,21 @@
    ]
   },
   {
+   "id": "0fa6b0e96106",
+   "headline": "This Move Lets the Wealthy Bypass That Pesky Estate Tax",
+   "summary": "Market volatility makes grantor-retained annuity trusts ideal for estate planning\u2014and free of gift and estate taxes.",
+   "url": "https://finnhub.io/api/news?id=eec872fb8b728a48fbcc79401f0ad6b943ad5e6324132bc086de60437ef2764e",
+   "source": "Yahoo",
+   "published": "2026-12-03T10:30:00+00:00",
+   "tickers": [
+    "UNH"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
    "id": "62ef666c03aa",
    "headline": "Alterome gains $140m for clinical development of ALTA3263",
    "summary": "Alterome plans to use the proceeds for ALTA3263\u2019s development in solid tumours, focusing on CRC.",
@@ -1050,6 +1118,22 @@
     "NVS"
    ],
    "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "505be23f2304",
+   "headline": "Eli Lilly's Neuroscience Portfolio Provides Growing Top-Line Support",
+   "summary": "LLY's neuroscience portfolio is gaining momentum, with surging Kisunla sales, an expanding pipeline and strategic acquisitions supporting long-term growth.",
+   "url": "https://finnhub.io/api/news?id=9cd10710433d6b0be92fabdba3b8257396f7be8cc32925f1a97b9cba1d4fdaee",
+   "source": "Yahoo",
+   "published": "2026-12-03T10:11:00+00:00",
+   "tickers": [
+    "BIIB",
+    "PFE"
+   ],
+   "tag": "Clinical",
    "sectors": [
     "pharma"
    ]
@@ -35177,81 +35261,6 @@
     "RVMD"
    ],
    "tag": "Clinical",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "be5834d3ecbb",
-   "headline": "Eli Lilly & Co. (NYSE:LLY): Affordable Growth With Valuation as the Main Trade-Off",
-   "summary": "Eli Lilly fits the Affordable Growth screen with 9/10 growth and profitability, but valuation and balance-sheet health remain key trade-offs.",
-   "url": "https://finnhub.io/api/news?id=7a20259fc97a4824be6c3d432c8656cf034a2886704656d518a357087c96d2cc",
-   "source": "ChartMill",
-   "published": "2026-11-23T12:40:43+00:00",
-   "tickers": [
-    "LLY"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "dc4b170ba8f2",
-   "headline": "CMS proposes $100B cut to Medicare Advantage star ratings pay",
-   "summary": "The technical rule proposed on Friday is \u201calmost overwhelming in size, scope, and the impact on the industry,\u201d one analyst wrote. Litigation is all but certain.",
-   "url": "https://www.healthcaredive.com/news/cms-proposes-100b-cut-to-medicare-advantage-star-ratings-pay/875441/",
-   "source": "Healthcare Dive",
-   "published": "2026-11-23T12:38:12+00:00",
-   "tickers": [],
-   "tag": "Analyst",
-   "sectors": []
-  },
-  {
-   "id": "f0f463fc8944",
-   "headline": "Why Pfizer's $330 Million Deal Could Matter More Than Its Price Tag",
-   "summary": "Pfizer's $330 million upfront Starna Therapeutics licensing deal expands its autoimmune CAR-T pipeline, a capital-efficient move supporting its dividend as it navigates its 2026-2028 patent cliff.",
-   "url": "https://finnhub.io/api/news?id=2f2f4c70e477ffa822ef4b1809806809cd4ab21cd7f0ed3d4edf239b5f61d24a",
-   "source": "Yahoo",
-   "published": "2026-11-23T12:35:00+00:00",
-   "tickers": [
-    "ABBV",
-    "BMY",
-    "JNJ",
-    "PFE",
-    "TRXB"
-   ],
-   "tag": "Legal",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "072339c4423e",
-   "headline": "These 3 Dividend Stocks Have Outpaced the S&P 500, But Which Has the Most Upside?",
-   "summary": "Merck, Motorola Solutions, and Aramark have outpaced the S&P 500 in 2026, each raising dividends recently while maintaining payout ratios that leave room for further increases.",
-   "url": "https://finnhub.io/api/news?id=c6ee045bf5e273e57255240a972c025e2e276786363b9ea6442e03c08f332ee6",
-   "source": "Yahoo",
-   "published": "2026-11-23T12:35:00+00:00",
-   "tickers": [
-    "MRK"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "1f7185a5f070",
-   "headline": "HC Wainwright & Co. Reiterates Buy on Legend Biotech, Maintains $65 Price Target",
-   "summary": "HC Wainwright & Co. analyst Mitchell S. Kapoor reiterates Legend Biotech (NASDAQ:LEGN) with a Buy and maintains $65 price target.",
-   "url": "https://finnhub.io/api/news?id=65c66d1ecb07c280813c797f67490aba7487e561e0c5e41ca133a54844cc3c0f",
-   "source": "Benzinga",
-   "published": "2026-11-23T12:34:55+00:00",
-   "tickers": [
-    "LEGN"
-   ],
-   "tag": "Analyst",
    "sectors": [
     "biotech"
    ]
