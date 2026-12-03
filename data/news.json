@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-03T14:03:13.857698+00:00",
+ "updated": "2026-12-03T14:17:49.019066+00:00",
  "quotes": {
   "A": {
    "price": 183.92,
@@ -13,10 +13,6 @@
   "ABT": {
    "price": 106.08,
    "change_pct": 1.17
-  },
-  "ALGN": {
-   "price": 158.6,
-   "change_pct": -0.88
   },
   "ALNY": {
    "price": 164.66,
@@ -57,6 +53,10 @@
   "CAH": {
    "price": 268.85,
    "change_pct": 1.35
+  },
+  "CI": {
+   "price": 269.59,
+   "change_pct": 0.79
   },
   "CNC": {
    "price": 64.65,
@@ -122,6 +122,10 @@
    "price": 95.7,
    "change_pct": 2.33
   },
+  "HCA": {
+   "price": 456.92,
+   "change_pct": -2.0
+  },
   "HIMS": {
    "price": 15.16,
    "change_pct": -2.26
@@ -129,10 +133,6 @@
   "HQY": {
    "price": 99.31,
    "change_pct": 5.35
-  },
-  "HSIC": {
-   "price": 83.94,
-   "change_pct": -0.31
   },
   "HUM": {
    "price": 432.21,
@@ -169,10 +169,6 @@
   "KRYS": {
    "price": 353.1,
    "change_pct": 2.44
-  },
-  "LH": {
-   "price": 381.01,
-   "change_pct": 2.47
   },
   "LLY": {
    "price": 1410.55,
@@ -233,10 +229,6 @@
   "PHR": {
    "price": 12.5,
    "change_pct": 0.97
-  },
-  "PODD": {
-   "price": 134.78,
-   "change_pct": -1.74
   },
   "RARE": {
    "price": 18.38,
@@ -926,6 +918,17 @@
  },
  "stories": [
   {
+   "id": "f0b4223482f3",
+   "headline": "Roger Healthcare nabs $30M series A, backed by M13, for home health AI platform",
+   "summary": "The company plans to use the fresh capital to continue building out its AI capabilities beyond documentation into broader legacy workflows, executives say.",
+   "url": "https://www.fiercehealthcare.com/finance/roger-healthcare-nabs-30m-series-backed-m13-home-health-ai-platform",
+   "source": "Fierce Healthcare",
+   "published": "2026-12-03T14:15:25.355578+00:00",
+   "tickers": [],
+   "tag": "Financing",
+   "sectors": []
+  },
+  {
    "id": "915eaac4d4a6",
    "headline": "Alnylam nabs Biogen alum to lead commercial operations one month after Tanguler exit",
    "summary": "Biogen\u2019s president and head of North America Alisha Alaimo is joining RNAi specialist Alnylam as its new chief commercialization officer.",
@@ -933,8 +936,8 @@
    "source": "Fierce Pharma",
    "published": "2026-12-03T14:00:34.385761+00:00",
    "tickers": [
-    "BIIB",
-    "ALNY"
+    "ALNY",
+    "BIIB"
    ],
    "tag": "News",
    "sectors": [
@@ -955,6 +958,21 @@
    "tag": "Clinical",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "e7104467dc7f",
+   "headline": "S&P 500 Premarket Movers: Cybersecurity and Software Stocks Gain, Crypto and Payments Fall",
+   "summary": "S&P 500 premarket movers: cybersecurity and enterprise-software shares gained before the open, including PANW, CRWD, OKTA, FFIV and FTNT, while COIN, CRM and HOOD declined.",
+   "url": "https://finnhub.io/api/news?id=dea933ded57ddfa2d8aa27832f8342b7f85334e4257481633dd0e44c7e5eeaae",
+   "source": "ChartMill",
+   "published": "2026-12-03T13:35:57+00:00",
+   "tickers": [
+    "DXCM"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
    ]
   },
   {
@@ -985,6 +1003,21 @@
    "tag": "Clinical",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "46a3ef053fcd",
+   "headline": "Want Reliable Healthcare Dividend Income? These 4 Stocks Include 3 That Stumbled and 1 Bouncing Back",
+   "summary": "Three healthcare giants trailed the market this year, yet every one of them still handed shareholders a bigger dividend. What went wrong at each, and which fourth stock is finally fighting its way back from a brutal five-year slide?",
+   "url": "https://finnhub.io/api/news?id=5ed772c3f4b11bdf53f39c511e364702df8482f8fe601bfff04ca804ed3032b7",
+   "source": "Yahoo",
+   "published": "2026-12-03T13:23:13+00:00",
+   "tickers": [
+    "CI"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
    ]
   },
   {
@@ -1023,6 +1056,21 @@
    "tickers": [],
    "tag": "Clinical",
    "sectors": []
+  },
+  {
+   "id": "417fef844474",
+   "headline": "Why DexCom Investors Could Look To ETFs After Its New Insulin Deal",
+   "summary": "You can own DexCom directly or hold it inside a fund that owns dozens of businesses alongside it. Owning just DexCom means you carry company specific issues on your own, including what Simply Wall St describes as a risk that slower or\u2026",
+   "url": "https://finnhub.io/api/news?id=34daea9db93ad828a7c6aec0625a20d8aa4a8b0d28abc90f29d8ae3190ee6b5d",
+   "source": "Yahoo",
+   "published": "2026-12-03T13:11:35+00:00",
+   "tickers": [
+    "DXCM"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
+   ]
   },
   {
    "id": "5e576c609b07",
@@ -1435,6 +1483,21 @@
    ]
   },
   {
+   "id": "25780c7a5609",
+   "headline": "Donaldson To Rally Over 23%? Here Are 10 Top Analyst Forecasts For Thursday",
+   "summary": "Wall Street analysts revised price targets for Cerenome, Salesforce, Blue Bird, Phreesia, argenx, NewAmsterdam Pharma, Sprinklr and Snowflake.",
+   "url": "https://finnhub.io/api/news?id=b6aead118ab144f63640a1eabcba1bbe5b86440cb134abbdd1d5632f7030391b",
+   "source": "Benzinga",
+   "published": "2026-12-03T08:54:12+00:00",
+   "tickers": [
+    "ARGX"
+   ],
+   "tag": "Analyst",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "2a94cde6feab",
    "headline": "Xeltis appoints medtech commercialization veteran Rupa Basu to its Board",
    "summary": "Basu brings three decades of medtech experience, including leading commercial growth at OrganOx.The appointment comes as Xeltis builds on the successful launch of aXess\u2122 in Germany, with plans to expand into other European markets and\u2026",
@@ -1542,6 +1605,21 @@
    ]
   },
   {
+   "id": "03769806fb8a",
+   "headline": "Is HCA Healthcare Stock Underperforming the Dow?",
+   "summary": "HCA Healthcare has struggled to keep pace with the broader market, though analysts see room for recovery as operating results hold up.",
+   "url": "https://finnhub.io/api/news?id=9a1c913271dd74452438bb66012207fc1ae7e42e136e47d6c061f26dd2c60438",
+   "source": "Yahoo",
+   "published": "2026-12-03T07:15:09+00:00",
+   "tickers": [
+    "HCA"
+   ],
+   "tag": "Analyst",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
    "id": "42493b893705",
    "headline": "VDyne picks up $167M to boost valve replacement tech",
    "summary": "VDyne has nabbed $167 million to advance its TriNova Transcatheter Tricuspid Valve Replacement system for the treatment of tricuspid regurgitation, a condition where the heart\u2019s tricuspid valve does not close properly and allows blood to\u2026",
@@ -1551,6 +1629,21 @@
    "tickers": [],
    "tag": "News",
    "sectors": []
+  },
+  {
+   "id": "7fb871b8c428",
+   "headline": "Novo Nordisk Expands Diabetes Portfolio With Highest-Dose Ozempic Pill",
+   "summary": "FDA approves Novo Nordisk\u2019s 25 mg Ozempic pill for type 2 diabetes, launching in Jan 2027 with full Medicare Part D coverage.",
+   "url": "https://finnhub.io/api/news?id=bab5e3e808632daaa7b00a1e86c65acf428398bd11bdcb282f66159bb2cde847",
+   "source": "Benzinga",
+   "published": "2026-12-03T06:59:00+00:00",
+   "tickers": [
+    "NVO"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "pharma"
+   ]
   },
   {
    "id": "48c675fcc79b",
@@ -4777,6 +4870,21 @@
    ]
   },
   {
+   "id": "d28838e7a4bf",
+   "headline": "Nasdaq Down Over 100 Points; US Crude Oil Inventories Rise",
+   "summary": "U.S. stocks mixed: Dow rose, Nasdaq fell; oil inventories surged. Verde, GitLab and argenx jumped, while IM Cannabis, MongoDB and Macy\u2019s sank.",
+   "url": "https://finnhub.io/api/news?id=e1e821860f3c502340dc45a8c56c2eba91b3e9e68497ae51f489fbf17f5f87ca",
+   "source": "Benzinga",
+   "published": "2026-12-02T13:25:42+00:00",
+   "tickers": [
+    "ARGX"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "57a90a7a8e34",
    "headline": "Pfizer Yields 6%, but AbbVie Has the Edge in Dividend Growth and Coverage",
    "summary": "One pharma giant pays nearly three times the yield of its rival, yet its free cash flow fell short of the dividend last year. We tested both payouts for a retiree who needs income that lasts 20 years.",
@@ -5333,6 +5441,21 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "68f91d363e64",
+   "headline": "Donaldson, Gitlab, Asana, Ooma And Other Big Stocks Moving Higher On Wednesday",
+   "summary": "U.S. stocks mixed as Nasdaq fell; Donaldson surged 7.5% on strong results and raised guidance, while Factorial, GitLab and others gained.",
+   "url": "https://finnhub.io/api/news?id=e13d9575b99247b1fdb243a3aebe612f28bd5ba7f394eab049dd917a618a377a",
+   "source": "Benzinga",
+   "published": "2026-12-02T11:35:06+00:00",
+   "tickers": [
+    "ARGX"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -35051,73 +35174,6 @@
    "tag": "Analyst",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "5afacb2df934",
-   "headline": "As FDA delay sent Savara stock tumbling, analysts point to potential agency \"bandwidth issues\"",
-   "summary": "On Friday, the FDA said it would miss a long-anticipated decision target for Savara's rare lung disease candidate. The delay came with little explanation, sending the biotech's shares tumbling ahead of the weekend, even as analysts\u2026",
-   "url": "https://www.fiercepharma.com/pharma/fda-delay-sends-savara-stocks-plummeting-analysts-point-agency-bandwidth-issues",
-   "source": "Fierce Pharma",
-   "published": "2026-11-23T14:15:25.373840+00:00",
-   "tickers": [],
-   "tag": "FDA",
-   "sectors": []
-  },
-  {
-   "id": "0d0fe8cb2dee",
-   "headline": "Invivyd aims for Q1\u201927 submission after Pemgarda successor shows potential in phase 3",
-   "summary": "Invivyd is planning to submit an approval application for its follow-up to the FDA-authorized monoclonal antibody Pemgarda in the first quarter of 2027 after hailing \u201chigh, durable antiviral activity\u201d in a phase 3 trial.",
-   "url": "https://www.fiercebiotech.com/biotech/invivyd-aims-q127-approval-submission-after-pemgarda-successor-shows-potential-phase-3",
-   "source": "Fierce Biotech",
-   "published": "2026-11-23T14:15:25.253188+00:00",
-   "tickers": [],
-   "tag": "FDA",
-   "sectors": []
-  },
-  {
-   "id": "33254b62346d",
-   "headline": "Nvidia Soars 32% on Jensen Huang's Return, Nasdaq 100 Jumps 7%: Stock Market Today",
-   "summary": "Jensen Huang's return to Nvidia lifted the S&P 500 5% and the Nasdaq 100 7%. Meanwhile, Anthropic stalled and CrowdStrike sank.",
-   "url": "https://finnhub.io/api/news?id=b89f18f750451a2da5a61d4ecde2a8e4496ea4ac96d6e0e65c13161c553ed2c7",
-   "source": "Benzinga",
-   "published": "2026-11-23T14:12:11+00:00",
-   "tickers": [
-    "A"
-   ],
-   "tag": "News",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "1779e98d1f44",
-   "headline": "3 Penny Stocks With Net Margins Up To 23%",
-   "summary": "After one of the roughest weeks for equities in decades, with major US indices sliding into correction territory, many investors are looking at the recent selloff as a reset rather than the end of the story. Lower share prices can make\u2026",
-   "url": "https://finnhub.io/api/news?id=79d59ab2b213818c292c7afc3893439c727ebdedd2a8841f7157a49536a37ae2",
-   "source": "Yahoo",
-   "published": "2026-11-23T14:09:25+00:00",
-   "tickers": [
-    "GDRX"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharmacy"
-   ]
-  },
-  {
-   "id": "7e164cccf87c",
-   "headline": "Is West Pharmaceutical Stock Too Expensive At $390?",
-   "summary": "Today's big story: Reported SEC Probe: Could Nvidia Stock Fall To $92.",
-   "url": "https://finnhub.io/api/news?id=ba80a0e2165c1f157c6929030e5100995d5054fedd662b0a5587a06e29b6f31b",
-   "source": "Yahoo",
-   "published": "2026-11-23T14:03:13+00:00",
-   "tickers": [
-    "BDX"
-   ],
-   "tag": "Legal",
-   "sectors": [
-    "medtech"
    ]
   }
  ]
