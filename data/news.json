@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-03T02:32:36.069309+00:00",
+ "updated": "2026-12-03T02:47:39.103763+00:00",
  "quotes": {
   "A": {
    "price": 183.92,
@@ -122,6 +122,10 @@
    "price": 265.41,
    "change_pct": 0.02
   },
+  "GSK": {
+   "price": 50.6,
+   "change_pct": 2.06
+  },
   "HALO": {
    "price": 95.7,
    "change_pct": 2.33
@@ -149,6 +153,10 @@
   "ILMN": {
    "price": 215.53,
    "change_pct": 3.45
+  },
+  "INSM": {
+   "price": 170.6,
+   "change_pct": -0.17
   },
   "IQV": {
    "price": 261.15,
@@ -313,10 +321,6 @@
   "WAT": {
    "price": 480.6,
    "change_pct": 2.32
-  },
-  "ZTS": {
-   "price": 78,
-   "change_pct": -1.32
   }
  },
  "tickers": {
@@ -1009,6 +1013,21 @@
    ]
   },
   {
+   "id": "36f7c09c2a34",
+   "headline": "What Phreesia (PHR) Said on Its Q3 Earnings Call",
+   "summary": "Phreesia (NYSE:PHR) raised the low end of its fiscal 2027 revenue outlook after third-quarter results exceeded its internal forecast, citing stronger-than-expected performance in its Network Solutions business and additional\u2026",
+   "url": "https://finnhub.io/api/news?id=d81c5fdc88c5d329d6cd1b86cbaa6cf4356a9e82b86044296a1c0c704482c12c",
+   "source": "Yahoo",
+   "published": "2026-12-03T00:14:13+00:00",
+   "tickers": [
+    "PHR"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "healthit"
+   ]
+  },
+  {
    "id": "35f4b668cd92",
    "headline": "A 70-Year-Old With $500,000 in Extra Space Storage, Spire and Bristol Myers Squibb Collects $1,678 a Month in Dividends. How Safe Is Each Check?",
    "summary": "Key TakeawaysA hypothetical $500,000 portfolio split evenly across Extra Space Storage, Spire and Bristol Myers Squibb pays about $20,100 a year in dividends at today\u2019s prices, a 4. 0% yield.",
@@ -1066,6 +1085,21 @@
    "tag": "FDA",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "b1e2d45ec52c",
+   "headline": "Phreesia Inc (PHR) (Q3 2027) Earnings Call Highlights: Revenue Tops Forecast as Network ...",
+   "summary": "AI-generated: Phreesia Inc (PHR) posted $129.1 million in quarterly revenue and raised its fiscal 2027 outlook, even as subscription revenue slipped and heavier security investments narrowed EBITDA guidance.",
+   "url": "https://finnhub.io/api/news?id=9b63851d80b6ffd48214b223f298f192c3ff3e1b50bf943b8e84d1ff51a9c5b8",
+   "source": "Yahoo",
+   "published": "2026-12-02T23:20:43+00:00",
+   "tickers": [
+    "PHR"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "healthit"
    ]
   },
   {
@@ -1295,6 +1329,21 @@
    "sectors": []
   },
   {
+   "id": "e401b2844d6f",
+   "headline": "Phreesia (PHR) Reports Q3 Earnings: What Key Metrics Have to Say",
+   "summary": "The headline numbers for Phreesia (PHR) give insight into how the company performed in the quarter ended October 2026, but it may be worthwhile to compare some of its key metrics to Wall Street estimates and the year-ago actuals.",
+   "url": "https://finnhub.io/api/news?id=7b04892d75ef85e1d558a0ab8f7a94ba4d60a5f55ca0a44bc38e140a0c3bb3f5",
+   "source": "Yahoo",
+   "published": "2026-12-02T22:00:02+00:00",
+   "tickers": [
+    "PHR"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "healthit"
+   ]
+  },
+  {
    "id": "be9bdd9faf21",
    "headline": "Dow Jones Futures Fall As Salesforce Leads Earnings Movers; Nvidia's Huang Faces Senate Hearing",
    "summary": "Stocks were mixed but ended off lows. Salesforce led earnings movers late. Nvidia CEO Huang faces a Senate panel Thursday.",
@@ -1332,6 +1381,7 @@
    "source": "Yahoo",
    "published": "2026-12-02T21:25:03+00:00",
    "tickers": [
+    "PHR",
     "VEEV"
    ],
    "tag": "Earnings",
@@ -1411,6 +1461,21 @@
    ]
   },
   {
+   "id": "4c624b72eff6",
+   "headline": "Phreesia: Fiscal Q3 Earnings Snapshot",
+   "summary": "(PHR) on Wednesday reported fiscal third-quarter earnings of $4.On a per-share basis, the Wilmington, Delaware-based company said it had net income of 7 cents.",
+   "url": "https://finnhub.io/api/news?id=58f671251529e884eaee336ee34a338c848e05bb93e3bc3c279e65d399c20e8d",
+   "source": "Yahoo",
+   "published": "2026-12-02T21:14:50+00:00",
+   "tickers": [
+    "PHR"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "healthit"
+   ]
+  },
+  {
    "id": "94cf26684e19",
    "headline": "US Equity Markets Mixed Amid Rising Government Bond Yields, Crude Oil Prices",
    "summary": "US equity indexes were mixed Wednesday amid gains across all sectors, except communication services",
@@ -1452,7 +1517,8 @@
     "ARGX",
     "ILMN",
     "LLY",
-    "NVO"
+    "NVO",
+    "SMMT"
    ],
    "tag": "News",
    "sectors": [
@@ -2012,6 +2078,7 @@
    "published": "2026-12-02T17:36:00+00:00",
    "tickers": [
     "GILD",
+    "GSK",
     "MRK"
    ],
    "tag": "FDA",
@@ -2138,7 +2205,8 @@
    "published": "2026-12-02T16:49:20+00:00",
    "tickers": [
     "MRK",
-    "PFE"
+    "PFE",
+    "SMMT"
    ],
    "tag": "Earnings",
    "sectors": [
@@ -2816,7 +2884,8 @@
    "source": "Yahoo",
    "published": "2026-12-02T15:30:06+00:00",
    "tickers": [
-    "BMRN"
+    "BMRN",
+    "GSK"
    ],
    "tag": "Earnings",
    "sectors": [
@@ -2831,7 +2900,8 @@
    "source": "Yahoo",
    "published": "2026-12-02T15:30:05+00:00",
    "tickers": [
-    "AXSM"
+    "AXSM",
+    "INSM"
    ],
    "tag": "Earnings",
    "sectors": [
@@ -3150,6 +3220,7 @@
    "published": "2026-12-02T14:45:00+00:00",
    "tickers": [
     "GILD",
+    "GSK",
     "MRK",
     "NVS"
    ],
@@ -3167,7 +3238,8 @@
    "published": "2026-12-02T14:42:45+00:00",
    "tickers": [
     "AMGN",
-    "GILD"
+    "GILD",
+    "SMMT"
    ],
    "tag": "Analyst",
    "sectors": [
@@ -4005,6 +4077,21 @@
    ]
   },
   {
+   "id": "a8de47e5221e",
+   "headline": "Tortugas Neuroscience Appoints Insmed COO Roger Adsett to Board of Directors",
+   "summary": "FRAMINGHAM, Mass., December 02, 2026--Tortugas Neuroscience (\"Tortugas\"), a clinical-stage biotech company focused on developing transformative therapies for central nervous system (\"CNS\") disorders, today announced the appointment of\u2026",
+   "url": "https://finnhub.io/api/news?id=83f2ecddf110ceeec43be61c530eb622dc1068aeb7e002c789e4796d26f5231d",
+   "source": "Yahoo",
+   "published": "2026-12-02T13:00:00+00:00",
+   "tickers": [
+    "INSM"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "aefbc69ff4ef",
    "headline": "Bipartisan group of lawmakers oppose Medicare pay cut for doctors",
    "summary": "A bipartisan group of senators is pushing to stop a scheduled Medicare pay cut for doctors, according to a draft letter reviewed by STAT.",
@@ -4090,6 +4177,21 @@
     "JNJ"
    ],
    "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "2cbaad718407",
+   "headline": "BofA reshuffles European healthcare picks, downgrades Roche and GSK",
+   "summary": "Investing.com -- BofA Securities downgraded Roche to \"neutral\" from \"buy\" and GSK to \"underperform\" from \"neutral\" on Wednesday, citing stretched valuations and limited earnings growth, as the broker turned more cautious on European\u2026",
+   "url": "https://finnhub.io/api/news?id=41eaa9992015030abe8495406109ea2f6b34c22c04bcdf5dd4816b655fbbf5e2",
+   "source": "Yahoo",
+   "published": "2026-12-02T12:20:32+00:00",
+   "tickers": [
+    "GSK"
+   ],
+   "tag": "Earnings",
    "sectors": [
     "pharma"
    ]
