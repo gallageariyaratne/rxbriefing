@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-03T02:02:43.906946+00:00",
+ "updated": "2026-12-03T02:18:04.748917+00:00",
  "quotes": {
   "A": {
    "price": 183.92,
@@ -37,10 +37,6 @@
   "AXSM": {
    "price": 148.7,
    "change_pct": 2.64
-  },
-  "AZN": {
-   "price": 186.41,
-   "change_pct": 2.73
   },
   "BIIB": {
    "price": 259.67,
@@ -113,6 +109,10 @@
   "GEHC": {
    "price": 83.32,
    "change_pct": -0.53
+  },
+  "GH": {
+   "price": 170.42,
+   "change_pct": 6.42
   },
   "GILD": {
    "price": 174.21,
@@ -930,6 +930,21 @@
  },
  "stories": [
   {
+   "id": "106d418435ad",
+   "headline": "Guardant Health Announces Strategic Partnership to Support D3 Bio's Oncology Development",
+   "summary": "Collaboration will leverage Guardant's precision oncology platform to support biomarker strategies and extended collaboration opportunities PALO ALTO, Calif., Dec. 2, 2026 /PRNewswire/ -- Guardant Health (Nasdaq: GH), a leading precision\u2026",
+   "url": "https://www.prnewswire.com/news-releases/guardant-health-announces-strategic-partnership-to-support-d3-bios-oncology-development-302952595.html",
+   "source": "PR Newswire",
+   "published": "2026-12-03T02:00:00+00:00",
+   "tickers": [
+    "GH"
+   ],
+   "tag": "News",
+   "sectors": [
+    "tools"
+   ]
+  },
+  {
    "id": "f4d712a6cfdf",
    "headline": "Bezos Backed a Brain Shuttle. Is Denali (DNLI) His Next Big Biotech Win?",
    "summary": "We recently published our list of Jeff Bezos Stock Portfolio: 10 Best Stock Picks, and Denali Therapeutics Inc. (NASDAQ:DNLI) came in at No. 9. Since stepping down as CEO of the company he founded in 2021, Jeff Bezos has spent much of his\u2026",
@@ -1005,6 +1020,21 @@
    ]
   },
   {
+   "id": "22090cf67040",
+   "headline": "Novo's Ozempic\u00ae pill, the only GLP-1 peptide pill for adults with type 2 diabetes, now FDA-approved in higher 25 mg dose",
+   "summary": "Novo Nordisk, the maker of Ozempic\u00ae, today announced that the US Food and Drug Administration (FDA) has approved Ozempic\u00ae (semaglutide) tablets 25 mg for use in adults with type 2 diabetes (T2D) to improve blood sugar, along with diet and\u2026",
+   "url": "https://finnhub.io/api/news?id=759e33692f54134241fa1ad6211c01036f13ec91ca4cadd7cf883a56ed72fd2b",
+   "source": "Yahoo",
+   "published": "2026-12-02T23:27:00+00:00",
+   "tickers": [
+    "NVO"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "692c399be02c",
    "headline": "Gilead Sciences Sees Growth Despite $1.5 Billion Medicare Pricing Hit",
    "summary": "Gilead Sciences (NASDAQ:GILD) expects revenue and earnings to continue growing through a projected $1.5 billion impact from Medicare drug pricing changes in 2028, executives said, as the company expands its HIV prevention offerings and\u2026",
@@ -1047,6 +1077,21 @@
    "tag": "FDA",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "815a4165b5af",
+   "headline": "Novo\u2019s Ozempic\u00ae pill, the only oral GLP-1 peptide for adults with type 2 diabetes, now FDA-approved in a higher 25 mg dose",
+   "summary": "Novo\u2019s Ozempic\u00ae pill, the only oral GLP-1 peptide for adults with type 2 diabetes, now FDA-approved in a higher 25 mg dose Ozempic\u00ae pill 25 mg reduced HbA1c by 1.9 percentage points and body weight by 7.0 kg1 (~15.4 lbs)Ozempic\u00ae pill\u2026",
+   "url": "https://finnhub.io/api/news?id=9d074856d8f5f6d640d4a6f5e4bc4ea01becaa8c39a3ed44c816932f31e461db",
+   "source": "Yahoo",
+   "published": "2026-12-02T23:08:00+00:00",
+   "tickers": [
+    "NVO"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -1187,6 +1232,21 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "ce33454b238b",
+   "headline": "Argenx Blasts Higher, Hitting A Record High. Its Next Big Act Is Here.",
+   "summary": "Argenx scored a \"bull case\" for its neuropathy treatment Wednesday, sending the stock soaring into record-high territory.",
+   "url": "https://finnhub.io/api/news?id=fdcfd5294bfcc3ebd8f3b90d83bfb34f0ef1652cbb39df8cd7cbb1e3d1c966c3",
+   "source": "Yahoo",
+   "published": "2026-12-02T22:13:19+00:00",
+   "tickers": [
+    "ARGX"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -1355,8 +1415,10 @@
    "source": "Yahoo",
    "published": "2026-12-02T20:51:50+00:00",
    "tickers": [
+    "ARGX",
     "ILMN",
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "News",
    "sectors": [
@@ -1402,7 +1464,8 @@
    "published": "2026-12-02T20:29:51+00:00",
    "tickers": [
     "ABBV",
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "Earnings",
    "sectors": [
@@ -1654,8 +1717,10 @@
    "source": "Yahoo",
    "published": "2026-12-02T18:43:23+00:00",
    "tickers": [
+    "ARGX",
     "ILMN",
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "News",
    "sectors": [
@@ -1969,6 +2034,21 @@
    ]
   },
   {
+   "id": "1722250938ab",
+   "headline": "Could Novo Nordisk (CPSE:NOVO B) Open New Growth Paths In Liver And Obesity Care?",
+   "summary": "Novo Nordisk (CPSE:NOVO B) agreed a collaboration with Espervita Therapeutics to advance EVT0185 for MASH and liver fibrosis. The Espervita agreement brings a new metabolic liver disease asset alongside Novo Nordisk's existing\u2026",
+   "url": "https://finnhub.io/api/news?id=b85c03b106168a2d5a6e131a5486895625040587f95fd2a44704d1c1a0a9207a",
+   "source": "Yahoo",
+   "published": "2026-12-02T17:17:26+00:00",
+   "tickers": [
+    "NVO"
+   ],
+   "tag": "GLP-1",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "2cff34097808",
    "headline": "Why ETFs Could Make Sense For Eli Lilly Investors Now",
    "summary": "If you like Eli Lilly for its treatments in areas like diabetes or cancer, owning the stock directly means all of its company specific quirks affect your portfolio on their own. Simply Wall St flags a high level of non cash earnings for\u2026",
@@ -2165,6 +2245,21 @@
    "sectors": []
   },
   {
+   "id": "ddb05dbfee32",
+   "headline": "European Equities Traded in the US as American Depositary Receipts Rise Sharply in Wednesday Trading",
+   "summary": "European equities traded in the US as American depositary receipts were moving sharply higher late W",
+   "url": "https://finnhub.io/api/news?id=57612a8a3fcdd5909081dc7eba07a32ffa364ba88997211276ebe0a6f9315330",
+   "source": "Yahoo",
+   "published": "2026-12-02T16:19:49+00:00",
+   "tickers": [
+    "ARGX"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "9d42aae4dc45",
    "headline": "What Should You Have Noticed Before Kymera Stock's Run?",
    "summary": "Kymera Therapeutics stock rose 156% between Nov 28, 2025 and Dec 1, 2026, while the S&P 500 returned about 9%. A share that cost about $68 at the start closed at about $174. The run was about one drug, KT-621, a pill the company is\u2026",
@@ -2270,7 +2365,8 @@
     "ABBV",
     "CAH",
     "COR",
-    "MCK"
+    "MCK",
+    "NVO"
    ],
    "tag": "GLP-1",
    "sectors": [
@@ -2342,6 +2438,21 @@
    ]
   },
   {
+   "id": "50d53049df15",
+   "headline": "Argenx\u2019s Nerve Disorder Drug Hits Trial Goal. It Could Be the Biotech\u2019s Next Blockbuster.",
+   "summary": "The experimental drug met its main trial goal and beat standard treatment on key measures of muscle strength and daily functioning.",
+   "url": "https://finnhub.io/api/news?id=d8547160a85869dca52016e0b06faf9500f60786425970db1b8a33f76fdb1216",
+   "source": "Yahoo",
+   "published": "2026-12-02T15:55:00+00:00",
+   "tickers": [
+    "ARGX"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "e47bbfdcbbac",
    "headline": "Rocket Companies stock jumps on mortgage giant's looming addition to the S&P 500",
    "summary": "Rocket Companies stock rallied Wednesday on news that the mortgage giant will join the S&P 500 on Friday.",
@@ -2409,6 +2520,21 @@
    "summary": "Phase 3 findings surpassed Wall Street\u2019s expectations and indicated Argenx\u2019s therapy, empasiprubart, could become a new treatment standard for a rare, muscle-weakening condition.",
    "url": "https://www.biopharmadive.com/news/argenx-empasiprubart-multifocal-motor-neuropathy-study-results/876123/",
    "source": "BioPharma Dive",
+   "published": "2026-12-02T15:42:00+00:00",
+   "tickers": [
+    "ARGX"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
+   "id": "e34df0288cc9",
+   "headline": "Argenx, with new data, unlocks a second major drug franchise",
+   "summary": "Phase 3 findings surpassed Wall Street\u2019s expectations and indicated Argenx\u2019s therapy, empasiprubart, could become a new treatment standard for a rare, muscle-weakening condition.",
+   "url": "https://finnhub.io/api/news?id=9d7bd296a805993c37069a583977a60dab7595209f2b99294badb18475e8534d",
+   "source": "Yahoo",
    "published": "2026-12-02T15:42:00+00:00",
    "tickers": [
     "ARGX"
@@ -2730,11 +2856,27 @@
    "published": "2026-12-02T15:27:24+00:00",
    "tickers": [
     "HIMS",
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "84f847aeb734",
+   "headline": "argenx Reports Positive Phase 3 Results for Empasiprubart in Multifocal Motor Neuropathy",
+   "summary": "argenx SE (NASDAQ:ARGX) announced that its investigational C2 inhibitor empasiprubart met the primary endpoint and demonstrated superiority across all key secondary endpoints in the Phase 3 EMPASSION study for adults with multifocal motor\u2026",
+   "url": "https://finnhub.io/api/news?id=aa6eefda572fd2f3d5dd3d7247e91b06f8221e10e33450c8bea55b0421088a95",
+   "source": "Yahoo",
+   "published": "2026-12-02T15:22:52+00:00",
+   "tickers": [
+    "ARGX"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -2865,6 +3007,21 @@
    ]
   },
   {
+   "id": "e197a7896deb",
+   "headline": "Letter AI Acquires The Enablement Squad, Investing in the Future of Enablement",
+   "summary": "Letter AI, the AI-native revenue activation platform used by revenue teams at Lenovo, Adobe, Novo Nordisk and Plaid, today announced it has acquired The Enablement Squad, a peer-led community of more than 5,000 enablement professionals\u2026",
+   "url": "https://finnhub.io/api/news?id=2a02fa72433aa5a280ffbac35d1128455914869932ece8c4fa5a53f624881976",
+   "source": "Yahoo",
+   "published": "2026-12-02T15:00:00+00:00",
+   "tickers": [
+    "NVO"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "311a41c78c06",
    "headline": "AbbVie's Ubrelvy Meets Phase III Goals in Menstrual Migraine Study",
    "summary": "ABBV's Ubrelvy meets phase III menstrual migraine goals, supporting a planned FDA filing that could expand its use beyond acute migraine treatment.",
@@ -2989,6 +3146,7 @@
    "source": "Yahoo",
    "published": "2026-12-02T14:39:24+00:00",
    "tickers": [
+    "ARGX",
     "TAK"
    ],
    "tag": "Clinical",
@@ -3876,7 +4034,8 @@
    "published": "2026-12-02T12:27:00+00:00",
    "tickers": [
     "AMGN",
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "M&A",
    "sectors": [
