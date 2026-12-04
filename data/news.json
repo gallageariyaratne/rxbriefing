@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-04T13:03:02.111725+00:00",
+ "updated": "2026-12-04T13:17:28.579869+00:00",
  "quotes": {
   "A": {
    "price": 181.73,
@@ -102,10 +102,6 @@
    "price": 68.8,
    "change_pct": 1.65
   },
-  "GEHC": {
-   "price": 82.72,
-   "change_pct": -0.72
-  },
   "GH": {
    "price": 167.09,
    "change_pct": -1.95
@@ -157,10 +153,6 @@
   "INSM": {
    "price": 170.5,
    "change_pct": -0.06
-  },
-  "IRTC": {
-   "price": 96.98,
-   "change_pct": -2.26
   },
   "ISRG": {
    "price": 419,
@@ -926,6 +918,32 @@
  },
  "stories": [
   {
+   "id": "a735d191f78e",
+   "headline": "\u2018Altruistic or opportunistic\u2019: Researchers shed light on how cancer cells fuel their survival",
+   "summary": "A recent Nature Cancer study from the University of Southern Denmark challenged a longstanding theory of cancer growth, showing that cancer cells unable to produce dTMP tap surrounding cells to fuel their own proliferation.",
+   "url": "https://www.fiercebiotech.com/research/altruistic-or-opportunistic-how-cancer-cells-use-surrounding-cells-fuel-their-survival",
+   "source": "Fierce Biotech",
+   "published": "2026-12-04T13:15:23.370952+00:00",
+   "tickers": [],
+   "tag": "News",
+   "sectors": []
+  },
+  {
+   "id": "aa9043a1b39f",
+   "headline": "FDA approves Boston Scientific\u2019s coronary disease device",
+   "summary": "Boston Scientific has received FDA approval for the SEISMIQ 4CE Coronary Intravascular Lithotripsy (IVL) Catheter for patients with severely calcified coronary artery disease (CAD).",
+   "url": "https://www.fiercebiotech.com/medtech/fda-approves-boston-scientifics-coronary-disease-device",
+   "source": "Fierce Biotech",
+   "published": "2026-12-04T13:15:23.369772+00:00",
+   "tickers": [
+    "BSX"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
    "id": "c02ff0ce0ee7",
    "headline": "Verily Health chief executive hits the exit as CTO Scott Burke takes reins",
    "summary": "Verily Health\u2019s CEO Stephen Gillett is stepping down for \u201canother opportunity outside the company.\u201d",
@@ -935,6 +953,21 @@
    "tickers": [],
    "tag": "News",
    "sectors": []
+  },
+  {
+   "id": "666fbac01341",
+   "headline": "Is Intuitive Surgical Worth More Than Its Rivals?",
+   "summary": "Intuitive Surgical, the maker of the da Vinci surgical robot, is the most expensive stock among six medical companies, and its business has earned that spot. No company in the group grows faster or keeps more of its sales as operating\u2026",
+   "url": "https://finnhub.io/api/news?id=1f1b3db9778fb47224e9bc12ae7a5a0aeab189cc889b10cd8bf2de155354ca1f",
+   "source": "Yahoo",
+   "published": "2026-12-04T12:08:39+00:00",
+   "tickers": [
+    "MDT"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
+   ]
   },
   {
    "id": "659cbaf1bd15",
@@ -949,6 +982,21 @@
    "tag": "News",
    "sectors": [
     "biotech"
+   ]
+  },
+  {
+   "id": "ca727af47db8",
+   "headline": "Pulse Biosciences Named 2026 Medtech Company of the Year by Medical Device and Diagnostic Industry",
+   "summary": "HAYWARD, Calif., December 04, 2026--Pulse Biosciences, Inc. (Nasdaq: PLSE), the company leveraging its ever evolving novel and proprietary Nanosecond Pulsed Field Ablation\u2122 (nano-PFA or nsPFA\u2122) technology, today announced it has been\u2026",
+   "url": "https://finnhub.io/api/news?id=943d30dc406a9772dfe13cab46c0e2051015c2831bc5ff925e1fd048a5dcdbca",
+   "source": "Yahoo",
+   "published": "2026-12-04T12:00:00+00:00",
+   "tickers": [
+    "MDT"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
    ]
   },
   {
@@ -1070,6 +1118,21 @@
    "tag": "News",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "04f97701c102",
+   "headline": "Cytokinetics (CYTK) Stock Leaves Valuation Questions As Book Value Stays Elusive",
+   "summary": "Cytokinetics has delivered a strong multi year share price run, yet the question for anyone looking at the stock today is whether that performance lines up with the company\u2019s underlying book value. With the market already pricing in a lot\u2026",
+   "url": "https://finnhub.io/api/news?id=154549b117df1d36ad63261f4704bd2c4a5ea183492c0710df17b53932bc2570",
+   "source": "Yahoo",
+   "published": "2026-12-04T10:15:24+00:00",
+   "tickers": [
+    "CYTK"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -35471,133 +35534,6 @@
    "tag": "Earnings",
    "sectors": [
     "tools"
-   ]
-  },
-  {
-   "id": "03bdefed141f",
-   "headline": "Roth Capital Downgrades Insmed to Neutral, Lowers Price Target to $175",
-   "summary": "Roth Capital analyst Adam Walsh downgrades Insmed (NASDAQ:INSM) from Buy to Neutral and lowers the price target from $204 to $175.",
-   "url": "https://finnhub.io/api/news?id=bf0b2ec5e5fa9ae06147eb67ad06dd402d098a43623b2539e06f7291c9586c62",
-   "source": "Benzinga",
-   "published": "2026-11-24T13:15:24+00:00",
-   "tickers": [
-    "INSM"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "64bf13f1f5b2",
-   "headline": "Final Trades: Quest Diagnostics, Amazon, CrowdStrike and United Therapeutics",
-   "summary": "The Investment Committee gives you their top stocks to watch for the second half.",
-   "url": "https://finnhub.io/api/news?id=9f612255c710ebf170cc0a0bfe85a21682dee1d4a315eb7f005c67cd9dec3389",
-   "source": "CNBC",
-   "published": "2026-11-24T13:14:36+00:00",
-   "tickers": [
-    "DGX"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "f9b080f5eb24",
-   "headline": "Truist Securities Downgrades Insmed to Hold, Lowers Price Target to $175",
-   "summary": "Truist Securities analyst Danielle Brill downgrades Insmed (NASDAQ:INSM) from Buy to Hold and lowers the price target from $195 to $175.",
-   "url": "https://finnhub.io/api/news?id=2556e7d0cffe69ec12c0c519eccf50529b973cf4bb197486d606cc42953efb4d",
-   "source": "Benzinga",
-   "published": "2026-11-24T13:13:31+00:00",
-   "tickers": [
-    "INSM"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "f0ca54287b7e",
-   "headline": "Beam Therapeutics Targets Sickle Cell Filing as Early as December, Advances Gene-Editing Pipeline",
-   "summary": "Beam Therapeutics (NASDAQ:BEAM) expects to seek U.S. approval for its sickle cell disease treatment as early as December, while advancing a pivotal trial for its alpha-1 antitrypsin deficiency program, Chief Executive Officer John Evans\u2026",
-   "url": "https://finnhub.io/api/news?id=da0246af3463837b21ec20bd3f3f4b4e41cf5089347b343b05a5991efb625969",
-   "source": "Yahoo",
-   "published": "2026-11-24T13:13:04+00:00",
-   "tickers": [
-    "BEAM"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "56704117aff0",
-   "headline": "Medtronic (MDT) Nears Q2 Results After Hugo Clearance, Is It Still A Bargain?",
-   "summary": "Medtronic (MDT) heads into its fiscal second quarter earnings with attention fixed on three fronts: organic revenue trends, margin resilience, and management\u2019s updated view on fiscal 2027. The recent share price move tells you sentiment\u2026",
-   "url": "https://finnhub.io/api/news?id=086fb19c0c38b377182b7c5a6c1ebd917af20057ae772488710cde5531ba7343",
-   "source": "Yahoo",
-   "published": "2026-11-24T13:11:09+00:00",
-   "tickers": [
-    "MDT"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "6386a009f937",
-   "headline": "12 Health Care Stocks Moving In Tuesday's Intraday Session",
-   "summary": "Gainers Akanda (NASDAQ:AKAN) stock increased by 85.7% to $4.79 during Tuesday's regular session. The company's market cap stands at $6.8 million. Apimeds Pharmaceuticals (AMEX:APUS) shares moved upwards by",
-   "url": "https://finnhub.io/api/news?id=9e99c908a0517927bfa4f5bd3921f50b98bccfae4149ee63e7e860b405a14c6e",
-   "source": "Benzinga",
-   "published": "2026-11-24T13:05:37+00:00",
-   "tickers": [
-    "TRXB"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "b332973628fd",
-   "headline": "Own Humana Stock? Its Profit Cushion Is The Thinnest",
-   "summary": "Today's big story: Nvidia Added $954 Billion In A Day. Is Jensen Huang Too Big To Fire.",
-   "url": "https://finnhub.io/api/news?id=5eed4a6ebbe2e922372de90e4bc8d33b0edc345c929b56ea8d710717a124f841",
-   "source": "Yahoo",
-   "published": "2026-11-24T13:03:08+00:00",
-   "tickers": [
-    "CVS",
-    "ELV",
-    "HUM",
-    "UNH"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "060d217b1d2c",
-   "headline": "Will 'Anti-Pharma' Democrats Chop Away At Biotech Stocks' Big Wins?",
-   "summary": "Biotech stocks have traded somewhat uneasily in the wake of the blue tsunami that swept Washington D.C. earlier this month.",
-   "url": "https://finnhub.io/api/news?id=d1da29900816e8d7f496ea05f1e59701ef1872323269b2e95ba7c36538bddf5a",
-   "source": "Yahoo",
-   "published": "2026-11-24T13:01:37+00:00",
-   "tickers": [
-    "AZN",
-    "LLY",
-    "MRK",
-    "MRNA",
-    "PFE"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
