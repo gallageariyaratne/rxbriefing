@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-04T14:03:05.775139+00:00",
+ "updated": "2026-12-04T14:17:33.330458+00:00",
  "quotes": {
   "A": {
    "price": 181.73,
@@ -9,6 +9,10 @@
   "ABBV": {
    "price": 285.6,
    "change_pct": -0.21
+  },
+  "ABSI": {
+   "price": 10.61,
+   "change_pct": -1.49
   },
   "ABT": {
    "price": 102.11,
@@ -49,6 +53,10 @@
   "BMY": {
    "price": 63.13,
    "change_pct": 0.08
+  },
+  "BNTX": {
+   "price": 97.03,
+   "change_pct": 1.88
   },
   "BSX": {
    "price": 44.1,
@@ -97,10 +105,6 @@
   "EXEL": {
    "price": 68.8,
    "change_pct": 1.65
-  },
-  "GH": {
-   "price": 167.09,
-   "change_pct": -1.95
   },
   "GILD": {
    "price": 171.8,
@@ -269,6 +273,10 @@
   "TECH": {
    "price": 72.99,
    "change_pct": 0.15
+  },
+  "TMDX": {
+   "price": 95.77,
+   "change_pct": -0.66
   },
   "TMO": {
    "price": 694.51,
@@ -918,6 +926,52 @@
  },
  "stories": [
   {
+   "id": "18ab270c2686",
+   "headline": "Chutes & Ladders\u2014Biogen vet tapped to steer Alnylam through market challenges",
+   "summary": "Biogen's head of North America will become the commercial lead at Alnylam. Novartis' oncology development chief is transitioning again after just 14 months. GSK's oncology leader of six years is heading for BioNTech. And more.",
+   "url": "https://www.fiercebiotech.com/biotech/chutes-ladders-biogen-vet-tapped-steer-alnylam-through-rough-waters",
+   "source": "Fierce Biotech",
+   "published": "2026-12-04T14:15:22.400286+00:00",
+   "tickers": [
+    "NVS",
+    "GSK",
+    "BIIB",
+    "BNTX",
+    "ALNY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech",
+    "pharma"
+   ]
+  },
+  {
+   "id": "fc901dd88188",
+   "headline": "Google deepens clinical AI push with new open model for developers",
+   "summary": "Google has launched MedGemma 2, an open health AI model trained to parse electronic health records and medical literature for developers building clinical tools.",
+   "url": "https://www.biopharmadive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876399/",
+   "source": "BioPharma Dive",
+   "published": "2026-12-04T14:10:00+00:00",
+   "tickers": [],
+   "tag": "Health AI",
+   "sectors": []
+  },
+  {
+   "id": "0777ed2c0d46",
+   "headline": "Why Did DexCom Stock Fall So Hard?",
+   "summary": "DexCom stock fell 15.9% on Thursday, December 3, while the S&P 500 edged up 0.1%. The company itself put out no earnings report or SEC filing around the move. The drop came after Baird downgraded the stock to neutral, following a new\u2026",
+   "url": "https://finnhub.io/api/news?id=23311e69822fa502170b33a311d1cad19e133c46d12e492c448ac38d4070f497",
+   "source": "Yahoo",
+   "published": "2026-12-04T13:42:58+00:00",
+   "tickers": [
+    "DXCM"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
    "id": "65e3e66197a5",
    "headline": "\u2018Our partners need help\u2019: Why Blackstone is bankrolling Big Pharmas\u2019 R&D budgets",
    "summary": "It\u2019s been a busy year for Blackstone Life Sciences (BXLS). As the life sciences private investment platform of Blackstone\u2014which touts itself as the world\u2019s leading alternative asset manager\u2014BXLS has financed some of the biggest deals in\u2026",
@@ -1029,7 +1083,8 @@
    "source": "Yahoo",
    "published": "2026-12-04T12:11:56+00:00",
    "tickers": [
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "GLP-1",
    "sectors": [
@@ -1167,6 +1222,7 @@
    "source": "Yahoo",
    "published": "2026-12-04T11:43:00+00:00",
    "tickers": [
+    "BDX",
     "ISRG"
    ],
    "tag": "News",
@@ -1257,7 +1313,8 @@
    "source": "Yahoo",
    "published": "2026-12-04T11:06:00+00:00",
    "tickers": [
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "GLP-1",
    "sectors": [
@@ -1341,6 +1398,21 @@
    ]
   },
   {
+   "id": "fb6f87614d0b",
+   "headline": "AstraZeneca Shares Five-Year Survival Data for Tagrisso Combination in Lung Cancer Trial",
+   "summary": "AstraZeneca reports Tagrisso plus chemotherapy cuts death risk by 28% at five years in advanced EGFR-mutated lung cancer patients.",
+   "url": "https://finnhub.io/api/news?id=e0c147edbb432842476fdec8aa68fd139ebb9a4e81ae4bd1ada2325104ed53f9",
+   "source": "Benzinga",
+   "published": "2026-12-04T09:38:22+00:00",
+   "tickers": [
+    "AZN"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "df4560540ebe",
    "headline": "STAT+: Science advocates step up efforts to halt rule giving White House more say over research grants",
    "summary": "Science advocates are pushing lawmakers to permanently block a White House proposal to tighten its grip on research grants and other federal contracts",
@@ -1405,6 +1477,21 @@
    "tickers": [],
    "tag": "FDA",
    "sectors": []
+  },
+  {
+   "id": "5abc15ff8edb",
+   "headline": "1 Unstoppable Growth Stock Down 35% to Buy on the Dip Before 2027",
+   "summary": "TransMedics just posted its best quarter ever, and its biggest growth projects have not started paying off yet.",
+   "url": "https://finnhub.io/api/news?id=b6a24128c1f3279442327b98b21848539ecb20bbda0f3f1516ad672eb3d744c1",
+   "source": "Yahoo",
+   "published": "2026-12-04T09:29:02+00:00",
+   "tickers": [
+    "TMDX"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "medtech"
+   ]
   },
   {
    "id": "86c18087b864",
@@ -1555,6 +1642,36 @@
    ]
   },
   {
+   "id": "8fb7d0f8b67a",
+   "headline": "AstraZeneca's TAGRISSO Plus Chemotherapy Shows Improving 5-Yr Survival Benefit In EGFR-Mutated Lung Cancer",
+   "summary": "Data reinforce TAGRISSO plus chemotherapy as the 1st-line standard of care and TAGRISSO as backbone therapy across EGFRm lung cancerUpdated exploratory results from the FLAURA2 Phase III trial showed AstraZeneca\u2019s",
+   "url": "https://finnhub.io/api/news?id=73557a34b17ded8bd01fe6ffd440df26b08107824231fb80da3b96b6ad24c6f1",
+   "source": "Benzinga",
+   "published": "2026-12-04T08:01:24+00:00",
+   "tickers": [
+    "AZN"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "84e131787ebd",
+   "headline": "BTIG Reiterates Buy on Absci, Maintains $16 Price Target",
+   "summary": "BTIG analyst Kambiz Yazdi reiterates Absci (NASDAQ:ABSI) with a Buy and maintains $16 price target.",
+   "url": "https://finnhub.io/api/news?id=1d9bf50326be51b300f007c1b1cf4ac5c8ecfe19bc5f8989d0e797837f1587c3",
+   "source": "Benzinga",
+   "published": "2026-12-04T07:50:27+00:00",
+   "tickers": [
+    "ABSI"
+   ],
+   "tag": "Analyst",
+   "sectors": [
+    "healthai"
+   ]
+  },
+  {
    "id": "07a5fa885efa",
    "headline": "Waystar (WAY) Stock May Trade Above Fair Value Despite a 24% Slide",
    "summary": "Waystar Holding has seen its stock slide over the past year, even as it pushes deeper into AI powered tools for healthcare payments. The question for you is whether the current share price properly reflects what the business is earning\u2026",
@@ -1653,7 +1770,8 @@
    "published": "2026-12-04T06:14:35+00:00",
    "tickers": [
     "HIMS",
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "Earnings",
    "sectors": [
@@ -4470,6 +4588,21 @@
    ]
   },
   {
+   "id": "09cfbd7bc7b2",
+   "headline": "'Narrow Medicare Glucose Monitor Proposal Hits Dexcom, Abbott'- Bloomberg",
+   "summary": "https://www.bloomberg.com/news/articles/2026-12-03/dexcom-abbott-fall-on-medicare-proposal-for-diabetes-devices",
+   "url": "https://finnhub.io/api/news?id=f40b4279d2ae6bd5feaf490ab6dac3b6218d076fbc855b266282106ed18b85b5",
+   "source": "Benzinga",
+   "published": "2026-12-03T14:24:57+00:00",
+   "tickers": [
+    "DXCM"
+   ],
+   "tag": "Policy",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
    "id": "ce40f5e52ee0",
    "headline": "Why Mixed Lupus Data Sent Biogen Stock Flying To Its Highest Point In 2026",
    "summary": "Biogen stock surged early Thursday despite mixed test results for its experimental lupus treatment, litifilimab.",
@@ -4756,6 +4889,21 @@
    "tag": "News",
    "sectors": [
     "biotech"
+   ]
+  },
+  {
+   "id": "84401302b38c",
+   "headline": "Stock Market Today: Anthropic Hits Record High as Cyber Stocks Soar, Bitcoin Slides",
+   "summary": "Anthropic hit a record and cybersecurity stocks jumped as Washington pushed post-quantum encryption, while bitcoin slid and the Nasdaq 100 rose 1.1%.",
+   "url": "https://finnhub.io/api/news?id=f58360a7a5ea490d428988a81fb404ddca4dd89fbb1ccdd7f65e578516645a40",
+   "source": "Benzinga",
+   "published": "2026-12-03T13:58:09+00:00",
+   "tickers": [
+    "DXCM"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
    ]
   },
   {
@@ -5558,6 +5706,21 @@
     "NVO"
    ],
    "tag": "M&A",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "a163110a846d",
+   "headline": "Natera Short Interest Climbs Following Q3 Results",
+   "summary": "Natera Inc. (NASDAQ:NTRA) short sellers added to their positions.Short interest rose 6.79% to 6.49 million shares as of the Nov. 13 settlement date, from 6.07 million at the Oct. 30 report. That is 4.61% of the float, a",
+   "url": "https://finnhub.io/api/news?id=6f370a0921851e0f097acf79bc488d1e24f5a40ac0bd203c2be248efafa6ed81",
+   "source": "Benzinga",
+   "published": "2026-12-03T12:00:15+00:00",
+   "tickers": [
+    "ABBV"
+   ],
+   "tag": "Earnings",
    "sectors": [
     "pharma"
    ]
@@ -35259,78 +35422,6 @@
    "tag": "News",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "0900ad5fbb51",
-   "headline": "Cogent Biosciences Wins FDA Approval for First New Stomach Cancer Treatment in Over 20 Years",
-   "summary": "The FDA approved Cogent Biosciences' EKITNA for advanced GIST after Phase 3 data showed a 50% lower risk of progression or death.",
-   "url": "https://finnhub.io/api/news?id=f6af071d6bef68d6c2f6505352ef6c8f809587b9d37d90cc095fb3dda2f797de",
-   "source": "Benzinga",
-   "published": "2026-11-24T14:15:55+00:00",
-   "tickers": [
-    "PFE"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "c6fd6123a90d",
-   "headline": "Menopause hormone therapy med popularity increases 141% compared to previous years",
-   "summary": "In June 2026, 4.9M menopause hormone therapy medications were dispensed to cisgender women in the U.S. between the ages of 40 and 74.",
-   "url": "https://www.statnews.com/2026/11/24/health-news-menopause-hormone-therapy-med-popularity-increases-141-percent/?utm_campaign=rss",
-   "source": "STAT",
-   "published": "2026-11-24T14:15:03+00:00",
-   "tickers": [],
-   "tag": "News",
-   "sectors": []
-  },
-  {
-   "id": "ba178cd1b790",
-   "headline": "Cardinal Health: The Middleman Is Buying Physician Practice Services",
-   "summary": "Analyst rates Cardinal Health a Strong Buy as higher-margin acquisitions lift profit; 2027 EPS guidance is $12.80-$13.00, though growth may moderate.",
-   "url": "https://finnhub.io/api/news?id=4afe6b8d03547ab62752502cdebb0a997586cbce9c17f5d7adaa307dff5daf8c",
-   "source": "SeekingAlpha",
-   "published": "2026-11-24T14:09:15+00:00",
-   "tickers": [
-    "CAH"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "pharmacy"
-   ]
-  },
-  {
-   "id": "8d3fa71c1167",
-   "headline": "Gilead Sciences Diversifies Beyond $21 Billion HIV Franchise: Analyst",
-   "summary": "William Blair initiates coverage on Gilead Sciences, citing durable HIV dominance, Biktarvy IP through 2036, and $2.8 billion anito-cel potential.",
-   "url": "https://finnhub.io/api/news?id=15c92ef5d45803c95b6c61e358aa6ab7f68f33941031c23661f415797a2ab899",
-   "source": "Benzinga",
-   "published": "2026-11-24T14:06:04+00:00",
-   "tickers": [
-    "GILD"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "aa9d4ea6ea40",
-   "headline": "ACCA and Enterprise Uzbekistan partner to advance AI and finance skills",
-   "summary": "The collaboration will support talent development, business growth, investment readiness, and global market access.",
-   "url": "https://finnhub.io/api/news?id=a50db4448c803b10c4795d148c681d910c0363f7ba0233a9e789edd1f73538dd",
-   "source": "Yahoo",
-   "published": "2026-11-24T14:04:19+00:00",
-   "tickers": [
-    "CNC",
-    "UNH"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "payers"
    ]
   }
  ]
