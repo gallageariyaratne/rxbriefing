@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-04T13:17:28.579869+00:00",
+ "updated": "2026-12-04T13:32:44.894777+00:00",
  "quotes": {
   "A": {
    "price": 181.73,
@@ -57,10 +57,6 @@
   "CAH": {
    "price": 268.23,
    "change_pct": -0.23
-  },
-  "CI": {
-   "price": 269.22,
-   "change_pct": -0.14
   },
   "CNC": {
    "price": 64.91,
@@ -242,6 +238,10 @@
    "price": 173.47,
    "change_pct": 1.13
   },
+  "RMD": {
+   "price": 235,
+   "change_pct": -0.6
+  },
   "RVMD": {
    "price": 186.43,
    "change_pct": 1.01
@@ -293,10 +293,6 @@
   "WAT": {
    "price": 484.15,
    "change_pct": 0.74
-  },
-  "XBI": {
-   "price": 164.62,
-   "change_pct": 0.2
   },
   "ZTS": {
    "price": 78.59,
@@ -918,6 +914,28 @@
  },
  "stories": [
   {
+   "id": "65e3e66197a5",
+   "headline": "\u2018Our partners need help\u2019: Why Blackstone is bankrolling Big Pharmas\u2019 R&D budgets",
+   "summary": "It\u2019s been a busy year for Blackstone Life Sciences (BXLS). As the life sciences private investment platform of Blackstone\u2014which touts itself as the world\u2019s leading alternative asset manager\u2014BXLS has financed some of the biggest deals in\u2026",
+   "url": "https://www.fiercebiotech.com/biotech/our-partners-need-help-why-blackstone-bankrolling-big-pharmas-rd-budgets",
+   "source": "Fierce Biotech",
+   "published": "2026-12-04T13:30:25.473754+00:00",
+   "tickers": [],
+   "tag": "News",
+   "sectors": []
+  },
+  {
+   "id": "0789f60f575a",
+   "headline": "New NIH proposal would get research in public much earlier",
+   "summary": "NIH chief Jay Bhattacharya announced that the agency would propose a policy requiring all grant recipients to post their findings online in free pre-print servers:",
+   "url": "https://www.statnews.com/2026/12/04/health-news-nih-proposal-would-get-research-in-public-much-earlier/?utm_campaign=rss",
+   "source": "STAT",
+   "published": "2026-12-04T13:16:31+00:00",
+   "tickers": [],
+   "tag": "News",
+   "sectors": []
+  },
+  {
    "id": "a735d191f78e",
    "headline": "\u2018Altruistic or opportunistic\u2019: Researchers shed light on how cancer cells fuel their survival",
    "summary": "A recent Nature Cancer study from the University of Southern Denmark challenged a longstanding theory of cancer growth, showing that cancer cells unable to produce dTMP tap surrounding cells to fuel their own proliferation.",
@@ -992,7 +1010,8 @@
    "source": "Yahoo",
    "published": "2026-12-04T12:00:00+00:00",
    "tickers": [
-    "MDT"
+    "MDT",
+    "RMD"
    ],
    "tag": "News",
    "sectors": [
@@ -1320,6 +1339,21 @@
    ]
   },
   {
+   "id": "97ad864290b2",
+   "headline": "LPP shares jump 8% after record third-quarter revenue and profit",
+   "summary": "Investing.com -- Shares in Polish fashion retailer LPP jumped more than 8% a day after the company reported record third-quarter revenue of 7.4 billion zlotys, up 21% year on year, driven by strong demand for its autumn collections and\u2026",
+   "url": "https://finnhub.io/api/news?id=bba4d28dde79a5ce4f273b86ce87d66b16be12a16f405c02bdfb543fdd398f94",
+   "source": "Yahoo",
+   "published": "2026-12-04T08:52:32+00:00",
+   "tickers": [
+    "NVS"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "3555dcf73495",
    "headline": "The 3 Highest-Yielding Dividend Stocks Among Ken Fisher\u2019s Top Holdings",
    "summary": "Key TakeawaysFisher Investments\u2019 13F for the quarter ended Sept. 30 shows that ExxonMobil, Morgan Stanley and UnitedHealth have the highest yields among its positions of 1% or more, at 2.",
@@ -1512,6 +1546,21 @@
     "VRTX"
    ],
    "tag": "Policy",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "1de0f815aa2a",
+   "headline": "Norwegian Air Shuttle (OB:NAS) Stock Could Trade Below Fair Value Today",
+   "summary": "Norwegian Air Shuttle has delivered a 47.6% gain over the past 5 years, which puts a spotlight on a simple question for you as a shareholder or potential buyer: Is the current share price at NOK 13.29 adequately supported by the airline's\u2026",
+   "url": "https://finnhub.io/api/news?id=2663da4009d7b57fa0eafffcc2f628d751f29c983c1e5046dd1d0d1d7b4bf0f1",
+   "source": "Yahoo",
+   "published": "2026-12-04T03:16:00+00:00",
+   "tickers": [
+    "NVS"
+   ],
+   "tag": "News",
    "sectors": [
     "pharma"
    ]
@@ -35399,141 +35448,6 @@
    "tag": "Analyst",
    "sectors": [
     "biotech"
-   ]
-  },
-  {
-   "id": "efb383c90706",
-   "headline": "Medtronic (MDT) Q2 Earnings: Taking a Look at Key Metrics Versus Estimates",
-   "summary": "While the top- and bottom-line numbers for Medtronic (MDT) give a sense of how the business performed in the quarter ended October 2026, it could be worth looking at how some of its key metrics compare to Wall Street estimates and\u2026",
-   "url": "https://finnhub.io/api/news?id=c0c9fbbd4690ae8ac6825c3693355e9f9d32edaf8c2b82c7ca8da63b19da1cd4",
-   "source": "Yahoo",
-   "published": "2026-11-24T13:30:03+00:00",
-   "tickers": [
-    "MDT"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "fd57b304b546",
-   "headline": "Waystar to Bring Revenue Cycle Intelligence to Google Cloud's Gemini for healthcare",
-   "summary": "Integration will enable providers to access Waystar's AI-powered analytics and key revenue cycle capabilities directly within Gemini for healthcare Waystar extends AltitudeAI\u2122 innovations through open-standard, interoperable workflows and\u2026",
-   "url": "https://www.prnewswire.com/news-releases/waystar-to-bring-revenue-cycle-intelligence-to-google-clouds-gemini-for-healthcare-302948898.html",
-   "source": "PR Newswire",
-   "published": "2026-11-24T13:30:00+00:00",
-   "tickers": [
-    "WAY"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "healthit"
-   ]
-  },
-  {
-   "id": "140e6440def7",
-   "headline": "Halozyme to Participate in the 9th Annual Evercore Healthcare Conference",
-   "summary": "SAN DIEGO, Nov. 24, 2026 /PRNewswire/ -- Halozyme Therapeutics, Inc. (Nasdaq: HALO) (\"Halozyme\") today announced that members of its executive leadership team will present and host investor meetings at the 9th Annual Evercore Healthcare\u2026",
-   "url": "https://www.prnewswire.com/news-releases/halozyme-to-participate-in-the-9th-annual-evercore-healthcare-conference-302948873.html",
-   "source": "PR Newswire",
-   "published": "2026-11-24T13:30:00+00:00",
-   "tickers": [
-    "HALO"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "1b0d70a44aef",
-   "headline": "Dexcom Announces Upcoming Conference Presentation",
-   "summary": "SAN DIEGO, November 24, 2026--DexCom, Inc. (NASDAQ:DXCM) today announced that management will present an update on the company at the Piper Sandler 38th Annual Healthcare Conference on Tuesday, December 1, 2026.",
-   "url": "https://finnhub.io/api/news?id=89328ea9f7d87e1c5a716e6a5b5f21365cfec27e469296f406e8d5cb0a4257b9",
-   "source": "Yahoo",
-   "published": "2026-11-24T13:30:00+00:00",
-   "tickers": [
-    "DXCM"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "50daf0995440",
-   "headline": "CVS Health Study Highlights GLP-1 Benefits and the Affordability Challenge",
-   "summary": "Real-world analysis finds better outcomes and lower medical spending, but current prices limit the full economic valueOriginally published on Company NewsroomWOONSOCKET, RI / ACCESS Newswire / November 24, 2026 / released new research\u2026",
-   "url": "https://finnhub.io/api/news?id=20f6387cae735235caaeaaa772dc47404b41c7b2d535ae91a687aa5fc1edaddc",
-   "source": "Yahoo",
-   "published": "2026-11-24T13:30:00+00:00",
-   "tickers": [
-    "CVS"
-   ],
-   "tag": "GLP-1",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "49b81284923f",
-   "headline": "Halozyme to Participate in the 9th Annual Evercore Healthcare Conference",
-   "summary": "Halozyme Therapeutics, Inc. (Nasdaq: HALO) (\"Halozyme\") today announced that members of its executive leadership team will present and host investor meetings at the 9th Annual Evercore Healthcare Conference.",
-   "url": "https://finnhub.io/api/news?id=e370f1406b686c75dee844f72f6d3fa3508609f1525e38f62864b65e1386dd57",
-   "source": "Yahoo",
-   "published": "2026-11-24T13:30:00+00:00",
-   "tickers": [
-    "HALO"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "7b5d12b550be",
-   "headline": "CRISPR Therapeutics to Present at Upcoming Investor Conferences",
-   "summary": "ZUG, Switzerland and BOSTON, Nov. 24, 2026 (GLOBE NEWSWIRE) -- CRISPR Therapeutics (Nasdaq: CRSP) today announced that it will participate in the following investor conferences: Piper Sandler 38th Annual Healthcare ConferenceDate:\u2026",
-   "url": "https://finnhub.io/api/news?id=dd0a0e5ed3ed2f2562c34fc86228999e90379e7418f95d9878915aef9e10d192",
-   "source": "Yahoo",
-   "published": "2026-11-24T13:30:00+00:00",
-   "tickers": [
-    "CRSP"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "f895be3a782d",
-   "headline": "Waystar to Bring Revenue Cycle Intelligence to Google Cloud's Gemini for healthcare",
-   "summary": "Waystar (Nasdaq: WAY), a provider of leading healthcare payment software, today announced it will expand access for providers to AI-powered revenue cycle solutions and intelligence through its integration with Google Cloud's new Gemini\u2026",
-   "url": "https://finnhub.io/api/news?id=904b5f568e9a6c12f1164e35c22c7c56c1d522de27875f75426c5c7f1fa0f611",
-   "source": "Yahoo",
-   "published": "2026-11-24T13:30:00+00:00",
-   "tickers": [
-    "WAY"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "healthit"
-   ]
-  },
-  {
-   "id": "1c940a1b25dd",
-   "headline": "Agilent Technologies, Inc. Q4 2026 Earnings Call Summary",
-   "summary": "Moby summary of Agilent Technologies, Inc.'s Q4 2026 earnings call",
-   "url": "https://finnhub.io/api/news?id=e6234afd663305757748e92ecabcccc863b4a3c6b7d6680de2269fe607406f31",
-   "source": "Yahoo",
-   "published": "2026-11-24T13:30:00+00:00",
-   "tickers": [
-    "A"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "tools"
    ]
   }
  ]
