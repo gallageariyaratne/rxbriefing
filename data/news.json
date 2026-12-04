@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-04T00:17:46.187189+00:00",
+ "updated": "2026-12-04T00:33:13.136277+00:00",
  "quotes": {
   "A": {
    "price": 181.73,
@@ -73,10 +73,6 @@
   "CYTK": {
    "price": 63.5,
    "change_pct": 0.11
-  },
-  "DGX": {
-   "price": 264.55,
-   "change_pct": -1.81
   },
   "DHR": {
    "price": 228.38,
@@ -190,10 +186,6 @@
    "price": 1054.86,
    "change_pct": -0.04
   },
-  "MDGL": {
-   "price": 452.89,
-   "change_pct": 1.41
-  },
   "MDT": {
    "price": 92.97,
    "change_pct": -1.68
@@ -273,6 +265,10 @@
   "VEEV": {
    "price": 267.48,
    "change_pct": -1.73
+  },
+  "VKTX": {
+   "price": 34.49,
+   "change_pct": -0.4
   },
   "VRTX": {
    "price": 532.75,
@@ -906,6 +902,21 @@
  },
  "stories": [
   {
+   "id": "fe51dfc58476",
+   "headline": "Humana, Ochsner Health team up for prior authorization pilot",
+   "summary": "Humana is teaming up with Ochsner Health for a new pilot that aims to simplify prior authorization.",
+   "url": "https://www.fiercehealthcare.com/payers/humana-ochsner-health-team-prior-authorization-pilot",
+   "source": "Fierce Healthcare",
+   "published": "2026-12-04T00:31:09.704117+00:00",
+   "tickers": [
+    "HUM"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
    "id": "a7018e7dde09",
    "headline": "Collaboration, data access: Takeaways from the 2026 Fierce Health Payer Summit",
    "summary": "Health insurance executives, provider leaders and more descended on Orlando this week for the Fierce Health Payer Summit.",
@@ -928,6 +939,21 @@
    "sectors": []
   },
   {
+   "id": "4401256483e2",
+   "headline": "Bristol Myers Squibb (BMY) Pushes Further Into Idiopathic Pulmonary Fibrosis",
+   "summary": "Bristol Myers Squibb (NYSE:BMY) highlighted investigational therapy admilparant (BMS-986278) as a potential new option for idiopathic pulmonary fibrosis treatment. The drug candidate is part of the group\u2019s expanding antifibrotic\u2026",
+   "url": "https://finnhub.io/api/news?id=a6615c1aad0ed29ede8fba74b26b0d7ad9f59cc2e9066573a34af65093c547bb",
+   "source": "Yahoo",
+   "published": "2026-12-03T23:17:49+00:00",
+   "tickers": [
+    "BMY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "52bcbc33ec2e",
    "headline": "Veeva Systems (NYSE:VEEV) Falls After Inline Quarter as Flat Q4 Sales Outlook Weighs",
    "summary": "Veeva Q3 results matched estimates, but shares dropped 9% after hours on a flat Q4 sales outlook, sparking near-term growth concerns.",
@@ -940,6 +966,21 @@
    "tag": "Earnings",
    "sectors": [
     "healthit"
+   ]
+  },
+  {
+   "id": "9db12e96c506",
+   "headline": "Cooper Cos. CEO Search Continues as Revenue Outlook Falls Short",
+   "summary": "The company has had a zig-zag experience after being named a Barron\u2019s stock pick in August.",
+   "url": "https://finnhub.io/api/news?id=eeb4bf7e3af4263a725faf975a16392240e5a75ddb392bc17949f20db28bbc52",
+   "source": "Yahoo",
+   "published": "2026-12-03T22:56:00+00:00",
+   "tickers": [
+    "JNJ"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -967,6 +1008,36 @@
    "tickers": [],
    "tag": "M&A",
    "sectors": []
+  },
+  {
+   "id": "2d9d3ab20341",
+   "headline": "Should Phase 3 Lupus Data Require Action From Bristol Myers Squibb (BMY) Investors?",
+   "summary": "Bristol Myers Squibb reported topline Phase 3 data in late November 2026 showing Sotyktu met the primary endpoint in POETYK SLE-1 for moderate to severe systemic lupus erythematosus, while POETYK SLE-2 showed consistent numerical benefits\u2026",
+   "url": "https://finnhub.io/api/news?id=1e0307c9ece57c37c65a506d907abf9f4dba3c63cb6fa3e526aadab3ad6dba04",
+   "source": "Yahoo",
+   "published": "2026-12-03T22:11:39+00:00",
+   "tickers": [
+    "BMY"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "a6b90bae6819",
+   "headline": "Veeva (VEEV) Q3 Earnings: Taking a Look at Key Metrics Versus Estimates",
+   "summary": "Although the revenue and EPS for Veeva (VEEV) give a sense of how its business performed in the quarter ended October 2026, it might be worth considering how some key metrics compare with Wall Street estimates and the year-ago numbers.",
+   "url": "https://finnhub.io/api/news?id=563cb105aee4bd406187b8235239c2d5b673603932514f0cc3922b37a66e17d7",
+   "source": "Yahoo",
+   "published": "2026-12-03T22:00:02+00:00",
+   "tickers": [
+    "VEEV"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "healthit"
+   ]
   },
   {
    "id": "43e6916b0917",
@@ -1118,6 +1189,21 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "c6ee324b475d",
+   "headline": "Veeva Systems (VEEV) Surpasses Q3 Earnings and Revenue Estimates",
+   "summary": "Veeva (VEEV) delivered earnings and revenue surprises of +3.00% and +2.10%, respectively, for the quarter ended October 2026. Do the numbers hold clues to what lies ahead for the stock?",
+   "url": "https://finnhub.io/api/news?id=2cd2b7f5666560b8c68d65eb7f471980fcac209140d6e173befdd8dca9b10304",
+   "source": "Yahoo",
+   "published": "2026-12-03T21:20:03+00:00",
+   "tickers": [
+    "VEEV"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "healthit"
    ]
   },
   {
@@ -4013,6 +4099,21 @@
    "tag": "FDA",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "fdbfe37823e8",
+   "headline": "Viking Therapeutics (VKTX) Stock Looks Fairly Priced As Its Five Year Run Continues",
+   "summary": "Viking Therapeutics has seen sharp swings over the years, and the share price now sits at a level that puts the focus squarely on whether the underlying cash flows can support it. With sentiment often shifting quickly around biotech\u2026",
+   "url": "https://finnhub.io/api/news?id=a8f12cea4883ad8b3516c00b418401e58be2746265690b46f84a86eeca00a371",
+   "source": "Yahoo",
+   "published": "2026-12-03T11:10:10+00:00",
+   "tickers": [
+    "VKTX"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -36023,79 +36124,6 @@
    "tag": "News",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "eddf85fbf494",
-   "headline": "This Healthcare Stock Just Raised Its Dividend by 3.5%",
-   "summary": "Merck raised its quarterly dividend by 3.5% to $0.88 per share, extending 15 consecutive years of increases.",
-   "url": "https://finnhub.io/api/news?id=3ebd067fe0cf026a8d8b3ab6893eb538818e0a4ab662917ffbee8fe55bae6c36",
-   "source": "Yahoo",
-   "published": "2026-11-24T00:30:02+00:00",
-   "tickers": [
-    "MRK"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "20312f54a94f",
-   "headline": "Hims & Hers Sinks 17% in a Week as BofA Cuts Its Target to $21. Is It Time to Load Up?",
-   "summary": "Key TakeawaysHims & Hers shares fell 17% in a week as Bank of America cut its target to $21 after Kentucky refused to allow compounding of six peptides. Growth runs through Eli Lilly\u2019s and Novo Nordisk\u2019s branded weight-loss drugs, which\u2026",
-   "url": "https://finnhub.io/api/news?id=2bdd7cbc8253a4399a38e12529913ae092bf075f398b18781798e09276acc7ac",
-   "source": "Yahoo",
-   "published": "2026-11-24T00:22:10+00:00",
-   "tickers": [
-    "HIMS",
-    "LLY",
-    "NVO"
-   ],
-   "tag": "GLP-1",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "1b7820af89f5",
-   "headline": "STAT+: Medicare estimates $9.2 billion in savings from third round of negotiated drug prices",
-   "summary": "The Trump administration said that the federal government will save $9.2 billion on drugs purchased through Medicare next year as a result of price negotiations.",
-   "url": "https://www.statnews.com/2026/11/23/medicare-drug-price-negotiations-announcement-third-round/?utm_campaign=rss",
-   "source": "STAT",
-   "published": "2026-11-24T00:19:48+00:00",
-   "tickers": [],
-   "tag": "Policy",
-   "sectors": []
-  },
-  {
-   "id": "9c2843a4a806",
-   "headline": "3 Founder Led Stocks With Earnings Growth Up To 36%",
-   "summary": "When a single executive change at Nvidia helps trigger the best day for US stocks since 2025, founder leadership clearly still commands the market\u2019s attention. Investors are rewarding companies where the person in charge has real skin in\u2026",
-   "url": "https://finnhub.io/api/news?id=cb5ad89975f3da3e1db3286b938078a640740d34e1e5c083ed1976e7aebd3d62",
-   "source": "Yahoo",
-   "published": "2026-11-24T00:19:08+00:00",
-   "tickers": [
-    "KRYS"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "e69eb82b4b75",
-   "headline": "What Microsoft (MSFT)'s Enterprise AI Partnerships Mean For Shareholders",
-   "summary": "Recent announcements from partners such as Danaher, V2X, Audi and Intel show Microsoft products like Azure, Foundry, Fabric and EMIB-based Azure hardware being embedded deeper into mission operations, scientific instruments and workplace\u2026",
-   "url": "https://finnhub.io/api/news?id=a0bf40cb2c71ceebbbe64eb60b060782227959c745b969a95336ac9adf0a8cdc",
-   "source": "Yahoo",
-   "published": "2026-11-24T00:17:43+00:00",
-   "tickers": [
-    "DHR"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "tools"
    ]
   }
  ]
