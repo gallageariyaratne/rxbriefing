@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-04T09:02:53.524102+00:00",
+ "updated": "2026-12-04T09:17:35.080427+00:00",
  "quotes": {
   "A": {
    "price": 181.73,
@@ -69,10 +69,6 @@
   "CRL": {
    "price": 359.54,
    "change_pct": -0.83
-  },
-  "CRSP": {
-   "price": 47.27,
-   "change_pct": 0.7
   },
   "CVS": {
    "price": 85.31,
@@ -321,6 +317,10 @@
   "XBI": {
    "price": 164.62,
    "change_pct": 0.2
+  },
+  "ZTS": {
+   "price": 78.59,
+   "change_pct": 0.76
   }
  },
  "tickers": {
@@ -991,6 +991,21 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "5181c54af3b1",
+   "headline": "Cytokinetics (CYTK) Could Be 42% Below Fair Value If Myqorzo Growth Holds",
+   "summary": "Cytokinetics (CYTK) is preparing for its appearance at the Piper Sandler 38th Annual Healthcare Conference on December 1, with investor attention focused on Myqorzo and the broader hypertrophic cardiomyopathy franchise. Recent trading has\u2026",
+   "url": "https://finnhub.io/api/news?id=d30cd10776f8d0a85f5dd5e99ab79ff3cc76abfb0a6c56415351964e12ab63fd",
+   "source": "Yahoo",
+   "published": "2026-12-04T06:17:08+00:00",
+   "tickers": [
+    "CYTK"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -36432,93 +36447,6 @@
    "tag": "News",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "5223304b29e3",
-   "headline": "Teva Pharmaceutical: I'm Staying Cautious Despite Its Progress",
-   "summary": "The bear case on Teva Pharmaceutical Industries Limited: risk/reward seen as unattractive; Q3 revenue fell 1.8%, though Ajovy, Uzedy and Austedo sales grew.",
-   "url": "https://finnhub.io/api/news?id=e63971e180eee357f0278495a584edba94a848dd00a2f341f057dccee537532d",
-   "source": "SeekingAlpha",
-   "published": "2026-11-24T09:15:08+00:00",
-   "tickers": [
-    "ABBV",
-    "AZN",
-    "BMY",
-    "JNJ",
-    "MRK",
-    "NBIX",
-    "NVS",
-    "SNY",
-    "TAK",
-    "TGTX"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "7127236f8d8e",
-   "headline": "JetBlue Airways To Rally Over 51%? Here Are 10 Top Analyst Forecasts For Tuesday",
-   "summary": "Analysts cut targets for CrowdStrike, Zscaler and Zoom; raised targets for AIM, Sky Harbour, Agilent and JetBlue, which was upgraded.",
-   "url": "https://finnhub.io/api/news?id=5d2c0ae9b606f745eb9f29c6e639ab9fde8b180a3b08e825ae901e681d8ae5b5",
-   "source": "Benzinga",
-   "published": "2026-11-24T09:09:54+00:00",
-   "tickers": [
-    "A"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "5bb3c8d7b6b9",
-   "headline": "Jim Cramer: Vertex Pharmaceuticals Is \u2018Sensational\u2019, Recommends Buying This Tech Stock",
-   "summary": "Jim Cramer favors Applied Materials and biotech leaders Vertex, Amgen and Regeneron, but says Robinhood is overpriced and should retreat.",
-   "url": "https://finnhub.io/api/news?id=4293121d75ba56dc7ed22febc9e0a593ef2777fcacad2560f1e40490001415bf",
-   "source": "Benzinga",
-   "published": "2026-11-24T09:09:41+00:00",
-   "tickers": [
-    "AMGN",
-    "REGN",
-    "VRTX"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "ea66e8313903",
-   "headline": "Insulet Affirms FY2026 Adj EPS expected to be more than $6.46 vs $6.46 Est; Affirms FY2026 Sales Guidance of $3.277B-$3.304B vs $3.289B Est",
-   "summary": "Insulet (NASDAQ:PODD) affirms FY2026 expected to be more than $6.46 vs $6.46 Est. affirms FY2026 sales outlook from $3.277 billion-$3.304 billion to $3.277 billion-$3.304 billion vs $3.289 billion estimate.",
-   "url": "https://finnhub.io/api/news?id=17f16aad784a97844bf2df3e5a612db794f39331aeb7dcadd91efde1e73dc369",
-   "source": "Benzinga",
-   "published": "2026-11-24T09:09:38+00:00",
-   "tickers": [
-    "PODD"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "d2e0842ba555",
-   "headline": "Sanofi Fuels Long-Term Growth Ambitions With Massive $41 Billion Insmed Acquisition",
-   "summary": "Sanofi agrees to acquire Insmed for $41 billion in cash, expanding its respiratory disease portfolio.",
-   "url": "https://finnhub.io/api/news?id=31dccac2007849ab736b40db56b202b8a5dcd194edde9bdc1c98ff56b5038bdb",
-   "source": "Benzinga",
-   "published": "2026-11-24T09:01:40+00:00",
-   "tickers": [
-    "INSM",
-    "SNY"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "biotech"
    ]
   }
  ]
