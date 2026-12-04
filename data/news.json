@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-04T00:33:13.136277+00:00",
+ "updated": "2026-12-04T00:55:59.403645+00:00",
  "quotes": {
   "A": {
    "price": 181.73,
@@ -241,6 +241,10 @@
   "RVMD": {
    "price": 186.43,
    "change_pct": 1.01
+  },
+  "SMMT": {
+   "price": 28.32,
+   "change_pct": 2.28
   },
   "SNY": {
    "price": 54.12,
@@ -969,6 +973,21 @@
    ]
   },
   {
+   "id": "af44b8d98164",
+   "headline": "Why Pharma Stocks Might Not Get Another Break on Drug Prices",
+   "summary": "Democratic control of the next Congress could drive a renewed focus on drug prices, whether in the form of investigations or proposed legislation.",
+   "url": "https://finnhub.io/api/news?id=46309affffb40f4dd8967ee13cf0548fb8bbf2a985ffb616a736317e5fd419b5",
+   "source": "Yahoo",
+   "published": "2026-12-03T23:00:00+00:00",
+   "tickers": [
+    "PFE"
+   ],
+   "tag": "Policy",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "9db12e96c506",
    "headline": "Cooper Cos. CEO Search Continues as Revenue Outlook Falls Short",
    "summary": "The company has had a zig-zag experience after being named a Barron\u2019s stock pick in August.",
@@ -1008,6 +1027,36 @@
    "tickers": [],
    "tag": "M&A",
    "sectors": []
+  },
+  {
+   "id": "dc2a4ac1d840",
+   "headline": "Cboe Global Markets Announces Election of Japan Mehta and Thomas Stoddard to Board of Directors",
+   "summary": "Cboe Global Markets, Inc. (Cboe: CBOE), a leading global markets operator and pioneer in equity and index derivatives, today announced its Board of Directors elected Japan Mehta, Chief Information Officer of Humana Inc., and Thomas\u2026",
+   "url": "https://finnhub.io/api/news?id=4719fe87d5f9d02438cf9591e5a95581217b5f15674d86716e2c8b0bb3431329",
+   "source": "Yahoo",
+   "published": "2026-12-03T22:30:00+00:00",
+   "tickers": [
+    "HUM"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
+   "id": "eb9a5b5ca8dc",
+   "headline": "Could Pfizer Stock Double by 2031? Here's What It Would Take",
+   "summary": "The company\u2019s impending patent cliffs look priced in.",
+   "url": "https://finnhub.io/api/news?id=d58a9029ca043a6681c611e0af5209b218a96dc35ec3d624bc09f8f657677cc7",
+   "source": "Yahoo",
+   "published": "2026-12-03T22:20:02+00:00",
+   "tickers": [
+    "PFE"
+   ],
+   "tag": "Legal",
+   "sectors": [
+    "pharma"
+   ]
   },
   {
    "id": "2d9d3ab20341",
@@ -1067,6 +1116,21 @@
    "tag": "Earnings",
    "sectors": [
     "healthit"
+   ]
+  },
+  {
+   "id": "ad48fd0577b7",
+   "headline": "Stock Market Today: Dow Slips, Nasdaq Holds Its Winnings; Encryption Fears Spread To Big Banks (Live Coverage)",
+   "summary": "Futures tumbled while bitcoin dived on new encryption fears, but cybersecurity stocks soared. Nvidia CEO Jensen Huang faces a Senate hearing.",
+   "url": "https://finnhub.io/api/news?id=2977ed3ca6a4bdac8641e70de9000a3775824ea23dead1126fc8b04b46f2ce0a",
+   "source": "Yahoo",
+   "published": "2026-12-03T21:42:24+00:00",
+   "tickers": [
+    "BIIB"
+   ],
+   "tag": "Policy",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -1157,6 +1221,21 @@
    "tag": "M&A",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "7fc87d368014",
+   "headline": "Top Analyst Reports for Eli Lilly, Mastercard & Marvell",
+   "summary": "Eli Lilly, Mastercard and Marvell outpace their industries as GLP-1 drug demand, digital payment adoption and AI infrastructure fuel their growth prospects.",
+   "url": "https://finnhub.io/api/news?id=fb38bbb5022fcdd36140c6b2a43fbdb0adecd22ec277d3004d5032a7d72e9a00",
+   "source": "Yahoo",
+   "published": "2026-12-03T21:26:00+00:00",
+   "tickers": [
+    "CAH"
+   ],
+   "tag": "GLP-1",
+   "sectors": [
+    "pharmacy"
    ]
   },
   {
@@ -1388,6 +1467,21 @@
    "tag": "Analyst",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "b984bd6c2545",
+   "headline": "Could Summit Therapeutics Become a $40 Billion Company by 2031?",
+   "summary": "Ivonescimab just beat Keytruda in a global Phase 3 trial, but Summit's path to $40 billion by 2031 isn\u2019t a sure bet.",
+   "url": "https://finnhub.io/api/news?id=06e55999ed269edac875f9477cc4c84a00d7cf12802e9e5d7d527457da36b8af",
+   "source": "Yahoo",
+   "published": "2026-12-03T20:33:02+00:00",
+   "tickers": [
+    "SMMT"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -4483,7 +4577,8 @@
    "source": "Yahoo",
    "published": "2026-12-03T08:56:08+00:00",
    "tickers": [
-    "MRK"
+    "MRK",
+    "SMMT"
    ],
    "tag": "News",
    "sectors": [
@@ -36109,21 +36204,6 @@
    "tag": "Earnings",
    "sectors": [
     "tools"
-   ]
-  },
-  {
-   "id": "75cd64d38301",
-   "headline": "ValuEngine Weekly Market Commentary: Bear Market For Nasdaq-100 Headlines Historic Weekly Meltdown",
-   "summary": "U.S. equity markets experienced a sharp and broad-based selloff this week, with all major ETFs and sector benchmarks posting significant declines.",
-   "url": "https://finnhub.io/api/news?id=369b3937d721260ebe6829513943004ecdbe129e99c74ee587455a53ac8ff1ad",
-   "source": "SeekingAlpha",
-   "published": "2026-11-24T00:35:00+00:00",
-   "tickers": [
-    "REGN"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
