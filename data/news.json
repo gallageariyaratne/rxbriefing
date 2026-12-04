@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-04T02:17:41.625070+00:00",
+ "updated": "2026-12-04T02:32:42.954444+00:00",
  "quotes": {
   "A": {
    "price": 181.73,
@@ -146,6 +146,10 @@
    "price": 431.75,
    "change_pct": -0.11
   },
+  "ICLR": {
+   "price": 211.76,
+   "change_pct": 0.12
+  },
   "IDXX": {
    "price": 712.04,
    "change_pct": -1.23
@@ -282,6 +286,10 @@
    "price": 313.65,
    "change_pct": -0.73
   },
+  "TAK": {
+   "price": 22.65,
+   "change_pct": 1.21
+  },
   "TECH": {
    "price": 72.99,
    "change_pct": 0.15
@@ -313,10 +321,6 @@
   "XBI": {
    "price": 164.62,
    "change_pct": 0.2
-  },
-  "ZTS": {
-   "price": 78.59,
-   "change_pct": 0.76
   }
  },
  "tickers": {
@@ -934,6 +938,51 @@
  },
  "stories": [
   {
+   "id": "76e419b3373a",
+   "headline": "Bristol Myers Squibb Opens New Flagship Science Facility in San Diego",
+   "summary": "PRINCETON, N.J., December 04, 2026--Bristol Myers Squibb Opens New Flagship Science Facility in San Diego",
+   "url": "https://finnhub.io/api/news?id=d5bf84d4c0e0144a63ee6b23b5bf2bd644d81d358dfafda4fdc109af59cbac01",
+   "source": "Yahoo",
+   "published": "2026-12-04T01:28:00+00:00",
+   "tickers": [
+    "BMY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "9be3c95f02d4",
+   "headline": "Veeva Systems Inc. Announces Fiscal 2027 Third Quarter Results",
+   "summary": "",
+   "url": "https://finnhub.io/api/news?id=521cdb94655089113873d99ca8d3722d27fadf0feb478818399aed410411f1fb",
+   "source": "Fintel",
+   "published": "2026-12-04T01:18:39+00:00",
+   "tickers": [
+    "VEEV"
+   ],
+   "tag": "News",
+   "sectors": [
+    "healthit"
+   ]
+  },
+  {
+   "id": "6be7c5a4fa5b",
+   "headline": "Veeva Systems Q3 Earnings Call Highlights",
+   "summary": "Veeva Systems (NYSE:VEEV) reported fiscal third-quarter revenue of $953 million and non-GAAP operating income of $435 million, with both results ahead of the company\u2019s guidance, CEO Peter Gassner said during its earnings call. The call\u2026",
+   "url": "https://finnhub.io/api/news?id=78f0b7fe30f40bbe526569d2988a6c3819a6e98073b3d880170c372b488a441a",
+   "source": "Yahoo",
+   "published": "2026-12-04T01:14:55+00:00",
+   "tickers": [
+    "VEEV"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "healthit"
+   ]
+  },
+  {
    "id": "fe51dfc58476",
    "headline": "Humana, Ochsner Health team up for prior authorization pilot",
    "summary": "Humana is teaming up with Ochsner Health for a new pilot that aims to simplify prior authorization.",
@@ -946,6 +995,21 @@
    "tag": "News",
    "sectors": [
     "payers"
+   ]
+  },
+  {
+   "id": "ad03e66622f8",
+   "headline": "Veeva Systems Inc (VEEV) Q3 2027 Earnings Call Highlights: Revenue Tops $953 Million as AI and ...",
+   "summary": "AI-generated: Veeva Systems Inc (VEEV) beat guidance with $953 million in revenue and $435 million in non-GAAP operating income, while flagging rapid Falcon AI momentum and a landmark IQVIA clinical partnership",
+   "url": "https://finnhub.io/api/news?id=8e4c44049626f9b6dbe41964266d87c849f7398c7a164f4d9c3913f9cb532c79",
+   "source": "Yahoo",
+   "published": "2026-12-04T00:20:37+00:00",
+   "tickers": [
+    "VEEV"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "healthit"
    ]
   },
   {
@@ -1686,6 +1750,7 @@
    "published": "2026-12-03T20:16:51+00:00",
    "tickers": [
     "NVS",
+    "TAK",
     "VRTX"
    ],
    "tag": "FDA",
@@ -4253,6 +4318,21 @@
    "tag": "News",
    "sectors": [
     "payers"
+   ]
+  },
+  {
+   "id": "29617c3cb2da",
+   "headline": "ICON 2026 Global Biotech Survey Finds Biotech Early Development Bottlenecks Differ by Region, and Persist Even for the Most Experienced Teams",
+   "summary": "DUBLIN, December 03, 2026--ICON plc (NASDAQ: ICLR), a world-leading clinical research organisation, today released findings from its latest biotech sector survey gathering insights on early-stage drug development and funding challenges.\u2026",
+   "url": "https://finnhub.io/api/news?id=66374a6c787df24afcbba86991bde2861d1d652b9156c3376b73062264bd6b86",
+   "source": "Yahoo",
+   "published": "2026-12-03T13:00:00+00:00",
+   "tickers": [
+    "ICLR"
+   ],
+   "tag": "News",
+   "sectors": [
+    "tools"
    ]
   },
   {
@@ -36670,21 +36750,6 @@
    "tag": "M&A",
    "sectors": [
     "biotech"
-   ]
-  },
-  {
-   "id": "3335aaae99f7",
-   "headline": "Novartis (SWX:NOVN) Posted Positive Phase III ORION 4 Results In ASCVD",
-   "summary": "Novartis (SWX:NOVN) reported positive topline Phase III ORION-4 results for Leqvio in patients with established ASCVD. The trial, a large cardiovascular outcomes study, found Leqvio reduced major adverse cardiovascular events in secondary\u2026",
-   "url": "https://finnhub.io/api/news?id=b7aa4ffa66c6263ec2a5489ce3959505075a4abf098299557fc640c49d900b7c",
-   "source": "Yahoo",
-   "published": "2026-11-24T02:17:15+00:00",
-   "tickers": [
-    "NVS"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
