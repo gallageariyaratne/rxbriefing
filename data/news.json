@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-04T02:32:42.954444+00:00",
+ "updated": "2026-12-04T02:47:34.668824+00:00",
  "quotes": {
   "A": {
    "price": 181.73,
@@ -37,6 +37,10 @@
   "BDX": {
    "price": 215.12,
    "change_pct": -0.34
+  },
+  "BEAM": {
+   "price": 28.51,
+   "change_pct": 2.63
   },
   "BIIB": {
    "price": 308.25,
@@ -317,10 +321,6 @@
   "WAT": {
    "price": 484.15,
    "change_pct": 0.74
-  },
-  "XBI": {
-   "price": 164.62,
-   "change_pct": 0.2
   }
  },
  "tickers": {
@@ -2336,6 +2336,7 @@
    "source": "Yahoo",
    "published": "2026-12-03T16:36:22+00:00",
    "tickers": [
+    "INSM",
     "SNY"
    ],
    "tag": "News",
@@ -3000,6 +3001,7 @@
    "source": "Yahoo",
    "published": "2026-12-03T15:30:09+00:00",
    "tickers": [
+    "BEAM",
     "REGN"
    ],
    "tag": "Earnings",
@@ -3021,6 +3023,21 @@
    "tag": "Earnings",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "2e9d69004ddf",
+   "headline": "Alkermes (ALKS) Up 13.2% Since Last Earnings Report: Can It Continue?",
+   "summary": "Alkermes (ALKS) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
+   "url": "https://finnhub.io/api/news?id=ef295bc1e723a52a57ee1883bb34f569ca47576d1f5bdf1848b78cbc6d4326c6",
+   "source": "Yahoo",
+   "published": "2026-12-03T15:30:06+00:00",
+   "tickers": [
+    "INSM"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -3131,6 +3148,21 @@
    "tag": "Analyst",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "0b25d9f724a7",
+   "headline": "Has Beam Therapeutics (BEAM) Fallen Far Enough To Be A Bargain?",
+   "summary": "Beam Therapeutics has bounced around in recent years, and with the stock last closing at US$27.78, investors are asking whether that price still lines up with what its sales can reasonably support. The question now is whether the recent\u2026",
+   "url": "https://finnhub.io/api/news?id=1c9937892bc703c9faf33a2b2d14d3ba6b1eb90260a3954d50cf01aeea9332ad",
+   "source": "Yahoo",
+   "published": "2026-12-03T15:11:19+00:00",
+   "tickers": [
+    "BEAM"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -3571,6 +3603,7 @@
    "source": "Yahoo",
    "published": "2026-12-03T14:22:36+00:00",
    "tickers": [
+    "INSM",
     "SNY"
    ],
    "tag": "News",
@@ -4418,6 +4451,7 @@
    "source": "Yahoo",
    "published": "2026-12-03T12:30:03+00:00",
    "tickers": [
+    "INSM",
     "SNY"
    ],
    "tag": "News",
@@ -5342,6 +5376,21 @@
     "GSK"
    ],
    "tag": "Analyst",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "557df81974a8",
+   "headline": "FTSE 100 today: Stocks up after record close above Feb peak, miners lead",
+   "summary": "Investing.com -- British stocks rose on Thursday as stronger metals prices lifted miners, extending a rally after Wednesday\u2019s record close of 10,924.10, which topped the previous closing high of 10,910.55 set on Feb. 27.",
+   "url": "https://finnhub.io/api/news?id=92c77402a7b78ad7df4daa0d12759c4fcfcc049e8b29e4cbffe234ea207030d8",
+   "source": "Yahoo",
+   "published": "2026-12-03T08:52:08+00:00",
+   "tickers": [
+    "GSK"
+   ],
+   "tag": "News",
    "sectors": [
     "pharma"
    ]
@@ -36732,22 +36781,6 @@
     "RVMD"
    ],
    "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "9c5608e76710",
-   "headline": "Sanofi Agrees To Acquire Insmed At $175 Per Share, $41.0B In Cash, Adding Brinsupri, Arikayce And Phase 3 TPIP To Respiratory Portfolio; Deal Expected EPS Accretive By End Of 2028",
-   "summary": "Sanofi to acquire Insmed in strategic step that strengthens long-term futureInsmed is a transformative acquisition providing strong strategic fit that complements Sanofi's immunology and rare disease portfolioSanofi",
-   "url": "https://finnhub.io/api/news?id=f925b67952e241d6b02233f1fe5e90ebdcf7c013bb27b4a02641f89bcf9cd2ca",
-   "source": "Benzinga",
-   "published": "2026-11-24T02:43:15+00:00",
-   "tickers": [
-    "INSM",
-    "SNY"
-   ],
-   "tag": "M&A",
    "sectors": [
     "biotech"
    ]
