@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-05T22:02:01.742652+00:00",
+ "updated": "2026-12-05T22:16:54.777098+00:00",
  "quotes": {
   "ABBV": {
    "price": 289.55,
@@ -54,6 +54,10 @@
    "price": 11.15,
    "change_pct": 0.18
   },
+  "CI": {
+   "price": 273.82,
+   "change_pct": 1.71
+  },
   "CNC": {
    "price": 65.27,
    "change_pct": 0.55
@@ -89,10 +93,6 @@
   "GILD": {
    "price": 174.92,
    "change_pct": 1.82
-  },
-  "GSK": {
-   "price": 51.88,
-   "change_pct": 1.03
   },
   "HUM": {
    "price": 429.61,
@@ -785,6 +785,21 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "177bbd9a6221",
+   "headline": "How Many Shares of UnitedHealth or Cigna Pay $1,000 a Month in Dividends?",
+   "summary": "Key TakeawaysAt today\u2019s prices, 1,294 shares of UnitedHealth Group (about $468,600) or 1,924 shares of Cigna Group (about $526,800) pay $1,000 a month in dividends. UnitedHealth\u2019s 2.",
+   "url": "https://finnhub.io/api/news?id=6c21b9b7e7a698e1a1459aeba851f214de693dcf7f2feaaf0287c971111426de",
+   "source": "Yahoo",
+   "published": "2026-12-05T21:35:30+00:00",
+   "tickers": [
+    "CI"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
+   ]
+  },
   {
    "id": "6122a91dcd5f",
    "headline": "Bruker: 3 Key Takeaways for Long-Term Investors",
@@ -32644,52 +32659,6 @@
    "tickers": [],
    "tag": "News",
    "sectors": []
-  },
-  {
-   "id": "39ffda8b879e",
-   "headline": "Why Is UnitedHealth Group (UNH) In Focus After Trump\u2019s Medicare Remarks?",
-   "summary": "UnitedHealth Group (NYSE:UNH) is in focus after President Trump praised a revised Medicare for All style proposal that could retain a role for private insurers. Trump's comments, made during recent public remarks, referenced openness to\u2026",
-   "url": "https://finnhub.io/api/news?id=3ac16277146ec5d49529b016923d83cffb44cb9afad7fab707eb2abbbc1907d8",
-   "source": "Yahoo",
-   "published": "2026-11-25T22:12:15+00:00",
-   "tickers": [
-    "UNH"
-   ],
-   "tag": "Policy",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "49e431310457",
-   "headline": "Revolution Medicines (RVMD) Stock Gets Fair Value Bump After Rasonque Launch Praise",
-   "summary": "Revolution Medicines has seen its modeled fair value move from US$261.47 to US$274.68, a shift that puts fresh attention on what is driving analyst pricing work. Much of the recent discussion ties that change to strong enthusiasm for the\u2026",
-   "url": "https://finnhub.io/api/news?id=827b6a1bef09a11d8bfc1d485b00c33b2029c64e39da418c547e36653a377f42",
-   "source": "Yahoo",
-   "published": "2026-11-25T22:08:05+00:00",
-   "tickers": [
-    "RVMD"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "775da416b36f",
-   "headline": "Dow Jones Futures: Market Goes On Wild Ride. Nasdaq, Nvidia Slash Losses While Anthropic Reverses Higher.",
-   "summary": "The market went on a wild ride before Thanksgiving, but the Dow and Anthropic reversed higher while the Nasdaq and Nvidia came well off lows.",
-   "url": "https://finnhub.io/api/news?id=37e810abbd6318dcef19cc006990e5a6a0131b21e16944b93c130712a4a4548f",
-   "source": "Yahoo",
-   "published": "2026-11-25T22:07:20+00:00",
-   "tickers": [
-    "EXEL",
-    "LLY"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
   }
  ]
 }
