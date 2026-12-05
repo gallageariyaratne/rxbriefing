@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-05T15:02:44.989344+00:00",
+ "updated": "2026-12-05T15:17:24.513153+00:00",
  "quotes": {
   "A": {
    "price": 184.37,
@@ -93,10 +93,6 @@
   "CYTK": {
    "price": 62.73,
    "change_pct": -1.21
-  },
-  "DGX": {
-   "price": 270.37,
-   "change_pct": 2.2
   },
   "DHR": {
    "price": 232.6,
@@ -254,10 +250,6 @@
    "price": 187.32,
    "change_pct": 0.48
   },
-  "SMMT": {
-   "price": 29.05,
-   "change_pct": 2.58
-  },
   "SYK": {
    "price": 316.29,
    "change_pct": 0.84
@@ -269,10 +261,6 @@
   "TGTX": {
    "price": 70.48,
    "change_pct": 0
-  },
-  "THC": {
-   "price": 281.2,
-   "change_pct": 2.64
   },
   "TMDX": {
    "price": 98.37,
@@ -958,6 +946,21 @@
    ]
   },
   {
+   "id": "0390ca870535",
+   "headline": "CrowdStrike, Ulta Beauty Lead Five Stocks Near Buy Points After Tough Week",
+   "summary": "Ulta Beauty broke out on earnings. CrowdStrike surged on security threats.",
+   "url": "https://finnhub.io/api/news?id=d825b5901698dc4bdbdf5fa501e67cda1b534d8307f3602f86de7225cb086ae2",
+   "source": "Yahoo",
+   "published": "2026-12-05T13:00:14+00:00",
+   "tickers": [
+    "ABBV"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "aca85034ffa2",
    "headline": "5 Most Popular GLP-1 and Weight Loss Drug Stocks Among Hedge Funds Heading Into 2027",
    "summary": "The U.S. weight-loss drug market gained two oral GLP-1 options in 2026. The first reached patients in January after its FDA approval in late December, and the FDA cleared the second in April. Pills give patients who would rather avoid\u2026",
@@ -968,7 +971,8 @@
     "AMGN",
     "LLY",
     "MRK",
-    "PFE"
+    "PFE",
+    "REGN"
    ],
    "tag": "FDA",
    "sectors": [
@@ -2089,6 +2093,21 @@
    "sectors": [
     "pharma",
     "tools"
+   ]
+  },
+  {
+   "id": "045c73ed9608",
+   "headline": "$100 Invested In Labcorp Holdings 20 Years Ago Would Be Worth This Much Today",
+   "summary": "Labcorp Holdings (NYSE:LH) has outperformed the market over the past 20 years by 1.01% on an annualized basis producing an average annual return of 9.53%. Currently, Labcorp Holdings has a market capitalization of",
+   "url": "https://finnhub.io/api/news?id=cc0fdde73f535ae22eed15ddf39c9c1cbfbfa713bfa7b13ef203d675ff3c7489",
+   "source": "Benzinga",
+   "published": "2026-12-04T19:45:19+00:00",
+   "tickers": [
+    "LH"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
    ]
   },
   {
@@ -4836,7 +4855,8 @@
    "source": "Benzinga",
    "published": "2026-12-04T11:21:45+00:00",
    "tickers": [
-    "ABT"
+    "ABT",
+    "DXCM"
    ],
    "tag": "Policy",
    "sectors": [
@@ -33801,115 +33821,6 @@
     "ARGX",
     "AZN",
     "TAK"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "3b0bbc397e82",
-   "headline": "What Vertex Pharmaceuticals Shareholders Got Right",
-   "summary": "Revenue at Vertex Pharmaceuticals kept climbing while net margin fell from 35.2% to 19.0% in Q3 2026, yet the share price told a very different story. Investors who held Vertex Pharmaceuticals over the past year are up 31.2%, including\u2026",
-   "url": "https://finnhub.io/api/news?id=11a8e0964aa8ecf1215f280deaa26c03636b8fa2b61ceb484db576f6f19fd400",
-   "source": "Yahoo",
-   "published": "2026-11-25T15:14:42+00:00",
-   "tickers": [
-    "VRTX"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "6c4c15a4cada",
-   "headline": "Update: Market Chatter: Novo Nordisk and Eli Lilly Prepare New Warning Labels for GLP-1 Drugs Over Eye Condition Risk",
-   "summary": "(Updates to include statements from Novo Nordisk and Eli Lilly in the last two paragraphs.) Novo",
-   "url": "https://finnhub.io/api/news?id=399fa75a16d34df8cd6ebc216e1f78fcfd30d4cdf71fdb7609aad924aca359fd",
-   "source": "Yahoo",
-   "published": "2026-11-25T15:07:08+00:00",
-   "tickers": [
-    "LLY",
-    "NVO"
-   ],
-   "tag": "GLP-1",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "f8de64541dd3",
-   "headline": "Gilead Applauds Milestone as First Generic Supply for Twice-yearly Lenacapavir for HIV Prevention Reaches Zambia",
-   "summary": "FOSTER CITY, Calif., November 25, 2026--Gilead Sciences, Inc. (Nasdaq: GILD) today welcomed news of the first deliveries of generic twice-yearly injectable lenacapavir for HIV pre-exposure prophylaxis (PrEP) arriving in Zambia, reflecting\u2026",
-   "url": "https://finnhub.io/api/news?id=bfcd7a8a2b353781a2a753fe9233c5170dab65c8969e1b2b8d99346f7c4efe93",
-   "source": "Yahoo",
-   "published": "2026-11-25T15:05:00+00:00",
-   "tickers": [
-    "GILD"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "6eb531fbc03e",
-   "headline": "AMN Healthcare Rallies More Than 126% YTD: What's Behind the Momentum?",
-   "summary": "AMN stock surges 126.1% YTD as recovering staffing demand, strategic acquisitions and workforce intelligence initiatives strengthen its growth prospects.",
-   "url": "https://finnhub.io/api/news?id=ebb1602a57f31e5ba8e72464cba68b1cbf3a85ba80e75888c14cde33075bbb59",
-   "source": "Yahoo",
-   "published": "2026-11-25T15:04:00+00:00",
-   "tickers": [
-    "GKOS",
-    "ISRG"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "b56e9f09a3e9",
-   "headline": "Lupin Receives Approval from U.S. FDA for Sitagliptin and Metformin Hydrochloride Tablets, in the United States",
-   "summary": "Global pharmaceutical leader Lupin Limited (Lupin) (BSE: 500257) (NSE: LUPIN) (REUTERS: LUPIN.BO) (BLOOMBERG: LPCIN) today announced that it has received approval from the United States Food and Drug Administration (U.S. FDA) for its\u2026",
-   "url": "https://finnhub.io/api/news?id=4aac5ebff6f956715a05469f29306ce646b7650db46a7ac889b7adf27d179c11",
-   "source": "Yahoo",
-   "published": "2026-11-25T15:04:00+00:00",
-   "tickers": [
-    "MRK"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "d593267e9dfc",
-   "headline": "At 72, She Will Be Prescribed the First Pill for Her Lung Disease, Listed at About $88,000 a Year. Medicare Part D Will Cap What She Pays, but Nearly the Whole Cap Will Land in January",
-   "summary": "Medicare's new out-of-pocket cap sounds like protection, but a pricey new lung pill can drain almost all of it at a single pharmacy counter. One little-known, free option changes when she pays, and when she signs up matters.",
-   "url": "https://finnhub.io/api/news?id=947e43cdfb4dd35fcd6f51928c2a3aa214b8ff68f813264fc32c8cea0615ccdd",
-   "source": "Yahoo",
-   "published": "2026-11-25T15:02:58+00:00",
-   "tickers": [
-    "INSM",
-    "SNY"
-   ],
-   "tag": "Policy",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "b23ae94d026c",
-   "headline": "Turn $100,000 Into Lifetime Paychecks With These \u201cForever\u201d Passive Income Dividend Stocks",
-   "summary": "Four blue-chip dividend payers, from a drugmaker to an oil giant, promise income that grows while you never add a dollar. One of them yields more than double the others, and the reason behind that gap might surprise you.",
-   "url": "https://finnhub.io/api/news?id=31c3efad3e0c1c523c43644255ca7a630641dbd316ce592ae9ce24f820d6e0c5",
-   "source": "Yahoo",
-   "published": "2026-11-25T15:02:41+00:00",
-   "tickers": [
-    "ABBV",
-    "ABT"
    ],
    "tag": "News",
    "sectors": [
