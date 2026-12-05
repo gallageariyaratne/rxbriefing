@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-05T16:17:21.258328+00:00",
+ "updated": "2026-12-05T16:32:06.816022+00:00",
  "quotes": {
   "ABBV": {
    "price": 289.55,
@@ -65,6 +65,10 @@
   "CNC": {
    "price": 65.27,
    "change_pct": 0.55
+  },
+  "COR": {
+   "price": 358.81,
+   "change_pct": 1.88
   },
   "CRL": {
    "price": 363.49,
@@ -838,6 +842,21 @@
  },
  "stories": [
   {
+   "id": "4554dc021dbd",
+   "headline": "Robotic Surgery Market to Reach USD 63.73 Billion by 2035 as OTTAVA Lands Its First U.S. Hospital and Hugo Wins General Surgery Clearance",
+   "summary": "Market expands from USD 16.07 Bn in 2026 at a 16.54% CAGR; North America leads, Asia Pacific grows fastest, and a new class of soft-tissue challengers is now moving from approval to installationOttawa, Dec. 05, 2026 (GLOBE NEWSWIRE) --\u2026",
+   "url": "https://finnhub.io/api/news?id=3f33799a64263e165ec59d6337e2b0d0a84efb57a3cacf0e718f83f96c7a3088",
+   "source": "Yahoo",
+   "published": "2026-12-05T15:30:00+00:00",
+   "tickers": [
+    "JNJ"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "7f1f9a93bdf6",
    "headline": "AbbVie vs. Johnson & Johnson: Which Healthcare Stock Is a Better Buy for 2027?",
    "summary": "AbbVie's immunology bet faces a patent cliff, while Johnson & Johnson's MedTech arm adds a second growth engine to its drug pipeline.",
@@ -846,6 +865,8 @@
    "published": "2026-12-05T15:03:02+00:00",
    "tickers": [
     "ABBV",
+    "COR",
+    "JNJ",
     "MCK"
    ],
    "tag": "Legal",
@@ -33356,133 +33377,6 @@
    "tag": "Health AI",
    "sectors": [
     "pharmacy"
-   ]
-  },
-  {
-   "id": "f333817ec7d1",
-   "headline": "If Healthcare Is Truly About Patients, They Must Be our Equal Partners in Shaping it",
-   "summary": "Patient-centred healthcare is not enough. Patients should be recognised as partners in shaping the decisions, policies and services that affect their care, with their experiences and perspectives meaningfully integrated. We invite all\u2026",
-   "url": "https://www.fiercepharma.com/sponsored/if-healthcare-truly-about-patients-they-must-be-our-equal-partners-shaping-it",
-   "source": "Fierce Pharma",
-   "published": "2026-11-25T16:30:32.521073+00:00",
-   "tickers": [],
-   "tag": "News",
-   "sectors": []
-  },
-  {
-   "id": "a55dbc0fea09",
-   "headline": "Fierce Biotech Fundraising Tracker '26: Ritzey reveals $112.5M; VitriVax scores $87M",
-   "summary": "The Fierce Biotech Fundraising Tracker records venture capital rounds of $50 million or more secured by biotechs.",
-   "url": "https://www.fiercebiotech.com/biotech/fierce-biotech-fundraising-tracker-26",
-   "source": "Fierce Biotech",
-   "published": "2026-11-25T16:30:32.321892+00:00",
-   "tickers": [
-    "PFE"
-   ],
-   "tag": "Financing",
-   "sectors": []
-  },
-  {
-   "id": "fc4110d57992",
-   "headline": "Medicare sets 2028 prices for 13 new drugs under Biden-era law",
-   "summary": "Drugs nearing or past patent expiration are facing steep cuts as the Inflation Reduction Act expands the number of medicines subject to cost controls.",
-   "url": "https://www.biopharmadive.com/news/inflation-reduction-act-2028-final-medicare-drug-price/875717/",
-   "source": "BioPharma Dive",
-   "published": "2026-11-25T16:26:00+00:00",
-   "tickers": [],
-   "tag": "Legal",
-   "sectors": []
-  },
-  {
-   "id": "d6467c2b310f",
-   "headline": "Medicare sets 2028 prices for 13 new drugs under Biden-era law",
-   "summary": "Drugs nearing or past patent expiration are facing steep cuts as the Inflation Reduction Act expands the number of medicines subject to cost controls.",
-   "url": "https://www.healthcaredive.com/news/inflation-reduction-act-2028-final-medicare-drug-price/875783/",
-   "source": "Healthcare Dive",
-   "published": "2026-11-25T16:26:00+00:00",
-   "tickers": [],
-   "tag": "Legal",
-   "sectors": []
-  },
-  {
-   "id": "e21e257ae626",
-   "headline": "Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head",
-   "summary": "It\u2019s the second big change to Bristol Myers\u2019 executive ranks this month. Elsewhere, Cogent secured a cancer drug approval while Arcus Biosciences and Belite Bio hit setbacks.",
-   "url": "https://www.biopharmadive.com/news/arcus-quemliclustat-belite-amgen-opdivo-biosimilar/875512/",
-   "source": "BioPharma Dive",
-   "published": "2026-11-25T16:24:00+00:00",
-   "tickers": [
-    "AMGN",
-    "BMY"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "b45b9b8c9dc2",
-   "headline": "Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head",
-   "summary": "It\u2019s the second big change to Bristol Myers\u2019 executive ranks this month. Elsewhere, Cogent secured a cancer drug approval while Arcus Biosciences and Belite Bio hit setbacks.",
-   "url": "https://finnhub.io/api/news?id=004371b1baa555a806ad5dd67dc5cc56e611fbcd0d5fc5eec68e7d0bbaf12c2d",
-   "source": "Yahoo",
-   "published": "2026-11-25T16:24:00+00:00",
-   "tickers": [
-    "AMGN",
-    "BMY"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "19b93de8f60a",
-   "headline": "GoodRx: 3 Key Takeaways for Long-Term Investors",
-   "summary": "Management expects 2027 revenue growth to stall as weight loss drug price cuts shrink Pharma Direct fees, so the long-term question is whether subscriptions can fill the gap.",
-   "url": "https://finnhub.io/api/news?id=2bbb153d72d63df09f5eca65c08f35c04c8afb38ccf768147d94d1c0716d1392",
-   "source": "Yahoo",
-   "published": "2026-11-25T16:21:53+00:00",
-   "tickers": [
-    "GDRX"
-   ],
-   "tag": "GLP-1",
-   "sectors": [
-    "pharmacy"
-   ]
-  },
-  {
-   "id": "b29ec06f6795",
-   "headline": "Michael Burry Is \u2018Temporarily' Bullish: What His Latest Bets Reveal About the Market",
-   "summary": "Michael Burry is temporarily bullish after the selloff, but keeps Palantir and MetLife puts and plans to short Nvidia near $200.",
-   "url": "https://finnhub.io/api/news?id=67f6cd8c99cd38e15bb58db9d5764f5e223d3726999f0ae6f996bdf8177e2e7a",
-   "source": "Benzinga",
-   "published": "2026-11-25T16:18:14+00:00",
-   "tickers": [
-    "HCA",
-    "MOH",
-    "VEEV",
-    "ZTS"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "8e3fa17b5718",
-   "headline": "AGIO Stock Rises 8.4%: Is a Buyout on the Cards Post SNY/INSM Deal?",
-   "summary": "Agios shares jump 8.4% amid renewed biotech M&A optimism, as its rare disease portfolio and mitapivat opportunity draw potential buyer interest.",
-   "url": "https://finnhub.io/api/news?id=50e2e5ac0ad99c069dc6ba2fe208fc414121101636d135a58cde65a9376b4312",
-   "source": "Yahoo",
-   "published": "2026-11-25T16:18:00+00:00",
-   "tickers": [
-    "INSM",
-    "SNY"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "biotech"
    ]
   }
  ]
