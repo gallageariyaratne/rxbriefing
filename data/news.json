@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-05T22:31:58.475344+00:00",
+ "updated": "2026-12-05T22:46:49.556458+00:00",
  "quotes": {
   "ABBV": {
    "price": 289.55,
@@ -57,10 +57,6 @@
   "CI": {
    "price": 273.82,
    "change_pct": 1.71
-  },
-  "CNC": {
-   "price": 65.27,
-   "change_pct": 0.55
   },
   "COR": {
    "price": 358.81,
@@ -165,6 +161,10 @@
   "TGTX": {
    "price": 70.48,
    "change_pct": 0
+  },
+  "UNH": {
+   "price": 362.16,
+   "change_pct": -0.22
   },
   "ZTS": {
    "price": 81.5,
@@ -793,7 +793,8 @@
    "source": "Yahoo",
    "published": "2026-12-05T21:35:30+00:00",
    "tickers": [
-    "CI"
+    "CI",
+    "UNH"
    ],
    "tag": "News",
    "sectors": [
@@ -32611,40 +32612,6 @@
     "NVO"
    ],
    "tag": "M&A",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "3afe42a09edf",
-   "headline": "5 Best Healthcare Stocks To Buy for 2027",
-   "summary": "The healthcare sector is emerging as an attractive investment opportunity heading into 2027, supported by rising demand for medical services, pharmaceutical innovation, and advances in biotechnology. Growing investment in treatments for\u2026",
-   "url": "https://finnhub.io/api/news?id=51fe13611c7afd3bd8e839e65b2593461688fabb4027becb500b484e59c4a46c",
-   "source": "Yahoo",
-   "published": "2026-11-25T22:45:26+00:00",
-   "tickers": [
-    "DHR",
-    "LLY",
-    "MRK",
-    "TMO",
-    "UNH"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "64c1863abfaa",
-   "headline": "VRTX Tumbles After-Hours As FDA Delays Kidney Drug Decision; Rival VERA Surges",
-   "summary": "Vertex said the FDA informed it on Tuesday that the deadline for deciding on its application seeking approval for its drug povetacicept in IgA nephropathy would be extended by up to three months.",
-   "url": "https://finnhub.io/api/news?id=a202495cb78a7849036abb4b33e72ffe7f3b386c192c1e7eaf0f802ed21cc714",
-   "source": "Yahoo",
-   "published": "2026-11-25T22:34:19+00:00",
-   "tickers": [
-    "VRTX"
-   ],
-   "tag": "FDA",
    "sectors": [
     "pharma"
    ]
