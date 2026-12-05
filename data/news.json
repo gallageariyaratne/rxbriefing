@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-05T12:02:46.743108+00:00",
+ "updated": "2026-12-05T12:17:33.295948+00:00",
  "quotes": {
   "A": {
    "price": 184.37,
@@ -106,10 +106,6 @@
    "price": 232.6,
    "change_pct": 1.85
   },
-  "DVA": {
-   "price": 165.51,
-   "change_pct": 1.66
-  },
   "DXCM": {
    "price": 72.52,
    "change_pct": 1.37
@@ -141,10 +137,6 @@
   "GSK": {
    "price": 51.88,
    "change_pct": 1.03
-  },
-  "HIMS": {
-   "price": 14.87,
-   "change_pct": -3.38
   },
   "HQY": {
    "price": 101.12,
@@ -321,6 +313,14 @@
   "UNH": {
    "price": 362.16,
    "change_pct": -0.22
+  },
+  "UTHR": {
+   "price": 565.24,
+   "change_pct": 0.09
+  },
+  "VEEV": {
+   "price": 274.73,
+   "change_pct": 2.71
   }
  },
  "tickers": {
@@ -1020,6 +1020,7 @@
    "source": "Yahoo",
    "published": "2026-12-05T09:12:10+00:00",
    "tickers": [
+    "ACAD",
     "NBIX"
    ],
    "tag": "News",
@@ -34842,97 +34843,6 @@
    "tag": "News",
    "sectors": [
     "tools"
-   ]
-  },
-  {
-   "id": "bdae3f3aad5c",
-   "headline": "Why Is Insmed Stock Going Up?",
-   "summary": "Today's big story: Anthropic Below Its IPO Price: Do Giants Come Back.",
-   "url": "https://finnhub.io/api/news?id=fdd43dd45e34b498db8c5f7607b89e4d976fe5f714d7a5bd0f697eb86b80a4ac",
-   "source": "Yahoo",
-   "published": "2026-11-25T12:12:17+00:00",
-   "tickers": [
-    "INSM",
-    "SNY"
-   ],
-   "tag": "Financing",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "07e18b9443e9",
-   "headline": "Novartis AG (NVS) Discusses AI Integration Across Drug Research and Development Transcript",
-   "summary": "Novartis AG (NVS) Discusses AI Integration Across Drug Research and Development November 19, 2026 9:30 AM ESTCompany ParticipantsVasant Narasimhan - Chief...",
-   "url": "https://finnhub.io/api/news?id=06df36be16f37bcf55f6d89d82ab3ee7ab2688a584411aa6e7b54561567761ee",
-   "source": "SeekingAlpha",
-   "published": "2026-11-25T12:11:21+00:00",
-   "tickers": [
-    "NVS"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "ed310b5d9462",
-   "headline": "GSK (LSE:GSK) Faces A New Risk As Its AI Supplier Turns Drug Rival",
-   "summary": "GSK (LSE:GSK) is collaborating with Anthropic, the developer of Claude AI, to support parts of its drug discovery work. Anthropic is also building internal drug development programs that could compete directly with therapies GSK aims to\u2026",
-   "url": "https://finnhub.io/api/news?id=8ba00fb4b1524b565db5c2a5fdeb46793425f2212206578dc79d5690c4c85b4a",
-   "source": "Yahoo",
-   "published": "2026-11-25T12:10:53+00:00",
-   "tickers": [
-    "GSK"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "c2fbbb78299f",
-   "headline": "Novartis AG (NVS) Discusses AI Integration Across Drug Research and Development - Slideshow",
-   "summary": "2026-11-25. The following slide deck was published by Novartis AG in conjunction with this event.",
-   "url": "https://finnhub.io/api/news?id=b86379a13603427abbd1cb3a700754656539cd21cc5f140f2ee37a46cc080b35",
-   "source": "SeekingAlpha",
-   "published": "2026-11-25T12:01:47+00:00",
-   "tickers": [
-    "NVS"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "cbc37f7fa416",
-   "headline": "Can CVS Stock Rise 30% From Here?",
-   "summary": "Today's big story: Anthropic Below Its IPO Price: Do Giants Come Back.",
-   "url": "https://finnhub.io/api/news?id=eb001aca27203605ba79f011230d839a1717523262a57ab2daf4133994f82e78",
-   "source": "Yahoo",
-   "published": "2026-11-25T12:01:32+00:00",
-   "tickers": [
-    "CVS"
-   ],
-   "tag": "Financing",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "f839b4364d85",
-   "headline": "Which Dates Could Move Gilead Stock Most?",
-   "summary": "Today's big story: Anthropic Below Its IPO Price: Do Giants Come Back.",
-   "url": "https://finnhub.io/api/news?id=331185ad3bfc22189d0b6f21dc3a212a3aa2e1010f3a881bbef79b470d174d8e",
-   "source": "Yahoo",
-   "published": "2026-11-25T12:01:32+00:00",
-   "tickers": [
-    "GILD"
-   ],
-   "tag": "Financing",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
