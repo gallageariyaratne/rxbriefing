@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-05T20:46:53.059807+00:00",
+ "updated": "2026-12-05T21:02:09.406691+00:00",
  "quotes": {
   "ABBV": {
    "price": 289.55,
@@ -74,10 +74,6 @@
    "price": 86.05,
    "change_pct": 0.87
   },
-  "DHR": {
-   "price": 232.6,
-   "change_pct": 1.85
-  },
   "DXCM": {
    "price": 72.52,
    "change_pct": 1.37
@@ -93,6 +89,10 @@
   "GH": {
    "price": 164.36,
    "change_pct": -1.63
+  },
+  "GILD": {
+   "price": 174.92,
+   "change_pct": 1.82
   },
   "GSK": {
    "price": 51.88,
@@ -844,7 +844,9 @@
    "source": "Yahoo",
    "published": "2026-12-05T18:50:32+00:00",
    "tickers": [
-    "AMGN"
+    "AMGN",
+    "GILD",
+    "MRK"
    ],
    "tag": "News",
    "sectors": [
@@ -862,7 +864,8 @@
     "ABT",
     "BSX",
     "MDT",
-    "PEN"
+    "PEN",
+    "SYK"
    ],
    "tag": "M&A",
    "sectors": [
@@ -32851,53 +32854,6 @@
     "VRTX"
    ],
    "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "dde2753a9642",
-   "headline": "Sector Update: Healthcare Stocks Fall Late Afternoon",
-   "summary": "Healthcare stocks fell late Wednesday afternoon with the NYSE Healthcare Index dropping 0.2% and the",
-   "url": "https://finnhub.io/api/news?id=e23763ee5ec2638469f2668c8fd0cb9c47f9056b60b00bac937e7b1df69193d2",
-   "source": "Yahoo",
-   "published": "2026-11-25T20:57:19+00:00",
-   "tickers": [
-    "GDRX",
-    "LLY",
-    "NVO"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "4ccbf6b16b13",
-   "headline": "Small Caps and Blue Chips Outpace Broader Market Through Midweek Session",
-   "summary": "Stock Preachers News Commentary - Stocks were mixed in afternoon trading Wednesday as the Russell 2000 and Dow Jones Industrial Average pushed to gains while the S&P 500 and Nasdaq Composite slipped on the day. The small-cap and blue-chip\u2026",
-   "url": "https://finnhub.io/api/news?id=8cd8db4c81314279f44f3e06dcf2bc1f11cf3d010c9684b067926310503c350a",
-   "source": "Yahoo",
-   "published": "2026-11-25T20:55:00+00:00",
-   "tickers": [
-    "AMGN"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "0091a1cd4b57",
-   "headline": "Chevron Cut Its Debt by $8.4 Billion. These 4 Dividend Stocks Have Fortress Balance Sheets",
-   "summary": "When the next recession hits, only some dividends survive the squeeze. Four companies from four different sectors passed a strict balance sheet test, but one of them carries a red flag that makes retirees look twice.",
-   "url": "https://finnhub.io/api/news?id=95e898eb4a621e52b579ddb77794f02cdf78e3aa6e8be2f5402a082b46a86efd",
-   "source": "Yahoo",
-   "published": "2026-11-25T20:47:56+00:00",
-   "tickers": [
-    "JNJ"
-   ],
-   "tag": "News",
    "sectors": [
     "pharma"
    ]
