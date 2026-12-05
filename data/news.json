@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-05T03:47:32.784058+00:00",
+ "updated": "2026-12-05T04:02:47.245093+00:00",
  "quotes": {
   "A": {
    "price": 184.37,
@@ -33,6 +33,10 @@
   "AMGN": {
    "price": 485.35,
    "change_pct": 1.64
+  },
+  "AMWL": {
+   "price": 11.1,
+   "change_pct": -0.18
   },
   "ARGX": {
    "price": 1187.72,
@@ -317,10 +321,6 @@
   "TGTX": {
    "price": 70.48,
    "change_pct": 0
-  },
-  "THC": {
-   "price": 281.2,
-   "change_pct": 2.64
   }
  },
  "tickers": {
@@ -937,6 +937,21 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "f449aca5a90a",
+   "headline": "American Well Corporation Adopts New Executive Severance Plan and Amends Employment Agreements",
+   "summary": "",
+   "url": "https://finnhub.io/api/news?id=87b0baee49749a928253996deae84446d14d160901419e88bd4a14f481f62b23",
+   "source": "Fintel",
+   "published": "2026-12-05T03:08:31+00:00",
+   "tickers": [
+    "AMWL"
+   ],
+   "tag": "News",
+   "sectors": [
+    "healthit"
+   ]
+  },
   {
    "id": "ac3f2232625a",
    "headline": "Exelixis Eyes Growth Beyond CABOMETYX With Potential Zanzalintinib Launch",
