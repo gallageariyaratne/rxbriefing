@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-05T01:32:47.447353+00:00",
+ "updated": "2026-12-05T01:47:37.795943+00:00",
  "quotes": {
   "A": {
    "price": 184.37,
@@ -41,6 +41,10 @@
   "BDX": {
    "price": 217.58,
    "change_pct": 1.14
+  },
+  "BEAM": {
+   "price": 27.77,
+   "change_pct": -2.6
   },
   "BIIB": {
    "price": 301.54,
@@ -238,9 +242,17 @@
    "price": 28.86,
    "change_pct": 1.91
   },
+  "PHR": {
+   "price": 11.08,
+   "change_pct": 7.47
+  },
   "PODD": {
    "price": 133.11,
    "change_pct": 0.74
+  },
+  "PRVA": {
+   "price": 26.73,
+   "change_pct": -0.41
   },
   "PTCT": {
    "price": 62.78,
@@ -309,14 +321,6 @@
   "WAT": {
    "price": 486.44,
    "change_pct": 0.47
-  },
-  "WAY": {
-   "price": 28.14,
-   "change_pct": 4.45
-  },
-  "ZBH": {
-   "price": 109.18,
-   "change_pct": 2.91
   }
  },
  "tickers": {
@@ -934,6 +938,21 @@
  },
  "stories": [
   {
+   "id": "bc3632e3f97d",
+   "headline": "Argus Research Upgrades Humana to Buy from Hold",
+   "summary": "",
+   "url": "https://finnhub.io/api/news?id=1f9d0edcb028480e41bb04b803897d486c2e56b9a993c0b0cc29aaf235b2222d",
+   "source": "Fintel",
+   "published": "2026-12-05T00:08:47+00:00",
+   "tickers": [
+    "HUM"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
    "id": "b512c5ca3b34",
    "headline": "Cheniere Energy, Roivant Sciences set to join S&P 500 in quarterly rebalance",
    "summary": "Investing.com -- Cheniere Energy Inc (NYSE:LNG) shares climbed 4.7% in after-hours trading Friday following an announcement from S&P Dow Jones Indices that the liquefied natural gas producer will join the S&P 500 later this month. Roivant\u2026",
@@ -1216,6 +1235,21 @@
    "summary": "WARREN, N.J., Dec. 4, 2026 /PRNewswire/ -- PTC Therapeutics, Inc. (NASDAQ: PTCT) today announced that on Dec. 2, 2026, the company approved 3,590 restricted stock units (\"RSUs\"), each representing the right to receive one share of its\u2026",
    "url": "https://www.prnewswire.com/news-releases/ptc-therapeutics-reports-inducement-grants-under-nasdaq-listing-rule-5635c4-302958241.html",
    "source": "PR Newswire",
+   "published": "2026-12-04T21:30:00+00:00",
+   "tickers": [
+    "PTCT"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
+   "id": "206c013048cb",
+   "headline": "PTC Therapeutics Reports Inducement Grants Under Nasdaq Listing Rule 5635(c)(4)",
+   "summary": "PTC Therapeutics, Inc. (NASDAQ: PTCT) today announced that on Dec. 2, 2026, the company approved 3,590 restricted stock units (\"RSUs\"), each representing the right to receive one share of its common stock upon vesting, to nine new\u2026",
+   "url": "https://finnhub.io/api/news?id=92ca52e8f21fb8c77adc208b1026baa5e9104cbc2c972fa25c84a3a5ffb89336",
+   "source": "Yahoo",
    "published": "2026-12-04T21:30:00+00:00",
    "tickers": [
     "PTCT"
@@ -1566,6 +1600,21 @@
    "tag": "Health AI",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "f3948520b628",
+   "headline": "Phreesia: 3 Key Takeaways for Long-Term Investors",
+   "summary": "Subscription revenue fell 6% as providers pushed back, yet management chose lower pricing over short-term gains to protect client relationships.",
+   "url": "https://finnhub.io/api/news?id=0178daa59669deab046e9f1de0a2ea21fe38ee88113f5f644702e019bb506680",
+   "source": "Yahoo",
+   "published": "2026-12-04T19:02:54+00:00",
+   "tickers": [
+    "PHR"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "healthit"
    ]
   },
   {
@@ -2324,6 +2373,21 @@
    ]
   },
   {
+   "id": "1ca19e9ade93",
+   "headline": "Why Is Harmony Biosciences (HRMY) Up 10.4% Since Last Earnings Report?",
+   "summary": "Harmony Biosciences (HRMY) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
+   "url": "https://finnhub.io/api/news?id=9bb923487c30f6e46dbb1005ece58b0d423a6648420bbdaa3c67c9c6b52be423",
+   "source": "Yahoo",
+   "published": "2026-12-04T15:30:33+00:00",
+   "tickers": [
+    "BEAM"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "755d7d4765e0",
    "headline": "Cytokinetics (CYTK) Up 14.3% Since Last Earnings Report: Can It Continue?",
    "summary": "Cytokinetics (CYTK) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
@@ -2621,6 +2685,7 @@
    "source": "Yahoo",
    "published": "2026-12-04T15:17:00+00:00",
    "tickers": [
+    "BEAM",
     "NVS"
    ],
    "tag": "Health AI",
@@ -3368,6 +3433,21 @@
    "tag": "News",
    "sectors": [
     "payers"
+   ]
+  },
+  {
+   "id": "387dbb4b8416",
+   "headline": "Here's How Agilon Health's ACO Success Supports Growth",
+   "summary": "AGL's ACO success, marked by over $510 million in gross savings and strong quality scores, supports its expanding physician network and growth prospects.",
+   "url": "https://finnhub.io/api/news?id=9559454d5973d6b5e631d3cb4cc524782b94984a61e9a30c929439e2cef91a84",
+   "source": "Yahoo",
+   "published": "2026-12-04T13:28:00+00:00",
+   "tickers": [
+    "PRVA"
+   ],
+   "tag": "News",
+   "sectors": [
+    "healthit"
    ]
   },
   {
@@ -35517,37 +35597,6 @@
    "url": "https://finnhub.io/api/news?id=f945db04a1a3b3b0d933e50ab2ca1e96d4c1e10418b00cf79b9ac20e5ea282ac",
    "source": "Yahoo",
    "published": "2026-11-25T02:01:54+00:00",
-   "tickers": [
-    "INSM",
-    "SNY"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "07ff410a942c",
-   "headline": "Universal Health Services, Inc. to Sell Aiken Regional Medical Centers for Approximately $500 Million",
-   "summary": "",
-   "url": "https://finnhub.io/api/news?id=026a2eb9295f1f70d713be4dbbdb024749e9f25704856a5a80392167aa44f794",
-   "source": "Fintel",
-   "published": "2026-11-25T01:39:20+00:00",
-   "tickers": [
-    "UHS"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "6d3c345ca2c4",
-   "headline": "Sanofi (SNY) Just Hit New Heights. Investors Love This Billion-Dollar Move",
-   "summary": "Sanofi (NASDAQ:SNY) is one of the 10 Stocks With Easy Double-Digit Gains. French pharmaceutical giant Sanofi climbed to a new 52-week high on Tuesday, as investors gobbled up its shares after confirming its acquisition of US-based Insmed\u2026",
-   "url": "https://finnhub.io/api/news?id=0a32b56f1c467e1a479d5380c58f3557032078c6fa67c4353c0217f368a6695d",
-   "source": "Yahoo",
-   "published": "2026-11-25T01:37:41+00:00",
    "tickers": [
     "INSM",
     "SNY"
