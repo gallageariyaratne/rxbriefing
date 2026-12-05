@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-05T02:02:45.506199+00:00",
+ "updated": "2026-12-05T02:17:39.896058+00:00",
  "quotes": {
   "A": {
    "price": 184.37,
@@ -17,6 +17,10 @@
   "ABT": {
    "price": 103.81,
    "change_pct": 1.66
+  },
+  "ACAD": {
+   "price": 17.87,
+   "change_pct": -0.17
   },
   "ALHC": {
    "price": 6.6,
@@ -230,6 +234,10 @@
    "price": 174.66,
    "change_pct": 1.23
   },
+  "NTLA": {
+   "price": 11.11,
+   "change_pct": -3.56
+  },
   "NVO": {
    "price": 41.23,
    "change_pct": -0.84
@@ -313,14 +321,6 @@
   "UNH": {
    "price": 362.16,
    "change_pct": -0.22
-  },
-  "UTHR": {
-   "price": 565.24,
-   "change_pct": 0.09
-  },
-  "VEEV": {
-   "price": 274.73,
-   "change_pct": 2.71
   }
  },
  "tickers": {
@@ -1319,6 +1319,36 @@
    "tag": "News",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "1bd421cdc813",
+   "headline": "Intellia Therapeutics Reports Inducement Grants Under Nasdaq Listing Rule 5635(c)(4)",
+   "summary": "CAMBRIDGE, Mass., Dec. 04, 2026 (GLOBE NEWSWIRE) -- Intellia Therapeutics, Inc. (Nasdaq: NTLA), a leading biopharmaceutical company focused on revolutionizing medicine leveraging CRISPR gene editing and other core technologies, today\u2026",
+   "url": "https://finnhub.io/api/news?id=985fb0162f186747e3b5a2c1f4054d3a52e01ae9121615db7876feafc4dc289c",
+   "source": "Yahoo",
+   "published": "2026-12-04T21:05:00+00:00",
+   "tickers": [
+    "NTLA"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
+   "id": "92e311e992f0",
+   "headline": "Absci Announces Inducement Grant Under Nasdaq Listing Rule 5635(c)(4)",
+   "summary": "VANCOUVER, Wash. and NEW YORK, Dec. 04, 2026 (GLOBE NEWSWIRE) -- Absci Corporation (Nasdaq: ABSI), a clinical-stage biopharmaceutical company advancing breakthrough therapeutics designed with generative AI, today announced that on\u2026",
+   "url": "https://finnhub.io/api/news?id=679a3a0e39a8c2f053e7e10f0443380ccee4ab16c64ddabe6010953dedd7095a",
+   "source": "Yahoo",
+   "published": "2026-12-04T21:05:00+00:00",
+   "tickers": [
+    "ABSI"
+   ],
+   "tag": "Health AI",
+   "sectors": [
+    "healthai"
    ]
   },
   {
@@ -2442,6 +2472,7 @@
    "source": "Yahoo",
    "published": "2026-12-04T15:30:28+00:00",
    "tickers": [
+    "ACAD",
     "RGEN"
    ],
    "tag": "Earnings",
@@ -35604,22 +35635,6 @@
    "tag": "Earnings",
    "sectors": [
     "payers"
-   ]
-  },
-  {
-   "id": "e3e4e52c037d",
-   "headline": "Insmed Inc. (INSM) Stages a Monster 14% Rally \u2014 Here\u2019s What Sparked Buying",
-   "summary": "Insmed Inc. (NASDAQ:INSM) is one of the 10 Stocks With Easy Double-Digit Gains. Insmed rallied by 14.13 percent on Tuesday to finish at $170.15 apiece following confirmation of reports that it will be acquired by France-based Sanofi for\u2026",
-   "url": "https://finnhub.io/api/news?id=f945db04a1a3b3b0d933e50ab2ca1e96d4c1e10418b00cf79b9ac20e5ea282ac",
-   "source": "Yahoo",
-   "published": "2026-11-25T02:01:54+00:00",
-   "tickers": [
-    "INSM",
-    "SNY"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "biotech"
    ]
   }
  ]
