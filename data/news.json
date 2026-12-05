@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-05T17:02:13.084395+00:00",
+ "updated": "2026-12-05T17:17:00.371275+00:00",
  "quotes": {
   "ABBV": {
    "price": 289.55,
@@ -98,10 +98,6 @@
    "price": 164.36,
    "change_pct": -1.63
   },
-  "GILD": {
-   "price": 174.92,
-   "change_pct": 1.82
-  },
   "GSK": {
    "price": 51.88,
    "change_pct": 1.03
@@ -145,6 +141,10 @@
   "MCK": {
    "price": 1073.8,
    "change_pct": 1.8
+  },
+  "MDT": {
+   "price": 94.06,
+   "change_pct": 1.17
   },
   "MRK": {
    "price": 144.56,
@@ -861,6 +861,7 @@
    "published": "2026-12-05T15:30:00+00:00",
    "tickers": [
     "JNJ",
+    "MDT",
     "SYK"
    ],
    "tag": "FDA",
@@ -33232,143 +33233,6 @@
    "published": "2026-11-25T17:30:17+00:00",
    "tickers": [
     "REGN"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "53a5b935f93f",
-   "headline": "Cytek Biosciences (CTKB) Stock Is Down 8.1% Today Without Company News",
-   "summary": "On Wednesday, Nov. 25, the shares fell 8.1% without company-specific news during a broad market selloff",
-   "url": "https://finnhub.io/api/news?id=b59845398bae5c4618ea1ab2f65206eb71e628ffa81de56170f819494a6e0368",
-   "source": "Yahoo",
-   "published": "2026-11-25T17:15:17+00:00",
-   "tickers": [
-    "ABT",
-    "MDT"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "80851ba96854",
-   "headline": "Boston Scientific (BSX) Stock Could Be 38% Undervalued After Cybersecurity Fallout",
-   "summary": "Boston Scientific has seen its share price fall sharply over the past year, while investors digest a mix of weaker recent performance, a major cyber incident and a large planned acquisition. That combination puts the spotlight on a simple\u2026",
-   "url": "https://finnhub.io/api/news?id=529f2b007d814afb3c734891700774ede76784de98466af1ccc2a4442657c9eb",
-   "source": "Yahoo",
-   "published": "2026-11-25T17:14:57+00:00",
-   "tickers": [
-    "BSX",
-    "PEN"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "9ec468e262bd",
-   "headline": "Merck (MRK) Stock May Be 40% Undervalued On Phase 3 Cancer Trial News",
-   "summary": "Merck has delivered a strong multi year share-price run while continuing to invest heavily in oncology and AI powered drug discovery. This naturally raises the question of whether today\u2019s valuation is in line with the cash flows the\u2026",
-   "url": "https://finnhub.io/api/news?id=45042e8f98cb5d110d0d6d688ec0a203ebb0b14d9119b2df426f183619cc70f0",
-   "source": "Yahoo",
-   "published": "2026-11-25T17:14:07+00:00",
-   "tickers": [
-    "MRK"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "edabb4b3fbb2",
-   "headline": "Insulet Sets Omnipod 6 Launch, Targets Fully Closed-Loop Insulin Delivery Next",
-   "summary": "Insulet (NASDAQ:PODD) plans to launch its next-generation Omnipod 6 insulin delivery system next year and follow it with a fully closed-loop system the year after, as the company seeks to expand use of automated insulin delivery among\u2026",
-   "url": "https://finnhub.io/api/news?id=5d30086c2650a959102664b76293b4163130b4150e6795011b5efb2c9797e017",
-   "source": "Yahoo",
-   "published": "2026-11-25T17:12:55+00:00",
-   "tickers": [
-    "PODD"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "acc5c27e1118",
-   "headline": "Does ETF Buying Change The Bull Case For IDEXX Stock (IDXX)?",
-   "summary": "IDEXX Laboratories has been highlighted as a strong growth candidate, with analysts expecting EPS to rise 14.7% this year and an ETF recently allocating about US$4.2 million to its shares. The combination of high margin recurring\u2026",
-   "url": "https://finnhub.io/api/news?id=04c50bcbe071c6feced3b756039f228565c6d841cca5d1e7916afceb3b49ab0c",
-   "source": "Yahoo",
-   "published": "2026-11-25T17:12:38+00:00",
-   "tickers": [
-    "IDXX"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "fb9b8992892f",
-   "headline": "Revolution Medicines (RVMD) On Fresh RASONQUE Data And A Narrative Of Undervaluation",
-   "summary": "Revolution Medicines (RVMD) is back in focus after releasing updated Phase 1/2 data on RASONQUE combined with chemotherapy as a potential first-line option for metastatic pancreatic adenocarcinoma, which is sharpening attention on the\u2026",
-   "url": "https://finnhub.io/api/news?id=409b936a24b4331dcb9bfc3b17a05f7653f763727f8ad4b397bbca56df46644e",
-   "source": "Yahoo",
-   "published": "2026-11-25T17:11:30+00:00",
-   "tickers": [
-    "RVMD"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "c0cd2fc2cbb2",
-   "headline": "3 ETFs For Owning Gilead Without Making It The Whole Bet",
-   "summary": "If you like Gilead Sciences for its role in HIV and other hard to treat illnesses, owning the stock directly means living with its specific risks. Simply Wall St flags that the dividend is not well covered by earnings and that Gilead\u2026",
-   "url": "https://finnhub.io/api/news?id=df81aaa3a06c273014de208e338954e369a5e53c4090243c424281f41ec6a33a",
-   "source": "Yahoo",
-   "published": "2026-11-25T17:09:54+00:00",
-   "tickers": [
-    "GILD"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "de928c34e870",
-   "headline": "EXCLUSIVE: Market Expert Likes What Greg Abel is Doing at Berkshire \u2013 \u2018Alphabet Investment is Going to Pay Big Dividends\u2019",
-   "summary": "Market expert Jay Woods is impressed with what Greg Abel has done at Berkshire Hathaway, particularly one investment.",
-   "url": "https://finnhub.io/api/news?id=179f3681587f6a3e3915642c579eb6b050b11e22ae7712e5ecc3d6f62397d531",
-   "source": "Benzinga",
-   "published": "2026-11-25T17:08:47+00:00",
-   "tickers": [
-    "UNH"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "1348620f1ccc",
-   "headline": "12 Health Care Stocks Moving In Wednesday's After-Market Session",
-   "summary": "Gainers Vera Therapeutics (NASDAQ:VERA) shares increased by 20.3% to $35.5 during Wednesday's after-market session. The company's market cap stands at $2.0 billion. Pomdoctor (NASDAQ:POM) stock rose 13.66% to",
-   "url": "https://finnhub.io/api/news?id=7599b9fe3d2b47d0ed0b78c96e56e33a283ec82aff8668bbd18a4c68c2c77d4b",
-   "source": "Benzinga",
-   "published": "2026-11-25T17:05:42+00:00",
-   "tickers": [
-    "VRTX"
    ],
    "tag": "News",
    "sectors": [
