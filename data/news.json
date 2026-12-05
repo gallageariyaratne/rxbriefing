@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-05T08:02:56.677732+00:00",
+ "updated": "2026-12-05T08:17:27.235836+00:00",
  "quotes": {
   "A": {
    "price": 184.37,
@@ -182,10 +182,6 @@
    "price": 265.18,
    "change_pct": 1.71
   },
-  "IRTC": {
-   "price": 101,
-   "change_pct": 4.15
-  },
   "ISRG": {
    "price": 421.63,
    "change_pct": 0.63
@@ -321,6 +317,10 @@
   "TGTX": {
    "price": 70.48,
    "change_pct": 0
+  },
+  "THC": {
+   "price": 281.2,
+   "change_pct": 2.64
   }
  },
  "tickers": {
@@ -937,6 +937,21 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "ed12feaeebd8",
+   "headline": "DexCom Expects Medicare Coverage Decision by Year-End, Sees Potential 2027 Growth Boost",
+   "summary": "DexCom (NASDAQ:DXCM) expects a Medicare coverage decision by the end of the year for continuous glucose monitoring in people with Type 2 diabetes who do not use insulin, Chief Operating Officer and Chief Financial Officer Jereme Sylvain\u2026",
+   "url": "https://finnhub.io/api/news?id=bdba7b2ec1d756cc4c372dac5ea4e17a7e8da00ab11284cda1a625d90ff55671",
+   "source": "Yahoo",
+   "published": "2026-12-05T06:12:06+00:00",
+   "tickers": [
+    "DXCM"
+   ],
+   "tag": "Policy",
+   "sectors": [
+    "medtech"
+   ]
+  },
   {
    "id": "6f33fdc8525c",
    "headline": "What Is Zoetis (ZTS) Signaling With Its New Vetscan OmniMax Launch?",
@@ -35545,36 +35560,6 @@
    "tag": "Earnings",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "17282554aee3",
-   "headline": "12 Health Care Stocks Moving In Wednesday's Pre-Market Session",
-   "summary": "Gainers NewGenIvf Group (NASDAQ:NIVF) stock rose 58.8% to $0.03 during Wednesday's pre-market session. Apimeds Pharmaceuticals (AMEX:APUS) shares moved upwards by 22.83% to $2.84. The market value of their",
-   "url": "https://finnhub.io/api/news?id=af901392c8a42784e7ec043a4f2663ff90bfe8232804740e679aa77d6db53453",
-   "source": "Benzinga",
-   "published": "2026-11-25T08:05:29+00:00",
-   "tickers": [
-    "GDRX"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharmacy"
-   ]
-  },
-  {
-   "id": "ecdcc91d8686",
-   "headline": "UBS Downgrades Insmed to Neutral, Announces $175 Price Target",
-   "summary": "UBS analyst Ashwani Verma downgrades Insmed (NASDAQ:INSM) from Buy to Neutral and announces $175 price target.",
-   "url": "https://finnhub.io/api/news?id=f3d79e570d16ab1508f8d3be7ad8992b5a8773bc931097d44a25ba4ed522e0a2",
-   "source": "Benzinga",
-   "published": "2026-11-25T08:05:05+00:00",
-   "tickers": [
-    "INSM"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "biotech"
    ]
   }
  ]
