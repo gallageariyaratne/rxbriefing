@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-05T11:32:51.535292+00:00",
+ "updated": "2026-12-05T11:47:38.902894+00:00",
  "quotes": {
   "A": {
    "price": 184.37,
@@ -73,10 +73,6 @@
   "BSX": {
    "price": 44.97,
    "change_pct": 1.97
-  },
-  "CAH": {
-   "price": 270.11,
-   "change_pct": 0.7
   },
   "CERT": {
    "price": 11.15,
@@ -321,6 +317,10 @@
   "TMDX": {
    "price": 98.37,
    "change_pct": 2.71
+  },
+  "TMO": {
+   "price": 705.92,
+   "change_pct": 1.64
   }
  },
  "tickers": {
@@ -950,6 +950,36 @@
    "tag": "News",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "185edd6b110e",
+   "headline": "Zoetis Turns to Promotions and New Products as Dermatology Market Share Slips",
+   "summary": "Zoetis (NYSE:ZTS) is relying on promotions and new product formats to defend its animal dermatology business as competition intensifies, Chief Financial Officer Jay Saccaro said at a conference. The company lost four points of U.S.\u2026",
+   "url": "https://finnhub.io/api/news?id=d80805d644d40403ce524e6e285d9beb4ab92887a26ce10650af380a9f91664f",
+   "source": "Yahoo",
+   "published": "2026-12-05T10:12:07+00:00",
+   "tickers": [
+    "ZTS"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "53e500e8db68",
+   "headline": "McCormick Stock And Other US Consumer Staples Built For Dividend Stability",
+   "summary": "Investors just watched a softer US jobs report collide with an AI selloff, crypto swings and louder regulatory warnings, all at once. That mix has pulled attention back to companies where balance sheets matter and dividends still count.\u2026",
+   "url": "https://finnhub.io/api/news?id=278088174f926ca6c48c83de8b7c53ec382692f9eaa689063bebce2c4b958d64",
+   "source": "Yahoo",
+   "published": "2026-12-05T10:12:04+00:00",
+   "tickers": [
+    "ZTS"
+   ],
+   "tag": "Policy",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -35043,51 +35073,6 @@
    "tag": "Analyst",
    "sectors": [
     "medtech"
-   ]
-  },
-  {
-   "id": "97b30e0d5218",
-   "headline": "Merck to Participate in the Citi 2026 Global Healthcare Conference",
-   "summary": "RAHWAY, N.J., November 25, 2026--Merck to Participate in the Citi 2026 Global Healthcare Conference",
-   "url": "https://finnhub.io/api/news?id=c3c0c527d94e461f7d80b5ae72de568cf88546dae1cce346ddcd89b122e37f2b",
-   "source": "Yahoo",
-   "published": "2026-11-25T11:45:00+00:00",
-   "tickers": [
-    "MRK"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "11c7b3af78fb",
-   "headline": "UBS Maintains Buy on Medtronic, Lowers Price Target to $109",
-   "summary": "UBS analyst Patrick Wood maintains Medtronic (NYSE:MDT) with a Buy and lowers the price target from $110 to $109.",
-   "url": "https://finnhub.io/api/news?id=2e594b3578643d612daa869b6227aca0376e709fdd79d0d6a880b44b2e7b12cf",
-   "source": "Benzinga",
-   "published": "2026-11-25T11:43:22+00:00",
-   "tickers": [
-    "MDT"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "7b0f5d0fe00c",
-   "headline": "Morgan Stanley Downgrades Insmed to Equal-Weight, Lowers Price Target to $175",
-   "summary": "Morgan Stanley analyst Matthew Harrison downgrades Insmed (NASDAQ:INSM) from Overweight to Equal-Weight and lowers the price target from $213 to $175.",
-   "url": "https://finnhub.io/api/news?id=af61a8b47c679debb98357d4a1b00d50306812977d100e12354884f882c75782",
-   "source": "Benzinga",
-   "published": "2026-11-25T11:43:08+00:00",
-   "tickers": [
-    "INSM"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "biotech"
    ]
   }
  ]
