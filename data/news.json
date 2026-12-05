@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-05T16:02:23.139808+00:00",
+ "updated": "2026-12-05T16:17:21.258328+00:00",
  "quotes": {
   "ABBV": {
    "price": 289.55,
@@ -53,10 +53,6 @@
   "BMY": {
    "price": 64.88,
    "change_pct": 2.77
-  },
-  "BSX": {
-   "price": 44.97,
-   "change_pct": 1.97
   },
   "CERT": {
    "price": 11.15,
@@ -117,10 +113,6 @@
   "IDXX": {
    "price": 721.02,
    "change_pct": 1.26
-  },
-  "IMVT": {
-   "price": 37.71,
-   "change_pct": -3.41
   },
   "INCY": {
    "price": 120.37,
@@ -213,10 +205,6 @@
   "TGTX": {
    "price": 70.48,
    "change_pct": 0
-  },
-  "TMDX": {
-   "price": 98.37,
-   "change_pct": 2.71
   },
   "TMO": {
    "price": 705.92,
@@ -849,6 +837,22 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "7f1f9a93bdf6",
+   "headline": "AbbVie vs. Johnson & Johnson: Which Healthcare Stock Is a Better Buy for 2027?",
+   "summary": "AbbVie's immunology bet faces a patent cliff, while Johnson & Johnson's MedTech arm adds a second growth engine to its drug pipeline.",
+   "url": "https://finnhub.io/api/news?id=86312ee57bd219290bb39203098bac38caf68b000cd40ae6658319beb1b500f6",
+   "source": "Yahoo",
+   "published": "2026-12-05T15:03:02+00:00",
+   "tickers": [
+    "ABBV",
+    "MCK"
+   ],
+   "tag": "Legal",
+   "sectors": [
+    "pharma"
+   ]
+  },
   {
    "id": "dd6319216b9d",
    "headline": "Moderna\u2019s President Just Sold $220 Million of Stock in a Single Day",
@@ -33472,150 +33476,6 @@
    "url": "https://finnhub.io/api/news?id=50e2e5ac0ad99c069dc6ba2fe208fc414121101636d135a58cde65a9376b4312",
    "source": "Yahoo",
    "published": "2026-11-25T16:18:00+00:00",
-   "tickers": [
-    "INSM",
-    "SNY"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "fd65494ef9c5",
-   "headline": "Cogent secures 2nd-line approval in rare GI cancer, the first in 20 years",
-   "summary": "Cogent Biosciences\u2019 kinase inhibitor secured FDA approval as a second-line treatment for patients with advanced gastrointestinal stromal tumors who have previously received imatinib. It\u2019s the first new second-line treatment option in two\u2026",
-   "url": "https://www.fiercepharma.com/pharma/cogent-secures-2nd-line-approval-rare-stomach-cancer-first-20-years",
-   "source": "Fierce Pharma",
-   "published": "2026-11-25T16:15:21.971222+00:00",
-   "tickers": [],
-   "tag": "FDA",
-   "sectors": []
-  },
-  {
-   "id": "abdefc56b7d6",
-   "headline": "Bayer becomes latest Big Pharma to head to Hansoh in $3.3B deal for phase 1 ADC",
-   "summary": "Bayer has become the latest drug giant to turn to Hansoh Pharma for its antibody-drug conjugate expertise.",
-   "url": "https://www.fiercebiotech.com/biotech/bayer-becomes-latest-big-pharma-head-hansoh-33b-deal-phase-1-adc",
-   "source": "Fierce Biotech",
-   "published": "2026-11-25T16:15:21.841573+00:00",
-   "tickers": [],
-   "tag": "Clinical",
-   "sectors": []
-  },
-  {
-   "id": "a789b5bb1670",
-   "headline": "Gilead Sciences (GILD) Raised Guidance, Is The Stock Already Fully Valued?",
-   "summary": "Gilead Sciences (GILD) has just pushed to a new 52 week high after upbeat analyst coverage, a higher full year sales forecast, and growing attention on upcoming HIV and oncology drug milestones. That optimism is showing up in the chart.\u2026",
-   "url": "https://finnhub.io/api/news?id=abcae2059f62b5793dba953dff375c04c7a5eecc343863bbb8035aaef3db03a2",
-   "source": "Yahoo",
-   "published": "2026-11-25T16:12:37+00:00",
-   "tickers": [
-    "GILD"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "cdafcb84da34",
-   "headline": "Has Becton Dickinson (BDX) Run Too Far After Its ESOP Share Filing?",
-   "summary": "Becton Dickinson (BDX) filed a US$538.6m shelf registration for 2,500,000 common shares tied to an employee stock ownership plan, giving investors fresh context on potential future equity issuance and ownership structure. Becton Dickinson\u2026",
-   "url": "https://finnhub.io/api/news?id=0280cdebb047694fdf445cb4227e1ae05b8055073b64fde932b949c21f84b8e7",
-   "source": "Yahoo",
-   "published": "2026-11-25T16:12:27+00:00",
-   "tickers": [
-    "BDX"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "0e177bfc1b2d",
-   "headline": "UnitedHealth vs. Clover Health: Which Stock Offers Better Growth?",
-   "summary": "CLOV's faster growth, rising Medicare Advantage membership and AI-driven care model give it an edge over UNH.",
-   "url": "https://finnhub.io/api/news?id=dfad888bef20256614ddf4f97bea666398d507f4b70165bac5dca25408a87b96",
-   "source": "Yahoo",
-   "published": "2026-11-25T16:12:00+00:00",
-   "tickers": [
-    "CLOV",
-    "UNH"
-   ],
-   "tag": "Policy",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "b83164be5d49",
-   "headline": "Procedure Growth Is Altering The Investment Case For Intuitive Surgical Stock",
-   "summary": "Intuitive Surgical recently reported strong business momentum, supported by an expanding installed base of systems, rising procedure volumes, and growing recurring revenue from instruments, accessories, leases, and services, with the Ion\u2026",
-   "url": "https://finnhub.io/api/news?id=9710be8fb1acb8079b044625008716b253b5699ce5db15de0afaf82dfd08fe88",
-   "source": "Yahoo",
-   "published": "2026-11-25T16:11:39+00:00",
-   "tickers": [
-    "ISRG"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "911515666668",
-   "headline": "Zacks.com featured highlights include Brinker International, Ralph Lauren, Stride and Cardinal Health",
-   "summary": "Brinker International, Ralph Lauren, Stride and Cardinal Health stand out for strong interest coverage ratios, financial resilience and earnings growth potential.",
-   "url": "https://finnhub.io/api/news?id=8106138309609518d759c9eb3ac5be353b6e76e8775f9fe8bcf5276174129e0d",
-   "source": "Yahoo",
-   "published": "2026-11-25T16:11:00+00:00",
-   "tickers": [
-    "CAH"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "pharmacy"
-   ]
-  },
-  {
-   "id": "5fda7991431e",
-   "headline": "European Equities Traded in the US as American Depositary Receipts Fall Sharply in Wednesday Trading",
-   "summary": "European equities traded in the US as American depositary receipts were sharply lower late Wednesday",
-   "url": "https://finnhub.io/api/news?id=2826196bc236ecbb7d48154b84e435e318411d420269d16cb6fdc38f63148e4b",
-   "source": "Yahoo",
-   "published": "2026-11-25T16:10:35+00:00",
-   "tickers": [
-    "SNY"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "78717a71d4f2",
-   "headline": "Merck (MRK) Posts An Overall Survival Win, Is The Stock Still Cheap?",
-   "summary": "Merck (MRK) is back in focus after its TroFuse-015 Phase 3 trial reported an overall survival benefit for sacituzumab tirumotecan in heavily pretreated gastroesophageal adenocarcinoma, while missing the study\u2019s progression-free survival\u2026",
-   "url": "https://finnhub.io/api/news?id=a79380342cfe391ab7a8deb2703ba2d9f7e22dca0507dc04b66b970f7153fb29",
-   "source": "Yahoo",
-   "published": "2026-11-25T16:10:16+00:00",
-   "tickers": [
-    "MRK"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "13f09c169b4e",
-   "headline": "Sanofi's Insmed Acquisition Provides Growth Visibility Beyond Dupixent, RBC Says",
-   "summary": "Sanofi's (SNY) planned acquisition of Insmed (INSM) provides visibility into its potential growth af",
-   "url": "https://finnhub.io/api/news?id=493f055b9e69dbe95627b26f4375d060520169174d704a9db3fd49aa166f19cc",
-   "source": "Yahoo",
-   "published": "2026-11-25T16:04:26+00:00",
    "tickers": [
     "INSM",
     "SNY"
