@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-05T00:47:36.406294+00:00",
+ "updated": "2026-12-05T01:02:54.712585+00:00",
  "quotes": {
   "A": {
    "price": 184.37,
@@ -197,6 +197,10 @@
   "MCK": {
    "price": 1073.8,
    "change_pct": 1.8
+  },
+  "MDGL": {
+   "price": 453.85,
+   "change_pct": 0.21
   },
   "MDT": {
    "price": 94.06,
@@ -957,6 +961,21 @@
    ]
   },
   {
+   "id": "afaf3aeb08f5",
+   "headline": "Edwards Lifesciences Sees Up to 10.5% Sales Growth in 2027 as Valve Portfolio Expands",
+   "summary": "Edwards Lifesciences (NYSE:EW) expects sales growth of 8.5% to 10.5% in 2027, as it expands its heart valve portfolio and prepares for a potential U.S. approval for treating patients with moderate aortic stenosis. At the company\u2019s 2026\u2026",
+   "url": "https://finnhub.io/api/news?id=7f420a5cbd9e1a0562a30983ba3cbe4a62952e7f45a06f1bdebe2d08c3527deb",
+   "source": "Yahoo",
+   "published": "2026-12-04T23:12:11+00:00",
+   "tickers": [
+    "EW"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
    "id": "169eb9d82344",
    "headline": "Cheniere Energy and Roivant Sciences to Join the S&P 500. These Stocks Are Leaving.",
    "summary": "Cheniere Energy and Roivant Sciences are set to join the S&P 500 as part of the benchmark stock index\u2019s final quarterly rebalancing of the year.",
@@ -1021,6 +1040,21 @@
    "published": "2026-12-04T22:45:24.590852+00:00",
    "tickers": [
     "CVS"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
+   "id": "d53894b07598",
+   "headline": "Health Net Providing Special Assistance to Members and Providers Affected by Storm and Atmospheric River in Los Angeles and Ventura Counties",
+   "summary": "Following Gov. Newsom's declaration of a State of Emergency in Los Angeles and Ventura Counties, Health Net, one of California's most experienced Medi-Cal managed care health plans and company of Centene Corporation (NYSE: CNC), is taking\u2026",
+   "url": "https://finnhub.io/api/news?id=96eb4c84bf0be9a43adc8ea736e9bbac6debcb33582aacd8a53f500de70e6189",
+   "source": "Yahoo",
+   "published": "2026-12-04T22:39:00+00:00",
+   "tickers": [
+    "CNC"
    ],
    "tag": "News",
    "sectors": [
@@ -2201,7 +2235,8 @@
    "source": "Yahoo",
    "published": "2026-12-04T15:45:00+00:00",
    "tickers": [
-    "ROIV"
+    "ROIV",
+    "RVMD"
    ],
    "tag": "News",
    "sectors": [
@@ -2450,6 +2485,21 @@
    ]
   },
   {
+   "id": "247c7c2ba867",
+   "headline": "Billionaire John Paulson Opened a $46 Million PVH Stake and Added 11% More Madrigal Shares",
+   "summary": "One holding dominates Paulson's nine-stock portfolio, and the firm bought more of it while the shares sank. A small new bet on a fashion giant sits beside it, and both stories hinge on what happens next.",
+   "url": "https://finnhub.io/api/news?id=1a0dea1f6ba36006d30a656110406c346ca40ce4a62ba599b059d14128871f5c",
+   "source": "Yahoo",
+   "published": "2026-12-04T15:28:06+00:00",
+   "tickers": [
+    "MDGL"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "cf8173fc9d92",
    "headline": "Reasons to Add HealthEquity Stock to Your Portfolio for Now",
    "summary": "HQY's strong fiscal Q3 results, expanding HSA assets and AI-driven operational efficiencies fuel growth prospects despite cybersecurity concerns.",
@@ -2511,6 +2561,21 @@
    "tag": "Earnings",
    "sectors": [
     "tools"
+   ]
+  },
+  {
+   "id": "bce0ab8eab7e",
+   "headline": "Jim Cramer is betting on Revolution Medicines for one big reason",
+   "summary": "The \u201cMad Money\u201d host backs a cancer drugmaker despite its losses.",
+   "url": "https://finnhub.io/api/news?id=2fc691bb4c27be104660fc34a633af4b2df5b6b8d9765f5c641bf2565b7501f2",
+   "source": "Yahoo",
+   "published": "2026-12-04T15:17:00+00:00",
+   "tickers": [
+    "RVMD"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -3343,6 +3408,21 @@
    "tag": "News",
    "sectors": [
     "payers"
+   ]
+  },
+  {
+   "id": "eef0a12873e1",
+   "headline": "Revolution Medicines Announces Availability of RASONQUE\u00ae (daraxonrasib) in Germany and Austria, the First European Union Countries to Commercialize the Broad RAS-Targeted Medicine for Metastatic Pancreatic Cancer",
+   "summary": "Intended for investors and U.S. media Commercial availability in these markets begins just over two weeks after European Commission marketing authorization REDWOOD CITY, Calif., Dec. 04, 2026 (GLOBE NEWSWIRE) -- Revolution Medicines, Inc.\u2026",
+   "url": "https://finnhub.io/api/news?id=8a99fd43b63df7dd11035e75e6083aceea8616c20a3dbf25fe4b2c8ea4ad88ef",
+   "source": "Yahoo",
+   "published": "2026-12-04T13:00:00+00:00",
+   "tickers": [
+    "RVMD"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -35422,37 +35502,6 @@
    "tag": "Clinical",
    "sectors": [
     "medtech"
-   ]
-  },
-  {
-   "id": "dc7e9548857a",
-   "headline": "Keybanc Upgrades Humana to Overweight from Sector Weight",
-   "summary": "",
-   "url": "https://finnhub.io/api/news?id=b6e4f704a5981ffdda566cd98d3c7f37c1bb8d3355a5117f95f5345917360720",
-   "source": "Fintel",
-   "published": "2026-11-25T00:58:34+00:00",
-   "tickers": [
-    "HUM"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "d3363e9dd7f2",
-   "headline": "Review & Preview: Tech\u2019s Rough Day",
-   "summary": "The jubilation over Jensen Huang\u2019s return to Nvidia hit a wall on Tuesday.",
-   "url": "https://finnhub.io/api/news?id=6237410d6ff337785ad165dce55713d1e9d4fe26dd4cce3c88437bd09902bcd5",
-   "source": "Yahoo",
-   "published": "2026-11-25T00:55:00+00:00",
-   "tickers": [
-    "INSM",
-    "SNY"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
    ]
   }
  ]
