@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-05T11:02:51.091932+00:00",
+ "updated": "2026-12-05T11:17:39.354523+00:00",
  "quotes": {
   "A": {
    "price": 184.37,
@@ -198,10 +198,6 @@
    "price": 268.29,
    "change_pct": 1.48
   },
-  "LFST": {
-   "price": 14.43,
-   "change_pct": 4.72
-  },
   "LH": {
    "price": 381.83,
    "change_pct": 1.4
@@ -321,6 +317,10 @@
   "TGTX": {
    "price": 70.48,
    "change_pct": 0
+  },
+  "THC": {
+   "price": 281.2,
+   "change_pct": 2.64
   }
  },
  "tickers": {
@@ -965,6 +965,21 @@
    "tag": "Earnings",
    "sectors": [
     "payers"
+   ]
+  },
+  {
+   "id": "23d6c898b0a9",
+   "headline": "Acadia Pharmaceuticals And 2 Other Biotech Stocks To Watch",
+   "summary": "Economists expect the Federal Reserve to lift interest rates twice more over the next few months, which keeps pressure on many interest sensitive sectors. High risk, high reward areas like early stage biotech can react sharply when money\u2026",
+   "url": "https://finnhub.io/api/news?id=a4bdce8e43afe6f87f6256fd0149eb14e1c64fa0512093a8f8521b8ecc1c4f0e",
+   "source": "Yahoo",
+   "published": "2026-12-05T09:12:10+00:00",
+   "tickers": [
+    "NBIX"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -35133,189 +35148,6 @@
    "tag": "News",
    "sectors": [
     "biotech"
-   ]
-  },
-  {
-   "id": "a47986ff06dd",
-   "headline": "3 Big Changes Are Coming to Your Medicare Drug Plan Next Year. How to Save Money.",
-   "summary": "Some drug plans are closing while premiums are rising and covered drugs are being added or dropped, leading to different costs.",
-   "url": "https://finnhub.io/api/news?id=6180430d1708c390205a5669be60e03d0bbb302ffdf9e698acbd9784692ab9f4",
-   "source": "Yahoo",
-   "published": "2026-11-25T11:15:00+00:00",
-   "tickers": [
-    "CVS",
-    "GDRX"
-   ],
-   "tag": "Policy",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "15d367697c3b",
-   "headline": "Is Intuitive Surgical (ISRG) Fairly Valued After Fresh Optimism Around Procedure Growth?",
-   "summary": "Event-driven focus on Intuitive Surgical Intuitive Surgical (ISRG) is back in focus after new commentary highlighted its expanding installed base, rising procedure volumes, and growing contribution from the Ion diagnostic system alongside\u2026",
-   "url": "https://finnhub.io/api/news?id=9b133560e3ad5fc0acfbb082f2ba40caf48a5764e208931349dc341c2b1598ad",
-   "source": "Yahoo",
-   "published": "2026-11-25T11:13:04+00:00",
-   "tickers": [
-    "ISRG"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "684471567d0d",
-   "headline": "Is Intuitive Surgical Stock Worth 33 Times 2027 Profit?",
-   "summary": "For questions about this article or underlying research, email help@trefis.com.",
-   "url": "https://finnhub.io/api/news?id=d536a93495d079fa9979f15b5125bbcb6280f5c4e8240d651d57f822ffab6120",
-   "source": "Yahoo",
-   "published": "2026-11-25T11:10:43+00:00",
-   "tickers": [
-    "ISRG"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "87f25f5159a1",
-   "headline": "Invesco S&P 500 High Beta (SPHB) Buys $13.4 Million More Bloom Energy on Monday",
-   "summary": "The fund bought $13.4 million of Bloom Energy and $9.5 million of Everpure, while selling $18.0 million of Moderna.",
-   "url": "https://finnhub.io/api/news?id=9c9895fb6d6469f397f40ca677aeb6c0ba40c2776f466144c2282906386c887a",
-   "source": "Yahoo",
-   "published": "2026-11-25T11:05:39+00:00",
-   "tickers": [
-    "MRNA"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "4e9d7c75500f",
-   "headline": "What FT Vest Dividend Aristocrats Target Income (KNG) Sold: BDX Leads on Nov. 23",
-   "summary": "The fund sold $358.7 million of stock and bought nothing on Monday, cutting 50 positions.",
-   "url": "https://finnhub.io/api/news?id=ad2af59481c6827887d9c15830f530fa281596fdc76ebf5c6d3735fd380cc1f1",
-   "source": "Yahoo",
-   "published": "2026-11-25T11:04:59+00:00",
-   "tickers": [
-    "BDX"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "c4c8023abe5c",
-   "headline": "What Invesco S&P 500 Equal Weight ETF (RSP) Sold: Moderna Leads on Nov. 23",
-   "summary": "The fund sold $550.0 million of stock on Monday, Nov. 23, trimming all 503 of its positions and buying nothing.",
-   "url": "https://finnhub.io/api/news?id=f27e67d4ccaaf3b6888418dfc61c27ddec230d0d824d73cb7b1500a220cf2a58",
-   "source": "Yahoo",
-   "published": "2026-11-25T11:04:43+00:00",
-   "tickers": [
-    "IDXX",
-    "MRNA"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "fa2971e42e51",
-   "headline": "What Invesco S&P 500 Low Volatility ETF (SPLV) Bought: Everest Leads on Nov. 23",
-   "summary": "The fund bought $71.9 million of Everest Group and $66.3 million each of Pfizer and Extra Space Storage, while selling $86.3 million of Veralto.",
-   "url": "https://finnhub.io/api/news?id=9c30b86ead10a4f16b0ef412e7331fcf2335b191235329c5a83c75c5e926b78f",
-   "source": "Yahoo",
-   "published": "2026-11-25T11:04:05+00:00",
-   "tickers": [
-    "PFE"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "36dd74cc00e5",
-   "headline": "Forget the P/E Ratio. DSTL Picks 100 Large Stocks by the Cash They Generate and the Debt They Don\u2019t Carry",
-   "summary": "DSTL uses free cash flow and low debt to pick large-cap U.S. stocks. See how its holdings differ from SPY\u2019s and where it could fit in a retirement portfolio.",
-   "url": "https://finnhub.io/api/news?id=844e402795fc9b21a95c3a10122222d1fdc33a2c79bfbd46c1e9ec6ad395208d",
-   "source": "Yahoo",
-   "published": "2026-11-25T11:03:37+00:00",
-   "tickers": [
-    "ABBV",
-    "MRK"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "83ad27e9d1a9",
-   "headline": "ETFs Are Net Sellers of Medtronic (MDT) on Nov. 23",
-   "summary": "ETFs sold a net $76.0 million of Medtronic on Monday, with 31 buying and 19 selling.",
-   "url": "https://finnhub.io/api/news?id=f927c22744a117268ce1e548506ae048087b6d4ce208920fa313d44ec5b9011b",
-   "source": "Yahoo",
-   "published": "2026-11-25T11:03:28+00:00",
-   "tickers": [
-    "MDT"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "17efe2b4d044",
-   "headline": "ETFs Are Net Sellers of Labcorp (LH) on Monday",
-   "summary": "ETFs sold a net $81.1 million of Labcorp (LH) on Monday, Nov. 23.",
-   "url": "https://finnhub.io/api/news?id=edefeea9dcc991502dd9467f72d67b0b0cdd96acee11dcdd15f96cc6b52eb89b",
-   "source": "Yahoo",
-   "published": "2026-11-25T11:03:08+00:00",
-   "tickers": [
-    "LH"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "cf7c7134da12",
-   "headline": "Recursion Pharmaceuticals, Inc. (RXRX) Presents at Jefferies London Healthcare Conference Transcript",
-   "summary": "Recursion Pharmaceuticals, Inc. (RXRX) Jefferies London Healthcare Conference November 18, 2026 12:00 PM ESTCompany ParticipantsNajat Khan - CEO, President...",
-   "url": "https://finnhub.io/api/news?id=c52be8ec1f12a8edbc78da3ca733d0462abc4771ccfe999322f239c3347d654a",
-   "source": "SeekingAlpha",
-   "published": "2026-11-25T11:01:30+00:00",
-   "tickers": [
-    "RXRX"
-   ],
-   "tag": "News",
-   "sectors": [
-    "healthai"
-   ]
-  },
-  {
-   "id": "276f3f6e8570",
-   "headline": "32 ETFs Add to Pfizer (PFE) Holdings on Monday",
-   "summary": "ETFs bought $80.2 million of Pfizer stock on Monday, with 32 buyers against 20 sellers.",
-   "url": "https://finnhub.io/api/news?id=e6d38abeafc99642c7c7ce78ca43381c168fd084a416f5444c00f86589a7591a",
-   "source": "Yahoo",
-   "published": "2026-11-25T11:01:27+00:00",
-   "tickers": [
-    "PFE"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
