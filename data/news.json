@@ -1,46 +1,14 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-05T12:17:33.295948+00:00",
+ "updated": "2026-12-05T12:32:33.951136+00:00",
  "quotes": {
-  "A": {
-   "price": 184.37,
-   "change_pct": 1.45
-  },
-  "ABBV": {
-   "price": 289.55,
-   "change_pct": 1.38
-  },
-  "ABSI": {
-   "price": 11.16,
-   "change_pct": 5.18
-  },
-  "ABT": {
-   "price": 103.81,
-   "change_pct": 1.66
-  },
-  "ACAD": {
-   "price": 17.87,
-   "change_pct": -0.17
-  },
-  "ALHC": {
-   "price": 6.6,
-   "change_pct": -4.9
-  },
-  "ALNY": {
-   "price": 176.68,
-   "change_pct": -0.15
-  },
-  "AMGN": {
-   "price": 485.35,
-   "change_pct": 1.64
-  },
-  "AMWL": {
-   "price": 11.1,
-   "change_pct": -0.18
-  },
   "ARGX": {
    "price": 1187.72,
    "change_pct": -0.63
+  },
+  "AXSM": {
+   "price": 151.38,
+   "change_pct": 2.58
   },
   "AZN": {
    "price": 189.13,
@@ -273,10 +241,6 @@
   "SMMT": {
    "price": 29.05,
    "change_pct": 2.58
-  },
-  "SNY": {
-   "price": 53.77,
-   "change_pct": -0.65
   },
   "SRPT": {
    "price": 15.24,
@@ -938,6 +902,21 @@
  },
  "stories": [
   {
+   "id": "b1f0eb1eddc0",
+   "headline": "Out With the Mice, In With the Chips: The Future of Drug Testing Is Here",
+   "summary": "Is Big Pharma turning the page, however slowly, on a practice that has sustained it for decades?",
+   "url": "https://finnhub.io/api/news?id=0cb09a453156e02bd737b3f4f98ec6308930d33fec25325d47dcaa8dc61b4087",
+   "source": "Yahoo",
+   "published": "2026-12-05T10:30:00+00:00",
+   "tickers": [
+    "JNJ"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "1fbea06529b9",
    "headline": "ResMed (RMD) Margins Narrative Keeps Undervaluation In Focus",
    "summary": "ResMed (RMD) has drawn fresh attention after its recent share price move, with the stock last closing at US$239.68. Investors are weighing that price against mixed return figures over the past year. Recent trading has been choppy for\u2026",
@@ -1021,6 +1000,7 @@
    "published": "2026-12-05T09:12:10+00:00",
    "tickers": [
     "ACAD",
+    "AXSM",
     "NBIX"
    ],
    "tag": "News",
@@ -6938,6 +6918,21 @@
    "url": "https://finnhub.io/api/news?id=69be5495ab927713d6a88045f1b40c5ca4878dd319efcfb6945f6192b5838e03",
    "source": "Yahoo",
    "published": "2026-12-03T17:28:06+00:00",
+   "tickers": [
+    "BMY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "e7cdf5eb6e21",
+   "headline": "Better High-Yield Dividend Stock: Enterprise Products vs. Bristol Myers Squibb",
+   "summary": "Key TakeawaysEnterprise Products Partners yields 6. 4% and Bristol Myers Squibb 4.",
+   "url": "https://finnhub.io/api/news?id=f70bfefd56f9f60c75398fd29e7b4eac6f34a429c68f1792e76194a128d7c5c8",
+   "source": "Yahoo",
+   "published": "2026-12-03T17:27:15+00:00",
    "tickers": [
     "BMY"
    ],
@@ -34738,111 +34733,6 @@
    "tag": "News",
    "sectors": [
     "medtech"
-   ]
-  },
-  {
-   "id": "622768a34b14",
-   "headline": "TG Therapeutics (NASDAQ:TGTX): An Affordable Growth Stock With a Growth-at-a-Reasonable-Price Case",
-   "summary": "TG Therapeutics (TGTX) fits an Affordable Growth screen with strong revenue/EPS growth, solid margins, and forward valuation support.",
-   "url": "https://finnhub.io/api/news?id=080aac50dd97dca0c8eea2814da1b455939f52b068a695e2dcb394fcac1fe2d2",
-   "source": "ChartMill",
-   "published": "2026-11-25T12:30:48+00:00",
-   "tickers": [
-    "TGTX"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "ecd5a9460578",
-   "headline": "GSK eyes approval filings after asthma med Exdensur scores in rare vascular disease",
-   "summary": "Approaching one year since the medicine\u2019s FDA approval, GSK is bolstering the case for its ultra-long-acting biologic Exdensur to help patients beyond its inaugural indication in severe asthma.",
-   "url": "https://www.fiercepharma.com/pharma/gsk-eyes-approval-filings-after-asthma-med-exdensur-scores-rare-vascular-disease",
-   "source": "Fierce Pharma",
-   "published": "2026-11-25T12:30:28.418704+00:00",
-   "tickers": [
-    "GSK"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "51a38097dab9",
-   "headline": "If You Invested $1000 in HCA Healthcare 10 Years Ago, This Is How Much You'd Have Now",
-   "summary": "Why investing for the long run, especially if you buy certain popular stocks, could reap huge rewards.",
-   "url": "https://finnhub.io/api/news?id=924fa6087f0b1ce0508a7990b00777925b0e2b06cc296da33dc21bd417ee0c28",
-   "source": "Yahoo",
-   "published": "2026-11-25T12:30:02+00:00",
-   "tickers": [
-    "HCA"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "32873e76cd17",
-   "headline": "TG Therapeutics to Participate in the 9th Annual Evercore Healthcare Conference",
-   "summary": "NEW YORK, November 25, 2026--TG Therapeutics, Inc. (NASDAQ: TGTX) today announced that Michael S. Weiss, the Company\u2019s Chairman and Chief Executive Officer, will participate in the 9th Annual Evercore Healthcare Conference, which is\u2026",
-   "url": "https://finnhub.io/api/news?id=cd72f4e01a89d2a7357a771c3fb73c3d6d9f0a37cc157e20435dee39b74937a4",
-   "source": "Yahoo",
-   "published": "2026-11-25T12:30:00+00:00",
-   "tickers": [
-    "TGTX"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "2b4b84e8a7f5",
-   "headline": "Vertex Shares Have The Bull Case Changed After Drug Discovery Deal Renewal",
-   "summary": "Genomics Limited has extended its drug target discovery and validation alliance with Vertex Pharmaceuticals for four more years, a deal that can reach over US$220m in milestone payments plus potential tiered royalties on any resulting\u2026",
-   "url": "https://finnhub.io/api/news?id=fc9792643948a7398904f92cf702ec4c5691b409057b9dd88854fd16c44a9637",
-   "source": "Yahoo",
-   "published": "2026-11-25T12:24:01+00:00",
-   "tickers": [
-    "VRTX"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "d5dbbc818278",
-   "headline": "Was TG Therapeutics Stock's Run Hiding In Plain Sight?",
-   "summary": "Today's big story: Anthropic Below Its IPO Price: Do Giants Come Back.",
-   "url": "https://finnhub.io/api/news?id=c7a92a55b7f1832ddc96dba629909cc2f0f943862458ad69650086a71d271534",
-   "source": "Yahoo",
-   "published": "2026-11-25T12:23:00+00:00",
-   "tickers": [
-    "TGTX"
-   ],
-   "tag": "Financing",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "1297fefacdb3",
-   "headline": "Lithium Miners News For The Month Of November 2026",
-   "summary": "Benchmark forecasts lithium market deficits of 171,000 tonnes in 2026 and 44,000 in 2027; energy storage deployment is set for a 2026 record.",
-   "url": "https://finnhub.io/api/news?id=458cfd893991229654133d25ff153e8212017e97bc623e489be1563b35c30d78",
-   "source": "SeekingAlpha",
-   "published": "2026-11-25T12:17:34+00:00",
-   "tickers": [
-    "A"
-   ],
-   "tag": "News",
-   "sectors": [
-    "tools"
    ]
   }
  ]
