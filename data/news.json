@@ -1,7 +1,43 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-05T12:32:33.951136+00:00",
+ "updated": "2026-12-05T12:47:29.824065+00:00",
  "quotes": {
+  "A": {
+   "price": 184.37,
+   "change_pct": 1.45
+  },
+  "ABBV": {
+   "price": 289.55,
+   "change_pct": 1.38
+  },
+  "ABSI": {
+   "price": 11.16,
+   "change_pct": 5.18
+  },
+  "ABT": {
+   "price": 103.81,
+   "change_pct": 1.66
+  },
+  "ACAD": {
+   "price": 17.87,
+   "change_pct": -0.17
+  },
+  "ALHC": {
+   "price": 6.6,
+   "change_pct": -4.9
+  },
+  "ALNY": {
+   "price": 176.68,
+   "change_pct": -0.15
+  },
+  "AMGN": {
+   "price": 485.35,
+   "change_pct": 1.64
+  },
+  "AMWL": {
+   "price": 11.1,
+   "change_pct": -0.18
+  },
   "ARGX": {
    "price": 1187.72,
    "change_pct": -0.63
@@ -902,6 +938,21 @@
  },
  "stories": [
   {
+   "id": "29424a456ef6",
+   "headline": "Pfizer (PFE) Wins FDA Acceptance For LITFULO Vitiligo Filing",
+   "summary": "Pfizer (NYSE:PFE) reported that the FDA accepted a supplemental LITFULO filing for nonsegmental vitiligo in the United States. The European Medicines Agency also validated Pfizer's LITFULO application for nonsegmental vitiligo, adding to\u2026",
+   "url": "https://finnhub.io/api/news?id=57d22f4d32ecaa44ffd2ed73ff799b9f8950ed0d73d0cfdad0d73439f6306e9b",
+   "source": "Yahoo",
+   "published": "2026-12-05T11:17:02+00:00",
+   "tickers": [
+    "PFE"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "b1f0eb1eddc0",
    "headline": "Out With the Mice, In With the Chips: The Future of Drug Testing Is Here",
    "summary": "Is Big Pharma turning the page, however slowly, on a practice that has sustained it for decades?",
@@ -909,7 +960,8 @@
    "source": "Yahoo",
    "published": "2026-12-05T10:30:00+00:00",
    "tickers": [
-    "JNJ"
+    "JNJ",
+    "PFE"
    ],
    "tag": "News",
    "sectors": [
@@ -34655,84 +34707,6 @@
    "tag": "Analyst",
    "sectors": [
     "biotech"
-   ]
-  },
-  {
-   "id": "75ee99b7146b",
-   "headline": "A $41 Billion Deal and Three New Approvals Fill Biotech's Holiday Week",
-   "summary": "Biotech Today News Commentary - Thanksgiving week has brought a burst of good news for drug developers, with a $41.0 billion acquisition, three new U.S. approvals announced by the companies involved, and fresh mid-stage data, all in the\u2026",
-   "url": "https://finnhub.io/api/news?id=ab986b0b80537cc9cc677a63982b6c6e90fdd9f280788d8e40e8b9f0a7bc0ebc",
-   "source": "Yahoo",
-   "published": "2026-11-25T12:45:00+00:00",
-   "tickers": [
-    "ABBV",
-    "INSM",
-    "SNY"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "6c9cbc3a3902",
-   "headline": "Mizuho Downgrades Insmed to Neutral, Raises Price Target to $175",
-   "summary": "Mizuho analyst Graig Suvannavejh downgrades Insmed (NASDAQ:INSM) from Outperform to Neutral and raises the price target from $158 to $175.",
-   "url": "https://finnhub.io/api/news?id=3b48264e9b1f249f01299c00a54f4da46cb8d604812e07a1663cc2b9a54501da",
-   "source": "Benzinga",
-   "published": "2026-11-25T12:42:08+00:00",
-   "tickers": [
-    "INSM"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "03b9a0eccdc0",
-   "headline": "Guggenheim Downgrades Insmed to Neutral, Lowers Price Target to $175",
-   "summary": "Guggenheim analyst Vamil Divan downgrades Insmed (NASDAQ:INSM) from Buy to Neutral and lowers the price target from $201 to $175.",
-   "url": "https://finnhub.io/api/news?id=9723df75f73920e2f153fa9d1374a9525ba726b3d17c725fcf217cd29617a741",
-   "source": "Benzinga",
-   "published": "2026-11-25T12:41:50+00:00",
-   "tickers": [
-    "INSM"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "3d43f251cd1c",
-   "headline": "Sanofi upgraded by BofA and Barclays after $41 billion Insmed deal",
-   "summary": "Investing.com -- Bank of America and Barclays have both upgraded Sanofi after it agreed to buy Insmed for about $41 billion, saying the deal helps offset the looming loss of patent protection for its blockbuster drug Dupixent.",
-   "url": "https://finnhub.io/api/news?id=1f8523d3c4c87cbda23bc06241abef2dc5713e38bb4280e8d43198709a0bacd5",
-   "source": "Yahoo",
-   "published": "2026-11-25T12:39:12+00:00",
-   "tickers": [
-    "INSM",
-    "SNY"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "a6405fe845ed",
-   "headline": "5 Stocks With Recent Price Strength Despite a Capricious Wall Street",
-   "summary": "GDYN, GKOS, VCEL, PGNY and PUBM are five stocks defying Wall Street's recent volatility, with four-week gains ranging from 21.4% to 56.3%.",
-   "url": "https://finnhub.io/api/news?id=0476e2bddc7c3756df0d2a212238c408dbbfce08c5b335ab5c65a3aba47a99ec",
-   "source": "Yahoo",
-   "published": "2026-11-25T12:34:00+00:00",
-   "tickers": [
-    "GKOS"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
    ]
   }
  ]
