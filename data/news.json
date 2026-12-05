@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-05T22:46:49.556458+00:00",
+ "updated": "2026-12-05T23:01:57.731861+00:00",
  "quotes": {
   "ABBV": {
    "price": 289.55,
@@ -69,6 +69,10 @@
   "CVS": {
    "price": 86.05,
    "change_pct": 0.87
+  },
+  "DVA": {
+   "price": 165.51,
+   "change_pct": 1.66
   },
   "DXCM": {
    "price": 72.52,
@@ -157,10 +161,6 @@
   "SYK": {
    "price": 316.29,
    "change_pct": 0.84
-  },
-  "TGTX": {
-   "price": 70.48,
-   "change_pct": 0
   },
   "UNH": {
    "price": 362.16,
@@ -795,6 +795,51 @@
    "tickers": [
     "CI",
     "UNH"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
+   "id": "f78e3df0a1c8",
+   "headline": "Eli Lilly Stock Is Near $1,400 a Share. Is a Stock Split Next?",
+   "summary": "The stock is long past the point at which it has split its stock before.",
+   "url": "https://finnhub.io/api/news?id=1d6629614b3344e4d0a1de140f85410418abfe0a85cde0556275d481393f2344",
+   "source": "Yahoo",
+   "published": "2026-12-05T20:50:02+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "63f7291d2fc6",
+   "headline": "Stryker: 3 Key Takeaways for Long-Term Investors",
+   "summary": "Strategic partnerships in soft tissue robotics and strong cash generation may position the company to weather near-term procedural headwinds.",
+   "url": "https://finnhub.io/api/news?id=8e266bab72a7828b4cd57405977853eb44e0a4e489b391500f93000b863e5c32",
+   "source": "Yahoo",
+   "published": "2026-12-05T20:49:39+00:00",
+   "tickers": [
+    "SYK"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
+   "id": "43c3b942b4af",
+   "headline": "DaVita: 3 Key Takeaways for Long-Term Investors",
+   "summary": "Heavy technology spending is depressing near-term profits, even as clinical gains and value-based care set up longer-term growth.",
+   "url": "https://finnhub.io/api/news?id=f265afb4cbdb21a10b4a4a8cd5c8910208a49bfa508ce46e6e8d62241c8ec2af",
+   "source": "Yahoo",
+   "published": "2026-12-05T20:19:15+00:00",
+   "tickers": [
+    "DVA"
    ],
    "tag": "News",
    "sectors": [
@@ -32597,21 +32642,6 @@
     "JNJ"
    ],
    "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "03da8e52f8d4",
-   "headline": "2 Bargain Stocks to Buy With $1,000 in November",
-   "summary": "A drug maker and a food maker, both of which have attractive yields and strong businesses backing their dividends.",
-   "url": "https://finnhub.io/api/news?id=134422158c60dfd9c5fa760221013a55cc6e579ef4408e275f474f78ea485287",
-   "source": "Yahoo",
-   "published": "2026-11-25T22:47:01+00:00",
-   "tickers": [
-    "NVO"
-   ],
-   "tag": "M&A",
    "sectors": [
     "pharma"
    ]
