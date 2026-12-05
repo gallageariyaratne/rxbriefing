@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-05T13:17:25.971701+00:00",
+ "updated": "2026-12-05T13:32:38.141591+00:00",
  "quotes": {
   "A": {
    "price": 184.37,
@@ -242,10 +242,6 @@
    "price": 133.11,
    "change_pct": 0.74
   },
-  "PRVA": {
-   "price": 26.73,
-   "change_pct": -0.41
-  },
   "PTCT": {
    "price": 62.78,
    "change_pct": 2.38
@@ -321,6 +317,10 @@
   "VEEV": {
    "price": 274.73,
    "change_pct": 2.71
+  },
+  "VKTX": {
+   "price": 34.42,
+   "change_pct": -0.2
   }
  },
  "tickers": {
@@ -937,6 +937,21 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "d6f095ff4d6a",
+   "headline": "Cannabis Stocks Split: Profitable Adjacent Names Carry the Theme as Pure-Plays Lag",
+   "summary": "Cannabis stocks show narrow leadership: weighted returns beat the average as profitable healthcare and consumer names lead while pure-play operators lag.",
+   "url": "https://finnhub.io/api/news?id=3e1827e91c2d9b9f618310e839f09696e5498afc4498989176290570695ecb0b",
+   "source": "ChartMill",
+   "published": "2026-12-05T13:05:49+00:00",
+   "tickers": [
+    "JAZZ"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
   {
    "id": "e67dc020a354",
    "headline": "Repligen (NASDAQ:RGEN): Strong Growth Meets a High-Quality Technical Setup",
@@ -34232,163 +34247,6 @@
    "tag": "News",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "ee0bb7339353",
-   "headline": "Tempus Announces Five-Year Extension of Strategic Oncology Collaboration with AstraZeneca",
-   "summary": "CHICAGO, November 25, 2026--Tempus AI, Inc. (NASDAQ: TEM) today announced a five-year extension of its strategic oncology collaboration with AstraZeneca, effective January 1, 2027, through December 31, 2031.",
-   "url": "https://finnhub.io/api/news?id=7f09fce07b0ad6f587737440bb770718dab6d290811cc2b2a581d45951fc9e4f",
-   "source": "Yahoo",
-   "published": "2026-11-25T13:30:00+00:00",
-   "tickers": [
-    "AZN",
-    "TEM"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "f2a28536ee27",
-   "headline": "GILD Stock Hits a 52-Week High: Should We Buy, Sell or Hold?",
-   "summary": "Gilead hits a 52-week high as HIV drug momentum, strong Yeztugo and Livdelzi sales, and oncology growth fuel gains, but valuation concerns remain.",
-   "url": "https://finnhub.io/api/news?id=ed9f361f9d9589bd92aadc9210419120bc9827d53b7fcaa28f0158a2c3d1f32b",
-   "source": "Yahoo",
-   "published": "2026-11-25T13:29:00+00:00",
-   "tickers": [
-    "GILD",
-    "GSK",
-    "MRK"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "1a30d7310d9a",
-   "headline": "Here's How Boston Scientific's Outlook Is Under Pressure",
-   "summary": "BSX cuts its full-year sales and earnings outlook as slowing WATCHMAN demand, rising PFA competition and cybersecurity disruptions weigh on growth.",
-   "url": "https://finnhub.io/api/news?id=7284d295ea2cf6aebbd06338dcf23a5f399ced53a8660de783f6b522d452c682",
-   "source": "Yahoo",
-   "published": "2026-11-25T13:28:00+00:00",
-   "tickers": [
-    "ABT",
-    "BSX",
-    "ISRG"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "51a9f17fb267",
-   "headline": "What Are Wall Street Analysts' Target Price for Quest Diagnostics Stock?",
-   "summary": "While Quest Diagnostics has outpaced the broader market over the past year, Wall Street analysts maintain a cautiously optimistic outlook on the stock\u2019s prospects.",
-   "url": "https://finnhub.io/api/news?id=0487d33d55dab5b4bcbbd7feeac76dc6d2492f32b4537728e12843b3ca6783e3",
-   "source": "Yahoo",
-   "published": "2026-11-25T13:27:45+00:00",
-   "tickers": [
-    "DGX"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "b8b7a39e0df1",
-   "headline": "Deutsche Bank Maintains Buy on Agilent Technologies, Raises Price Target to $210",
-   "summary": "Deutsche Bank analyst Justin Bowers maintains Agilent Technologies (NYSE:A) with a Buy and raises the price target from $190 to $210.",
-   "url": "https://finnhub.io/api/news?id=2e353efe4a290d5bc94dc60c8dc7f5253359cdd181f40aff432950c6aa7625f9",
-   "source": "Benzinga",
-   "published": "2026-11-25T13:22:39+00:00",
-   "tickers": [
-    "A"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "2f6f1d9e3b81",
-   "headline": "RBC Capital Upgrades Sanofi to Outperform",
-   "summary": "RBC Capital analyst Trung Huynh upgrades Sanofi (NASDAQ:SNY) from Sector Perform to Outperform.",
-   "url": "https://finnhub.io/api/news?id=829fc1cf7f627e6e5d50e322da41c251c5fa81003c0a1fb05bdcdae34a340914",
-   "source": "Benzinga",
-   "published": "2026-11-25T13:22:39+00:00",
-   "tickers": [
-    "SNY"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "2078a63187c2",
-   "headline": "Market Chatter: Novo Nordisk and Eli Lilly Prepare New Warning Labels for GLP-1 Drugs Over Eye Condition Risk",
-   "summary": "Novo Nordisk (NVO) and Eli Lilly (LLY) are preparing to add a new federally required warning label t",
-   "url": "https://finnhub.io/api/news?id=69f39772cceac4a83a6a6af43809b894c34a7080dbb81061c6d7bbabbaa58b5a",
-   "source": "Yahoo",
-   "published": "2026-11-25T13:22:30+00:00",
-   "tickers": [
-    "LLY",
-    "NVO"
-   ],
-   "tag": "GLP-1",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "5f321aa9ef26",
-   "headline": "Bristol-Myers Squibb Reports Mixed Phase 3 Trial Results for Sotyktu in Systemic Lupus Erythematosus",
-   "summary": "Bristol-Myers Squibb (NYSE:BMY) announced mixed topline results from two pivotal Phase 3 clinical trials evaluating Sotyktu (deucravacitinib) in adults with moderate-to-severe systemic lupus erythematosus (SLE), with one study meeting its\u2026",
-   "url": "https://finnhub.io/api/news?id=b6b79d76b856a0d76b620fb01b235a9b538d9769b56880b80b0a815155da3775",
-   "source": "Yahoo",
-   "published": "2026-11-25T13:21:05+00:00",
-   "tickers": [
-    "BMY"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "a1a1084a4665",
-   "headline": "3 Stocks With Dividend Yields of 4% or More to Buy in November",
-   "summary": "Novo Nordisk, McCormick, and Realty Income are all worth looking at in November; here's why.",
-   "url": "https://finnhub.io/api/news?id=877e308bd4db088a6230ddf0e5bbce12067033cd9e9804e540e48d5dc2aa4959",
-   "source": "Yahoo",
-   "published": "2026-11-25T13:21:02+00:00",
-   "tickers": [
-    "LLY",
-    "NVO"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "722f7ba05a05",
-   "headline": "RBC Capital Downgrades Insmed to Sector Perform, Lowers Price Target to $175",
-   "summary": "RBC Capital analyst Leonid Timashev downgrades Insmed (NASDAQ:INSM) from Outperform to Sector Perform and lowers the price target from $195 to $175.",
-   "url": "https://finnhub.io/api/news?id=4291e2e43e0901b41ca886cc7c73f5d201ea84ef61b09c3c94ee2ceb4b8f2dce",
-   "source": "Benzinga",
-   "published": "2026-11-25T13:20:52+00:00",
-   "tickers": [
-    "INSM"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "biotech"
    ]
   }
  ]
