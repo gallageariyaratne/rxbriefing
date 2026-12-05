@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-05T16:32:06.816022+00:00",
+ "updated": "2026-12-05T16:46:59.696215+00:00",
  "quotes": {
   "ABBV": {
    "price": 289.55,
@@ -42,10 +42,6 @@
    "price": 189.13,
    "change_pct": 1.54
   },
-  "BEAM": {
-   "price": 27.77,
-   "change_pct": -2.6
-  },
   "BIIB": {
    "price": 301.54,
    "change_pct": -2.18
@@ -53,6 +49,10 @@
   "BMY": {
    "price": 64.88,
    "change_pct": 2.77
+  },
+  "CAH": {
+   "price": 270.11,
+   "change_pct": 0.7
   },
   "CERT": {
    "price": 11.15,
@@ -105,10 +105,6 @@
   "GSK": {
    "price": 51.88,
    "change_pct": 1.03
-  },
-  "HQY": {
-   "price": 101.12,
-   "change_pct": 3.23
   },
   "HUM": {
    "price": 429.61,
@@ -842,6 +838,21 @@
  },
  "stories": [
   {
+   "id": "a55dbc0fea09",
+   "headline": "Fierce Biotech Fundraising Tracker '26: CatalYm raises $153M to race Pfizer; Alterome bags $140M series C",
+   "summary": "The Fierce Biotech Fundraising Tracker records venture capital rounds of $50 million or more secured by biotechs.",
+   "url": "https://www.fiercebiotech.com/biotech/fierce-biotech-fundraising-tracker-26",
+   "source": "Fierce Biotech",
+   "published": "2026-12-05T16:45:17.890649+00:00",
+   "tickers": [
+    "PFE"
+   ],
+   "tag": "Financing",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "4554dc021dbd",
    "headline": "Robotic Surgery Market to Reach USD 63.73 Billion by 2035 as OTTAVA Lands Its First U.S. Hospital and Hugo Wins General Surgery Clearance",
    "summary": "Market expands from USD 16.07 Bn in 2026 at a 16.54% CAGR; North America leads, Asia Pacific grows fastest, and a new class of soft-tissue challengers is now moving from approval to installationOttawa, Dec. 05, 2026 (GLOBE NEWSWIRE) --\u2026",
@@ -857,6 +868,36 @@
    ]
   },
   {
+   "id": "e99e76bce843",
+   "headline": "Everyone Is Watching Eli Lilly\u2019s Weight-Loss Drugs. Few Are Watching Its Dividend",
+   "summary": "Lilly's dividend yield barely registers, yet the check keeps growing faster than almost anyone expects. Income investors weighing it against Pfizer and Novo Nordisk should check what a decade of raises means for long-term holders, and\u2026",
+   "url": "https://finnhub.io/api/news?id=420e76d39b7c11124ee2e88b9ca35d46f4a6b4789c533b4203dcdef5df75da72",
+   "source": "Yahoo",
+   "published": "2026-12-05T15:17:50+00:00",
+   "tickers": [
+    "PFE"
+   ],
+   "tag": "GLP-1",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "83be4db2a3ca",
+   "headline": "Biogen (BIIB) Stock Looks Below Fair Value As Its 70% Run Tests Cash Flow",
+   "summary": "Biogen has been one of the stronger movers in big-cap biotech this year, and that kind of run naturally raises a clear question for investors who care about cash flows. With the stock now trading around the US$300 mark, the issue is\u2026",
+   "url": "https://finnhub.io/api/news?id=05d1df8858e50bddc292cfd7a461a110d87f8cbf64a5cdf8a163450df9b67c8d",
+   "source": "Yahoo",
+   "published": "2026-12-05T15:14:03+00:00",
+   "tickers": [
+    "BIIB"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "7f1f9a93bdf6",
    "headline": "AbbVie vs. Johnson & Johnson: Which Healthcare Stock Is a Better Buy for 2027?",
    "summary": "AbbVie's immunology bet faces a patent cliff, while Johnson & Johnson's MedTech arm adds a second growth engine to its drug pipeline.",
@@ -865,11 +906,27 @@
    "published": "2026-12-05T15:03:02+00:00",
    "tickers": [
     "ABBV",
+    "CAH",
     "COR",
     "JNJ",
     "MCK"
    ],
    "tag": "Legal",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "4d68a6fa6ce6",
+   "headline": "A Once-in-a-Decade Opportunity: 1 S&P 500 Dividend Stock Down 68% to Buy in 2027",
+   "summary": "The animal health leader trades at a low multiple while new drugs wait for approval. The company's 2.7% dividend yield pays you to wait.",
+   "url": "https://finnhub.io/api/news?id=fb2bdf3fb931d7987e843eebf233deab47b8761dca05a69e836fff6959433170",
+   "source": "Yahoo",
+   "published": "2026-12-05T14:05:02+00:00",
+   "tickers": [
+    "ZTS"
+   ],
+   "tag": "FDA",
    "sectors": [
     "pharma"
    ]
