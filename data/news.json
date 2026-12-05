@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-05T14:47:34.688308+00:00",
+ "updated": "2026-12-05T15:02:44.989344+00:00",
  "quotes": {
   "A": {
    "price": 184.37,
@@ -113,10 +113,6 @@
   "EXEL": {
    "price": 70.32,
    "change_pct": 2.21
-  },
-  "GEHC": {
-   "price": 84.09,
-   "change_pct": 1.66
   },
   "GH": {
    "price": 164.36,
@@ -262,17 +258,13 @@
    "price": 29.05,
    "change_pct": 2.58
   },
-  "SRPT": {
-   "price": 15.24,
-   "change_pct": -1.42
+  "SYK": {
+   "price": 316.29,
+   "change_pct": 0.84
   },
   "TAK": {
    "price": 23.12,
    "change_pct": 2.08
-  },
-  "TEM": {
-   "price": 63.09,
-   "change_pct": -1.59
   },
   "TGTX": {
    "price": 70.48,
@@ -934,6 +926,22 @@
  },
  "stories": [
   {
+   "id": "dd6319216b9d",
+   "headline": "Moderna\u2019s President Just Sold $220 Million of Stock in a Single Day",
+   "summary": "A nine-figure insider sale after a 759% rally looks like a flashing warning light. One footnote in the Form 4 changes how that sale should be read, and it points investors toward a different concern about Moderna.",
+   "url": "https://finnhub.io/api/news?id=8eb6197e29aea31841f8da688a1e859c95d975c24e9cb0911b0b80eb970e480b",
+   "source": "Yahoo",
+   "published": "2026-12-05T13:13:41+00:00",
+   "tickers": [
+    "MRK",
+    "MRNA"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "d6f095ff4d6a",
    "headline": "Cannabis Stocks Split: Profitable Adjacent Names Carry the Theme as Pure-Plays Lag",
    "summary": "Cannabis stocks show narrow leadership: weighted returns beat the average as profitable healthcare and consumer names lead while pure-play operators lag.",
@@ -958,6 +966,8 @@
    "published": "2026-12-05T12:57:18+00:00",
    "tickers": [
     "AMGN",
+    "LLY",
+    "MRK",
     "PFE"
    ],
    "tag": "FDA",
@@ -981,6 +991,21 @@
    ]
   },
   {
+   "id": "edf52ccc85dd",
+   "headline": "These 3 Dividend Stocks Pay Out Less Than 55% of Their Earnings and Keep Raising Their Dividends",
+   "summary": "An industrial-gas giant, a surgical-device maker, and a rural retailer share almost nothing except a habit of raising payouts. Each carries a different risk that could test that streak, and one of them could force dividend raises to shrink.",
+   "url": "https://finnhub.io/api/news?id=a37666a00c43e6cebe21b85daadd7da51baf19d83e85efc570317587d235a9ee",
+   "source": "Yahoo",
+   "published": "2026-12-05T12:17:08+00:00",
+   "tickers": [
+    "SYK"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
    "id": "390247ad9199",
    "headline": "Eli Lilly (NYSE:LLY) Sets Up for Breakout With Top Technical Strength",
    "summary": "Eli Lilly (LLY) scores 10/10 on technical strength and 9/10 on setup quality, consolidating below resistance with a defined breakout trigger.",
@@ -993,6 +1018,21 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "d2b257b7e5bd",
+   "headline": "Alnylam Pharmaceuticals (ALNY), What Is Driving Fresh Attention Now?",
+   "summary": "Alnylam Pharmaceuticals (ALNY) is back in focus after naming Alisha Alaimo as Chief Commercialization Officer. This leadership shift centers on global drug launches and the RNA interference specialist's existing portfolio. Recent trading\u2026",
+   "url": "https://finnhub.io/api/news?id=774d20a694c4d938592a633de8e151b21626599665b7b5d20de227ae6395406e",
+   "source": "Yahoo",
+   "published": "2026-12-05T12:10:01+00:00",
+   "tickers": [
+    "ALNY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -2262,7 +2302,8 @@
    "source": "Benzinga",
    "published": "2026-12-04T18:19:54+00:00",
    "tickers": [
-    "ROIV"
+    "ROIV",
+    "TGTX"
    ],
    "tag": "News",
    "sectors": [
@@ -2709,6 +2750,21 @@
    "tickers": [],
    "tag": "FDA",
    "sectors": []
+  },
+  {
+   "id": "c66826be3433",
+   "headline": "Dario Amodei Is Moving Up Billionaires List With Anthropic Stock Surge, Here\u2019s His Rank",
+   "summary": "Anthropic is one of the most valuable companies in the world after its November IPO. Here's how much co-founder and CEO Dario Amodei is worth.",
+   "url": "https://finnhub.io/api/news?id=bb0948c015574ccc8e4b3253901b2c0ab52be14e0fc060a06745c81215a63661",
+   "source": "Benzinga",
+   "published": "2026-12-04T16:06:21+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "tag": "Financing",
+   "sectors": [
+    "pharma"
+   ]
   },
   {
    "id": "af901e55024b",
@@ -4300,6 +4356,21 @@
    ]
   },
   {
+   "id": "c52aea8a7d5a",
+   "headline": "Edwards Lifesciences Stock Hits 52-Week High - Here's Why",
+   "summary": "Edwards Lifesciences sets 2027 EPS guidance of $3.35-$3.45, targets ~10% annual sales growth through 2028 at investor day.",
+   "url": "https://finnhub.io/api/news?id=2d3bb2a1ab4a85f0628e5548366d85e05f461f0f3ba842663e85d06dba625cbe",
+   "source": "Benzinga",
+   "published": "2026-12-04T12:56:23+00:00",
+   "tickers": [
+    "EW"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
    "id": "d77cc84d65df",
    "headline": "Vaxcyte data sparks investor angst; Ardelyx cuts staff",
    "summary": "New results indicated Pfizer\u2019s next-generation pneumococcal vaccine might have an edge over Vaxcyte\u2019s in infants. Elsewhere, Incyte is eyeing a label expansion and GSK is testing whether Shingrix might protect heart health.",
@@ -4577,7 +4648,9 @@
    "source": "Benzinga",
    "published": "2026-12-04T12:00:22+00:00",
    "tickers": [
-    "JNJ"
+    "JNJ",
+    "LLY",
+    "MRK"
    ],
    "tag": "News",
    "sectors": [
@@ -4874,6 +4947,21 @@
     "LLY"
    ],
    "tag": "M&A",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "5ff9eaa1089c",
+   "headline": "Guggenheim Maintains Buy on Eli Lilly, Raises Price Target to $1553",
+   "summary": "Guggenheim analyst Seamus Fernandez maintains Eli Lilly (NYSE:LLY) with a Buy and raises the price target from $1284 to $1553.",
+   "url": "https://finnhub.io/api/news?id=09c4e2f818687183de66c1b15aa4c4dc43fbc55ecd67a9a721f26cc23ed197ae",
+   "source": "Benzinga",
+   "published": "2026-12-04T10:54:25+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "tag": "Analyst",
    "sectors": [
     "pharma"
    ]
@@ -33827,48 +33915,6 @@
    "sectors": [
     "pharma"
    ]
-  },
-  {
-   "id": "fcd9a61e576a",
-   "headline": "Embecta (EMBC) Stock Is Down 9.8% Today After Earnings Surge, Market Selloff",
-   "summary": "Embecta shares fell 9.8% on Wednesday, Nov. 25, without company-specific news, as the market sold off a day after a 40.6% earnings-driven jump.",
-   "url": "https://finnhub.io/api/news?id=9a98c90bc99e8b995e27e01c85ce35b5e63e0b1fcd3a67268faa27d202a01e45",
-   "source": "Yahoo",
-   "published": "2026-11-25T15:00:38+00:00",
-   "tickers": [
-    "BDX",
-    "ISRG"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "9c8577dde76d",
-   "headline": "Schr\u00f6dinger signs \u20ac22M biologics collab with sequencing automation outfit Enpicom",
-   "summary": "Computational discovery biotech Schr\u00f6dinger has finalized a collaboration with sequencing automation company Enpicom in an all-cash deal worth \u20ac22 million.",
-   "url": "https://www.fiercebiotech.com/biotech/schrodinger-forms-ties-sequencing-automation-outfit-enpicom-eur22m",
-   "source": "Fierce Biotech",
-   "published": "2026-11-25T15:00:30.255729+00:00",
-   "tickers": [
-    "SDGR"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "healthai"
-   ]
-  },
-  {
-   "id": "7853491ba1ef",
-   "headline": "Medtech earnings: Surgery slowdown takes a toll",
-   "summary": "Lower surgical volumes weighed on results for some top medical device makers in the latest quarter, but not all companies saw an impact. MedTech Dive\u2019s coverage roundup breaks it down.",
-   "url": "https://www.medtechdive.com/news/medtech-earnings-surgery-slowdown-takes-a-toll/875737/",
-   "source": "MedTech Dive",
-   "published": "2026-11-25T14:53:24+00:00",
-   "tickers": [],
-   "tag": "Earnings",
-   "sectors": []
   }
  ]
 }
