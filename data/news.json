@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-05T10:17:36.644480+00:00",
+ "updated": "2026-12-05T10:32:36.462338+00:00",
  "quotes": {
   "A": {
    "price": 184.37,
@@ -77,6 +77,10 @@
   "CAH": {
    "price": 270.11,
    "change_pct": 0.7
+  },
+  "CERT": {
+   "price": 11.15,
+   "change_pct": 0.18
   },
   "CI": {
    "price": 273.82,
@@ -317,10 +321,6 @@
   "TGTX": {
    "price": 70.48,
    "change_pct": 0
-  },
-  "THC": {
-   "price": 281.2,
-   "change_pct": 2.64
   }
  },
  "tickers": {
@@ -938,6 +938,21 @@
  },
  "stories": [
   {
+   "id": "65c183f01ea9",
+   "headline": "Earnings Beat Change The Bull Case For CVS Health Stock (CVS)",
+   "summary": "CVS Health recently reported third quarter results with adjusted earnings per share and revenue above expectations, supported by its Health Services and Health Care Benefits operations, and raised full year 2026 guidance for both adjusted\u2026",
+   "url": "https://finnhub.io/api/news?id=d04abe8afb90f86ca01a5d536575e4d255d6fdaf18835f5025bd6bafd088e0d4",
+   "source": "Yahoo",
+   "published": "2026-12-05T09:13:15+00:00",
+   "tickers": [
+    "CVS"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
    "id": "b0ca0a5de228",
    "headline": "DexCom (DXCM) Medicare Draft Could Cut Its CGM Market By 30% To 40%",
    "summary": "DexCom (NasdaqGS:DXCM) is facing a new Medicare draft policy that would narrow coverage for its continuous glucose monitors for certain seniors. The proposal would restrict CGM reimbursement for non insulin dependent Type 2 diabetes\u2026",
@@ -965,6 +980,21 @@
    "tag": "Clinical",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "7828126e5f85",
+   "headline": "Certara (CERT) Stock Looks Fully Priced Despite 11% Software Growth",
+   "summary": "Certara has climbed this year but carries a longer track record that looks far more mixed, which naturally puts the focus on what investors are really paying for in terms of its cash flows. With the spotlight back on software growth and\u2026",
+   "url": "https://finnhub.io/api/news?id=c32ffa7dccc9bec8c3025801ba1f206ddff0b1c779ae44ce6890cf4b66c62098",
+   "source": "Yahoo",
+   "published": "2026-12-05T07:17:37+00:00",
+   "tickers": [
+    "CERT"
+   ],
+   "tag": "News",
+   "sectors": [
+    "healthai"
    ]
   },
   {
@@ -35319,21 +35349,6 @@
    "tag": "Analyst",
    "sectors": [
     "biotech"
-   ]
-  },
-  {
-   "id": "5b230c23cb65",
-   "headline": "What Are Wall Street Analysts\u2019 Target Price for Danaher Stock?",
-   "summary": "Although Danaher stock has lagged behind the broader market over the past year, analysts remain bullish about its prospects.",
-   "url": "https://finnhub.io/api/news?id=d79f00eea7dfae0855247a78f26b67d66e3be3e0c68cba703e186b6e3a9a20da",
-   "source": "Yahoo",
-   "published": "2026-11-25T10:26:38+00:00",
-   "tickers": [
-    "DHR"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "tools"
    ]
   }
  ]
