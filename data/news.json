@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-05T02:17:39.896058+00:00",
+ "updated": "2026-12-05T02:32:41.434100+00:00",
  "quotes": {
   "A": {
    "price": 184.37,
@@ -266,6 +266,10 @@
    "price": 62.78,
    "change_pct": 2.38
   },
+  "QGEN": {
+   "price": 49.2,
+   "change_pct": 0.08
+  },
   "REGN": {
    "price": 1018.84,
    "change_pct": 1.74
@@ -298,6 +302,10 @@
    "price": 316.29,
    "change_pct": 0.84
   },
+  "TAK": {
+   "price": 23.12,
+   "change_pct": 2.08
+  },
   "TEM": {
    "price": 63.09,
    "change_pct": -1.59
@@ -313,14 +321,6 @@
   "TMDX": {
    "price": 98.37,
    "change_pct": 2.71
-  },
-  "TMO": {
-   "price": 705.92,
-   "change_pct": 1.64
-  },
-  "UNH": {
-   "price": 362.16,
-   "change_pct": -0.22
   }
  },
  "tickers": {
@@ -2343,6 +2343,21 @@
    ]
   },
   {
+   "id": "c792d8539c8d",
+   "headline": "Asian Equities Traded in the US as American Depositary Receipts Fall in Friday Trading",
+   "summary": "Asian equities traded in the US as American depositary receipts were tracking lower Friday morning,",
+   "url": "https://finnhub.io/api/news?id=9eec11af3f6cc6240431aeb79b6fdc8fcbb775378a5bc7cf74eebc983699f0c3",
+   "source": "Yahoo",
+   "published": "2026-12-04T15:47:44+00:00",
+   "tickers": [
+    "TAK"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "5684e44ca2ca",
    "headline": "Chart of the Day: Royalty Pharma\u2019s Unique Business Model Comes With Big Upside",
    "summary": "Royalty Pharma stock could reach $85 by the end of the first quarter of 2027, representing an 18% upside move.",
@@ -2447,6 +2462,21 @@
    "tag": "Earnings",
    "sectors": [
     "tools"
+   ]
+  },
+  {
+   "id": "5ab529757535",
+   "headline": "Adma Biologics (ADMA) Down 0.5% Since Last Earnings Report: Can It Rebound?",
+   "summary": "Adma Biologics (ADMA) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
+   "url": "https://finnhub.io/api/news?id=7d0dd23918e589012c61060f9fc1f692847649112b1ba1feab4b2c7893a797a8",
+   "source": "Yahoo",
+   "published": "2026-12-04T15:30:29+00:00",
+   "tickers": [
+    "VKTX"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -2601,6 +2631,21 @@
    ]
   },
   {
+   "id": "331dc69d5799",
+   "headline": "Why Is Qiagen (QGEN) Down 3.3% Since Last Earnings Report?",
+   "summary": "Qiagen (QGEN) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
+   "url": "https://finnhub.io/api/news?id=eb511db85792f0f226854ca739c54b2cc6a418749bdf8a79a2b51285782c7d9f",
+   "source": "Yahoo",
+   "published": "2026-12-04T15:30:11+00:00",
+   "tickers": [
+    "QGEN"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "tools"
+   ]
+  },
+  {
    "id": "cbb6960b7330",
    "headline": "Veeva (VEEV) Q3 2027 Earnings Call Transcript",
    "summary": "Falcon is advancing faster than expected, with new 7-figure deals in the pipeline.",
@@ -2687,6 +2732,7 @@
    "source": "Yahoo",
    "published": "2026-12-04T15:17:00+00:00",
    "tickers": [
+    "QGEN",
     "TMO"
    ],
    "tag": "Earnings",
