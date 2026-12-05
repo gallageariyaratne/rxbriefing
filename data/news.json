@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-05T10:02:48.486206+00:00",
+ "updated": "2026-12-05T10:17:36.644480+00:00",
  "quotes": {
   "A": {
    "price": 184.37,
@@ -125,6 +125,10 @@
   "GEHC": {
    "price": 84.09,
    "change_pct": 1.66
+  },
+  "GH": {
+   "price": 164.36,
+   "change_pct": -1.63
   },
   "GILD": {
    "price": 174.92,
@@ -317,10 +321,6 @@
   "THC": {
    "price": 281.2,
    "change_pct": 2.64
-  },
-  "TMDX": {
-   "price": 98.37,
-   "change_pct": 2.71
   }
  },
  "tickers": {
@@ -1100,6 +1100,21 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "38744376f7b4",
+   "headline": "Is Guardant Health Stock Paying You Enough For The Swings?",
+   "summary": "For questions about this article or underlying research, email help@trefis.com.",
+   "url": "https://finnhub.io/api/news?id=85c02bc91d40701fe9af0902b15b2517e6b651a02b93b2103b460cc4b9156000",
+   "source": "Yahoo",
+   "published": "2026-12-05T02:20:41+00:00",
+   "tickers": [
+    "GH"
+   ],
+   "tag": "News",
+   "sectors": [
+    "tools"
    ]
   },
   {
@@ -35319,81 +35334,6 @@
    "tag": "Analyst",
    "sectors": [
     "tools"
-   ]
-  },
-  {
-   "id": "abdc646ddbc5",
-   "headline": "Medtronic Analysts Raise Their Forecasts Following Q2 Results",
-   "summary": "Medtronic beats Q2 EPS estimates but misses sales; reaffirms FY27 outlook. Barclays and Wells Fargo raise price targets.",
-   "url": "https://finnhub.io/api/news?id=f4081eb932981e53f95ef495b5b16595439b2c27db703e301de45d5c203b5844",
-   "source": "Benzinga",
-   "published": "2026-11-25T10:10:31+00:00",
-   "tickers": [
-    "MDT"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "1c62c36a9115",
-   "headline": "Vertex Pharmaceuticals (VRTX) Extends Drug Discovery Collaboration For Four Years",
-   "summary": "Vertex Pharmaceuticals (NasdaqGS:VRTX) has extended its collaboration with Genomics Limited for drug target discovery and validation. The renewed agreement runs for four years and focuses on accelerating precision medicine research using\u2026",
-   "url": "https://finnhub.io/api/news?id=095ca30db1183dcdd1b1478649119f84b79386d80e0f0b92e0bf29de9ca9a0b3",
-   "source": "Yahoo",
-   "published": "2026-11-25T10:08:51+00:00",
-   "tickers": [
-    "VRTX"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "3939be403f68",
-   "headline": "Bristol Myers Squibb (BMY) Names Kevin Dillon As CFO Successor For 2027",
-   "summary": "Bristol-Myers Squibb (NYSE:BMY) has announced a planned Chief Financial Officer transition scheduled for March 2027. Kevin Dillon has been named as the successor to current CFO David Elkins, reflecting a planned leadership change in the\u2026",
-   "url": "https://finnhub.io/api/news?id=fdaccaf0ce6ca5d5c52e537b5224f4a11b8e658db3f3f210f9e88a6fc6f957f5",
-   "source": "Yahoo",
-   "published": "2026-11-25T10:08:18+00:00",
-   "tickers": [
-    "BMY"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "0962952de58b",
-   "headline": "Tagomics secures $13m to advance LiquiPath platform",
-   "summary": "LiquiPath is structured for use across both preclinical and clinical phases of therapeutic development.",
-   "url": "https://finnhub.io/api/news?id=970ba7db9b945b9653f23b7abd6f66f3dd544fcdd69ccdc020902e1a705b9615",
-   "source": "Yahoo",
-   "published": "2026-11-25T10:06:56+00:00",
-   "tickers": [
-    "ILMN"
-   ],
-   "tag": "News",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "3f15e159ff67",
-   "headline": "Wells Fargo Maintains Overweight on Medtronic, Raises Price Target to $110",
-   "summary": "Wells Fargo analyst Larry Biegelsen maintains Medtronic (NYSE:MDT) with a Overweight and raises the price target from $104 to $110.",
-   "url": "https://finnhub.io/api/news?id=858d85ec9c042f6cf7562d84e0259fd02eb80cdec65a18bbce0baf9edd170fd8",
-   "source": "Benzinga",
-   "published": "2026-11-25T10:04:09+00:00",
-   "tickers": [
-    "MDT"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "medtech"
    ]
   }
  ]
