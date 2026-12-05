@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-05T01:47:37.795943+00:00",
+ "updated": "2026-12-05T02:02:45.506199+00:00",
  "quotes": {
   "A": {
    "price": 184.37,
@@ -282,6 +282,10 @@
    "price": 53.77,
    "change_pct": -0.65
   },
+  "SRPT": {
+   "price": 15.24,
+   "change_pct": -1.42
+  },
   "SYK": {
    "price": 316.29,
    "change_pct": 0.84
@@ -289,6 +293,10 @@
   "TEM": {
    "price": 63.09,
    "change_pct": -1.59
+  },
+  "TGTX": {
+   "price": 70.48,
+   "change_pct": 0
   },
   "THC": {
    "price": 281.2,
@@ -313,14 +321,6 @@
   "VEEV": {
    "price": 274.73,
    "change_pct": 2.71
-  },
-  "VRTX": {
-   "price": 547.34,
-   "change_pct": 2.74
-  },
-  "WAT": {
-   "price": 486.44,
-   "change_pct": 0.47
   }
  },
  "tickers": {
@@ -1032,7 +1032,8 @@
    "source": "Yahoo",
    "published": "2026-12-04T22:59:00+00:00",
    "tickers": [
-    "ROIV"
+    "ROIV",
+    "TGTX"
    ],
    "tag": "News",
    "sectors": [
@@ -2975,6 +2976,21 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "18343195139e",
+   "headline": "Global Exon Skipping Therapies Market Report 2026 | Capitalize on 20.4% CAGR to $5.9B by 2030 as Sarepta, Ionis, Daiichi Sankyo and Nippon Shinyaku Advance RNA Therapies",
+   "summary": "Boost ROI via personalized pipelines, advanced delivery platforms, biotech partnerships, broader indications and localized RNA manufacturing to offset tariffs.Dublin, Dec. 04, 2026 (GLOBE NEWSWIRE) -- \"Exon Skipping Therapies Global\u2026",
+   "url": "https://finnhub.io/api/news?id=085f493c4dd90df5bbd8a393e07e8b268c7e2baba9949dfec221e2a0f035559a",
+   "source": "Yahoo",
+   "published": "2026-12-04T14:47:00+00:00",
+   "tickers": [
+    "SRPT"
+   ],
+   "tag": "Policy",
+   "sectors": [
+    "biotech"
    ]
   },
   {
