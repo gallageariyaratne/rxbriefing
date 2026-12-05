@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-05T02:32:41.434100+00:00",
+ "updated": "2026-12-05T02:47:49.648987+00:00",
  "quotes": {
   "A": {
    "price": 184.37,
@@ -290,6 +290,10 @@
    "price": 187.32,
    "change_pct": 0.48
   },
+  "SMMT": {
+   "price": 29.05,
+   "change_pct": 2.58
+  },
   "SNY": {
    "price": 53.77,
    "change_pct": -0.65
@@ -317,10 +321,6 @@
   "THC": {
    "price": 281.2,
    "change_pct": 2.64
-  },
-  "TMDX": {
-   "price": 98.37,
-   "change_pct": 2.71
   }
  },
  "tickers": {
@@ -938,6 +938,36 @@
  },
  "stories": [
   {
+   "id": "ac3f2232625a",
+   "headline": "Exelixis Eyes Growth Beyond CABOMETYX With Potential Zanzalintinib Launch",
+   "summary": "Exelixis (NASDAQ:EXEL) is working to expand beyond its established cancer drug CABOMETYX as it prepares for a potential launch of zanzalintinib and advances a series of studies across multiple tumor types, Head of Strategy Andrew Peters\u2026",
+   "url": "https://finnhub.io/api/news?id=3432b4643e5fc945d23a37fe215ad9b637e7fbdaf5ba4fa2fe7657943f65b3f0",
+   "source": "Yahoo",
+   "published": "2026-12-05T02:12:15+00:00",
+   "tickers": [
+    "EXEL"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
+   "id": "da53fb54eebc",
+   "headline": "5 Worst Dow Jones Stocks to Buy Right Now",
+   "summary": "During the first quarter of 2026, the Dow Jones Industrial Average index crossed 50,000 for the first time and has repeatedly broken its record highs this year. This shows how the rally continued throughout 2026. However, it is possible\u2026",
+   "url": "https://finnhub.io/api/news?id=c3714090d4583509d08e5a239684318d0eb8a8ba966ef16829876bd29e7b2386",
+   "source": "Yahoo",
+   "published": "2026-12-05T01:44:47+00:00",
+   "tickers": [
+    "AMGN"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "bc3632e3f97d",
    "headline": "Argus Research Upgrades Humana to Buy from Hold",
    "summary": "",
@@ -1128,6 +1158,21 @@
    "tickers": [],
    "tag": "Policy",
    "sectors": []
+  },
+  {
+   "id": "13c6b25c5b5a",
+   "headline": "GSK (LSE:GSK) Starts Phase III Trial To Test Shingrix Against Heart Attacks And Strokes",
+   "summary": "GSK (LSE:GSK) has started a pivotal phase III trial testing whether its Shingrix shingles vaccine lowers heart attack and stroke risk. The randomized study aims to move beyond earlier real world observational links between Shingrix use\u2026",
+   "url": "https://finnhub.io/api/news?id=2f2625869b7f300825c343c7a7a08673b32c6d7ae4b2791bd10e35e39ed4e6de",
+   "source": "Yahoo",
+   "published": "2026-12-04T22:11:08+00:00",
+   "tickers": [
+    "GSK"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "pharma"
+   ]
   },
   {
    "id": "d404dcd49333",
@@ -2781,6 +2826,21 @@
    "tickers": [],
    "tag": "FDA",
    "sectors": []
+  },
+  {
+   "id": "c0b19fc1a590",
+   "headline": "Summit Therapeutics (SMMT) Shares Jumped, So What Is Catching Attention Now?",
+   "summary": "Summit Therapeutics (SMMT) is back in focus after reporting positive topline Phase III HARMONi-3 data for ivonescimab plus chemotherapy. The results showed statistically significant progression-free survival benefits over the current\u2026",
+   "url": "https://finnhub.io/api/news?id=0ebc4969d7e637c25035d3406e7c57eb69cc0edacb00b0b3166462084365cf01",
+   "source": "Yahoo",
+   "published": "2026-12-04T15:15:21+00:00",
+   "tickers": [
+    "SMMT"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "biotech"
+   ]
   },
   {
    "id": "249b6d83e341",
