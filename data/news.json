@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-06T16:31:44.738094+00:00",
+ "updated": "2026-12-06T16:46:38.388335+00:00",
  "quotes": {
   "ABBV": {
    "price": 289.55,
@@ -57,6 +57,10 @@
   "GILD": {
    "price": 174.92,
    "change_pct": 1.82
+  },
+  "ISRG": {
+   "price": 421.63,
+   "change_pct": 0.63
   },
   "JAZZ": {
    "price": 258.46,
@@ -734,6 +738,17 @@
  },
  "stories": [
   {
+   "id": "a47f559f9fa5",
+   "headline": "Measles update: Wisconsin reports congenital measles death; US passes 6,000 cases",
+   "summary": "Experts have pointed to sagging vaccination rates and friction between federal health leadership and the broader public health community as contributors to this year\u2019s outbreaks of the vaccine-preventable disease.",
+   "url": "https://www.fiercehealthcare.com/providers/measles-update-us-passes-4000-cases-pennsylvania-reports-sixth-death",
+   "source": "Fierce Healthcare",
+   "published": "2026-12-06T16:45:23.131695+00:00",
+   "tickers": [],
+   "tag": "News",
+   "sectors": []
+  },
+  {
    "id": "f1e74e434f47",
    "headline": "$5,000 a Month in Dividends: What It Takes if You Start at 40, at 50, or at 60",
    "summary": "A $5,000 monthly dividend check sounds out of reach if you're starting late. The monthly savings gap between age 40 and age 60 is startling, and one lever might narrow it, though it costs you something later.",
@@ -756,6 +771,7 @@
    "source": "Yahoo",
    "published": "2026-12-06T15:20:02+00:00",
    "tickers": [
+    "ISRG",
     "JNJ"
    ],
    "tag": "M&A",
@@ -801,7 +817,8 @@
    "source": "Yahoo",
    "published": "2026-12-06T13:35:30+00:00",
    "tickers": [
-    "MRK"
+    "MRK",
+    "PFE"
    ],
    "tag": "FDA",
    "sectors": [
@@ -31216,68 +31233,6 @@
     "BMY"
    ],
    "tag": "Policy",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "0a004e883135",
-   "headline": "Is McKesson (MCK) a Solid Growth Stock? 3 Reasons to Think \"Yes\"",
-   "summary": "McKesson (MCK) possesses solid growth attributes, which could help it handily outperform the market.",
-   "url": "https://finnhub.io/api/news?id=ba5242a2bea1ad8cae5c1128cacfef0dac6ac8b9c7fa16c0531e497419321deb",
-   "source": "Yahoo",
-   "published": "2026-11-26T16:45:02+00:00",
-   "tickers": [
-    "MCK"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "pharmacy"
-   ]
-  },
-  {
-   "id": "505e4677de93",
-   "headline": "Is Cardinal (CAH) a Solid Growth Stock? 3 Reasons to Think \"Yes\"",
-   "summary": "Cardinal (CAH) is well positioned to outperform the market, as it exhibits above-average growth in financials.",
-   "url": "https://finnhub.io/api/news?id=7ddd7c2c225812cf1f88499f9a9fd909a78de819f9e984acc540c70f4023b837",
-   "source": "Yahoo",
-   "published": "2026-11-26T16:45:02+00:00",
-   "tickers": [
-    "CAH"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "pharmacy"
-   ]
-  },
-  {
-   "id": "4ccb4e9732fc",
-   "headline": "Eli Lilly Stock Is Up 64% Since April. Is It Time to Take Profits?",
-   "summary": "Lilly is selling far more doses at far lower prices, and a rival is about to cut even deeper. Before Innovation Day on December 7, one number in the latest quarter shows how long this growth can last.",
-   "url": "https://finnhub.io/api/news?id=b1eef0a6803af6e171720402035b2988062ca4fae5cdb972a89cb2c671315033",
-   "source": "Yahoo",
-   "published": "2026-11-26T16:43:04+00:00",
-   "tickers": [
-    "LLY",
-    "NVO"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "239689fd11ae",
-   "headline": "Eli Lilly Is Now Worth 7 Novo Nordisks. Here\u2019s How the Gap Got So Wide.",
-   "summary": "Eli Lilly's GLP-1 weight-loss drugs continue to grow at a rapid clip.",
-   "url": "https://finnhub.io/api/news?id=1c03c875f6439ef9617866d22830d715c1dad83dc29a5711f3769881a246f197",
-   "source": "Yahoo",
-   "published": "2026-11-26T16:40:02+00:00",
-   "tickers": [
-    "LLY",
-    "NVO"
-   ],
-   "tag": "GLP-1",
    "sectors": [
     "pharma"
    ]
