@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-06T18:31:43.483755+00:00",
+ "updated": "2026-12-06T18:46:35.790416+00:00",
  "quotes": {
   "ABBV": {
    "price": 289.55,
@@ -30,10 +30,6 @@
    "price": 60.87,
    "change_pct": -0.96
   },
-  "BSX": {
-   "price": 44.97,
-   "change_pct": 1.97
-  },
   "CAH": {
    "price": 270.11,
    "change_pct": 0.7
@@ -57,6 +53,10 @@
   "GILD": {
    "price": 174.92,
    "change_pct": 1.82
+  },
+  "HUM": {
+   "price": 429.61,
+   "change_pct": -0.5
   },
   "ISRG": {
    "price": 421.63,
@@ -93,10 +93,6 @@
   "NVO": {
    "price": 41.23,
    "change_pct": -0.84
-  },
-  "PEN": {
-   "price": 323.7,
-   "change_pct": 0.19
   },
   "PFE": {
    "price": 28.86,
@@ -738,6 +734,32 @@
  },
  "stories": [
   {
+   "id": "6df35e0c1b6c",
+   "headline": "Luigi Mangione says he\u2019s \u2018not a hero,\u2019 apologizes for killing UnitedHealthcare CEO",
+   "summary": "Luigi Mangione has apologized for killing UnitedHealthcare CEO Brian Thompson, saying in a court filing that he's \"not a hero.\"",
+   "url": "https://www.statnews.com/2026/12/06/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo/?utm_campaign=rss",
+   "source": "STAT",
+   "published": "2026-12-06T18:39:07+00:00",
+   "tickers": [],
+   "tag": "Legal",
+   "sectors": []
+  },
+  {
+   "id": "8f6e29ca465f",
+   "headline": "The Villages\u2019 Own Health System Went Bankrupt Owing the Government $361 Million. Its Clinics Now Belong to Humana",
+   "summary": "When the clinic that treats you changes owners, your insurance contract does not change with it. For retired couples in The Villages, a quiet gap between doctor and plan could decide which Medicare path costs more next year.",
+   "url": "https://finnhub.io/api/news?id=b69134721b05322da401a6b7de2b000bbd97b8a14c08fe62bf9193ca549cefc1",
+   "source": "Yahoo",
+   "published": "2026-12-06T17:38:27+00:00",
+   "tickers": [
+    "HUM"
+   ],
+   "tag": "Policy",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
    "id": "08f1cd824a7d",
    "headline": "How Retirees Can Turn $250,000 Into Passive Income With These 4 Dividend Stocks",
    "summary": "When the paycheck stops, selling shares in a downturn can quietly shrink a nest egg for good. Four dividend payers across healthcare, energy, utilities and real estate offer another path, but one thing matters more than yield.",
@@ -761,7 +783,8 @@
    "published": "2026-12-06T17:00:50+00:00",
    "tickers": [
     "JNJ",
-    "MDT"
+    "MDT",
+    "UNH"
    ],
    "tag": "Analyst",
    "sectors": [
@@ -778,6 +801,21 @@
    "tickers": [],
    "tag": "News",
    "sectors": []
+  },
+  {
+   "id": "4b89e5d9fc9a",
+   "headline": "She Worked as a Secretary at Abbott Laboratories for 43 Years, Lived in a One-Bedroom Cottage and Bought Her Clothes at Rummage Sales. In 1935 She Spent $180 on Three Shares of Company Stock and Never Sold. When She Died at 100, She Left $7 Million",
+   "summary": "Grace Groner's three shares made her rich, but thousands of equally loyal Enron employees lost nearly everything. Her real edge was something else, and one tax rule decides whether copying her helps your heirs or leaves you exposed.",
+   "url": "https://finnhub.io/api/news?id=f9a4910cfc7c4233ff80dc38740aa5086a0ed358a8b6610148be0a1c7d6008f7",
+   "source": "Yahoo",
+   "published": "2026-12-06T16:18:53+00:00",
+   "tickers": [
+    "ABT"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
+   ]
   },
   {
    "id": "f1e74e434f47",
@@ -31129,23 +31167,6 @@
    "tag": "News",
    "sectors": [
     "tools"
-   ]
-  },
-  {
-   "id": "0ac21369ec87",
-   "headline": "Hims & Hers Stock Has Lost 47% in November. Is It Time to Buy the Dip?",
-   "summary": "Revenue is surging, yet the market is dumping Hims & Hers at a record pace. Margins are collapsing, cash is draining, and $1.37 billion in convertible debt looms. What would have to go right for the selloff to look overdone?",
-   "url": "https://finnhub.io/api/news?id=548594b95f189db4f5c7f90aed428c39e7bf4c1260a231c1e250bff232ff8e8f",
-   "source": "Yahoo",
-   "published": "2026-11-26T18:38:14+00:00",
-   "tickers": [
-    "HIMS",
-    "LLY",
-    "TDOC"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
