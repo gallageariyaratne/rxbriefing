@@ -1,39 +1,7 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-06T12:16:52.500720+00:00",
+ "updated": "2026-12-06T12:31:51.205037+00:00",
  "quotes": {
-  "ABBV": {
-   "price": 289.55,
-   "change_pct": 1.38
-  },
-  "ABT": {
-   "price": 103.81,
-   "change_pct": 1.66
-  },
-  "ALHC": {
-   "price": 6.6,
-   "change_pct": -4.9
-  },
-  "AMGN": {
-   "price": 485.35,
-   "change_pct": 1.64
-  },
-  "ARWR": {
-   "price": 52,
-   "change_pct": -1.08
-  },
-  "AZN": {
-   "price": 189.13,
-   "change_pct": 1.54
-  },
-  "BIIB": {
-   "price": 301.54,
-   "change_pct": -2.18
-  },
-  "BRKR": {
-   "price": 60.87,
-   "change_pct": -0.96
-  },
   "BSX": {
    "price": 44.97,
    "change_pct": 1.97
@@ -769,6 +737,21 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "b4c69d44787e",
+   "headline": "3 US Defensive Stocks With Strong Balance Sheets for Higher Rates",
+   "summary": "The Fed is preparing to lift rates again, inflation sits well above target and cash suddenly feels less sleepy than it did a few years ago. That mix can punish fragile businesses and reward those with stronger balance sheets and steadier\u2026",
+   "url": "https://finnhub.io/api/news?id=e213d158924ea8c915faeb11ce7f5652a1b5672987d54e59919099c80de89abd",
+   "source": "Yahoo",
+   "published": "2026-12-06T10:06:41+00:00",
+   "tickers": [
+    "JNJ"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
   {
    "id": "1c08e8ce9e2d",
    "headline": "1 Stock to Buy and Hold Forever Now That the AI Trade Is Cracking",
@@ -32018,52 +32001,6 @@
    "tag": "Analyst",
    "sectors": [
     "payers"
-   ]
-  },
-  {
-   "id": "630d5efa449f",
-   "headline": "ABT vs. TMO: Which Clinical Diagnostics Stock Is the Better Bet Now?",
-   "summary": "Thermo Fisher outperforms Abbott in stock gains and earnings estimates, while bioproduction growth and strategic acquisitions strengthen its investment case.",
-   "url": "https://finnhub.io/api/news?id=848d37702964ff8ad339d71092dee2bf152b87a0f2dbe279c0397b5e9c71ab0b",
-   "source": "Yahoo",
-   "published": "2026-11-26T12:30:00+00:00",
-   "tickers": [
-    "ABT",
-    "TMO"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "4ddc9f2bd0a4",
-   "headline": "GE HealthCare introduces new CT platforms and workflow enhancements",
-   "summary": "The new CT scanners and tools are intended to give clinicians the ability to uncover more detailed imaging insights while streamlining image acquisition protocols.",
-   "url": "https://finnhub.io/api/news?id=20359eed8dc48d78c884f0cf60a394f42c32997f931fe982bf868b0cc2195854",
-   "source": "Yahoo",
-   "published": "2026-11-26T12:28:21+00:00",
-   "tickers": [
-    "GEHC"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "acf60f1471cf",
-   "headline": "Vera Therapeutics Stock Soars After Hours as the FDA Delays Vertex\u2019s Rival Kidney Drug",
-   "summary": "A regulatory delay handed Vera Therapeutics a three-month head start on a $143 billion rival, and traders rushed in. But the bigger threat to Vera's drug has nothing to do with the calendar, and one February deadline could undo the rally.",
-   "url": "https://finnhub.io/api/news?id=8b47e46e3c5315df0d6d68cc7ab44080abbfd1fe4b20e9dafa5943ba2f9ce458",
-   "source": "Yahoo",
-   "published": "2026-11-26T12:22:33+00:00",
-   "tickers": [
-    "VRTX"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
