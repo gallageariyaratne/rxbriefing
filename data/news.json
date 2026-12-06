@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-06T14:32:30.314361+00:00",
+ "updated": "2026-12-06T14:46:50.263595+00:00",
  "quotes": {
   "ABBV": {
    "price": 289.55,
@@ -57,6 +57,10 @@
   "DXCM": {
    "price": 72.52,
    "change_pct": 1.37
+  },
+  "EXEL": {
+   "price": 70.32,
+   "change_pct": 2.21
   },
   "GILD": {
    "price": 174.92,
@@ -741,6 +745,21 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "b178ecbb325f",
+   "headline": "Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight.",
+   "summary": "Nvidia accounting adds to stock market concerns with 23-hour trading starting Sunday night.",
+   "url": "https://finnhub.io/api/news?id=8a6cab0978f2595d14742ea782b4c6f6e1b4b42391b683e77abfee75b05439f5",
+   "source": "Yahoo",
+   "published": "2026-12-06T13:48:52+00:00",
+   "tickers": [
+    "EXEL"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
   {
    "id": "c1e6793edc79",
    "headline": "BioCryst Pharmaceuticals Sees ORLADEYO Sales Near High End, Sets Sights on 2027 Data",
@@ -31565,101 +31584,6 @@
    "tag": "News",
    "sectors": [
     "medtech"
-   ]
-  },
-  {
-   "id": "347c98113e08",
-   "headline": "Dow Investors Chased Tech Swings\u2014While Amgen Quietly Surged 77%",
-   "summary": "Investing.com and Yahoo Finance LLC may earn commission or revenue on some items through the links below.",
-   "url": "https://finnhub.io/api/news?id=fb4ff2387bfa2d418bcd1caf27e53c12716d27455f184f3efd7e22439123bd43",
-   "source": "Yahoo",
-   "published": "2026-11-26T14:45:40+00:00",
-   "tickers": [
-    "AMGN"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "992545083194",
-   "headline": "Forget Binary Biotech Bets: This Antiviral Giant Surged 38%",
-   "summary": "Investing.com and Yahoo Finance LLC may earn commission or revenue on some items through the links below.",
-   "url": "https://finnhub.io/api/news?id=dd0efd7490856e08e972763bd35754ea3ec331c2b665d82de4e7c2010286570e",
-   "source": "Yahoo",
-   "published": "2026-11-26T14:45:30+00:00",
-   "tickers": [
-    "GILD"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "078326cd81d4",
-   "headline": "Health Insurers Are Bleeding\u2014While AbbVie Quietly Climbed 20%",
-   "summary": "Investing.com and Yahoo Finance LLC may earn commission or revenue on some items through the links below.",
-   "url": "https://finnhub.io/api/news?id=05aeb297fedff543d1fc713aec39b1d85e68ecb94213a4315380662d6351906c",
-   "source": "Yahoo",
-   "published": "2026-11-26T14:45:10+00:00",
-   "tickers": [
-    "ABBV"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "e42baf3d03f5",
-   "headline": "Cathie Wood Says AI Could Cut Drug Costs by $1.8 Billion. These 5 ARK-Backed Biotech Stocks Could Benefit",
-   "summary": "Cathie Wood sees AI cutting drug development costs by $1.8 billion. These five ARK-backed biotech stocks could benefit.",
-   "url": "https://finnhub.io/api/news?id=eefce86af6f2e48a5e5b0faa6d6347c018a5b074cacf17bceaef2788a5403f7b",
-   "source": "Benzinga",
-   "published": "2026-11-26T14:45:07+00:00",
-   "tickers": [
-    "ABSI",
-    "BEAM",
-    "CRSP",
-    "NTLA",
-    "RXRX"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "healthai"
-   ]
-  },
-  {
-   "id": "2aff04449fe1",
-   "headline": "Is MMSI Worth Buying as Growth Improves but Valuation Stays Balanced?",
-   "summary": "MMSI's improving earnings momentum and therapeutic portfolio expansion strengthen its outlook, but fair valuation and execution risks warrant a patient stance.",
-   "url": "https://finnhub.io/api/news?id=187f8d8bdd62e5920f0071c49bfa8ac4fbe5779fc21d02d060428c1c552ae4eb",
-   "source": "Yahoo",
-   "published": "2026-11-26T14:41:00+00:00",
-   "tickers": [
-    "BSX"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "506b88fdf246",
-   "headline": "Is OPK Worth Buying as Pipeline Upside Meets a Premium Valuation?",
-   "summary": "OPKO Health's expanding pipeline and strategic partnerships offer upside potential, but persistent losses and a historically high valuation warrant caution.",
-   "url": "https://finnhub.io/api/news?id=817420e11e3fd237bc48da02dac720a875b042c911c255e4e948bf9ef8d62b9f",
-   "source": "Yahoo",
-   "published": "2026-11-26T14:40:00+00:00",
-   "tickers": [
-    "MRK",
-    "REGN"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
