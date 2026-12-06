@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-06T02:02:14.965707+00:00",
+ "updated": "2026-12-06T02:17:05.424794+00:00",
  "quotes": {
   "ABBV": {
    "price": 289.55,
@@ -86,10 +86,6 @@
    "price": 72.52,
    "change_pct": 1.37
   },
-  "EXEL": {
-   "price": 70.32,
-   "change_pct": 2.21
-  },
   "GH": {
    "price": 164.36,
    "change_pct": -1.63
@@ -133,6 +129,10 @@
   "NTLA": {
    "price": 11.11,
    "change_pct": -3.56
+  },
+  "NVO": {
+   "price": 41.23,
+   "change_pct": -0.84
   },
   "NVS": {
    "price": 156.41,
@@ -1073,6 +1073,7 @@
    "published": "2026-12-05T15:17:50+00:00",
    "tickers": [
     "LLY",
+    "NVO",
     "PFE"
    ],
    "tag": "GLP-1",
@@ -1233,6 +1234,21 @@
     "ABBV"
    ],
    "tag": "Earnings",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "7d74dabed22d",
+   "headline": "Novo Nordisk\u2019s Wegovy Pill Is Changing the Mix of Its Obesity Sales",
+   "summary": "We just published the list of 10 Most Popular GLP-1 and Weight Loss Drug Stocks Among Hedge Funds Heading Into 2027, and Novo Nordisk A/S (NYSE:NVO) ranked 10th on this list. The U.S. weight-loss drug market gained two oral GLP-1 options\u2026",
+   "url": "https://finnhub.io/api/news?id=b5545821d3fd45ac3410bad52bf5b5d71d301654e0857530f0e606993abc93d6",
+   "source": "Yahoo",
+   "published": "2026-12-05T12:58:26+00:00",
+   "tickers": [
+    "NVO"
+   ],
+   "tag": "GLP-1",
    "sectors": [
     "pharma"
    ]
@@ -32637,21 +32653,6 @@
    "tag": "News",
    "sectors": [
     "tools"
-   ]
-  },
-  {
-   "id": "fce2ccab579c",
-   "headline": "Beam Therapeutics (BEAM) Could Be 84% Undervalued After Regulatory Timelines Sharpened",
-   "summary": "Beam Therapeutics (BEAM) is back in focus after management outlined a packed regulatory calendar, including a planned biologics license application for its sickle cell therapy in December and faster than expected enrollment in its\u2026",
-   "url": "https://finnhub.io/api/news?id=5a02d4dba4afe7f550732ff141c58832fdd5a8453d206be1bd6c4e51e7df78e9",
-   "source": "Yahoo",
-   "published": "2026-11-26T02:15:13+00:00",
-   "tickers": [
-    "BEAM"
-   ],
-   "tag": "Policy",
-   "sectors": [
-    "biotech"
    ]
   }
  ]
