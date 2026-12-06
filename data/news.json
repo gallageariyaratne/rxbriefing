@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-06T05:02:06.876615+00:00",
+ "updated": "2026-12-06T05:16:55.337165+00:00",
  "quotes": {
   "ABBV": {
    "price": 289.55,
@@ -101,6 +101,10 @@
   "JNJ": {
    "price": 268.29,
    "change_pct": 1.48
+  },
+  "KRYS": {
+   "price": 362.18,
+   "change_pct": 1.17
   },
   "LLY": {
    "price": 1424.07,
@@ -824,7 +828,8 @@
    "source": "Yahoo",
    "published": "2026-12-06T02:09:33+00:00",
    "tickers": [
-    "JAZZ"
+    "JAZZ",
+    "KRYS"
    ],
    "tag": "News",
    "sectors": [
@@ -32657,36 +32662,6 @@
    "tag": "M&A",
    "sectors": [
     "healthai"
-   ]
-  },
-  {
-   "id": "a9fad7248777",
-   "headline": "GoodRx Holdings (GDRX) Faces A Fresh Test As Its Narrative Shifts Toward Fair Value",
-   "summary": "GoodRx Holdings (GDRX) landed in the spotlight after its Q3 2026 report, which included higher sales and net income, along with disclosure of a Nasdaq compliance notice tied to delayed regulatory filings. The sharp 1-day share price\u2026",
-   "url": "https://finnhub.io/api/news?id=bbac6e019dd3f937e7d41e70087653b7eadfadc666afdbfe08bee6adaa6595f0",
-   "source": "Yahoo",
-   "published": "2026-11-26T05:15:39+00:00",
-   "tickers": [
-    "GDRX"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "pharmacy"
-   ]
-  },
-  {
-   "id": "5d58f0775663",
-   "headline": "iRhythm Technologies Eyes Primary Care Growth and MCT Gains After VitalConnect Deal",
-   "summary": "iRhythm Technologies (NASDAQ:IRTC) is looking to expand cardiac monitoring in primary care and increase its share of the mobile cardiac telemetry market following its acquisition of VitalConnect, Chief Financial Officer Daniel Wilson said\u2026",
-   "url": "https://finnhub.io/api/news?id=940217ea5ac4380d90f2b21a409838e010e70adf652b6bcab084600d448fee6b",
-   "source": "Yahoo",
-   "published": "2026-11-26T05:12:06+00:00",
-   "tickers": [
-    "IRTC"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "medtech"
    ]
   }
  ]
