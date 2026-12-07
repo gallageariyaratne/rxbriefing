@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-07T09:31:44.982428+00:00",
+ "updated": "2026-12-07T09:46:47.597560+00:00",
  "quotes": {
   "ABBV": {
    "price": 289.55,
@@ -13,6 +13,10 @@
   "ALNY": {
    "price": 176.68,
    "change_pct": -0.15
+  },
+  "AMGN": {
+   "price": 485.35,
+   "change_pct": 1.64
   },
   "AXSM": {
    "price": 151.38,
@@ -46,9 +50,9 @@
    "price": 232.6,
    "change_pct": 1.85
   },
-  "DXCM": {
-   "price": 72.52,
-   "change_pct": 1.37
+  "ENSG": {
+   "price": 193.42,
+   "change_pct": 2.99
   },
   "EXEL": {
    "price": 70.32,
@@ -129,6 +133,10 @@
   "VKTX": {
    "price": 34.42,
    "change_pct": -0.2
+  },
+  "ZTS": {
+   "price": 81.5,
+   "change_pct": 3.7
   }
  },
  "tickers": {
@@ -797,8 +805,8 @@
    "source": "STAT",
    "published": "2026-12-07T09:30:00+00:00",
    "tickers": [
-    "SNY",
-    "INSM"
+    "INSM",
+    "SNY"
    ],
    "tag": "Legal",
    "sectors": [
@@ -887,6 +895,39 @@
    "tickers": [],
    "tag": "News",
    "sectors": []
+  },
+  {
+   "id": "38d4912e325d",
+   "headline": "Broadcom Among 17 Dividend Growth Companies To Announce Annual Dividend Increases In Second Part Of December",
+   "summary": "Broadcom leads 17 anticipated dividend increases in the second part of December, with most announcements expected by December 18.",
+   "url": "https://finnhub.io/api/news?id=890a67a2af0f205f2f359e4392a0cae23acfea5cf642d36ae6008bb7e509bac6",
+   "source": "SeekingAlpha",
+   "published": "2026-12-07T04:21:30+00:00",
+   "tickers": [
+    "ABT",
+    "AMGN",
+    "ENSG",
+    "ZTS"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "44f736286b0b",
+   "headline": "SCHD-Inspired 4-Factor Dividend Growth Strategy Selections For December 2026",
+   "summary": "",
+   "url": "https://finnhub.io/api/news?id=73c450709ead724a6ba6a994efc3b84e6c0e33bb02207b833b96037640135682",
+   "source": "SeekingAlpha",
+   "published": "2026-12-07T04:06:51+00:00",
+   "tickers": [
+    "ZTS"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
   },
   {
    "id": "ea3552442b3b",
@@ -31119,21 +31160,6 @@
     "TAK"
    ],
    "tag": "Policy",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "4991a6754336",
-   "headline": "Is AbbVie Stock Outperforming the S&P 500?",
-   "summary": "AbbVie is comfortably outperforming the broader market, with strong portfolio growth and an increasingly favorable analyst outlook.",
-   "url": "https://finnhub.io/api/news?id=33c32de4b644fcd7841562ceb61017bd888c70b7941d8bc5c4d59bb626be103b",
-   "source": "Yahoo",
-   "published": "2026-11-27T09:38:37+00:00",
-   "tickers": [
-    "ABBV"
-   ],
-   "tag": "Analyst",
    "sectors": [
     "pharma"
    ]
