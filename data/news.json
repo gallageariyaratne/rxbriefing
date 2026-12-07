@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-07T22:47:32.575522+00:00",
+ "updated": "2026-12-07T23:02:47.007190+00:00",
  "quotes": {
   "A": {
    "price": 184.95,
@@ -81,6 +81,10 @@
   "DNLI": {
    "price": 22.72,
    "change_pct": -1.56
+  },
+  "ELV": {
+   "price": 384.33,
+   "change_pct": -1.19
   },
   "ENSG": {
    "price": 192.84,
@@ -909,6 +913,36 @@
    "sectors": []
   },
   {
+   "id": "ee3abe79bb7f",
+   "headline": "Why Part Of Eli Lilly's Price Can Shrink",
+   "summary": "Eli Lilly stock closed Friday at about $1,424, just over 1% below its highest close of the past year, and it rose that day even as the S&P 500 fell. If you own it, the question worth answering is how much of that price rests on profit\u2026",
+   "url": "https://finnhub.io/api/news?id=993a965d06a4ebb8223cfc39ac53cc8c7e893aa315c6323e84a7b99ab7ae3650",
+   "source": "Yahoo",
+   "published": "2026-12-07T21:35:47+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "2b06c366663f",
+   "headline": "Behind Lilly\u2019s $725M bet on an early Huntington\u2019s drug",
+   "summary": "The race is on for a disease-modifying approach for the inherited condition and interest is rising in a new pathway.",
+   "url": "https://finnhub.io/api/news?id=120caf708c8b9b9fa53e0041de9eeb5068e9a312e70899b3d7c574dda986179a",
+   "source": "Yahoo",
+   "published": "2026-12-07T21:31:03+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "75b95c3ca21e",
    "headline": "Sector Update: Healthcare Stocks Ease Late Afternoon",
    "summary": "Healthcare stocks were lower late Monday afternoon, with the NYSE Healthcare Index shedding 0.2% and",
@@ -916,7 +950,8 @@
    "source": "Yahoo",
    "published": "2026-12-07T20:51:45+00:00",
    "tickers": [
-    "BSX"
+    "BSX",
+    "LLY"
    ],
    "tag": "News",
    "sectors": [
@@ -974,6 +1009,7 @@
    "tickers": [
     "CAH",
     "CVS",
+    "ELV",
     "ZTS"
    ],
    "tag": "News",
