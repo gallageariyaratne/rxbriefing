@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-07T02:16:31.711457+00:00",
+ "updated": "2026-12-07T02:31:37.749719+00:00",
  "quotes": {
   "ABBV": {
    "price": 289.55,
@@ -13,6 +13,10 @@
   "ARWR": {
    "price": 52,
    "change_pct": -1.08
+  },
+  "AXSM": {
+   "price": 151.38,
+   "change_pct": 2.58
   },
   "AZN": {
    "price": 189.13,
@@ -101,6 +105,10 @@
   "UNH": {
    "price": 362.16,
    "change_pct": -0.22
+  },
+  "VKTX": {
+   "price": 34.42,
+   "change_pct": -0.2
   }
  },
  "tickers": {
@@ -785,7 +793,8 @@
    "source": "Yahoo",
    "published": "2026-12-06T21:50:02+00:00",
    "tickers": [
-    "CRSP"
+    "CRSP",
+    "VKTX"
    ],
    "tag": "News",
    "sectors": [
@@ -802,6 +811,21 @@
    "tickers": [],
    "tag": "Health AI",
    "sectors": []
+  },
+  {
+   "id": "4b46416c5b9a",
+   "headline": "Axsome Therapeutics Sees Auvelity Prescriptions Rise in Seniors After Alzheimer\u2019s Agitation Launch",
+   "summary": "Axsome Therapeutics (NASDAQ:AXSM) executives said new prescriptions for Auvelity among patients aged 65 and older have risen since its approval for agitation associated with Alzheimer\u2019s disease, offering an early indication of demand for\u2026",
+   "url": "https://finnhub.io/api/news?id=0d91680390255e307f7217e51043a6110a58eff980eac7730cc5a42293e02eae",
+   "source": "Yahoo",
+   "published": "2026-12-06T21:12:12+00:00",
+   "tickers": [
+    "AXSM"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "biotech"
+   ]
   },
   {
    "id": "671a4b80afd9",
