@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-07T09:16:40.850597+00:00",
+ "updated": "2026-12-07T09:31:44.982428+00:00",
  "quotes": {
   "ABBV": {
    "price": 289.55,
@@ -58,6 +58,10 @@
    "price": 429.61,
    "change_pct": -0.5
   },
+  "INSM": {
+   "price": 170.5,
+   "change_pct": 0
+  },
   "IONS": {
    "price": 30.35,
    "change_pct": 0.63
@@ -109,6 +113,14 @@
   "RMD": {
    "price": 239.68,
    "change_pct": 1.99
+  },
+  "RXST": {
+   "price": 6.97,
+   "change_pct": 2.2
+  },
+  "SNY": {
+   "price": 53.77,
+   "change_pct": -0.65
   },
   "UNH": {
    "price": 362.16,
@@ -734,6 +746,67 @@
  },
  "stories": [
   {
+   "id": "2c5979d16e95",
+   "headline": "Opinion: Six governors: \u2018The federal government has abdicated its responsibility\u2019 on measles",
+   "summary": "\u201cThe federal government abdicated its responsibility\u201d on measles, six governors write.",
+   "url": "https://www.statnews.com/2026/12/07/measles-outbreaks-response-governors-california-connecticut-new-jersey-north-carolina-delaware/?utm_campaign=rss",
+   "source": "STAT",
+   "published": "2026-12-07T09:30:00+00:00",
+   "tickers": [],
+   "tag": "News",
+   "sectors": []
+  },
+  {
+   "id": "a2a3dfb6acfb",
+   "headline": "Opinion: Baby diapers are preventive care. Medicaid should cover them",
+   "summary": "\u201cAt wholesale prices, a full year of diapers for a single child runs at about $800,\u201d writes Arsella Burton.",
+   "url": "https://www.statnews.com/2026/12/07/medicaid-baby-diapers-coverage-preventive-care/?utm_campaign=rss",
+   "source": "STAT",
+   "published": "2026-12-07T09:30:00+00:00",
+   "tickers": [],
+   "tag": "Policy",
+   "sectors": []
+  },
+  {
+   "id": "4253f12eb21a",
+   "headline": "Opinion: I\u2019m a former Harvard Medical School dean, and I\u2019m cautiously optimistic about AI for training future doctors",
+   "summary": "\u201cI am a cautious optimist about the future benefits of AI for medical education and care,\u201d writes Jeffrey Flier.",
+   "url": "https://www.statnews.com/2026/12/07/medical-school-ai-future-doctors-training/?utm_campaign=rss",
+   "source": "STAT",
+   "published": "2026-12-07T09:30:00+00:00",
+   "tickers": [],
+   "tag": "Health AI",
+   "sectors": []
+  },
+  {
+   "id": "cc937eea281f",
+   "headline": "STAT+: Inside Ro and Weight Watchers, race for profits is putting patients at risk, clinicians say",
+   "summary": "Two of the most well-known GLP-1 telehealth companies have been cutting costs and loosening clinical standards, current and former clinicians say.",
+   "url": "https://www.statnews.com/2026/12/07/inside-ro-weight-watchers-glp1-profits-vs-patient-care/?utm_campaign=rss",
+   "source": "STAT",
+   "published": "2026-12-07T09:30:00+00:00",
+   "tickers": [],
+   "tag": "GLP-1",
+   "sectors": []
+  },
+  {
+   "id": "82cd8fd46644",
+   "headline": "STAT+: Sanofi races to reinvent itself \u2014 and win back investor confidence \u2014 as patent cliff looms",
+   "summary": "Sanofi\u2019s recent purchase of the biotech Insmed was a sign that the company, facing pressure to reinvent itself, means business.",
+   "url": "https://www.statnews.com/2026/12/07/sanofi-research-development-chief-paulo-fontoura-interview/?utm_campaign=rss",
+   "source": "STAT",
+   "published": "2026-12-07T09:30:00+00:00",
+   "tickers": [
+    "SNY",
+    "INSM"
+   ],
+   "tag": "Legal",
+   "sectors": [
+    "biotech",
+    "pharma"
+   ]
+  },
+  {
    "id": "86e619c43758",
    "headline": "China\u2019s Mabwell racks up pair of phase 3 cancer wins for ADC rival to Pfizer\u2019s Padcev",
    "summary": "Two phase 3 trials of Mabwell\u2019s Nectin-4-directed antibody-drug conjugate have hit their primary endpoints, positioning the Chinese biopharma to advance its challenger to Astellas and Pfizer\u2019s Padcev.",
@@ -843,6 +916,21 @@
    "tag": "News",
    "sectors": [
     "biotech"
+   ]
+  },
+  {
+   "id": "24726ab1962b",
+   "headline": "RxSight: The Turnaround Is Underway, But Investors Still Need Proof",
+   "summary": "RxSight, Inc. remains a Hold: the commercial turnaround is early, competition persists, and restructuring benefits may not materialize until 2027.",
+   "url": "https://finnhub.io/api/news?id=f5810429ec046fed1bbaf59fca96e5c9828048892e7a0f7da5896829ed3f628f",
+   "source": "SeekingAlpha",
+   "published": "2026-12-07T03:19:00+00:00",
+   "tickers": [
+    "RXST"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
    ]
   },
   {
@@ -31048,43 +31136,6 @@
    "tag": "Analyst",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "a088a1f649c7",
-   "headline": "Pregnancy is the \u2018perfect storm\u2019 for eating disorders, but doctors keep missing them",
-   "summary": "Many women struggle with eating disorders before and after childbirth, but they often slip through the cracks of the U.S. health care system.",
-   "url": "https://www.statnews.com/2026/11/27/pregnancy-eating-disorders-expanded-doctor-screening-needed/?utm_campaign=rss",
-   "source": "STAT",
-   "published": "2026-11-27T09:30:00+00:00",
-   "tickers": [],
-   "tag": "News",
-   "sectors": []
-  },
-  {
-   "id": "2eb53d87cf2c",
-   "headline": "Opinion: Montana\u2019s \u2018right to try\u2019 law makes patients responsible for bearing costs \u2014 and risks",
-   "summary": "Montana has become the first state to have its own \u2018right to try\u2019 law, but important questions remain, researchers write.",
-   "url": "https://www.statnews.com/2026/11/27/montana-sb-535-right-to-try-questions-risks-costs-insurance/?utm_campaign=rss",
-   "source": "STAT",
-   "published": "2026-11-27T09:30:00+00:00",
-   "tickers": [],
-   "tag": "News",
-   "sectors": []
-  },
-  {
-   "id": "09cc2d527e8a",
-   "headline": "Best Growth Stocks to Buy for November 27th",
-   "summary": "KMX, OSCR, and HAS it to the Zacks Rank #1 (Strong Buy) growth stocks list on November 27, 2026.",
-   "url": "https://finnhub.io/api/news?id=3a79b7057dfcf3cf619e6d35e7b2b31dec096e6dc2cfc5b4afeededf1aa822f1",
-   "source": "Yahoo",
-   "published": "2026-11-27T09:17:00+00:00",
-   "tickers": [
-    "OSCR"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "payers"
    ]
   }
  ]
