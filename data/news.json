@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-07T09:01:54.823853+00:00",
+ "updated": "2026-12-07T09:16:40.850597+00:00",
  "quotes": {
   "ABBV": {
    "price": 289.55,
@@ -89,6 +89,10 @@
   "MRNA": {
    "price": 253.34,
    "change_pct": 3.0
+  },
+  "NTLA": {
+   "price": 11.11,
+   "change_pct": -3.56
   },
   "NVO": {
    "price": 41.23,
@@ -730,6 +734,21 @@
  },
  "stories": [
   {
+   "id": "86e619c43758",
+   "headline": "China\u2019s Mabwell racks up pair of phase 3 cancer wins for ADC rival to Pfizer\u2019s Padcev",
+   "summary": "Two phase 3 trials of Mabwell\u2019s Nectin-4-directed antibody-drug conjugate have hit their primary endpoints, positioning the Chinese biopharma to advance its challenger to Astellas and Pfizer\u2019s Padcev.",
+   "url": "https://www.fiercebiotech.com/biotech/mabwell-racks-phase-3-wins-adc-rival-pfizers-padcev",
+   "source": "Fierce Biotech",
+   "published": "2026-12-07T09:15:23.885577+00:00",
+   "tickers": [
+    "PFE"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "58b469d7a02b",
    "headline": "Silnexa Medical Names Rian Seger Chief Executive Officer",
    "summary": "Silnexa Medical today announced that Rian Seger has been appointed Chief Executive Officer, effective January 1, 2027, succeeding Thierry Leclercq.",
@@ -805,6 +824,21 @@
    "published": "2026-12-07T03:55:27+00:00",
    "tickers": [
     "EXEL"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
+   "id": "9da929a3d38a",
+   "headline": "Intellia Therapeutics: Quantifying The Upside Of Its Commercial Inflection Point",
+   "summary": "",
+   "url": "https://finnhub.io/api/news?id=fc2d5739cf54ca3997d576d01f804a172aaee816f846878b1c4c8f33a68c5f98",
+   "source": "SeekingAlpha",
+   "published": "2026-12-07T03:45:01+00:00",
+   "tickers": [
+    "NTLA"
    ],
    "tag": "News",
    "sectors": [
@@ -31051,36 +31085,6 @@
    "tag": "M&A",
    "sectors": [
     "payers"
-   ]
-  },
-  {
-   "id": "8509d7ee3541",
-   "headline": "Janssen Injunction Delays Alvotech\u2019s US Biosimilar Rollout",
-   "summary": "Alvotech shares drop in premarket trading after a U.S. court grants Janssen a preliminary injunction against its AVT05 biosimilar.",
-   "url": "https://finnhub.io/api/news?id=3558b731e621ec36b159d47a11d0bd019b51c8ceba4eea46b40e08de37737a86",
-   "source": "Benzinga",
-   "published": "2026-11-27T09:10:49+00:00",
-   "tickers": [
-    "JNJ"
-   ],
-   "tag": "Legal",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "54672d6c0da9",
-   "headline": "Jazz Pharmaceuticals: Not Quite A 'Big Pharma,' But Headed In The Right Direction",
-   "summary": "Jazz Pharmaceuticals plc stock is a buy as record revenue and raised 2026 guidance support its 3.3x forward sales multiple; revenue could top $10B by 2033.",
-   "url": "https://finnhub.io/api/news?id=b6640a8d4db56f96a4a6f90c3539f2909199b91946318b3f2b4bf226cde528e0",
-   "source": "SeekingAlpha",
-   "published": "2026-11-27T09:05:55+00:00",
-   "tickers": [
-    "JAZZ"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "biotech"
    ]
   }
  ]
