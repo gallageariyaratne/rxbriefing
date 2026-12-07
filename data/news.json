@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-07T13:47:11.104863+00:00",
+ "updated": "2026-12-07T14:02:16.744800+00:00",
  "quotes": {
   "ABBV": {
    "price": 289.55,
@@ -134,6 +134,10 @@
    "price": 25.69,
    "change_pct": 0.2
   },
+  "PACB": {
+   "price": 1.72,
+   "change_pct": -2.27
+  },
   "PFE": {
    "price": 28.86,
    "change_pct": 1.91
@@ -161,6 +165,10 @@
   "SNY": {
    "price": 53.77,
    "change_pct": -0.65
+  },
+  "SRPT": {
+   "price": 15.24,
+   "change_pct": -1.42
   },
   "SYK": {
    "price": 316.29,
@@ -798,6 +806,32 @@
  },
  "stories": [
   {
+   "id": "ab0eaed76121",
+   "headline": "STAT+: Pharmalittle: We\u2019re reading about Sanofi \u2018lagging,\u2019 GLP-1 telehealth firms cutting corners, and more",
+   "summary": "Sanofi is \"lagging,\u201d according to Paulo Fontoura, who took over R&D operations three months ago",
+   "url": "https://www.statnews.com/pharmalot/2026/12/07/sanofi-is-lagging-glp1-telehealth-firms-cutting-corners/?utm_campaign=rss",
+   "source": "STAT",
+   "published": "2026-12-07T14:00:12+00:00",
+   "tickers": [
+    "SNY"
+   ],
+   "tag": "GLP-1",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "66434f0e9a4b",
+   "headline": "States are writing their own playbook as federal health AI rules remain murky",
+   "summary": "Regulatory differences across states are on full display as they each set their own parameters around AI use for chatbot disclosures, ambient scribes and mental health.",
+   "url": "https://www.healthcaredive.com/news/state-AI-healthcare-rules-outpace-federal-government/876229/",
+   "source": "Healthcare Dive",
+   "published": "2026-12-07T13:45:45+00:00",
+   "tickers": [],
+   "tag": "Policy",
+   "sectors": []
+  },
+  {
    "id": "21ad38860f4b",
    "headline": "What Turns Model Intelligence Into Scientific Work",
    "summary": "The model supplies intelligence. The system around it decides whether that intelligence produces science that R&D can review and use.",
@@ -863,6 +897,21 @@
    ]
   },
   {
+   "id": "553b4e1feec7",
+   "headline": "FDA revamps mRNA policies ahead of Moderna\u2019s cancer vaccine filing",
+   "summary": "The FDA\u2019s CBER is reviewing its safety frameworks and quality control standards to ensure it keeps pace with emerging technologies.",
+   "url": "https://finnhub.io/api/news?id=0592d0176456124cfb496a1f718ed2d7d234787b88ba0df5b220334f43567cbe",
+   "source": "Yahoo",
+   "published": "2026-12-07T12:53:54+00:00",
+   "tickers": [
+    "MRNA"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "a262a293b351",
    "headline": "Owning Viking Stock Means Owning Its Trial Risk",
    "summary": "If you're weighing Viking Therapeutics at about $34 a share, start with what you would actually own. The stock trades on Viking's own obesity drug and on the mood around biotech stocks, and much less on the two big weight-loss sellers,\u2026",
@@ -890,6 +939,21 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "6c98cc7210db",
+   "headline": "NervGen Appoints Veteran Biotech Executive Edward M. Kaye, MD, as Board Chair",
+   "summary": "Dr. Kaye brings more than 25 years of experience, including serving as CEO of both Stoke Therapeutics and Sarepta Therapeutics, as well as Group Vice President of Clinical Development at GenzymeHe has led the successful development of\u2026",
+   "url": "https://finnhub.io/api/news?id=e4caff4d817570876e8cfe6127dadf6d6eb283b4a9efb48c6615257b8f4b21aa",
+   "source": "Yahoo",
+   "published": "2026-12-07T12:15:00+00:00",
+   "tickers": [
+    "SRPT"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -1309,6 +1373,21 @@
    "tag": "Clinical",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "65eae7e20ed3",
+   "headline": "Pacific Biosciences of California Targets 2027 Launch of Higher-Throughput Sequencer",
+   "summary": "Pacific Biosciences of California (NASDAQ:PACB) expects to commercialize a new high-throughput sequencing system in 2027, CEO Mark Van Oene said, as the company seeks to expand the use of its long-read technology in clinical testing and\u2026",
+   "url": "https://finnhub.io/api/news?id=d3194b096bf98da0d6627295f58bbf168e05146901b316a91fce5d02631eb061",
+   "source": "Yahoo",
+   "published": "2026-12-07T08:12:21+00:00",
+   "tickers": [
+    "PACB"
+   ],
+   "tag": "News",
+   "sectors": [
+    "tools"
    ]
   },
   {
@@ -30795,36 +30874,6 @@
    "published": "2026-11-27T14:03:38+00:00",
    "tickers": [
     "JNJ"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "07fd0f1a55b6",
-   "headline": "Wall Street Analysts Believe Immunovant (IMVT) Could Rally 30.63%: Here's is How to Trade",
-   "summary": "The average of price targets set by Wall Street analysts indicates a potential upside of 30.6% in Immunovant (IMVT). While the effectiveness of this highly sought-after metric is questionable, the positive trend in earnings estimate\u2026",
-   "url": "https://finnhub.io/api/news?id=70eb96e45d8fa3c86326d34d7f70cb4458b50d27232ea2280ea361f4045bfd8f",
-   "source": "Yahoo",
-   "published": "2026-11-27T13:55:02+00:00",
-   "tickers": [
-    "IMVT"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "4b2b4c47951c",
-   "headline": "Is Merck Stock Outperforming the Dow?",
-   "summary": "Merck has outperformed the broader Dow Jones Industrial Average, and Wall Street remains optimistic about the stock.",
-   "url": "https://finnhub.io/api/news?id=033550f92361c29ec8f55303b8040155dd0251627ea2139135a82ff2f95ce663",
-   "source": "Yahoo",
-   "published": "2026-11-27T13:49:13+00:00",
-   "tickers": [
-    "MRK"
    ],
    "tag": "News",
    "sectors": [
