@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-07T13:02:19.291331+00:00",
+ "updated": "2026-12-07T13:16:58.027791+00:00",
  "quotes": {
   "A": {
    "price": 184.37,
@@ -9,6 +9,10 @@
   "ABBV": {
    "price": 289.55,
    "change_pct": 1.38
+  },
+  "ABSI": {
+   "price": 11.16,
+   "change_pct": 5.18
   },
   "ABT": {
    "price": 103.81,
@@ -77,6 +81,10 @@
   "GILD": {
    "price": 174.92,
    "change_pct": 1.82
+  },
+  "HALO": {
+   "price": 99.06,
+   "change_pct": 1.99
   },
   "HUM": {
    "price": 429.61,
@@ -790,6 +798,71 @@
  },
  "stories": [
   {
+   "id": "21ad38860f4b",
+   "headline": "What Turns Model Intelligence Into Scientific Work",
+   "summary": "The model supplies intelligence. The system around it decides whether that intelligence produces science that R&D can review and use.",
+   "url": "https://www.fiercebiotech.com/sponsored/what-turns-model-intelligence-scientific-work",
+   "source": "Fierce Biotech",
+   "published": "2026-12-07T13:15:21.848325+00:00",
+   "tickers": [],
+   "tag": "News",
+   "sectors": []
+  },
+  {
+   "id": "6d2242a0b7da",
+   "headline": "AI\u2019s Real Value in R&D Is Finishing the Hard Part of Science",
+   "summary": "The industry has spent two years grading AI on its answers. The work that moves a pipeline asks for something more.",
+   "url": "https://www.fiercebiotech.com/sponsored/ais-real-value-rd-finishing-hard-part-science",
+   "source": "Fierce Biotech",
+   "published": "2026-12-07T13:15:21.847319+00:00",
+   "tickers": [],
+   "tag": "Health AI",
+   "sectors": []
+  },
+  {
+   "id": "0528a8b095f9",
+   "headline": "DEA limits kratom derivatives nationally",
+   "summary": "Federal officials have temporarily designated kratom derivatives 7-OH and MGPI as Schedule I substances when over a certain threshold in a product.",
+   "url": "https://www.statnews.com/2026/12/07/health-news-dea-limits-kratom-derivatives-nationally/?utm_campaign=rss",
+   "source": "STAT",
+   "published": "2026-12-07T13:07:22+00:00",
+   "tickers": [],
+   "tag": "News",
+   "sectors": []
+  },
+  {
+   "id": "442202f0b81f",
+   "headline": "AbbVie Showcases Leadership in Hematology at ASH 2026 With New Data Across Its Next-Generation Blood Cancer Portfolio",
+   "summary": "New data across AbbVie's growing portfolio of multispecific T-cell engagers, including epcoritamab, etentamig and ABBV-2001 (ISB 2001), highlight the company's approach to advancing potential treatments across blood cancers NORTH CHICAGO,\u2026",
+   "url": "https://www.prnewswire.com/news-releases/abbvie-showcases-leadership-in-hematology-at-ash-2026-with-new-data-across-its-next-generation-blood-cancer-portfolio-302959116.html",
+   "source": "PR Newswire",
+   "published": "2026-12-07T13:00:00+00:00",
+   "tickers": [
+    "ABBV"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "f254d502865b",
+   "headline": "Halozyme Announces Global Collaboration and License Agreement with AbbVie to Develop Subcutaneous Formulations for Multiple Immunology Targets Using its ENHANZE\u00ae Technology",
+   "summary": "Agreement provides AbbVie the rights to develop and commercialize ENHANZE\u00ae-enabled therapies for multiple immunology targets as monotherapy or combination regimens SAN DIEGO, Dec. 7, 2026 /PRNewswire/ -- Halozyme Therapeutics, Inc.\u2026",
+   "url": "https://www.prnewswire.com/news-releases/halozyme-announces-global-collaboration-and-license-agreement-with-abbvie-to-develop-subcutaneous-formulations-for-multiple-immunology-targets-using-its-enhanze-technology-302958429.html",
+   "source": "PR Newswire",
+   "published": "2026-12-07T13:00:00+00:00",
+   "tickers": [
+    "ABBV",
+    "HALO"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech",
+    "pharma"
+   ]
+  },
+  {
    "id": "b2749564f7f2",
    "headline": "BlossomHill Therapeutics Announces Senior Leadership Changes",
    "summary": "Ashley Preston, Ph.D., promoted to Chief Development Officer Vinayak Vittal, Ph.D., joins the company as Senior Vice President, Business Development Geoff Oxnard, M.D., Chief Medical Officer, to depart company SAN DIEGO, Dec. 07, 2026\u2026",
@@ -798,6 +871,21 @@
    "published": "2026-12-07T12:10:00+00:00",
    "tickers": [
     "LLY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "663d4328f9ce",
+   "headline": "AstraZeneca asserts Tagrisso\u2019s SoC status on long-term lung cancer data debut",
+   "summary": "Tagrisso is one of AstraZeneca\u2019s many cancer drugs that the company hopes will drive its continued growth into the 2030s and beyond.",
+   "url": "https://finnhub.io/api/news?id=9b67963fc77cac49f3ce3dcea60c7cf1d8a2d81f6fee9f8fe3c32e66eeed7d12",
+   "source": "Yahoo",
+   "published": "2026-12-07T12:04:59+00:00",
+   "tickers": [
+    "AZN"
    ],
    "tag": "News",
    "sectors": [
@@ -835,6 +923,21 @@
    ]
   },
   {
+   "id": "8637f452ca7d",
+   "headline": "Glenmark Pharmaceuticals Inc., USA Launches Sucralfate Oral Suspension, 1 g/10 mL",
+   "summary": "Glenmark Pharmaceuticals Inc., USA (Glenmark) today announced the launch1 of Sucralfate Oral Suspension, 1 g/10 mL. Glenmark's Sucralfate Oral Suspension is bioequivalent and therapeutically equivalent to the reference listed drug,\u2026",
+   "url": "https://finnhub.io/api/news?id=5381d46e834157727d1ed121db686e56ed8f0c38c3f0377560ad007fa9b3f860",
+   "source": "Yahoo",
+   "published": "2026-12-07T12:00:00+00:00",
+   "tickers": [
+    "ABBV"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "3950bacc8fab",
    "headline": "Eli Lilly Is \u201cWorth 7 Novo Nordisks.\u201d Can the FDA\u2019s Nod for Novo\u2019s Higher-Dose Ozempic Pill Close the Gap?",
    "summary": "Key TakeawaysNovo Nordisk (NVO) announced FDA approval of its 25 mg Ozempic pill for type 2 diabetes on Dec. 3, with a U.",
@@ -842,7 +945,8 @@
    "source": "Yahoo",
    "published": "2026-12-07T11:57:46+00:00",
    "tickers": [
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "FDA",
    "sectors": [
@@ -862,6 +966,21 @@
    "tag": "News",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "60d1df763a3d",
+   "headline": "Novo Nordisk A/S - share repurchase programme",
+   "summary": "Novo Nordisk A/S \u2013 Share repurchase programme Bagsv\u00e6rd, Denmark, 7 December 2026 \u2013 On 6 May 2026, Novo Nordisk initiated a share repurchase programme in accordance with Article 5 of Regulation No 596/2014 of the European Parliament and\u2026",
+   "url": "https://finnhub.io/api/news?id=4fccb891db6e585b6e09b0a885f84db630a0c410226855170d05e17261208f93",
+   "source": "Yahoo",
+   "published": "2026-12-07T11:38:00+00:00",
+   "tickers": [
+    "NVO"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -902,7 +1021,8 @@
    "source": "Yahoo",
    "published": "2026-12-07T11:26:51+00:00",
    "tickers": [
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "GLP-1",
    "sectors": [
@@ -968,6 +1088,21 @@
    "tag": "News",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "2d42239ad678",
+   "headline": "FDA Decision Watch: Vanda Awaits Regulatory Decision On GPP Treatment \u2013 Why Investors Are Also Tracking AnaptysBio And First Tracks Bio",
+   "summary": "Potential FDA approval for Vanda\u2019s rare skin disease treatment could benefit two other drugmakers, while Savara\u2019s regulatory decision wait continues.",
+   "url": "https://finnhub.io/api/news?id=ce51cb152b2ab05fd7e8fc17fb934a86a9069d069d1ef6a849e91b3883a435b0",
+   "source": "Yahoo",
+   "published": "2026-12-07T10:36:14+00:00",
+   "tickers": [
+    "NVO"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -1218,6 +1353,21 @@
    "sectors": []
   },
   {
+   "id": "d65fedaf691a",
+   "headline": "Absci Corporation (ABSI) Presents at 9th Annual Evercore ISI HealthCONx Conference Transcript",
+   "summary": "",
+   "url": "https://finnhub.io/api/news?id=4ccf253698eadf03ff485cffbea95554edd6467ee400ff4f8d57ff526ff14d4a",
+   "source": "SeekingAlpha",
+   "published": "2026-12-07T07:35:08+00:00",
+   "tickers": [
+    "ABSI"
+   ],
+   "tag": "News",
+   "sectors": [
+    "healthai"
+   ]
+  },
+  {
    "id": "5eae5a596cfb",
    "headline": "Alnylam Pharmaceuticals Plans Amvuttra Discounts as Medicare Reimbursement Changes Loom",
    "summary": "Alnylam Pharmaceuticals (NASDAQ:ALNY) is preparing to offer hospitals additional discounts on Amvuttra as a federal reimbursement change threatens to reduce the economics of providing the drug through the 340B program, Chief Financial\u2026",
@@ -1363,6 +1513,7 @@
    "source": "Yahoo",
    "published": "2026-12-07T02:46:43+00:00",
    "tickers": [
+    "AZN",
     "LLY"
    ],
    "tag": "FDA",
@@ -30693,83 +30844,6 @@
     "VRTX"
    ],
    "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "08d7fccbb8fd",
-   "headline": "UnitedHealth Keeps Raising Guidance. Here's What a $10,000 Investment Could Be Worth If the Turnaround Sticks.",
-   "summary": "The stock has declined despite rosy guidance predictions from the health insurer.",
-   "url": "https://finnhub.io/api/news?id=384d789d2b747983e8e6622ff991788bad1440d74c52164973b62bf6e5ce5154",
-   "source": "Yahoo",
-   "published": "2026-11-27T13:15:02+00:00",
-   "tickers": [
-    "UNH"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "2dc1a2395c31",
-   "headline": "Janssen Injunction Delays Alvotech\u2019s US Biosimilar Rollout",
-   "summary": "Alvotech (NASDAQ:ALVO) shares are falling during Friday\u2019s premarket session as traders digest a preliminary injunction tied to its AVT05 program. ALVO Stock Drops After AVT05 Preliminary Injunction Alvotech said a U.S. District Court for\u2026",
-   "url": "https://finnhub.io/api/news?id=79be5cec7fb4c66b52cdd21cc5c42c20370835fb931e2f5120f88c83e941e7f9",
-   "source": "Yahoo",
-   "published": "2026-11-27T13:10:49+00:00",
-   "tickers": [
-    "JNJ"
-   ],
-   "tag": "Legal",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "05e9ed616c80",
-   "headline": "Medtronic: Pick Up This Dividend Aristocrat On Sale Now",
-   "summary": "The bull case for Medtronic: shares are 12% below fair value and could deliver 16% total returns by end-October 2027 and 10%+ annually through FY 2032.",
-   "url": "https://finnhub.io/api/news?id=ba3b4d8020fa84bd59d7ad264e7082299bc0df26b16e469bf445b7ce0973c756",
-   "source": "SeekingAlpha",
-   "published": "2026-11-27T13:09:54+00:00",
-   "tickers": [
-    "MDT"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "9ceda8226f02",
-   "headline": "Why Moderna\u2019s Biggest New Questions May Make Sense Through ETFs",
-   "summary": "If you like Moderna but hold it directly, your portfolio lives or dies with its own swings. Simply Wall St points to significant insider selling over the past 3 months, which can worry some investors. Owning Moderna inside a fund spreads\u2026",
-   "url": "https://finnhub.io/api/news?id=ff0e25d3adf63db75b01c7b36a443668c5a37d35b6872b647bce15c8233881fe",
-   "source": "Yahoo",
-   "published": "2026-11-27T13:08:49+00:00",
-   "tickers": [
-    "MRK",
-    "MRNA"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "b054c0dfad47",
-   "headline": "Prediction: Eli Lilly\u2019s $92 Billion Revenue Outlook Could Be Just the Beginning",
-   "summary": "Wall Street's price target barely budges from today's level, yet analysts keep lifting their 2027 earnings forecasts. Here is the gap between those two signals, and what Lilly must deliver to turn it into a big payoff.",
-   "url": "https://finnhub.io/api/news?id=01de780c7f5d57531e6c17622092814bbfabc311f0ced4f80b3d210d147a7823",
-   "source": "Yahoo",
-   "published": "2026-11-27T13:03:42+00:00",
-   "tickers": [
-    "LLY",
-    "NVO"
-   ],
-   "tag": "Earnings",
    "sectors": [
     "pharma"
    ]
