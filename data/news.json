@@ -1,7 +1,15 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-08T12:32:44.310602+00:00",
+ "updated": "2026-12-08T12:47:36.277982+00:00",
  "quotes": {
+  "A": {
+   "price": 184.95,
+   "change_pct": 0.31
+  },
+  "ABBV": {
+   "price": 289.37,
+   "change_pct": -0.06
+  },
   "ABT": {
    "price": 106.47,
    "change_pct": 2.56
@@ -49,6 +57,10 @@
   "BMY": {
    "price": 64.69,
    "change_pct": -0.29
+  },
+  "BRKR": {
+   "price": 59.95,
+   "change_pct": -1.51
   },
   "BSX": {
    "price": 44.2,
@@ -305,10 +317,6 @@
   "VKTX": {
    "price": 32.03,
    "change_pct": -6.94
-  },
-  "VRTX": {
-   "price": 546.05,
-   "change_pct": -0.24
   }
  },
  "tickers": {
@@ -926,6 +934,21 @@
  },
  "stories": [
   {
+   "id": "155c25f695af",
+   "headline": "Bruker Spatial Biology CRO Lab Receives CAP Accreditation and CLIA Certification for a Lab Developed Test (LDT) on CellScape\u00ae XR",
+   "summary": "ST. LOUIS, December 08, 2026--Bruker Spatial Biology today announced accreditation by the College of American Pathologist (CAP) and Clinical Laboratory Improvement Amendments (CLIA) certification of its St. Louis-based CRO Services lab\u2026",
+   "url": "https://finnhub.io/api/news?id=4ea15088f74865b6c8bbbbdd8e56b18d125899de59127f92e8860b54593ea45a",
+   "source": "Yahoo",
+   "published": "2026-12-08T12:00:00+00:00",
+   "tickers": [
+    "BRKR"
+   ],
+   "tag": "News",
+   "sectors": [
+    "tools"
+   ]
+  },
+  {
    "id": "f4564645f6dc",
    "headline": "Johnson & Johnson outlines strategy for accelerating growth and innovation",
    "summary": "NEW BRUNSWICK, N.J., December 08, 2026--Johnson & Johnson (NYSE: JNJ) is hosting an Enterprise Business Review with the investment community today where the Company will highlight its overarching strategy to accelerate growth and\u2026",
@@ -956,6 +979,21 @@
    ]
   },
   {
+   "id": "5348887494f8",
+   "headline": "Illumina (ILMN), What Is Behind The Fresh Attention?",
+   "summary": "FDA approval puts Illumina\u2019s oncology kit in focus Illumina (ILMN) drew fresh investor attention after the FDA cleared its TruSight Oncology Comprehensive kit as a companion diagnostic for RET-altered thyroid cancers and added a new claim\u2026",
+   "url": "https://finnhub.io/api/news?id=9563a7c4ef77fe3775fde05abbb15c2c971ae1014ed6ff9813041dc81ca7e30d",
+   "source": "Yahoo",
+   "published": "2026-12-08T11:13:40+00:00",
+   "tickers": [
+    "ILMN"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "tools"
+   ]
+  },
+  {
    "id": "d5cfb5e7f21e",
    "headline": "An immune drugmaker starts up to take an \u2018ambitious moonshot\u2019",
    "summary": "Epana is using an AI-centric approach to unearth precise immune disease treatments with \u201ccurative\u201d potential, rather than leaving patients on therapy for life.",
@@ -979,6 +1017,21 @@
    "tag": "M&A",
    "sectors": [
     "biotech"
+   ]
+  },
+  {
+   "id": "3a71a07207f3",
+   "headline": "What Could Illumina (ILMN) FDA Cancer Test Approval Change For Its Oncology Reach?",
+   "summary": "Illumina (NasdaqGS:ILMN) received FDA approval for its TruSight Oncology Comprehensive assay as a companion diagnostic for Eli Lilly's Retevmo in thyroid cancers. The test is now the only diagnostic named in Retevmo's label to identify\u2026",
+   "url": "https://finnhub.io/api/news?id=675a5cb7b87ce0867019146e3026aa61b240977912b0424b2a30a8d7fa62b271",
+   "source": "Yahoo",
+   "published": "2026-12-08T10:11:32+00:00",
+   "tickers": [
+    "ILMN"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "tools"
    ]
   },
   {
