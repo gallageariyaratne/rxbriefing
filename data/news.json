@@ -1,15 +1,7 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-08T12:17:32.583036+00:00",
+ "updated": "2026-12-08T12:32:44.310602+00:00",
  "quotes": {
-  "A": {
-   "price": 184.95,
-   "change_pct": 0.31
-  },
-  "ABBV": {
-   "price": 289.37,
-   "change_pct": -0.06
-  },
   "ABT": {
    "price": 106.47,
    "change_pct": 2.56
@@ -190,10 +182,6 @@
    "price": 633.74,
    "change_pct": -0.73
   },
-  "MOH": {
-   "price": 212.14,
-   "change_pct": -1.4
-  },
   "MRK": {
    "price": 143.05,
    "change_pct": -1.04
@@ -305,6 +293,10 @@
   "UNH": {
    "price": 358.6,
    "change_pct": -0.98
+  },
+  "UTHR": {
+   "price": 543.27,
+   "change_pct": -3.89
   },
   "VEEV": {
    "price": 280.92,
@@ -934,6 +926,21 @@
  },
  "stories": [
   {
+   "id": "f4564645f6dc",
+   "headline": "Johnson & Johnson outlines strategy for accelerating growth and innovation",
+   "summary": "NEW BRUNSWICK, N.J., December 08, 2026--Johnson & Johnson (NYSE: JNJ) is hosting an Enterprise Business Review with the investment community today where the Company will highlight its overarching strategy to accelerate growth and\u2026",
+   "url": "https://finnhub.io/api/news?id=c1ce6fd1ecbae3bea38badea7dcc90ab906d1ee64f7567333ece631ccc6b77b3",
+   "source": "Yahoo",
+   "published": "2026-12-08T11:20:00+00:00",
+   "tickers": [
+    "JNJ"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "33919de3df52",
    "headline": "Lilly-backed Epana launches with $118M to fuel mission to surpass \u2018outdated\u2019 autoimmune treatments",
    "summary": "San Francisco\u2019s Epana, an AI-based immunology biotech, is kicking off with a $118 million investment to develop precision medicines for autoimmune and chronic inflammatory diseases.",
@@ -1017,6 +1024,21 @@
    "tickers": [],
    "tag": "News",
    "sectors": []
+  },
+  {
+   "id": "71d59f31b974",
+   "headline": "Kl\u00e9pierre (ENXTPA:LI) Stock May Be 27% Undervalued As Cash Flows Hold Up",
+   "summary": "Kl\u00e9pierre has delivered a powerful share price run in recent years, and that raises a straightforward question for anyone looking at the stock today. Are investors now paying a price that is fully backed by the cash flows the business is\u2026",
+   "url": "https://finnhub.io/api/news?id=5d04417926d4e34328900c33dc69b627155f42bf15b09e8ba9835522604d1ab3",
+   "source": "Yahoo",
+   "published": "2026-12-08T09:12:00+00:00",
+   "tickers": [
+    "NVS"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
   },
   {
    "id": "683f685be9da",
@@ -1119,6 +1141,36 @@
     "JNJ"
    ],
    "tag": "FDA",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "1bb69add67a6",
+   "headline": "United Therapeutics: Sputtering Business Redeemed By Blockbuster Catalysts",
+   "summary": "The bull case for United Therapeutics (UTHR) stock: therapies plateau at $0.8 billion quarterly, while Tyvaso for IPF and ralinepag face 2027 FDA dates.",
+   "url": "https://finnhub.io/api/news?id=9fb072b093a512fae6869efe26f165adda50ac607c147b96377eab6d8afe6a2d",
+   "source": "SeekingAlpha",
+   "published": "2026-12-08T06:39:15+00:00",
+   "tickers": [
+    "UTHR"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
+   "id": "922945cc98f6",
+   "headline": "Is Covivio (ENXTPA:COV) Still Cheap Based On Its Earnings?",
+   "summary": "Covivio has had a tough stretch this year, and the stock is down sharply year to date, which puts fresh attention on whether the current share price still lines up with the earnings the business is generating. With real estate investors\u2026",
+   "url": "https://finnhub.io/api/news?id=8dc420ebf2e406452fc95de77a69ad01752cb79870f44469772360230fac263a",
+   "source": "Yahoo",
+   "published": "2026-12-08T06:13:30+00:00",
+   "tickers": [
+    "NVS"
+   ],
+   "tag": "Earnings",
    "sectors": [
     "pharma"
    ]
