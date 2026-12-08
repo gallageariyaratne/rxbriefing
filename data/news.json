@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-08T02:17:35.249560+00:00",
+ "updated": "2026-12-08T02:32:46.461428+00:00",
  "quotes": {
   "A": {
    "price": 184.95,
@@ -230,6 +230,10 @@
    "price": 40.91,
    "change_pct": -0.78
   },
+  "NVS": {
+   "price": 157.03,
+   "change_pct": 0.4
+  },
   "OMCL": {
    "price": 34.18,
    "change_pct": 0.06
@@ -265,6 +269,10 @@
   "PRVA": {
    "price": 26.47,
    "change_pct": -0.97
+  },
+  "QGEN": {
+   "price": 49.33,
+   "change_pct": 0.26
   },
   "RARE": {
    "price": 19.27,
@@ -309,14 +317,6 @@
   "UNH": {
    "price": 358.6,
    "change_pct": -0.98
-  },
-  "VEEV": {
-   "price": 280.92,
-   "change_pct": 2.25
-  },
-  "VKTX": {
-   "price": 32.03,
-   "change_pct": -6.94
   }
  },
  "tickers": {
@@ -1671,6 +1671,21 @@
    ]
   },
   {
+   "id": "f03fc105dd28",
+   "headline": "Melexis: update on the share buy-back program",
+   "summary": "Press release - Regulated Information Melexis: update on the share buy-back program Ieper, Belgium \u2013 7 December 2026, 17.45 hrs CET Melexis reports the purchase of 39,800 Melexis shares on Euronext Brussels in the period from 30 November\u2026",
+   "url": "https://finnhub.io/api/news?id=e00e59ee18708b322e278ce1bcf4373aa524cd2152c57600e06553d3de083f01",
+   "source": "Yahoo",
+   "published": "2026-12-07T16:45:00+00:00",
+   "tickers": [
+    "NVS"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "5aa2b8562a23",
    "headline": "Here's Why Investors Should Hold Lincoln National Stock for Now",
    "summary": "LNC's strong annuity sales, improving capital position and attractive valuation support holding the stock despite elevated leverage and market risks.",
@@ -2114,7 +2129,8 @@
    "source": "Yahoo",
    "published": "2026-12-07T15:27:00+00:00",
    "tickers": [
-    "ILMN"
+    "ILMN",
+    "QGEN"
    ],
    "tag": "News",
    "sectors": [
@@ -2160,6 +2176,7 @@
    "published": "2026-12-07T15:25:00+00:00",
    "tickers": [
     "ILMN",
+    "QGEN",
     "TMO"
    ],
    "tag": "Health AI",
@@ -2224,7 +2241,8 @@
    "tickers": [
     "ALNY",
     "BIIB",
-    "GILD"
+    "GILD",
+    "NVS"
    ],
    "tag": "Clinical",
    "sectors": [
@@ -2857,7 +2875,8 @@
    "published": "2026-12-07T13:43:00+00:00",
    "tickers": [
     "LLY",
-    "NVO"
+    "NVO",
+    "VKTX"
    ],
    "tag": "GLP-1",
    "sectors": [
@@ -2875,6 +2894,7 @@
     "ABBV",
     "AZN",
     "JNJ",
+    "NVS",
     "PFE"
    ],
    "tag": "News",
