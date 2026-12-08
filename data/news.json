@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-08T22:47:48.831226+00:00",
+ "updated": "2026-12-08T23:02:56.914174+00:00",
  "quotes": {
   "A": {
    "price": 184.04,
@@ -17,6 +17,10 @@
   "ALGN": {
    "price": 155.02,
    "change_pct": -0.74
+  },
+  "ALNY": {
+   "price": 178.15,
+   "change_pct": 0.35
   },
   "AMGN": {
    "price": 481.12,
@@ -213,6 +217,10 @@
   "MRK": {
    "price": 143.85,
    "change_pct": 0.56
+  },
+  "MRNA": {
+   "price": 256.68,
+   "change_pct": -0.66
   },
   "NBIX": {
    "price": 163.65,
@@ -1049,6 +1057,21 @@
    ]
   },
   {
+   "id": "d8a836a7cfc4",
+   "headline": "Eli Lilly's 77-pound breakthrough raises big question",
+   "summary": "The drugmaker\u2019s latest clinical results could reshape the booming weight-loss market.",
+   "url": "https://finnhub.io/api/news?id=2af304afd0acf2beeeccb7a6dec7e21789180808ae6618b6ec3c8be10de1fd51",
+   "source": "Yahoo",
+   "published": "2026-12-08T21:23:00+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "tag": "GLP-1",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "e12ecf2a9c86",
    "headline": "Bristol Myers Squibb Announces Dividend Increase",
    "summary": "PRINCETON, N.J., December 08, 2026--Bristol Myers Squibb Announces Dividend Increase",
@@ -1116,6 +1139,7 @@
    "source": "Yahoo",
    "published": "2026-12-08T21:01:42+00:00",
    "tickers": [
+    "ALNY",
     "BIIB"
    ],
    "tag": "News",
@@ -1157,7 +1181,8 @@
    "source": "Yahoo",
    "published": "2026-12-08T20:58:39+00:00",
    "tickers": [
-    "JNJ"
+    "JNJ",
+    "LLY"
    ],
    "tag": "News",
    "sectors": [
@@ -1217,6 +1242,8 @@
    "source": "Yahoo",
    "published": "2026-12-08T20:21:02+00:00",
    "tickers": [
+    "MRK",
+    "MRNA",
     "VRTX"
    ],
    "tag": "News",
@@ -1233,9 +1260,25 @@
    "published": "2026-12-08T20:21:00+00:00",
    "tickers": [
     "ISRG",
-    "JNJ"
+    "JNJ",
+    "MRK"
    ],
    "tag": "Legal",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "90604a87f739",
+   "headline": "\u201cThe Number One Headwind for Anthropic and OpenAI Is Open Source,\u201d Says Jason Calacanis. Its Champion Runs Nvidia",
+   "summary": "Key TakeawaysVice President JD Vance called Jensen Huang one of open-source AI\u2019s biggest defenders on Dec. 7, the same day Jason Calacanis named open source the top headwind for Anthropic and OpenAI.",
+   "url": "https://finnhub.io/api/news?id=d5b05101f0d5bc661ba3ed90a78a0a59571b44ec42a8e4960e79c495a7da2886",
+   "source": "Yahoo",
+   "published": "2026-12-08T20:17:40+00:00",
+   "tickers": [
+    "MRNA"
+   ],
+   "tag": "Health AI",
    "sectors": [
     "pharma"
    ]
@@ -1264,6 +1307,21 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "815b00f42370",
+   "headline": "Quantum BioPharma (QNTM) Takes Different Route Into Progressive MS, Targeting Pathway Involved in Myelin Damage",
+   "summary": "Progressive MS remains one of neurology's hardest targets, with only one approved disease-modifying therapy for the primary progressive form and recent big-pharma candidates meeting mixed results. Lucid-MS takes a different approach,\u2026",
+   "url": "https://finnhub.io/api/news?id=cdfd1d092712ab154650e31e2cf3229f36bbd03a092c3f7c58e23ea2f23c4a42",
+   "source": "Yahoo",
+   "published": "2026-12-08T20:00:00+00:00",
+   "tickers": [
+    "TMO"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "tools"
    ]
   },
   {
