@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-08T01:47:43.097419+00:00",
+ "updated": "2026-12-08T02:02:50.090370+00:00",
  "quotes": {
   "A": {
    "price": 184.95,
@@ -74,6 +74,10 @@
    "price": 269.63,
    "change_pct": -1.53
   },
+  "CLOV": {
+   "price": 3.95,
+   "change_pct": -2.71
+  },
   "COR": {
    "price": 357.88,
    "change_pct": -0.26
@@ -81,6 +85,10 @@
   "CRL": {
    "price": 344,
    "change_pct": -5.36
+  },
+  "CRSP": {
+   "price": 46.12,
+   "change_pct": -0.24
   },
   "CVS": {
    "price": 83.77,
@@ -309,14 +317,6 @@
   "VKTX": {
    "price": 32.03,
    "change_pct": -6.94
-  },
-  "VRTX": {
-   "price": 546.05,
-   "change_pct": -0.24
-  },
-  "ZTS": {
-   "price": 83.32,
-   "change_pct": 2.23
   }
  },
  "tickers": {
@@ -1415,6 +1415,21 @@
    ]
   },
   {
+   "id": "cec7695c2db7",
+   "headline": "3 Growth Stocks To Watch With At Least 21% Earnings Growth",
+   "summary": "The Fed is expected to keep lifting interest rates into 2027, so money is getting more expensive and careless growth stories have less room to hide. That puts a spotlight on businesses where analysts see solid earnings expansion ahead and\u2026",
+   "url": "https://finnhub.io/api/news?id=8465149fd316a261ef7a92788ea785c6cb07f28d53118960d24c111231731504",
+   "source": "Yahoo",
+   "published": "2026-12-07T18:11:29+00:00",
+   "tickers": [
+    "IONS"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "b01d6c6e0c18",
    "headline": "Eli Lilly Stock Keeps Obesity Drug Rivals In Focus",
    "summary": "Obesity drugs are rewriting the playbook for big pharma, and Eli Lilly\u2019s retatrutide data just raised the stakes again. With a Phase 3 trial showing 26% weight loss versus 20% for Zepbound, investors now face a fresh set of winners and\u2026",
@@ -1899,7 +1914,8 @@
    "source": "Yahoo",
    "published": "2026-12-07T15:45:48+00:00",
    "tickers": [
-    "REGN"
+    "REGN",
+    "SNY"
    ],
    "tag": "Legal",
    "sectors": [
@@ -2152,6 +2168,21 @@
    ]
   },
   {
+   "id": "3863b201b606",
+   "headline": "CRISPR-Based Gene Editing Therapeutics Market Forecast to Grow from $0.15 Billion (2025) to $0.36 Billion by 2030, Profiling CRISPR Therapeutics, Beam Therapeutics, Intellia, Editas & 14 Other Key Players",
+   "summary": "Regulatory approvals including CASGEVY for sickle cell disease and beta thalassemia, rising clinical trial activity and advances in in vivo delivery are driving growth, with Asia-Pacific the fastest-growing region.Dublin, Dec. 07, 2026\u2026",
+   "url": "https://finnhub.io/api/news?id=8a01e3ca447f4356ebbcd0f9a8c903875c381741900889b9d452fa78d13f9cdb",
+   "source": "Yahoo",
+   "published": "2026-12-07T15:14:00+00:00",
+   "tickers": [
+    "CRSP"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "d0ca33108122",
    "headline": "CRISPR Gene Editing Market Forecast to Grow from $4.03 Billion (2025) to $8.61 Billion by 2030, Profiling CRISPR Therapeutics, Thermo Fisher Scientific, Intellia, Synthego & Other Key Players",
    "summary": "Regulatory approvals such as Casgevy, precision medicine, agricultural biotechnology and functional genomics research are expanding CRISPR applications, with Asia-Pacific the fastest-growing region.Dublin, Dec. 07, 2026 (GLOBE NEWSWIRE)\u2026",
@@ -2159,6 +2190,7 @@
    "source": "Yahoo",
    "published": "2026-12-07T15:13:00+00:00",
    "tickers": [
+    "CRSP",
     "TMO"
    ],
    "tag": "Policy",
@@ -3237,6 +3269,21 @@
    ]
   },
   {
+   "id": "f50afa4923e6",
+   "headline": "Denali Therapeutics Announces Positive Topline Results from Pivotal Phase 1/2 Study of Zafinofusp Alfa (DNL126) in Sanfilippo Syndrome Type A (MPS IIIA)",
+   "summary": "Study met its primary endpoint, with a greater than 90% mean reduction from baseline in cerebrospinal fluid heparan sulfate, a key central nervous system disease biomarker in individuals with MPS IIIASubstantial reductions were also\u2026",
+   "url": "https://finnhub.io/api/news?id=136d2db1c2eae2af4c7eeeb87df45da3f365002706f8a2eeb1c885137d155d9c",
+   "source": "Yahoo",
+   "published": "2026-12-07T13:00:00+00:00",
+   "tickers": [
+    "DNLI"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "553b4e1feec7",
    "headline": "FDA revamps mRNA policies ahead of Moderna\u2019s cancer vaccine filing",
    "summary": "The FDA\u2019s CBER is reviewing its safety frameworks and quality control standards to ensure it keeps pace with emerging technologies.",
@@ -3259,7 +3306,8 @@
    "source": "Yahoo",
    "published": "2026-12-07T12:50:00+00:00",
    "tickers": [
-    "ALHC"
+    "ALHC",
+    "CLOV"
    ],
    "tag": "News",
    "sectors": [
