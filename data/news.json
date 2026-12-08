@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-08T11:32:44.549054+00:00",
+ "updated": "2026-12-08T11:47:30.667749+00:00",
  "quotes": {
   "A": {
    "price": 184.95,
@@ -262,6 +262,10 @@
    "price": 1035.23,
    "change_pct": 1.61
   },
+  "ROIV": {
+   "price": 45.93,
+   "change_pct": -2.67
+  },
   "RXRX": {
    "price": 3.11,
    "change_pct": -3.12
@@ -313,10 +317,6 @@
   "VRTX": {
    "price": 546.05,
    "change_pct": -0.24
-  },
-  "ZBH": {
-   "price": 109.16,
-   "change_pct": -0.02
   }
  },
  "tickers": {
@@ -958,6 +958,21 @@
    "tickers": [],
    "tag": "Health AI",
    "sectors": []
+  },
+  {
+   "id": "2be178afd279",
+   "headline": "Stock Market Today: Nvidia's (NVDA) Slide Deepens and Tesla (TSLA) Loses Its SpaceX (SPCX) Lifeline as Chips Drag the Nasdaq Lower",
+   "summary": "A fresh wave of chip selling pushed the Nasdaq down 1.5% as Nvidia's governance troubles deepened. Tesla tumbled after merger talks with SpaceX collapsed, Meta rallied on the European launch of Muse, Samsung neared a $15 billion deal for\u2026",
+   "url": "https://finnhub.io/api/news?id=d1892178b68cb5400bc0674bf874bb39e700c78c47067507543b5c355334bc51",
+   "source": "ChartMill",
+   "published": "2026-12-08T10:24:41+00:00",
+   "tickers": [
+    "ROIV"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "biotech"
+   ]
   },
   {
    "id": "358c83ae0af9",
