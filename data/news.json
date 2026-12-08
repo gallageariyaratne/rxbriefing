@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-08T14:02:59.477933+00:00",
+ "updated": "2026-12-08T14:17:39.497862+00:00",
  "quotes": {
   "A": {
    "price": 184.95,
@@ -130,9 +130,17 @@
    "price": 69.42,
    "change_pct": -1.28
   },
+  "GDRX": {
+   "price": 2.1,
+   "change_pct": -3.67
+  },
   "GEHC": {
    "price": 84.25,
    "change_pct": 0.19
+  },
+  "GH": {
+   "price": 162.27,
+   "change_pct": -1.27
   },
   "GILD": {
    "price": 173.35,
@@ -205,10 +213,6 @@
   "NVS": {
    "price": 157.03,
    "change_pct": 0.4
-  },
-  "OPCH": {
-   "price": 31.41,
-   "change_pct": -0.41
   },
   "OSCR": {
    "price": 24.54,
@@ -914,6 +918,32 @@
  },
  "stories": [
   {
+   "id": "bfe267912ae5",
+   "headline": "Most seniors still don\u2019t know about Medicare\u2019s GLP-1 pilot, survey finds",
+   "summary": "Most seniors want Medicare to cover GLP-1s for weight loss. Yet, nearly three-quarters still don\u2019t know Medicare launched a pilot this summer expanding affordable access.",
+   "url": "https://www.biopharmadive.com/news/medicare-glp1-bridge-program-wegovy-zepbound-foundayo/876528/",
+   "source": "BioPharma Dive",
+   "published": "2026-12-08T14:01:00+00:00",
+   "tickers": [],
+   "tag": "GLP-1",
+   "sectors": []
+  },
+  {
+   "id": "bd9fb14aa6a8",
+   "headline": "New research consortium launches iDOSE project to advance oncology dose optimization",
+   "summary": "LOUVAIN-LA-NEUVE, Belgium, Dec. 8, 2026 /PRNewswire/ -- IDDI, One2Treat, Johnson & Johnson Innovative Medicine, Altis Labs, UCLouvain and ULB join forces on a three-year research project. The project, called iDOSE (Intelligent Dose\u2026",
+   "url": "https://www.prnewswire.com/news-releases/new-research-consortium-launches-idose-project-to-advance-oncology-dose-optimization-302960503.html",
+   "source": "PR Newswire",
+   "published": "2026-12-08T14:00:00+00:00",
+   "tickers": [
+    "JNJ"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "b721add7ac71",
    "headline": "Lilly, Novartis, AZ ranked most future-ready pharmas entering 2027",
    "summary": "How can pharmas prepare for what's ahead? A Swiss thinktank weighs in on what sustains the drugmakers best prepared to weather 2027 and beyond.",
@@ -939,6 +969,21 @@
    "tickers": [],
    "tag": "News",
    "sectors": []
+  },
+  {
+   "id": "8fee238b0498",
+   "headline": "Hims & Hers Put Andrew Huberman on Its Board on Earnings Day. Down 37% in a Month, Can HIMS Get Back to $26?",
+   "summary": "A celebrity neuroscientist joined the board just as the numbers turned ugly, and Wall Street's rosy target looks increasingly out of step with the analysts who have actually updated their views. What would it take for the stock to earn\u2026",
+   "url": "https://finnhub.io/api/news?id=c412a70bc89fc6088c20eab5082a5e640d815f7183c9b27fcce797f00a4331af",
+   "source": "Yahoo",
+   "published": "2026-12-08T13:33:16+00:00",
+   "tickers": [
+    "GDRX"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "pharmacy"
+   ]
   },
   {
    "id": "50cf4adde06a",
@@ -1416,6 +1461,21 @@
    ]
   },
   {
+   "id": "9e9966230d2d",
+   "headline": "Guardant Health To Rally Around 39%? Here Are 10 Top Analyst Forecasts For Tuesday",
+   "summary": "Analysts downgraded Keysight, while upgrading Rocket, Elanco and Landstar; price targets rose for Vicore Pharma, Balchem and Navan.",
+   "url": "https://finnhub.io/api/news?id=4ed6a30a1c2f8bf38ad69849da2dfefb01e9261c3b4bd48b5d43be7532b3771d",
+   "source": "Benzinga",
+   "published": "2026-12-08T09:09:07+00:00",
+   "tickers": [
+    "GH"
+   ],
+   "tag": "Analyst",
+   "sectors": [
+    "tools"
+   ]
+  },
+  {
    "id": "ae185227b317",
    "headline": "Waters Corporation: The Rally Has Little Upside Left",
    "summary": "",
@@ -1446,6 +1506,21 @@
    ]
   },
   {
+   "id": "d4bda2d41e24",
+   "headline": "Cytokinetics, Incorporated (CYTK) Presents at 55th Annual Nasdaq Investor Conference Transcript",
+   "summary": "",
+   "url": "https://finnhub.io/api/news?id=41a9774e462d14420865e614fb2bcff3080e3035fb4319faaaeb17b065ad4243",
+   "source": "SeekingAlpha",
+   "published": "2026-12-08T08:16:41+00:00",
+   "tickers": [
+    "CYTK"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "8739a9788a16",
    "headline": "Cytokinetics inks global licensing deal for Myqorzo worth up to $585M",
    "summary": "Cytokinetics has linked up with biotech commercialization partner, Medison, to see its cardiac myosin inhibitor, Myqorzo, reach patients living outside the U.S., EU, Japan and China. All told, the deal could earn Cytokinetics more than\u2026",
@@ -1471,6 +1546,21 @@
     "BIIB"
    ],
    "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "4f79e5c9bc2e",
+   "headline": "AbbVie Says 7-Day Drug Regimen Reduces Menstrual Migraine Days",
+   "summary": "AbbVie reports full Phase 3 LUNA results showing AQUIPTA cuts menstrual migraine days and preserves cognitive clarity in adult women.",
+   "url": "https://finnhub.io/api/news?id=2ff72c473f8e4d76a5b65ab5105730097326c7e1c0237be8e907c53f5f79de3b",
+   "source": "Benzinga",
+   "published": "2026-12-08T07:56:48+00:00",
+   "tickers": [
+    "ABBV"
+   ],
+   "tag": "Clinical",
    "sectors": [
     "pharma"
    ]
@@ -32865,22 +32955,6 @@
    "tag": "Policy",
    "sectors": [
     "payers"
-   ]
-  },
-  {
-   "id": "0f14a1a3d09f",
-   "headline": "Sanofi (ENXTPA:SAN) Gains Key US And EU Drug Approvals",
-   "summary": "Sanofi (ENXTPA:SAN) received US and EU regulatory approvals for Infilbray, an oral therapy for Type 3 Gaucher disease. The firm secured European Commission approval for VaxRabeo, its next generation rabies vaccine, expanding its vaccines\u2026",
-   "url": "https://finnhub.io/api/news?id=347e0a5e45739879ce558c245fabb204172bb19c609027c76ff6325f23963ff0",
-   "source": "Yahoo",
-   "published": "2026-11-28T14:10:49+00:00",
-   "tickers": [
-    "INSM",
-    "SNY"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
