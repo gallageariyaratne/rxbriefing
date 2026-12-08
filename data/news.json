@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-08T12:47:36.277982+00:00",
+ "updated": "2026-12-08T13:02:54.330853+00:00",
  "quotes": {
   "A": {
    "price": 184.95,
@@ -25,10 +25,6 @@
   "ALNY": {
    "price": 177.53,
    "change_pct": 0.48
-  },
-  "ALT": {
-   "price": 1.55,
-   "change_pct": -9.06
   },
   "AMGN": {
    "price": 481.26,
@@ -78,10 +74,6 @@
    "price": 269.63,
    "change_pct": -1.53
   },
-  "CLOV": {
-   "price": 3.95,
-   "change_pct": -2.71
-  },
   "COR": {
    "price": 357.88,
    "change_pct": -0.26
@@ -101,6 +93,10 @@
   "CYTK": {
    "price": 60.23,
    "change_pct": -3.99
+  },
+  "DGX": {
+   "price": 270.64,
+   "change_pct": 0.1
   },
   "DNLI": {
    "price": 22.72,
@@ -134,10 +130,6 @@
    "price": 84.25,
    "change_pct": 0.19
   },
-  "GH": {
-   "price": 162.27,
-   "change_pct": -1.27
-  },
   "GILD": {
    "price": 173.35,
    "change_pct": -0.9
@@ -153,10 +145,6 @@
   "HALO": {
    "price": 101.15,
    "change_pct": 2.11
-  },
-  "HIMS": {
-   "price": 14.49,
-   "change_pct": -2.56
   },
   "ILMN": {
    "price": 212.25,
@@ -198,10 +186,6 @@
    "price": 143.05,
    "change_pct": -1.04
   },
-  "MRNA": {
-   "price": 258.39,
-   "change_pct": 1.99
-  },
   "NBIX": {
    "price": 165.43,
    "change_pct": -5.28
@@ -217,10 +201,6 @@
   "NVS": {
    "price": 157.03,
    "change_pct": 0.4
-  },
-  "OMCL": {
-   "price": 34.18,
-   "change_pct": 0.06
   },
   "OPCH": {
    "price": 31.41,
@@ -278,10 +258,6 @@
    "price": 15.06,
    "change_pct": -1.18
   },
-  "SYK": {
-   "price": 313.87,
-   "change_pct": -0.77
-  },
   "TAK": {
    "price": 22.97,
    "change_pct": -0.65
@@ -317,6 +293,18 @@
   "VKTX": {
    "price": 32.03,
    "change_pct": -6.94
+  },
+  "VRTX": {
+   "price": 546.05,
+   "change_pct": -0.24
+  },
+  "ZBH": {
+   "price": 109.16,
+   "change_pct": -0.02
+  },
+  "ZTS": {
+   "price": 83.32,
+   "change_pct": 2.23
   }
  },
  "tickers": {
@@ -934,6 +922,32 @@
  },
  "stories": [
   {
+   "id": "8ae5673ca1bc",
+   "headline": "Quest Diagnostics Launches FDA-Authorized Automated Quantitative HBsAg Companion Diagnostic for Chronic Hepatitis B",
+   "summary": "The company is one of the first national laboratories to make the companion diagnostic available, with testing at its 2,000 patient service centers SECAUCUS, N.J., Dec. 8, 2026 /PRNewswire/ -- Quest Diagnostics (NYSE: DGX), a leading\u2026",
+   "url": "https://www.prnewswire.com/news-releases/quest-diagnostics-launches-fda-authorized-automated-quantitative-hbsag-companion-diagnostic-for-chronic-hepatitis-b-302959684.html",
+   "source": "PR Newswire",
+   "published": "2026-12-08T12:57:00+00:00",
+   "tickers": [
+    "DGX"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
+   "id": "445c7a4bb73e",
+   "headline": "How age can shape your reaction to the measles",
+   "summary": "Since the start of the year, there have been nearly 7,000 cases of measles \u2014 triple the number in 2025 \u2014 and at least 12 deaths. Learn more:",
+   "url": "https://www.statnews.com/2026/12/08/health-news-how-age-can-shape-your-reaction-to-measles/?utm_campaign=rss",
+   "source": "STAT",
+   "published": "2026-12-08T12:51:41+00:00",
+   "tickers": [],
+   "tag": "News",
+   "sectors": []
+  },
+  {
    "id": "155c25f695af",
    "headline": "Bruker Spatial Biology CRO Lab Receives CAP Accreditation and CLIA Certification for a Lab Developed Test (LDT) on CellScape\u00ae XR",
    "summary": "ST. LOUIS, December 08, 2026--Bruker Spatial Biology today announced accreditation by the College of American Pathologist (CAP) and Clinical Laboratory Improvement Amendments (CLIA) certification of its St. Louis-based CRO Services lab\u2026",
@@ -946,6 +960,36 @@
    "tag": "News",
    "sectors": [
     "tools"
+   ]
+  },
+  {
+   "id": "e5645666ae50",
+   "headline": "Lilly's New Drug Beat Zepbound. Buy The Stock Now?",
+   "summary": "Today's big story: 27 Banks Hold Apartment Loans Worth Twice Their Capital.",
+   "url": "https://finnhub.io/api/news?id=7c37f1912577e9f91d1de080ba5cf07490a08d5bfe21a4c17e380eb20828f9cc",
+   "source": "Yahoo",
+   "published": "2026-12-08T11:59:13+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "tag": "GLP-1",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "ff89c9b8c174",
+   "headline": "Stock Split Watch: Will Eli Lilly, Trading at More Than $1,400, Make the Move in 2027?",
+   "summary": "The stock trades near a record high.",
+   "url": "https://finnhub.io/api/news?id=c689c18cf43fc23e0b3934f862c50f9e0e012072aeaa3b7c046ac01032554fa9",
+   "source": "Yahoo",
+   "published": "2026-12-08T11:25:02+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -994,6 +1038,21 @@
    ]
   },
   {
+   "id": "e9066d32c747",
+   "headline": "LLY's Retatrutide Outshines Zepbound in Phase III Head-to-Head Study",
+   "summary": "Eli Lilly's retatrutide outperforms Zepbound in a phase III obesity study, while a $30 billion buyback and dividend hike signal confidence in long-term growth.",
+   "url": "https://finnhub.io/api/news?id=bbf035809d144bfc78d57fcf29465df2bd5124e66854bd34e6a4bd8fa84f4169",
+   "source": "Yahoo",
+   "published": "2026-12-08T11:11:00+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "tag": "GLP-1",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "d5cfb5e7f21e",
    "headline": "An immune drugmaker starts up to take an \u2018ambitious moonshot\u2019",
    "summary": "Epana is using an AI-centric approach to unearth precise immune disease treatments with \u201ccurative\u201d potential, rather than leaving patients on therapy for life.",
@@ -1003,6 +1062,21 @@
    "tickers": [],
    "tag": "Health AI",
    "sectors": []
+  },
+  {
+   "id": "9a4bea315d5a",
+   "headline": "Epana Launches with $118 Million to Advance Precision Medicines for Autoimmune and Chronic Inflammatory Diseases",
+   "summary": "SAN FRANCISCO, December 08, 2026--Frontier immune intelligence company Epana launches with $118M to develop first-in-class precision medicines for autoimmune and inflammatory disease.",
+   "url": "https://finnhub.io/api/news?id=2bd578199db748a6f8dc2c782f9c2ff49d139de77ab3658ba912b71d5a2279e2",
+   "source": "Yahoo",
+   "published": "2026-12-08T11:00:00+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
   },
   {
    "id": "2be178afd279",
@@ -1027,7 +1101,8 @@
    "source": "Yahoo",
    "published": "2026-12-08T10:11:32+00:00",
    "tickers": [
-    "ILMN"
+    "ILMN",
+    "LLY"
    ],
    "tag": "FDA",
    "sectors": [
@@ -1196,6 +1271,21 @@
    "tag": "FDA",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "4d83428a711d",
+   "headline": "Recursion Pharmaceuticals: A Platform With Compelling Long-Term Optionality",
+   "summary": "",
+   "url": "https://finnhub.io/api/news?id=befed4520a74670fa21d1b88a5a1a4173950ff5b94f73d28f86d99542c01dcd8",
+   "source": "SeekingAlpha",
+   "published": "2026-12-08T07:03:10+00:00",
+   "tickers": [
+    "RXRX"
+   ],
+   "tag": "News",
+   "sectors": [
+    "healthai"
    ]
   },
   {
@@ -32508,21 +32598,6 @@
     "SNY"
    ],
    "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "a03ea3047084",
-   "headline": "Apple, Amgen Lead 5 Dow Jones Stocks Near Buy Points",
-   "summary": "These Dow Jones components have show strong relative strength in a tricky market. Most are actionable now, including Apple stock.",
-   "url": "https://finnhub.io/api/news?id=861f71a3f1fb2a02015fcb4a8ed87f05672a5c88b9b85de57fb0b29ed70ad153",
-   "source": "Yahoo",
-   "published": "2026-11-28T13:00:43+00:00",
-   "tickers": [
-    "AMGN"
-   ],
-   "tag": "News",
    "sectors": [
     "pharma"
    ]
