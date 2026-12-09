@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-09T10:17:40.218441+00:00",
+ "updated": "2026-12-09T10:32:40.024170+00:00",
  "quotes": {
   "A": {
    "price": 184.04,
@@ -282,10 +282,6 @@
    "price": 182.52,
    "change_pct": 6.41
   },
-  "ROIV": {
-   "price": 46.6,
-   "change_pct": 1.46
-  },
   "RVMD": {
    "price": 176.11,
    "change_pct": -4.64
@@ -317,6 +313,10 @@
   "TMO": {
    "price": 714.15,
    "change_pct": 0.68
+  },
+  "UNH": {
+   "price": 361.58,
+   "change_pct": 0.83
   }
  },
  "tickers": {
@@ -1001,6 +1001,21 @@
    "tag": "News",
    "sectors": [
     "tools"
+   ]
+  },
+  {
+   "id": "6cf47f5090b8",
+   "headline": "Retirees Are Flocking to This $65 Pharma Stock for Steady Income",
+   "summary": "Investing.com and Yahoo Finance LLC may earn commission or revenue on some items through the links below.",
+   "url": "https://finnhub.io/api/news?id=1efc83e57890c145012d121ad942a709185220041bead1f512dd6a055cdb8e88",
+   "source": "Yahoo",
+   "published": "2026-12-09T08:50:08+00:00",
+   "tickers": [
+    "BMY"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -36571,38 +36586,6 @@
    "tag": "News",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "dca501d8c82a",
-   "headline": "With flu season in full swing, vaccine makers GSK, CSL Sequiris and Sanofi take a shot at boosting US uptake",
-   "summary": "Flu season is here, bringing with it vaccine messaging pushes from Sanofi, GSK and CSL Sequiris as the world's major flu vaccine makers look to increase vaccine uptake from historically low levels in the U.S.",
-   "url": "https://www.fiercepharma.com/marketing/flu-season-full-swing-vaccine-makers-gsk-csl-sequiris-and-sanofi-take-shot-boosting-us",
-   "source": "Fierce Pharma",
-   "published": "2026-11-29T10:30:22.330538+00:00",
-   "tickers": [
-    "GSK",
-    "SNY"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "a5e3a5a7d0f8",
-   "headline": "Street Calls of the Week",
-   "summary": "Investing.com -- This reruns the same method for Nov.",
-   "url": "https://finnhub.io/api/news?id=f433012d062dd7ccc02ecbe5b3b8cd8b997f7908f5423c69905f9078eba51622",
-   "source": "Yahoo",
-   "published": "2026-11-29T10:30:03+00:00",
-   "tickers": [
-    "INSM",
-    "SNY"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
    ]
   }
  ]
