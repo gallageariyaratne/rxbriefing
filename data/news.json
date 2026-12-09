@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-09T02:17:45.496889+00:00",
+ "updated": "2026-12-09T02:32:44.542176+00:00",
  "quotes": {
   "A": {
    "price": 184.04,
@@ -65,6 +65,10 @@
   "CAH": {
    "price": 269.39,
    "change_pct": 0.51
+  },
+  "CERT": {
+   "price": 11.1,
+   "change_pct": -1.86
   },
   "CI": {
    "price": 267.6,
@@ -313,10 +317,6 @@
   "TDOC": {
    "price": 8.06,
    "change_pct": 0.5
-  },
-  "TEM": {
-   "price": 62.17,
-   "change_pct": 1.22
   }
  },
  "tickers": {
@@ -949,6 +949,21 @@
    ]
   },
   {
+   "id": "19f49c4df6c8",
+   "headline": "Bristol Myers Squibb (BMY) Is Bringing AI Robotics Into Drug Discovery",
+   "summary": "Bristol-Myers Squibb (NYSE:BMY) has partnered with Medra to deploy AI-enabled robotics in its drug discovery workflows. The collaboration centers on Medra's Physical AI Scientist platform, which automates lab tasks and integrates\u2026",
+   "url": "https://finnhub.io/api/news?id=96a25fcc9f24fb23de89d678c220ffc8d3ae77ac58683c6ebaecfa3b0b066720",
+   "source": "Yahoo",
+   "published": "2026-12-09T01:34:34+00:00",
+   "tickers": [
+    "BMY"
+   ],
+   "tag": "Health AI",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "37de790ab47f",
    "headline": "Should You Buy This Robotics and Automation Stocks Popular Among Hedge Funds Heading into 2027?",
    "summary": "We just published the list of the 10 Most Popular Robotics and Automation Stocks Among Hedge Funds Heading into 2027, and Intuitive Surgical, Inc. (NASDAQ:ISRG) ranked 9th on this list. Leopold Aschenbrenner, founder of artificial\u2026",
@@ -976,6 +991,21 @@
    "tag": "Earnings",
    "sectors": [
     "payers"
+   ]
+  },
+  {
+   "id": "d748ca488a6a",
+   "headline": "Hedge Funds are Bullish on This Robotics and Automation Stock Heading into 2027",
+   "summary": "We just published the list of the 10 Most Popular Robotics and Automation Stocks Among Hedge Funds Heading into 2027 and Johnson & Johnson (NYSE:JNJ) ranked 8th on this list. Leopold Aschenbrenner, founder of artificial\u2026",
+   "url": "https://finnhub.io/api/news?id=2a7b811f98e32a198f06e7c963203acef6305b5bdb963c906f7c81aa94f4ca3f",
+   "source": "Yahoo",
+   "published": "2026-12-09T00:23:50+00:00",
+   "tickers": [
+    "JNJ"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -1814,6 +1844,7 @@
    "source": "Yahoo",
    "published": "2026-12-08T18:15:00+00:00",
    "tickers": [
+    "CERT",
     "CRL"
    ],
    "tag": "FDA",
