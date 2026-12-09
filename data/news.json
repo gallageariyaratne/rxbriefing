@@ -1,18 +1,18 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-09T21:03:05.621663+00:00",
+ "updated": "2026-12-09T21:18:05.302471+00:00",
  "quotes": {
   "A": {
    "price": 182.74,
    "change_pct": -0.71
   },
   "ABBV": {
-   "price": 291.49,
-   "change_pct": 0.2
+   "price": 291.54,
+   "change_pct": 0.22
   },
   "ABT": {
-   "price": 105.12,
-   "change_pct": -2.37
+   "price": 105.08,
+   "change_pct": -2.41
   },
   "ALNY": {
    "price": 179.55,
@@ -25,6 +25,10 @@
   "AMWL": {
    "price": 10.7,
    "change_pct": -1.2
+  },
+  "ARGX": {
+   "price": 1191.43,
+   "change_pct": 0.45
   },
   "ARWR": {
    "price": 49.51,
@@ -71,8 +75,8 @@
    "change_pct": 0.22
   },
   "CNC": {
-   "price": 64.35,
-   "change_pct": 4.58
+   "price": 64.36,
+   "change_pct": 4.6
   },
   "COR": {
    "price": 359.64,
@@ -95,8 +99,8 @@
    "change_pct": -0.63
   },
   "DHR": {
-   "price": 230.71,
-   "change_pct": -2.08
+   "price": 230.65,
+   "change_pct": -2.11
   },
   "DOCS": {
    "price": 29.75,
@@ -151,8 +155,8 @@
    "change_pct": -1.75
   },
   "HUM": {
-   "price": 423.81,
-   "change_pct": 0.66
+   "price": 424,
+   "change_pct": 0.7
   },
   "IART": {
    "price": 12.8,
@@ -190,9 +194,13 @@
    "price": 266.58,
    "change_pct": -0.47
   },
+  "LH": {
+   "price": 386.38,
+   "change_pct": 0.63
+  },
   "LLY": {
-   "price": 1407.56,
-   "change_pct": -1.16
+   "price": 1407.69,
+   "change_pct": -1.15
   },
   "MCK": {
    "price": 1073.41,
@@ -211,8 +219,8 @@
    "change_pct": 5.81
   },
   "MRK": {
-   "price": 141.94,
-   "change_pct": -1.33
+   "price": 141.91,
+   "change_pct": -1.35
   },
   "MRNA": {
    "price": 250.36,
@@ -239,8 +247,8 @@
    "change_pct": 0.13
   },
   "PFE": {
-   "price": 28.38,
-   "change_pct": -1.24
+   "price": 28.37,
+   "change_pct": -1.25
   },
   "PODD": {
    "price": 137.24,
@@ -271,12 +279,8 @@
    "change_pct": 0.47
   },
   "SYK": {
-   "price": 305.46,
-   "change_pct": -0.09
-  },
-  "TDOC": {
-   "price": 7.7,
-   "change_pct": -4.47
+   "price": 305.85,
+   "change_pct": 0.04
   },
   "TEM": {
    "price": 62.25,
@@ -933,6 +937,21 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "f721cd0da7d0",
+   "headline": "Labcorp Integrates with ChatGPT to Help Consumers Access Lab Results and Laboratory Testing Services",
+   "summary": "Enables consumers to securely connect their MyLabcorp laboratory results to Health in ChatGPT Expands access to Labcorp OnDemand testing options and appointment scheduling through ChatGPT Advances Labcorp's strategy of expanding access to\u2026",
+   "url": "https://www.prnewswire.com/news-releases/labcorp-integrates-with-chatgpt-to-help-consumers-access-lab-results-and-laboratory-testing-services-302962292.html",
+   "source": "PR Newswire",
+   "published": "2026-12-09T21:00:00+00:00",
+   "tickers": [
+    "LH"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
+   ]
+  },
   {
    "id": "aa87a08a0ee6",
    "headline": "Sanders, Wyden pledge to 'move forward with lightning speed' on healthcare reform",
@@ -1619,6 +1638,21 @@
     "JAZZ"
    ],
    "tag": "Earnings",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
+   "id": "19413f820a8a",
+   "headline": "Dianthus Therapeutics: MMN Data Sets Up (Another?) Battle Royale With argenx",
+   "summary": "Dianthus Therapeutics is rated Buy, on potential upside valued at approximately $5.2 billion, if claseprubart can win share across three autoimmune indications.",
+   "url": "https://finnhub.io/api/news?id=f97a640a25c59ecf58919cd4e1377c833051c62300aaf1b3cf25b8387dbdd4fd",
+   "source": "SeekingAlpha",
+   "published": "2026-12-09T15:21:10+00:00",
+   "tickers": [
+    "ARGX"
+   ],
+   "tag": "News",
    "sectors": [
     "biotech"
    ]
@@ -39000,25 +39034,6 @@
    "tag": "News",
    "sectors": [
     "medtech"
-   ]
-  },
-  {
-   "id": "15212cec65ce",
-   "headline": "Mastercard Among 15 Dividend Growth Companies To Announce Annual Dividend Increases In First Half Of December",
-   "summary": "Balchem, Eli Lilly, Raymond James, and Nucor could join Mastercard with double-digit dividend increases in early December.",
-   "url": "https://finnhub.io/api/news?id=b68f74647f2f2851802eabca25384bd4826600632e30c3bd91002a3b972afea4",
-   "source": "SeekingAlpha",
-   "published": "2026-11-29T21:12:32+00:00",
-   "tickers": [
-    "A",
-    "AMGN",
-    "BMY",
-    "LLY",
-    "MRK"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
