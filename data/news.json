@@ -1,7 +1,23 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-09T12:32:39.686856+00:00",
+ "updated": "2026-12-09T12:47:30.999175+00:00",
  "quotes": {
+  "A": {
+   "price": 184.04,
+   "change_pct": -0.49
+  },
+  "ABBV": {
+   "price": 290.91,
+   "change_pct": 0.53
+  },
+  "ABSI": {
+   "price": 10.16,
+   "change_pct": -6.36
+  },
+  "ABT": {
+   "price": 107.67,
+   "change_pct": 1.13
+  },
   "ALGN": {
    "price": 155.02,
    "change_pct": -0.74
@@ -94,6 +110,10 @@
    "price": 22.21,
    "change_pct": -2.24
   },
+  "DOCS": {
+   "price": 30.16,
+   "change_pct": 0.2
+  },
   "DVA": {
    "price": 159.78,
    "change_pct": 0.13
@@ -133,10 +153,6 @@
   "GKOS": {
    "price": 265.27,
    "change_pct": -1.8
-  },
-  "GMED": {
-   "price": 75.32,
-   "change_pct": 0.36
   },
   "GSK": {
    "price": 52.4,
@@ -254,6 +270,10 @@
    "price": 182.52,
    "change_pct": 6.41
   },
+  "ROIV": {
+   "price": 46.6,
+   "change_pct": 1.46
+  },
   "RVMD": {
    "price": 176.11,
    "change_pct": -4.64
@@ -297,10 +317,6 @@
   "WAT": {
    "price": 480.19,
    "change_pct": -0.3
-  },
-  "WAY": {
-   "price": 28.16,
-   "change_pct": 0.97
   }
  },
  "tickers": {
@@ -929,6 +945,21 @@
    "sectors": []
   },
   {
+   "id": "8ef3a4099b83",
+   "headline": "Roivant Provides Key Updates at 2026 Investor Day, Including Early Positive Data from PHactor Study, Completed Enrollment of Graves\u2019 Disease Program for IMVT-1402, and Path to 6+ New Launches by End of 2030",
+   "summary": "Early data from first five patients in PHactor (open-label study of mosliciguat on top of inhaled treprostinil) indicate combination is well-tolerated with potential for additive benefit in Pulmonary Vascular Resistance (PVR, ~59% mean\u2026",
+   "url": "https://finnhub.io/api/news?id=3472b2582c3f8ce809685e6879e7aea2d35dd5bef1285065542f30f382b2193b",
+   "source": "Yahoo",
+   "published": "2026-12-09T12:00:00+00:00",
+   "tickers": [
+    "ROIV"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "6325e08df628",
    "headline": "How Far Could Regeneron Stock Fall In 12 Months?",
    "summary": "Regeneron Pharmaceuticals began booking its full share of Dupixent profits from its partner Sanofi in the quarter that ended in September, once it had repaid Sanofi for past development costs. Higher Sanofi revenue was the main reason\u2026",
@@ -956,6 +987,51 @@
    "tag": "News",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "3f9e4afc7df0",
+   "headline": "Is Pfizer (PFE) Above Fair Value After Its Patent Cliff Warning?",
+   "summary": "Pfizer shares closed at US$28.73, and after a mixed run that includes both rebounds and setbacks over recent years, the key question is whether that price still aligns with what the company is earning today. With patents set to roll off\u2026",
+   "url": "https://finnhub.io/api/news?id=cb6955c4fffbb065ec8977b40ad084be4cc83ca8ac94498160aa9e14394dcd67",
+   "source": "Yahoo",
+   "published": "2026-12-09T11:08:14+00:00",
+   "tickers": [
+    "PFE"
+   ],
+   "tag": "Legal",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "f499cede9117",
+   "headline": "Doximity Launches PayerProof to Streamline Prior Authorization for Physicians and Patients",
+   "summary": "SAN FRANCISCO, December 09, 2026--Doximity, Inc. (NYSE: DOCS), the leading digital platform for U.S. medical professionals, has launched PayerProof\u2122, a free new feature in its AI-powered ambient note-taking tool Doximity Scribe that\u2026",
+   "url": "https://finnhub.io/api/news?id=31c78dfb3e3bc834571fd050b12f7f83a97c8e8f63e26e802f6eb9f9952c557a",
+   "source": "Yahoo",
+   "published": "2026-12-09T11:00:00+00:00",
+   "tickers": [
+    "DOCS"
+   ],
+   "tag": "Health AI",
+   "sectors": [
+    "healthit"
+   ]
+  },
+  {
+   "id": "56bfd8b7a434",
+   "headline": "Pfizer (PFE) Uses AI Gateway Backed By $24.7 Million Funding Round",
+   "summary": "Pfizer (NYSE:PFE) is using LiteLLM's open-source AI gateway as part of its enterprise-wide artificial intelligence program. LiteLLM disclosed a US$24.7m funding round to expand its infrastructure and team to serve large customers such as\u2026",
+   "url": "https://finnhub.io/api/news?id=4efbaf42952e3a96bb316fe70493c3ce11baef086e8b57b786402e18984505b3",
+   "source": "Yahoo",
+   "published": "2026-12-09T10:05:44+00:00",
+   "tickers": [
+    "PFE"
+   ],
+   "tag": "Financing",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -36560,85 +36636,6 @@
    "tag": "FDA",
    "sectors": [
     "medtech"
-   ]
-  },
-  {
-   "id": "3d0f7501d2bd",
-   "headline": "5 Best Healthcare Stocks to Buy According to Jim Cramer and Hedge Funds",
-   "summary": "U.S. healthcare spending kept rising in 2026 as federal policy changed insurance coverage and prescription drug pricing. The Centers for Medicare & Medicaid Services\u2019 actuaries project that U.S. healthcare spending grew 6.3% in 2026, down\u2026",
-   "url": "https://finnhub.io/api/news?id=0e90d38c817d944113de658361f6af4e3399f30a280d23f0461a91ade9e4b475",
-   "source": "Yahoo",
-   "published": "2026-11-29T12:37:20+00:00",
-   "tickers": [
-    "JNJ",
-    "LLY",
-    "MRK",
-    "TMO",
-    "UNH"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "b4948688d025",
-   "headline": "Medtronic\u2019s Reported Profit Doubled With a One-Time Boost After Jim Cramer\u2019s October Call",
-   "summary": "We just published the list of 10 Best Healthcare Stocks to Buy According to Jim Cramer and Hedge Funds, and Medtronic plc (NYSE:MDT) ranked 6th on this list. U.S. healthcare spending kept rising in 2026 as federal policy changed insurance\u2026",
-   "url": "https://finnhub.io/api/news?id=aaa0d52ab719ed2016e682177f6360f56fd89469822dc7f9a8c0f8a51d5cb09e",
-   "source": "Yahoo",
-   "published": "2026-11-29T12:36:40+00:00",
-   "tickers": [
-    "MDT"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "780d73ce3e31",
-   "headline": "Natera Reported a Surge in Cancer Testing After Jim Cramer Urged Patience",
-   "summary": "We just published the list of 10 Best Healthcare Stocks to Buy According to Jim Cramer and Hedge Funds, and Natera, Inc. (NASDAQ:NTRA) ranked 7th on this list. U.S. healthcare spending kept rising in 2026 as federal policy changed\u2026",
-   "url": "https://finnhub.io/api/news?id=c214eb4c3896c957edd8723edba7765b0b9f395deefd6e199e28726320f3ddaf",
-   "source": "Yahoo",
-   "published": "2026-11-29T12:36:29+00:00",
-   "tickers": [
-    "NTRA"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "f84e2676a360",
-   "headline": "Regeneron\u2019s Revenue Rose 36% With One Weak Spot in Jim Cramer\u2019s Biotech Pick",
-   "summary": "We just published the list of 10 Best Healthcare Stocks to Buy According to Jim Cramer and Hedge Funds, and Regeneron Pharmaceuticals, Inc. (NASDAQ:REGN) ranked 8th on this list. U.S. healthcare spending kept rising in 2026 as federal\u2026",
-   "url": "https://finnhub.io/api/news?id=39a802662340d04398f81c8d3eb86a184072e3d1dbf36a620e8f10e27237b23a",
-   "source": "Yahoo",
-   "published": "2026-11-29T12:36:19+00:00",
-   "tickers": [
-    "REGN"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "d56852f00d59",
-   "headline": "Cardinal Health Raised Its Outlook as Jim Cramer\u2019s Trust Took Profits",
-   "summary": "We just published the list of 10 Best Healthcare Stocks to Buy According to Jim Cramer and Hedge Funds, and Cardinal Health, Inc. (NYSE:CAH) ranked 9th on this list. U.S. healthcare spending kept rising in 2026 as federal policy changed\u2026",
-   "url": "https://finnhub.io/api/news?id=0da921ed599c8f714e60c925107a6367f189693e00bcc2a6d5fc8b0ebacd1f52",
-   "source": "Yahoo",
-   "published": "2026-11-29T12:36:10+00:00",
-   "tickers": [
-    "CAH"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "pharmacy"
    ]
   }
  ]
