@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-09T01:02:50.195749+00:00",
+ "updated": "2026-12-09T01:17:35.800275+00:00",
  "quotes": {
   "A": {
    "price": 184.04,
@@ -9,6 +9,10 @@
   "ABBV": {
    "price": 290.91,
    "change_pct": 0.53
+  },
+  "ABSI": {
+   "price": 10.16,
+   "change_pct": -6.36
   },
   "ABT": {
    "price": 107.67,
@@ -210,6 +214,10 @@
    "price": 1424.1,
    "change_pct": -0.31
   },
+  "MCK": {
+   "price": 1084.41,
+   "change_pct": 0.4
+  },
   "MDGL": {
    "price": 435.35,
    "change_pct": -2.01
@@ -309,14 +317,6 @@
   "WAY": {
    "price": 28.16,
    "change_pct": 0.97
-  },
-  "ZBH": {
-   "price": 107.32,
-   "change_pct": -1.69
-  },
-  "ZTS": {
-   "price": 83.98,
-   "change_pct": 0.79
   }
  },
  "tickers": {
@@ -1073,6 +1073,21 @@
    ]
   },
   {
+   "id": "1bdfdc274134",
+   "headline": "Top Stock Picks for Week of December 7, 2026",
+   "summary": "A Leading Healthcare Distribution and Services Giant and a Fast-Growing Buy-Now-Pay-Later Fintech Stock are Spotlighted.",
+   "url": "https://finnhub.io/api/news?id=1a9571149e7540c56cfa2e2889bc0e9118701488e863265ba5b31b6b7ab93d26",
+   "source": "Yahoo",
+   "published": "2026-12-08T22:07:00+00:00",
+   "tickers": [
+    "MCK"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharmacy"
+   ]
+  },
+  {
    "id": "3f95a8e49245",
    "headline": "DaVita HealthCare (DVA) Stock Dips While Market Gains: Key Facts",
    "summary": "DaVita HealthCare (DVA) concluded the recent trading session at $159.78, signifying a -3.46% move from its prior day's close.",
@@ -1208,7 +1223,8 @@
    "source": "Yahoo",
    "published": "2026-12-08T21:23:00+00:00",
    "tickers": [
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "GLP-1",
    "sectors": [
@@ -1715,6 +1731,21 @@
    ]
   },
   {
+   "id": "fbaf4f721afe",
+   "headline": "Novo (NVO) Close to 52-Week Low. Can the Wegovy Pill Make It a 2027 Winner?",
+   "summary": "Novo Nordisk A/S (NYSE:NVO) took the 6th spot on our list of the 10 Best Stocks to Buy and Hold For 2027. The last few months of 2026 were a reminder that markets do not move in a straight line. Crowded AI infrastructure stocks pulled\u2026",
+   "url": "https://finnhub.io/api/news?id=c5df675b34b848cb06df714d2b7adfccc9058c8e6a246d081f5d2729eb0168b4",
+   "source": "Yahoo",
+   "published": "2026-12-08T18:06:42+00:00",
+   "tickers": [
+    "NVO"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "8cab6aca7462",
    "headline": "5 Best Stocks to Buy and Hold For 2027",
    "summary": "The last few months of 2026 were a reminder that markets do not move in a straight line. Crowded AI infrastructure stocks pulled back sharply in October and November, the S&P 500 slipped from its early-October high, and expectations for\u2026",
@@ -1973,6 +2004,21 @@
    ]
   },
   {
+   "id": "0bc4b94778b8",
+   "headline": "European Stocks Close Lower in Tuesday Trading as Investors Await US Fed Rate Decision",
+   "summary": "The European stock markets closed lower in Tuesday trading as investors look ahead to the US Federal",
+   "url": "https://finnhub.io/api/news?id=cece927ba9cf65838677574ad4cd5ccc4ca8e74f3d58d30e1dcc880572f11446",
+   "source": "Yahoo",
+   "published": "2026-12-08T16:45:18+00:00",
+   "tickers": [
+    "NVO"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "8091fcb66ad7",
    "headline": "Can Oscar Health Sustain Its Profitability Momentum in 2027?",
    "summary": "OSCR heads toward 2027 with stronger underwriting, but can planned rate increases sustain profitability as medical costs and risk-adjustment uncertainty loom?",
@@ -2125,6 +2171,21 @@
     "ZTS"
    ],
    "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "3909142b8036",
+   "headline": "LEXX: Looking Ahead to Human Study #7 Readout in January",
+   "summary": "By John Vandermosten, CFA NASDAQ: LEXX READ THE FULL LEXX RESEARCH REPORT During fiscal year 2026, Lexaria Bioscience Corporation (NASDAQ: LEXX) has extended an existing and signed a new Material Transfer Agreement with biopharmaceutical\u2026",
+   "url": "https://finnhub.io/api/news?id=2f4ccd04bc000c6dc83c5c58e5c7a729b7d9acac61f2343e81244674f527244e",
+   "source": "Yahoo",
+   "published": "2026-12-08T16:05:00+00:00",
+   "tickers": [
+    "NVO"
+   ],
+   "tag": "Clinical",
    "sectors": [
     "pharma"
    ]
@@ -2390,6 +2451,21 @@
    "tickers": [],
    "tag": "News",
    "sectors": []
+  },
+  {
+   "id": "0c694cf243c8",
+   "headline": "AI in Drug Screening Market Forecast to Grow from $0.34 Billion (2025) to $1.14 Billion by 2031, Profiling Absci, Atomwise, BenchSci & 17 Other Key Players",
+   "summary": "Software platforms held 62.31% of the market in 2025, while services and Asia-Pacific are set to grow fastest, at CAGRs of 27.38% and 26.53% respectively from 2026 to 2031.Dublin, Dec. 08, 2026 (GLOBE NEWSWIRE) -- \"AI In Drug Screening -\u2026",
+   "url": "https://finnhub.io/api/news?id=eaf386535a687bbe2b964048241302fbc34b3055ab54671a7569da8df121b274",
+   "source": "Yahoo",
+   "published": "2026-12-08T15:25:00+00:00",
+   "tickers": [
+    "ABSI"
+   ],
+   "tag": "Health AI",
+   "sectors": [
+    "healthai"
+   ]
   },
   {
    "id": "aecb4974818c",
@@ -2720,6 +2796,21 @@
     "LLY"
    ],
    "tag": "GLP-1",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "c98dd245c65e",
+   "headline": "Lung Cancer Research Foundation and Oncology Advocates United for Climate and Health - International Announce Research Grant Award",
+   "summary": "The Lung Cancer Research Foundation (LCRF) and Oncology Advocates United for Climate and Health \u2013 International (OUCH-I) today announced William Hill, PhD of the Cancer Research UK \u2013 Manchester Institute, as the recipient of the\u2026",
+   "url": "https://finnhub.io/api/news?id=3685579991aa6198bf1d4cb3e23a4134242c773160ec51d3321dbfd797e5007d",
+   "source": "Yahoo",
+   "published": "2026-12-08T14:40:00+00:00",
+   "tickers": [
+    "AZN"
+   ],
+   "tag": "News",
    "sectors": [
     "pharma"
    ]
@@ -3126,6 +3217,7 @@
    "tickers": [
     "LLY",
     "MRK",
+    "NVO",
     "PFE"
    ],
    "tag": "GLP-1",
@@ -3236,6 +3328,21 @@
    ]
   },
   {
+   "id": "90fabed4f36b",
+   "headline": "Wellcome Leap Launches $40 Million Quantum Computing Program To Help Design Safer and More Effective Drugs",
+   "summary": "Second Quantum for Bio program includes quantum computing partners from IBM, Quantinuum, and QuEra Computing and pharmaceutical experts from AstraZeneca and Novartis to tackle a longstanding challenge in the design of new medicinesSAN\u2026",
+   "url": "https://finnhub.io/api/news?id=1b342907fbe9afeb5dfa210ea19699eda252ca76775ddba9109a10dc8b1d3012",
+   "source": "Yahoo",
+   "published": "2026-12-08T13:38:00+00:00",
+   "tickers": [
+    "AZN"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "8fee238b0498",
    "headline": "Hims & Hers Put Andrew Huberman on Its Board on Earnings Day. Down 37% in a Month, Can HIMS Get Back to $26?",
    "summary": "A celebrity neuroscientist joined the board just as the numbers turned ugly, and Wall Street's rosy target looks increasingly out of step with the analysts who have actually updated their views. What would it take for the stock to earn\u2026",
@@ -3290,6 +3397,21 @@
    "tag": "Financing",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "706487183cae",
+   "headline": "Tempus Launches Comprehensive Oncology Data Offering with AI Predictions to Enhance Drug Development Decisions",
+   "summary": "CHICAGO, December 08, 2026--Tempus AI, Inc. (NASDAQ: TEM) today announced the launch of Arc, a new oncology data offering built around comprehensive clinical data that follows the longitudinal treatment journey of cancer patients. Tempus\u2019\u2026",
+   "url": "https://finnhub.io/api/news?id=709006ae35ef242536d2d0214d0abe47f3ffcbc62f67a95930f86a0ab7798e80",
+   "source": "Yahoo",
+   "published": "2026-12-08T13:30:00+00:00",
+   "tickers": [
+    "TEM"
+   ],
+   "tag": "Health AI",
+   "sectors": [
+    "healthai"
    ]
   },
   {
@@ -4693,7 +4815,8 @@
    "source": "Yahoo",
    "published": "2026-12-08T05:01:00+00:00",
    "tickers": [
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "GLP-1",
    "sectors": [
@@ -6053,6 +6176,21 @@
    "tickers": [],
    "tag": "News",
    "sectors": []
+  },
+  {
+   "id": "ffd635de2ff0",
+   "headline": "Eli Lilly\u2019s Foundayo Approval Highlights a Much Bigger Global Growth Opportunity",
+   "summary": "Eli Lilly shares are up 29% in 2026 as GLP-1 demand grows, highlighted by Foundayo's Canadian approval and expansion opportunities in the U.S., China, India and Brazil.",
+   "url": "https://finnhub.io/api/news?id=c732d7935b30bff2a0e17360bf76d0e164347218fc7ddfd38b2ba3830b552675",
+   "source": "Yahoo",
+   "published": "2026-12-07T15:30:00+00:00",
+   "tickers": [
+    "NVO"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "pharma"
+   ]
   },
   {
    "id": "2ca9b3599818",
