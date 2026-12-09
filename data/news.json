@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-09T12:47:30.999175+00:00",
+ "updated": "2026-12-09T13:02:50.614249+00:00",
  "quotes": {
   "A": {
    "price": 184.04,
@@ -98,10 +98,6 @@
    "price": 52.24,
    "change_pct": -13.27
   },
-  "DGX": {
-   "price": 271.62,
-   "change_pct": 0.36
-  },
   "DHR": {
    "price": 235.62,
    "change_pct": 0.99
@@ -145,10 +141,6 @@
   "GEHC": {
    "price": 82.74,
    "change_pct": -1.79
-  },
-  "GILD": {
-   "price": 171.72,
-   "change_pct": -0.94
   },
   "GKOS": {
    "price": 265.27,
@@ -317,6 +309,14 @@
   "WAT": {
    "price": 480.19,
    "change_pct": -0.3
+  },
+  "WAY": {
+   "price": 28.16,
+   "change_pct": 0.97
+  },
+  "ZTS": {
+   "price": 83.98,
+   "change_pct": 0.79
   }
  },
  "tickers": {
@@ -934,6 +934,32 @@
  },
  "stories": [
   {
+   "id": "53c4d9230347",
+   "headline": "Genedata and HighRes Partner to Accelerate Lab-in-the-Loop R&D",
+   "summary": "Integrated architecture unifies enterprise data, automation, and AI to accelerate experimentation and decision-making in biopharma R&D. BASEL, Switzerland, Dec. 9, 2026 /PRNewswire/ -- Genedata, a Danaher company and a leading provider of\u2026",
+   "url": "https://www.prnewswire.com/news-releases/genedata-and-highres-partner-to-accelerate-lab-in-the-loop-rd-302960888.html",
+   "source": "PR Newswire",
+   "published": "2026-12-09T13:00:00+00:00",
+   "tickers": [
+    "DHR"
+   ],
+   "tag": "Health AI",
+   "sectors": [
+    "tools"
+   ]
+  },
+  {
+   "id": "f69335960cc7",
+   "headline": "Journal editors: Diabetes Association CEO must go",
+   "summary": "It\u2019s not over. Six months after the American Diabetes Association split apart over a political protest, the after-tremors continue.",
+   "url": "https://www.statnews.com/2026/12/09/health-news-journal-editors-say-diabetes-association-ceo-must-go/?utm_campaign=rss",
+   "source": "STAT",
+   "published": "2026-12-09T12:48:49+00:00",
+   "tickers": [],
+   "tag": "News",
+   "sectors": []
+  },
+  {
    "id": "e096f7f67e28",
    "headline": "Roche to acquire multiple sclerosis drugmaker Progentos in potentially billion-dollar-plus deal",
    "summary": "The Progentos deal, which could be worth up to $1.45 billion, continues a trend of back-half-of-the-year acquisitions for Roche.",
@@ -957,6 +983,21 @@
    "tag": "News",
    "sectors": [
     "biotech"
+   ]
+  },
+  {
+   "id": "51b8285a3837",
+   "headline": "Are 2027 Sign-Ups The Real Risk To Centene Stock?",
+   "summary": "If you own Centene, the worry is that a stock already about 19% below its Nov 4 high has further to fall as fewer people sign up for Affordable Care Act plans. Centene has already lived through the change it called the biggest of 2026,\u2026",
+   "url": "https://finnhub.io/api/news?id=77e0932c708e3a5b46fa700ce4dc89918e383c15395f2a5a29c975c2eda1774f",
+   "source": "Yahoo",
+   "published": "2026-12-09T11:45:24+00:00",
+   "tickers": [
+    "CNC"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
    ]
   },
   {
@@ -990,6 +1031,21 @@
    ]
   },
   {
+   "id": "7f868cd03fd8",
+   "headline": "Should You Buy The Dip In Hims & Hers Stock?",
+   "summary": "Hims & Hers Health stock has lost almost half its value in a month, and on Tuesday it closed at its lowest price of the past year. A fall that fast tempts anyone who liked the company at higher prices. So has this stock paid buyers who\u2026",
+   "url": "https://finnhub.io/api/news?id=263e27ec94697ce72927b8f971912dff161105bfe5627a39682bd425927f0952",
+   "source": "Yahoo",
+   "published": "2026-12-09T11:09:17+00:00",
+   "tickers": [
+    "HIMS"
+   ],
+   "tag": "News",
+   "sectors": [
+    "healthit"
+   ]
+  },
+  {
    "id": "3f9e4afc7df0",
    "headline": "Is Pfizer (PFE) Above Fair Value After Its Patent Cliff Warning?",
    "summary": "Pfizer shares closed at US$28.73, and after a mixed run that includes both rebounds and setbacks over recent years, the key question is whether that price still aligns with what the company is earning today. With patents set to roll off\u2026",
@@ -1017,6 +1073,21 @@
    "tag": "Health AI",
    "sectors": [
     "healthit"
+   ]
+  },
+  {
+   "id": "4d88fa88fdd4",
+   "headline": "Lilly-backed Epana raises $118m to develop autoimmune disease therapies",
+   "summary": "Epana seeks to shift treatment paradigms away from broad immune suppression towards eliminating the specific cellular drivers of disease.",
+   "url": "https://finnhub.io/api/news?id=1fa43030b8e6896267ff6871264b0a6996e600e7dd74c17f4f6e5ac57cf3370e",
+   "source": "Yahoo",
+   "published": "2026-12-09T10:52:34+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "tag": "Financing",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -36619,21 +36690,6 @@
     "MDT"
    ],
    "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "99b01c3d023b",
-   "headline": "GE HealthCare\u2019s icometrix aims to advance multiple sclerosis assessment and tumor segmentation with U.S. FDA 510(k) submission of expanded icobrain capabilities",
-   "summary": "CHICAGO, November 29, 2026--GE HealthCare (Nasdaq: GEHC) today announced that icometrix has submitted to the U.S. Food and Drug Administration (FDA) two new capabilities for icobrain mr1, an AI-powered brain MRI analysis platform that is\u2026",
-   "url": "https://finnhub.io/api/news?id=d51a26e77d191e0adafa766b5a0fb5e88ee3a7ff789d0e838afb1ad2ed9590d8",
-   "source": "Yahoo",
-   "published": "2026-11-29T13:00:00+00:00",
-   "tickers": [
-    "GEHC"
-   ],
-   "tag": "FDA",
    "sectors": [
     "medtech"
    ]
