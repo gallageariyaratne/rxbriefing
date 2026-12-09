@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-09T01:32:41.100133+00:00",
+ "updated": "2026-12-09T01:47:28.692935+00:00",
  "quotes": {
   "A": {
    "price": 184.04,
@@ -266,6 +266,10 @@
    "price": 137.6,
    "change_pct": 2.4
   },
+  "PRVA": {
+   "price": 26.4,
+   "change_pct": -0.26
+  },
   "REGN": {
    "price": 1060.48,
    "change_pct": 2.44
@@ -290,6 +294,10 @@
    "price": 22.57,
    "change_pct": -1.74
   },
+  "TDOC": {
+   "price": 8.06,
+   "change_pct": 0.5
+  },
   "TEM": {
    "price": 62.17,
    "change_pct": 1.22
@@ -309,14 +317,6 @@
   "VEEV": {
    "price": 279.52,
    "change_pct": -0.5
-  },
-  "VRTX": {
-   "price": 540,
-   "change_pct": -1.11
-  },
-  "WAT": {
-   "price": 480.19,
-   "change_pct": -0.3
   }
  },
  "tickers": {
@@ -934,6 +934,21 @@
  },
  "stories": [
   {
+   "id": "37de790ab47f",
+   "headline": "Should You Buy This Robotics and Automation Stocks Popular Among Hedge Funds Heading into 2027?",
+   "summary": "We just published the list of the 10 Most Popular Robotics and Automation Stocks Among Hedge Funds Heading into 2027, and Intuitive Surgical, Inc. (NASDAQ:ISRG) ranked 9th on this list. Leopold Aschenbrenner, founder of artificial\u2026",
+   "url": "https://finnhub.io/api/news?id=d5aa3551a26d3856206e979ba7394677f224d64e61e252c2b6a114073b767982",
+   "source": "Yahoo",
+   "published": "2026-12-09T00:25:12+00:00",
+   "tickers": [
+    "ISRG"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
    "id": "0225b39300d9",
    "headline": "Residents in Sacramento and Los Angeles Counties to Gain New Opportunities for Community Support and Connection",
    "summary": "Health Net, one of California's most experienced Medi-Cal managed care health plans and a company of Centene Corporation (NYSE: CNC), has awarded a $150,000 grant to the Foundation for Social Connection (F4SC) to launch an initiative that\u2026",
@@ -1289,6 +1304,21 @@
    "tag": "FDA",
    "sectors": [
     "tools"
+   ]
+  },
+  {
+   "id": "3cb076ce20a3",
+   "headline": "HLTH 2026: Teladoc Health President Kelly Bliss on Expanding GLP-1 Access",
+   "summary": "Teladoc Health President Kelly Bliss joins Ashley Mastronardi at HLTH 2026 to discuss how the company is expanding GLP-1 Access to better assist patients.",
+   "url": "https://finnhub.io/api/news?id=060801f621b498c6c7dbef893d4e2444bbbf36af974d90345561609f62585042",
+   "source": "Yahoo",
+   "published": "2026-12-08T21:12:32+00:00",
+   "tickers": [
+    "TDOC"
+   ],
+   "tag": "GLP-1",
+   "sectors": [
+    "healthit"
    ]
   },
   {
@@ -1835,6 +1865,21 @@
    ]
   },
   {
+   "id": "97378971eb4f",
+   "headline": "Teladoc Health\u2019s Kelly Bliss on Obesity Care Announcement at HLTH 2026",
+   "summary": "How are employers balancing access, affordability, and long-term outcomes as demand for GLP-1 medications continues to rise? At HLTH 2026 in Las Vegas, Ashley Mastronardi spoke with Kelly Bliss, President, U.S. Group Health, Teladoc\u2026",
+   "url": "https://finnhub.io/api/news?id=192c65eb21f0167afb7647f60f9564face747ee853e8a6824b0e89b1545e8963",
+   "source": "Yahoo",
+   "published": "2026-12-08T17:33:53+00:00",
+   "tickers": [
+    "TDOC"
+   ],
+   "tag": "GLP-1",
+   "sectors": [
+    "healthit"
+   ]
+  },
+  {
    "id": "ce83098c196d",
    "headline": "Illumina Ranks No. 3 on Newsweek's America's Most Responsible Companies 2027 List",
    "summary": "Ranks No. 2 in Health Care, Life Sciences & Pharmaceuticals; No. 3 overall nationwide Seventh consecutive year of recognition underscores Illumina's leadership in responsible business SAN DIEGO, Dec. 8, 2026 /PRNewswire/ -- Illumina, Inc.\u2026",
@@ -2080,6 +2125,21 @@
    "tag": "FDA",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "fba5a6954145",
+   "headline": "Should You Buy, Hold or Sell AGL Stock Amid ACO Boom?",
+   "summary": "agilon health's expanding ACO business, improving earnings estimates and discounted valuation strengthen its investment appeal despite elevated medical cost trends.",
+   "url": "https://finnhub.io/api/news?id=1750c473e53a182322668c89f2968ce18ba342123a95e1dce92fbf449e652005",
+   "source": "Yahoo",
+   "published": "2026-12-08T16:41:00+00:00",
+   "tickers": [
+    "PRVA"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "healthit"
    ]
   },
   {
@@ -3416,7 +3476,8 @@
    "published": "2026-12-08T13:33:16+00:00",
    "tickers": [
     "GDRX",
-    "HIMS"
+    "HIMS",
+    "TDOC"
    ],
    "tag": "Earnings",
    "sectors": [
