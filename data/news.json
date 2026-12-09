@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-09T02:02:48.707187+00:00",
+ "updated": "2026-12-09T02:17:45.496889+00:00",
  "quotes": {
   "A": {
    "price": 184.04,
@@ -278,6 +278,10 @@
    "price": 26.4,
    "change_pct": -0.26
   },
+  "RARE": {
+   "price": 18.62,
+   "change_pct": -3.37
+  },
   "REGN": {
    "price": 1060.48,
    "change_pct": 2.44
@@ -313,10 +317,6 @@
   "TEM": {
    "price": 62.17,
    "change_pct": 1.22
-  },
-  "TGTX": {
-   "price": 67.31,
-   "change_pct": 1.71
   }
  },
  "tickers": {
@@ -933,6 +933,21 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "b3de58c28399",
+   "headline": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
+   "summary": "The major indexes face key support and resistance. A Fed rate hike and, probably, Nvidia's 10-Q filing are on tap.",
+   "url": "https://finnhub.io/api/news?id=5c49571a475b51d8492c60c0fd80466948f40acac0ff0705cf9a1624685a7346",
+   "source": "Yahoo",
+   "published": "2026-12-09T01:55:08+00:00",
+   "tickers": [
+    "DHR"
+   ],
+   "tag": "News",
+   "sectors": [
+    "tools"
+   ]
+  },
   {
    "id": "37de790ab47f",
    "headline": "Should You Buy This Robotics and Automation Stocks Popular Among Hedge Funds Heading into 2027?",
@@ -1573,6 +1588,21 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "2b3b58e70db7",
+   "headline": "Tracking Dan Loeb's Third Point Portfolio - Q3 2026 Update",
+   "summary": "",
+   "url": "https://finnhub.io/api/news?id=c3213ae5a6d5b041cafb015bebdefc2067b2e5202f3a5b9cf0d59a0f47594bb7",
+   "source": "SeekingAlpha",
+   "published": "2026-12-08T20:01:30+00:00",
+   "tickers": [
+    "DHR"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "tools"
    ]
   },
   {
@@ -2360,6 +2390,21 @@
    ]
   },
   {
+   "id": "6255d4f266a6",
+   "headline": "Why Sands Capital Lost Conviction in Ultragenyx (RARE) After GTX-102 Results",
+   "summary": "Sands Capital, an investment management company, released its Q3 2026 investor letter for \u201cSands Capital Select Growth Fund\u201d. You can download the letter here. The Fund targets U.S. businesses driving significant structural change through\u2026",
+   "url": "https://finnhub.io/api/news?id=e16cd4ed7a6d5ebe1122ddf29c36e90240aa84603f83dd1295b7f6e04f35cff8",
+   "source": "Yahoo",
+   "published": "2026-12-08T16:04:24+00:00",
+   "tickers": [
+    "RARE"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "4af88aef7c94",
    "headline": "Cytokinetics Inks $585 Million Deal; Why Shares Crumbled, Erasing 28% Run",
    "summary": "Cytokinetics stock tumbled precipitously Tuesday after the company signed a commercialization deal with Medison for its heart drug, Myqorzo.",
@@ -2837,6 +2882,7 @@
    "published": "2026-12-08T14:55:00+00:00",
    "tickers": [
     "ABBV",
+    "ARGX",
     "HALO",
     "JNJ"
    ],
@@ -36357,21 +36403,6 @@
    "tag": "News",
    "sectors": [
     "healthai"
-   ]
-  },
-  {
-   "id": "1dc2ef878adf",
-   "headline": "Melexis (ENXTBR:MELE) Stock May Have More Upside In Its Cash Flow Story",
-   "summary": "Melexis has moved around plenty over the years, with the share price now at \u20ac55.7 and a mixed return profile that raises a simple question for investors. Do the cash flows that the semiconductor designer can generate actually support\u2026",
-   "url": "https://finnhub.io/api/news?id=1e44efc979188b061505f3f3571674322fbe060f80245ada8fe4b8d5a6b42ab8",
-   "source": "Yahoo",
-   "published": "2026-11-29T02:11:43+00:00",
-   "tickers": [
-    "NVS"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
