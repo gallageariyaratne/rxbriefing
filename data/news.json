@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-09T07:02:38.802698+00:00",
+ "updated": "2026-12-09T07:17:40.501640+00:00",
  "quotes": {
   "A": {
    "price": 184.04,
@@ -186,10 +186,6 @@
    "price": 170.77,
    "change_pct": 0.15
   },
-  "IRTC": {
-   "price": 105.65,
-   "change_pct": -1.75
-  },
   "ISRG": {
    "price": 423.17,
    "change_pct": 0.92
@@ -286,6 +282,10 @@
    "price": 1060.48,
    "change_pct": 2.44
   },
+  "RGEN": {
+   "price": 182.52,
+   "change_pct": 6.41
+  },
   "ROIV": {
    "price": 46.6,
    "change_pct": 1.46
@@ -293,10 +293,6 @@
   "RVMD": {
    "price": 176.11,
    "change_pct": -4.64
-  },
-  "RXRX": {
-   "price": 3.12,
-   "change_pct": 0.32
   },
   "SNY": {
    "price": 53.72,
@@ -317,6 +313,10 @@
   "TEM": {
    "price": 62.17,
    "change_pct": 1.22
+  },
+  "TGTX": {
+   "price": 67.31,
+   "change_pct": 1.71
   }
  },
  "tickers": {
@@ -933,6 +933,21 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "12fac2be3e9b",
+   "headline": "Repligen (RGEN) Stock Looks Fairly Valued On Future Cash Flow",
+   "summary": "Repligen has delivered positive returns over multiple time frames, yet the share price still leaves a basic question open for investors. Are the cash flows that this business can realistically generate enough to support where the stock\u2026",
+   "url": "https://finnhub.io/api/news?id=1a564e1fb45787cca3f570fa34a83a8b7658f69713e253598199a91ae2d93169",
+   "source": "Yahoo",
+   "published": "2026-12-09T04:28:03+00:00",
+   "tickers": [
+    "RGEN"
+   ],
+   "tag": "News",
+   "sectors": [
+    "tools"
+   ]
+  },
   {
    "id": "18348627007e",
    "headline": "What Medtronic Stock's Infuse Label Expansion Means For Shareholders",
@@ -36449,21 +36464,6 @@
    "tag": "News",
    "sectors": [
     "tools"
-   ]
-  },
-  {
-   "id": "88805db9fcec",
-   "headline": "Prediction: This Will Be Eli Lilly\u2019s Next Growth Area",
-   "summary": "Eli Lilly\u2019s next leg of growth may come from cancer drugs.",
-   "url": "https://finnhub.io/api/news?id=bd4d899f202f2d2967124613baa43d4f64f733dcb80af4dec9e9c518196cb046",
-   "source": "Yahoo",
-   "published": "2026-11-29T07:03:02+00:00",
-   "tickers": [
-    "LLY"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
