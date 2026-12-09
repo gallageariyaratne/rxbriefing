@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-09T08:47:38.056936+00:00",
+ "updated": "2026-12-09T09:02:44.545915+00:00",
  "quotes": {
   "A": {
    "price": 184.04,
@@ -29,6 +29,10 @@
   "AMGN": {
    "price": 481.12,
    "change_pct": -0.03
+  },
+  "AMWL": {
+   "price": 10.83,
+   "change_pct": -0.18
   },
   "ARGX": {
    "price": 1186.07,
@@ -313,10 +317,6 @@
   "TDOC": {
    "price": 8.06,
    "change_pct": 0.5
-  },
-  "TEM": {
-   "price": 62.17,
-   "change_pct": 1.22
   }
  },
  "tickers": {
@@ -952,7 +952,9 @@
    "source": "Yahoo",
    "published": "2026-12-09T06:50:02+00:00",
    "tickers": [
-    "BMY"
+    "BMY",
+    "LLY",
+    "TMO"
    ],
    "tag": "News",
    "sectors": [
@@ -1047,6 +1049,21 @@
    "tag": "Analyst",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "88d513bacf97",
+   "headline": "American Well Retains Optionality But Improvements Ahead Will Be Harder",
+   "summary": "American Well's (AMWL) expense cuts narrow losses, but FY26 revenue guidance implies an 18% decline; $180 million cash offers speculative optionality.",
+   "url": "https://finnhub.io/api/news?id=9e2ebd801cab2e0c4701c8ea791880b177a8ae0df2d26047592261cb9eff6885",
+   "source": "SeekingAlpha",
+   "published": "2026-12-09T03:00:05+00:00",
+   "tickers": [
+    "AMWL"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "healthit"
    ]
   },
   {
