@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-10T09:47:41.484455+00:00",
+ "updated": "2026-12-10T10:03:00.691962+00:00",
  "quotes": {
   "A": {
    "price": 182.74,
@@ -290,6 +290,10 @@
    "price": 53.97,
    "change_pct": 0.47
   },
+  "SRPT": {
+   "price": 14.7,
+   "change_pct": 2.01
+  },
   "SYK": {
    "price": 305.85,
    "change_pct": 0.04
@@ -317,10 +321,6 @@
   "TRXB": {
    "price": 19.85,
    "change_pct": -2.07
-  },
-  "TWST": {
-   "price": 110.51,
-   "change_pct": -3.22
   }
  },
  "tickers": {
@@ -1012,6 +1012,21 @@
    ]
   },
   {
+   "id": "3da44ed61a92",
+   "headline": "Cathie Wood\u2019s ARK Invest Doubles Down On XE, BEAM, CRSP, KTOS Stocks \u2014 Offloads AMD, NVDA, PLTR, SHOP",
+   "summary": "Through its ARK Innovation ETF, the firm bought 206,421 XE shares worth roughly $1.6 million, marking a purchase in the nuclear firm for a second consecutive day.",
+   "url": "https://finnhub.io/api/news?id=24dc7a740d2399b8abdef18d8a4b1d6b95bde21264cc6dee1cb2629b94624e96",
+   "source": "Yahoo",
+   "published": "2026-12-10T06:50:35+00:00",
+   "tickers": [
+    "CRSP"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "2f50e7a456e8",
    "headline": "The Zacks Analyst Blog Highlights ASML, AbbVie, Tencent, Canterbury Park and Autoscope",
    "summary": "ASML, AbbVie, Tencent, Canterbury Park and Autoscope are included in this Analyst Blog.",
@@ -1024,6 +1039,21 @@
    "tag": "Analyst",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "01bbb25629b9",
+   "headline": "Is Sarepta Therapeutics (SRPT) Reasonably Priced After An 84% Fall?",
+   "summary": "Sarepta Therapeutics has seen its share price fall hard in recent years, and that kind of reset naturally raises a question for investors who care about what they are paying for each dollar of sales. With the stock now trading around that\u2026",
+   "url": "https://finnhub.io/api/news?id=0319ea3636fd144d82c7edb3163f00d6c1718859efcdfd1041e6258c5dccac97",
+   "source": "Yahoo",
+   "published": "2026-12-10T06:18:07+00:00",
+   "tickers": [
+    "SRPT"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -1116,6 +1146,21 @@
    "tag": "M&A",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "536fa24066db",
+   "headline": "Madrigal Pharmaceuticals: 3 Key Takeaways for Long-Term Investors",
+   "summary": "Madrigal Pharmaceuticals is launching a second Phase III trial to cement a first-mover advantage in advanced liver scarring before rivals arrive.",
+   "url": "https://finnhub.io/api/news?id=555ed2c650ad61beda64b99b218aa7180cc35d55d303ddd4caeebd24461c9058",
+   "source": "Yahoo",
+   "published": "2026-12-10T03:31:04+00:00",
+   "tickers": [
+    "MDGL"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -39430,122 +39475,6 @@
    "tag": "Analyst",
    "sectors": [
     "healthit"
-   ]
-  },
-  {
-   "id": "10ca20874dbd",
-   "headline": "Xz\u014dm showcases Xeed platform and new EV characterization data at ISEVxTech 2026",
-   "summary": "Extracellular vesicle diagnostic company Xz\u014dm has presented early data from its Xeed platform at the extracellular vesicle (EV) Technology and Translation Summit hosted by the International Society for Extracellular Vesicles.",
-   "url": "https://www.fiercebiotech.com/medtech/xzom-showcases-xeed-platform-and-new-ev-characterization-data-isevxtech-2026",
-   "source": "Fierce Biotech",
-   "published": "2026-11-30T10:00:30.355760+00:00",
-   "tickers": [],
-   "tag": "News",
-   "sectors": []
-  },
-  {
-   "id": "42395df5b706",
-   "headline": "Penumbra Is Now A Deal-Driven Stock, Hold",
-   "summary": "",
-   "url": "https://finnhub.io/api/news?id=cf35ddd096412470649bc7b96a33bdd4b7677fb28c6d84b1f5585c1ee02edea3",
-   "source": "SeekingAlpha",
-   "published": "2026-11-30T10:00:16+00:00",
-   "tickers": [
-    "PEN"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "f2f2f06e6dba",
-   "headline": "5 ways to improve your patient comms strategy, starting today",
-   "summary": "Missed calls cost half of healthcare practices $50,000 or more monthly. These five strategies can help you recapture that revenue.",
-   "url": "https://www.healthcaredive.com/spons/5-ways-to-improve-your-patient-comms-strategy-starting-today/875435/",
-   "source": "Healthcare Dive",
-   "published": "2026-11-30T10:00:00+00:00",
-   "tickers": [],
-   "tag": "Earnings",
-   "sectors": []
-  },
-  {
-   "id": "d8656e51ea46",
-   "headline": "Healthcare growth isn\u2019t always about adding more services",
-   "summary": "Learn how a more deliberate approach to service line strategy can help hospitals balance mission, community needs and performance.",
-   "url": "https://www.healthcaredive.com/spons/healthcare-growth-isnt-always-about-adding-more-services/875001/",
-   "source": "Healthcare Dive",
-   "published": "2026-11-30T10:00:00+00:00",
-   "tickers": [],
-   "tag": "News",
-   "sectors": []
-  },
-  {
-   "id": "fa11c1e6b4f0",
-   "headline": "Cathie Wood's Biotech Switch: Ark Cuts Illumina, Adds CRISPR and Recursion",
-   "summary": "Cathie Wood\u2019s ARKK sold nearly $50M of Illumina while buying CRISPR, Recursion and other AI-driven biotech stocks during the Thanksgiving week.",
-   "url": "https://finnhub.io/api/news?id=a84ee7265944730990746632b588f776773b565743f72b37b72f18fc39cb6c8c",
-   "source": "Benzinga",
-   "published": "2026-11-30T09:59:33+00:00",
-   "tickers": [
-    "BEAM",
-    "CRSP",
-    "ILMN",
-    "NTRA",
-    "RXRX",
-    "TEM",
-    "TWST"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "45f8cef5519b",
-   "headline": "This Synchrony Financial Analyst Turns Bearish; Here Are Top 5 Downgrades For Monday",
-   "summary": "Analysts downgraded Logitech, Synchrony Financial, and more, with mixed price-target changes.",
-   "url": "https://finnhub.io/api/news?id=431c0f302dee7aaec4f772cbc44f130f248ea8175e2acb9b157e21ba15391d4f",
-   "source": "Benzinga",
-   "published": "2026-11-30T09:56:21+00:00",
-   "tickers": [
-    "GDRX",
-    "INSM"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "pharmacy"
-   ]
-  },
-  {
-   "id": "ffe79517ed81",
-   "headline": "Labcorp To Acquire Certain MAKO Medical Assets For Exposure To Comprehensive Diagnostic Testing and Laboratory Services; Terms Not Disclosed",
-   "summary": "Through this transaction, the organizations aim to provide broader access to comprehensive testing and laboratory services for physicians and their patients while continuing the high standard of care and service that",
-   "url": "https://finnhub.io/api/news?id=cbd31d726e5c701ce60f8c71c2c45db3e6ddb26626750ee361e51683010042e2",
-   "source": "Benzinga",
-   "published": "2026-11-30T09:53:21+00:00",
-   "tickers": [
-    "LH"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "cf2528ad18f9",
-   "headline": "What Is Eli Lilly Doing With Its Enormous Weight Loss Drug Profits?",
-   "summary": "Lilly isn't resting on its laurels as champion of the GLP-1 drug market.",
-   "url": "https://finnhub.io/api/news?id=7dcd09101add1f25615d93a9afabfa69c3fa803463bcba719b3e10b9d6bf103d",
-   "source": "Yahoo",
-   "published": "2026-11-30T09:50:02+00:00",
-   "tickers": [
-    "LLY",
-    "MRK"
-   ],
-   "tag": "GLP-1",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
