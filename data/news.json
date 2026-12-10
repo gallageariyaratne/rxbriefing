@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-10T02:02:44.435034+00:00",
+ "updated": "2026-12-10T02:17:42.958967+00:00",
  "quotes": {
   "A": {
    "price": 182.74,
@@ -45,6 +45,10 @@
   "AXSM": {
    "price": 151.99,
    "change_pct": 0.55
+  },
+  "AZN": {
+   "price": 188.46,
+   "change_pct": 0.16
   },
   "BDX": {
    "price": 211.51,
@@ -194,6 +198,10 @@
    "price": 266.58,
    "change_pct": -0.47
   },
+  "LFST": {
+   "price": 14.58,
+   "change_pct": -0.88
+  },
   "LH": {
    "price": 386.38,
    "change_pct": 0.63
@@ -313,14 +321,6 @@
   "UTHR": {
    "price": 554.61,
    "change_pct": 0.24
-  },
-  "VEEV": {
-   "price": 276.22,
-   "change_pct": -1.18
-  },
-  "VKTX": {
-   "price": 34.95,
-   "change_pct": 13.07
   }
  },
  "tickers": {
@@ -938,6 +938,21 @@
  },
  "stories": [
   {
+   "id": "6c89c3e5c793",
+   "headline": "Viking Therapeutics (VKTX) Wins Big Amid M&A Buzz",
+   "summary": "Viking Therapeutics Inc. (NASDAQ:VKTX) is one of the 10 Stocks Shining in a Lackluster Market. Viking Therapeutics snapped a four-day losing streak on Wednesday, surging 13.07 percent to close at $34.95 apiece, as investors reacted to\u2026",
+   "url": "https://finnhub.io/api/news?id=ae173ac5b6faea4b7947444541926d7b1894c55772b6bf9209d410b01c5046f4",
+   "source": "Yahoo",
+   "published": "2026-12-10T00:34:39+00:00",
+   "tickers": [
+    "ABBV"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "09bc37e65fde",
    "headline": "Nurix Therapeutics (NRIX) Could Be 53% Undervalued As Sanofi Returns STAT6 Rights",
    "summary": "Nurix Therapeutics (NRIX) drew fresh attention after Sanofi chose to terminate their collaboration on STAT6 programs, returning full rights over NX-3911 and related STAT6 assets to the biotech. The reaction has been sharp. Nurix\u2026",
@@ -960,6 +975,7 @@
    "source": "Yahoo",
    "published": "2026-12-10T00:08:13+00:00",
    "tickers": [
+    "ABBV",
     "HALO"
    ],
    "tag": "M&A",
@@ -1156,6 +1172,21 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "866edc2a80f9",
+   "headline": "How Dianthus, Up 21%, Is Taking On Argenx's Second Big Act",
+   "summary": "Dianthus Therapeutics stock skyrocketed Wednesday, reversing a seven-day losing spree, on promising results in neuropathy.",
+   "url": "https://finnhub.io/api/news?id=4b63d5556fceabf3b6a970cbf892981b57a07aaf8aca9a56a969a5c0ff9e0dd3",
+   "source": "Yahoo",
+   "published": "2026-12-09T21:22:56+00:00",
+   "tickers": [
+    "ARGX"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -1582,6 +1613,21 @@
    ]
   },
   {
+   "id": "cc6d250e3438",
+   "headline": "Dianthus Soars 17% on Nerve-Disease Trial Win: R&D Head Says Results \u201cExceeded Our Most Optimistic Projections\u201d",
+   "summary": "Key TakeawaysDianthus Therapeutics shares jumped 17% after claseprubart beat placebo in a Phase 2 trial in multifocal motor neuropathy. The results look strong, and a self-injection every two weeks is a convenience edge.",
+   "url": "https://finnhub.io/api/news?id=1045cdbcc381d289f3efb066f17f3a1b178d074c699b99d8c7f8365927892b29",
+   "source": "Yahoo",
+   "published": "2026-12-09T18:03:05+00:00",
+   "tickers": [
+    "ARGX"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "859cc7cf66f1",
    "headline": "Inventiva Sinks 85% on Delayed MASH Trial Results: Biopsy Reads \u201cCannot Be Reliably Interpreted\u201d",
    "summary": "Key TakeawaysInventiva fell 85% after saying the biopsy reads from its Phase 3 lanifibranor trial can\u2019t be reliably interpreted, which delays results. Inventiva expects its cash to last only through the second quarter of 2027.",
@@ -1740,6 +1786,21 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "0b297e3aca4d",
+   "headline": "BTIG\u2019s Top Health-Tech Picks for 2027",
+   "summary": "Investing.com -- BTIG has published its 2027 outlook for the health-tech sector in its Healthcare IT and Digital Health Industry Report, naming BrightSpring Health Services (BTSG) and LifeStance Health Group (LFST) as its top picks.",
+   "url": "https://finnhub.io/api/news?id=b35b830f604d3fdf5d5b8b980107477b48a96d797af16d423e02bc7a1ddc25e7",
+   "source": "Yahoo",
+   "published": "2026-12-09T16:26:20+00:00",
+   "tickers": [
+    "LFST"
+   ],
+   "tag": "News",
+   "sectors": [
+    "healthit"
    ]
   },
   {
@@ -2618,6 +2679,7 @@
    "source": "Yahoo",
    "published": "2026-12-09T14:18:00+00:00",
    "tickers": [
+    "AZN",
     "BMY",
     "MRK",
     "MRNA"
@@ -3202,7 +3264,8 @@
    "source": "Yahoo",
    "published": "2026-12-09T12:54:00+00:00",
    "tickers": [
-    "ENSG"
+    "ENSG",
+    "LFST"
    ],
    "tag": "News",
    "sectors": [
@@ -3219,6 +3282,21 @@
    "tickers": [],
    "tag": "News",
    "sectors": []
+  },
+  {
+   "id": "646c85f84ab5",
+   "headline": "Should Big ARKK Owners Sell Into This Bounce?",
+   "summary": "Owners of the ARK Innovation ETF (ARKK) have had some relief: it has climbed about 12% off its lowest close of the past year. It still sits about 23% below the high it set this autumn. If you hold a large stake, should you sell into the\u2026",
+   "url": "https://finnhub.io/api/news?id=42509603d132914f3e5497accc2e9a8efb9b094e61f4064b597ef42450d342c5",
+   "source": "Yahoo",
+   "published": "2026-12-09T12:46:44+00:00",
+   "tickers": [
+    "TEM"
+   ],
+   "tag": "News",
+   "sectors": [
+    "healthai"
+   ]
   },
   {
    "id": "a250f93d2ce6",
@@ -7379,6 +7457,21 @@
    "tag": "News",
    "sectors": [
     "payers"
+   ]
+  },
+  {
+   "id": "5271c510c17c",
+   "headline": "Lawmakers Dumped AI Stocks During the Sell-Off\u2014Here's What They Bought",
+   "summary": "During the Nasdaq's AI-led sell-off, lawmakers sold 33 AI stocks versus 17 buys, with disclosures showing mixed results from purchases of Lam Research, Broadcom, Microsoft, and ServiceNow.",
+   "url": "https://finnhub.io/api/news?id=343181bea248a25f1f738c712891a8de70afe2d93447936e81c66014967c52ea",
+   "source": "Yahoo",
+   "published": "2026-12-08T13:10:00+00:00",
+   "tickers": [
+    "ARGX"
+   ],
+   "tag": "Health AI",
+   "sectors": [
+    "biotech"
    ]
   },
   {
