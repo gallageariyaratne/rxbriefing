@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-10T02:33:12.926043+00:00",
+ "updated": "2026-12-10T02:47:40.788720+00:00",
  "quotes": {
   "A": {
    "price": 182.74,
@@ -17,6 +17,10 @@
   "ABT": {
    "price": 105.08,
    "change_pct": -2.41
+  },
+  "ALHC": {
+   "price": 6.59,
+   "change_pct": 2.81
   },
   "ALNY": {
    "price": 179.55,
@@ -250,6 +254,10 @@
    "price": 156.54,
    "change_pct": 0.19
   },
+  "OMCL": {
+   "price": 33.28,
+   "change_pct": -4.04
+  },
   "OSCR": {
    "price": 24.98,
    "change_pct": -0.56
@@ -298,6 +306,10 @@
    "price": 305.85,
    "change_pct": 0.04
   },
+  "TDOC": {
+   "price": 7.7,
+   "change_pct": -4.47
+  },
   "TEM": {
    "price": 62.25,
    "change_pct": 0.13
@@ -309,18 +321,6 @@
   "TMO": {
    "price": 696.4,
    "change_pct": -2.49
-  },
-  "TWST": {
-   "price": 110.51,
-   "change_pct": -3.22
-  },
-  "UNH": {
-   "price": 359.68,
-   "change_pct": -0.53
-  },
-  "UTHR": {
-   "price": 554.61,
-   "change_pct": 0.24
   }
  },
  "tickers": {
@@ -965,6 +965,36 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "dd90312da5bc",
+   "headline": "What Could Ensign Group (ENSG) Gain From Buying 38 Texas Nursing Facilities?",
+   "summary": "Ensign Group (NasdaqGS:ENSG) has agreed to acquire 38 skilled nursing facilities in Texas from Cantex Continuing Care Network. The transaction expands Ensign Group's owned real estate portfolio to 227 properties, adding modern facilities\u2026",
+   "url": "https://finnhub.io/api/news?id=afdc8f915f0ae03ac04f022105d090c94fe0a973067f2700116b5b0750905011",
+   "source": "Yahoo",
+   "published": "2026-12-10T00:22:18+00:00",
+   "tickers": [
+    "ENSG"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
+   "id": "5748ea66f0cf",
+   "headline": "Omnicell (OMCL) Showcases New Pharmacy Tools Following ASHP But Is The Valuation A Buy",
+   "summary": "Omnicell (OMCL) put its medication management technology in front of hospital pharmacists this week by using the ASHP Midyear meeting in Orlando to showcase OmniSphere upgrades, Titan Vision, CPM Mobile, and broader Enterprise\u2026",
+   "url": "https://finnhub.io/api/news?id=f0be815ad93f946174d6605b528b45a412659da823eaf225cfe3a6655279e538",
+   "source": "Yahoo",
+   "published": "2026-12-10T00:17:19+00:00",
+   "tickers": [
+    "OMCL"
+   ],
+   "tag": "Analyst",
+   "sectors": [
+    "healthit"
    ]
   },
   {
@@ -2024,6 +2054,21 @@
    ]
   },
   {
+   "id": "448a4f3583b0",
+   "headline": "Potential Rating Downgrade and Rising Costs Weigh on Alignment Healthcare (ALHC)",
+   "summary": "Osterweis Capital Management, an investment management firm, released its Q3 2026 investor update for its \u201cOsterweis Opportunity Fund\u201d. The letter can be downloaded here. The fund declined 8.98% in the third quarter, slightly ahead of the\u2026",
+   "url": "https://finnhub.io/api/news?id=f48f91f12b92d19edd4ce2a405cb650bee0f5a6d542131ea32effd58f193b697",
+   "source": "Yahoo",
+   "published": "2026-12-09T15:50:26+00:00",
+   "tickers": [
+    "ALHC"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
    "id": "e3b1de5ce797",
    "headline": "Structural Biology and Molecular Modeling Techniques Market Forecast to Grow from $11.9 Billion (2026) to $24.3 Billion by 2031, Profiling Schr\u00f6dinger, Dassault Syst\u00e8mes, Thermo Fisher & 17 Other Key Players",
    "summary": "AI-enabled drug discovery, structure-based therapeutic development and advances in cryo-EM are driving demand, with SaaS and stand-alone platforms holding 41.02% of market value in 2025 and Asia-Pacific forecast to grow fastest at a\u2026",
@@ -2062,7 +2107,8 @@
    "published": "2026-12-09T15:40:00+00:00",
    "tickers": [
     "BDX",
-    "MCK"
+    "MCK",
+    "OMCL"
    ],
    "tag": "Health AI",
    "sectors": [
@@ -2094,6 +2140,21 @@
    "tag": "Earnings",
    "sectors": [
     "tools"
+   ]
+  },
+  {
+   "id": "799eb6fd5b08",
+   "headline": "AI-Powered Mental Health Solutions Market Forecast to Grow from $2.42 Billion (2026) to $9.96 Billion by 2031, Profiling Headspace, Spring Health, Teladoc Health, Talkspace & 15 Other Key Players",
+   "summary": "Digital therapeutics reimbursement, employer wellness investment and AI-driven diagnostics are fueling adoption, with natural-language processing holding 44.02% of revenue in 2025 and Asia-Pacific growing fastest at a 34.41% CAGR.Dublin,\u2026",
+   "url": "https://finnhub.io/api/news?id=b16933878bbf5ce361b588a0acd81cfc3c1fb9938d91ff875b0c310bf1de6dd4",
+   "source": "Yahoo",
+   "published": "2026-12-09T15:31:00+00:00",
+   "tickers": [
+    "TDOC"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "healthit"
    ]
   },
   {
@@ -2577,6 +2638,21 @@
    "tag": "News",
    "sectors": [
     "tools"
+   ]
+  },
+  {
+   "id": "7c89b441299a",
+   "headline": "Teladoc Health (TDOC) Is Trading at Just 1x Gross Profit: Could Its Two-Part Turnaround Unlock New Growth?",
+   "summary": "Voss Capital, LLC, an investment management company, released its third-quarter 2026 investor letter. A copy of the letter can be downloaded here. Voss Capital\u2019s Voss Value Fund and Voss Value Offshore Fund each returned -4.9% net of fees\u2026",
+   "url": "https://finnhub.io/api/news?id=380518a8a649b17c9dfba995c753a8ea76a611030d6356e49647e3baf72adb7e",
+   "source": "Yahoo",
+   "published": "2026-12-09T14:28:11+00:00",
+   "tickers": [
+    "TDOC"
+   ],
+   "tag": "News",
+   "sectors": [
+    "healthit"
    ]
   },
   {
