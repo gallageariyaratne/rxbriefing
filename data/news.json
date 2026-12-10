@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-10T11:32:50.902221+00:00",
+ "updated": "2026-12-10T11:47:42.346019+00:00",
  "quotes": {
   "A": {
    "price": 182.74,
@@ -214,10 +214,6 @@
    "price": 622.81,
    "change_pct": -1.3
   },
-  "MOH": {
-   "price": 220.08,
-   "change_pct": 5.81
-  },
   "MRK": {
    "price": 141.91,
    "change_pct": -1.35
@@ -321,6 +317,10 @@
   "UTHR": {
    "price": 554.61,
    "change_pct": 0.24
+  },
+  "VEEV": {
+   "price": 276.22,
+   "change_pct": -1.18
   }
  },
  "tickers": {
@@ -1166,6 +1166,7 @@
    "published": "2026-12-10T03:55:58+00:00",
    "tickers": [
     "ABBV",
+    "INSM",
     "RVMD",
     "VKTX"
    ],
@@ -39102,54 +39103,6 @@
    "tag": "Financing",
    "sectors": [
     "healthit"
-   ]
-  },
-  {
-   "id": "d0f5554a04c4",
-   "headline": "Is Amgen Stock Outperforming the S&P 500?",
-   "summary": "Amgen has significantly outperformed the broader market, backed by strong financials and earnings growth, while analysts remain moderately bullish on its prospects.",
-   "url": "https://finnhub.io/api/news?id=86948dcf2fa3c4cb68f45026fff02d2683c16f716507b7966e87e25e4c4fc1c1",
-   "source": "Yahoo",
-   "published": "2026-11-30T11:45:07+00:00",
-   "tickers": [
-    "AMGN"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "6773fd1bbbf3",
-   "headline": "BioNTech Announces Hesham A. Abdullah, M.D. to Join as Chief Research & Development Officer and Chief Medical Officer",
-   "summary": "Mainz, Germany, November 30, 2026 (GLOBE NEWSWIRE) \u2013 BioNTech SE (Nasdaq: BNTX, \u201cBioNTech\u201d or \u201cthe Company\u201d) announced today that Hesham Ahmed Abdullah, M.D., will join BioNTech US Inc. as President, Chief Research & Development Officer\u2026",
-   "url": "https://finnhub.io/api/news?id=8ae17f62875a2b9f5405a92fd66b08b00749ee9ef7d54b836105bd3483f67980",
-   "source": "Yahoo",
-   "published": "2026-11-30T11:45:00+00:00",
-   "tickers": [
-    "AMGN",
-    "AZN",
-    "BNTX",
-    "GSK"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "f67b8a031958",
-   "headline": "Is Pfizer Stock Outperforming the Nasdaq?",
-   "summary": "Pfizer has outperformed the broader market over the past year, supported by improving momentum, while analysts remain neutral on its prospects.",
-   "url": "https://finnhub.io/api/news?id=a3cf29092fe948be12cd29bf40a77198d64e4f9bef568de846b30bd4866c1120",
-   "source": "Yahoo",
-   "published": "2026-11-30T11:39:03+00:00",
-   "tickers": [
-    "PFE"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
