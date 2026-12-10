@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-10T08:17:30.354646+00:00",
+ "updated": "2026-12-10T08:32:34.316803+00:00",
  "quotes": {
   "A": {
    "price": 182.74,
@@ -298,10 +298,6 @@
    "price": 45.8,
    "change_pct": -1.72
   },
-  "RXST": {
-   "price": 7.3,
-   "change_pct": 3.69
-  },
   "SMMT": {
    "price": 25.7,
    "change_pct": 0.63
@@ -321,6 +317,10 @@
   "TDOC": {
    "price": 7.7,
    "change_pct": -4.47
+  },
+  "TEM": {
+   "price": 62.25,
+   "change_pct": 0.13
   }
  },
  "tickers": {
@@ -1005,7 +1005,8 @@
    "source": "Yahoo",
    "published": "2026-12-10T03:55:58+00:00",
    "tickers": [
-    "ABBV"
+    "ABBV",
+    "VKTX"
    ],
    "tag": "M&A",
    "sectors": [
@@ -1125,7 +1126,8 @@
    "source": "Yahoo",
    "published": "2026-12-10T00:34:39+00:00",
    "tickers": [
-    "ABBV"
+    "ABBV",
+    "VKTX"
    ],
    "tag": "News",
    "sectors": [
@@ -1186,7 +1188,8 @@
    "published": "2026-12-10T00:08:13+00:00",
    "tickers": [
     "ABBV",
-    "HALO"
+    "HALO",
+    "VKTX"
    ],
    "tag": "M&A",
    "sectors": [
