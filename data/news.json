@@ -1,7 +1,11 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-10T12:32:40.083338+00:00",
+ "updated": "2026-12-10T12:47:42.313398+00:00",
  "quotes": {
+  "A": {
+   "price": 182.74,
+   "change_pct": -0.71
+  },
   "ABBV": {
    "price": 291.54,
    "change_pct": 0.22
@@ -57,6 +61,10 @@
   "CAH": {
    "price": 267.46,
    "change_pct": -0.72
+  },
+  "CLDX": {
+   "price": 28.12,
+   "change_pct": 0.64
   },
   "CNC": {
    "price": 64.36,
@@ -241,10 +249,6 @@
   "PFE": {
    "price": 28.37,
    "change_pct": -1.25
-  },
-  "PODD": {
-   "price": 137.24,
-   "change_pct": -0.26
   },
   "REGN": {
    "price": 1052.01,
@@ -934,6 +938,21 @@
  },
  "stories": [
   {
+   "id": "5f38cde90e2a",
+   "headline": "Celldex Announces Pricing of $250 Million Underwritten Offering of Common Stock",
+   "summary": "HAMPTON, N.J., Dec. 10, 2026 (GLOBE NEWSWIRE) -- Celldex Therapeutics, Inc. (\u201cCelldex\u201d or the \u201cCompany\u201d) (Nasdaq: CLDX) today announced the pricing of an underwritten offering of 8,950,000 shares of its common stock at an offering price\u2026",
+   "url": "https://finnhub.io/api/news?id=6e526a82f8bfcf008f2a98845894deaa161bf9fc6ebc2da0233b468d3482a762",
+   "source": "Yahoo",
+   "published": "2026-12-10T12:10:00+00:00",
+   "tickers": [
+    "CLDX"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "2eeac8fe8905",
    "headline": "Valkai secures over $250m to expedite research and product development",
    "summary": "The company creates agent systems tailored for the life sciences sector, integrating directly with existing client infrastructure.",
@@ -1015,6 +1034,21 @@
     "BMY"
    ],
    "tag": "M&A",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "8ad7a5bb8381",
+   "headline": "Pfizer, UPS, and Realty Income Yield Over 5.5%: Which High-Yield Dividend Is Safest in 2027?",
+   "summary": "A big yield only helps if the cash flow behind it holds up. Here is how three of the market's most popular 5.5%+ payouts stack up on dividend safety heading into next year.",
+   "url": "https://finnhub.io/api/news?id=6e006227821568705e9607f4a351be4236e4910e6f0aff8afa0ee6dd6006766c",
+   "source": "Yahoo",
+   "published": "2026-12-10T10:40:01+00:00",
+   "tickers": [
+    "PFE"
+   ],
+   "tag": "News",
    "sectors": [
     "pharma"
    ]
@@ -38779,39 +38813,6 @@
     "GMED"
    ],
    "tag": "Health AI",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "7b9ee468eda3",
-   "headline": "Citi upgrades Sanofi as Insmed deal helps plug looming Dupixent patent cliff",
-   "summary": "Investing.com -- Sanofi SA (EPA:SASY) shares rose about 13% since announcing its $41 billion Insmed takeover, with Citi upgrading the French drugmaker to \"buy\" from \"neutral\" on Monday, saying the deal helps offset the looming loss of\u2026",
-   "url": "https://finnhub.io/api/news?id=fcdbd7f8c71e166225750986d209c29efbdfa92abab935c3388b99daeb80ab03",
-   "source": "Yahoo",
-   "published": "2026-11-30T12:41:52+00:00",
-   "tickers": [
-    "INSM",
-    "SNY"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "53f1939b0a24",
-   "headline": "GEHC's icometrix Seeks FDA Clearance for Expanded AI Brain MRI Tools",
-   "summary": "GEHC's icometrix seeks FDA clearance for two AI-powered brain MRI tools that could expand its neurological imaging portfolio and unlock new growth opportunities.",
-   "url": "https://finnhub.io/api/news?id=25f1ef2bd63d9e4e8117ef2d562d4ccb33d1ab4698bb40f30966affa0393d870",
-   "source": "Yahoo",
-   "published": "2026-11-30T12:38:00+00:00",
-   "tickers": [
-    "GEHC",
-    "GKOS",
-    "ISRG"
-   ],
-   "tag": "FDA",
    "sectors": [
     "medtech"
    ]
