@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-10T11:17:44.230839+00:00",
+ "updated": "2026-12-10T11:32:50.902221+00:00",
  "quotes": {
   "A": {
    "price": 182.74,
@@ -61,10 +61,6 @@
   "CAH": {
    "price": 267.46,
    "change_pct": -0.72
-  },
-  "CI": {
-   "price": 268.19,
-   "change_pct": 0.22
   },
   "CNC": {
    "price": 64.36,
@@ -321,6 +317,10 @@
   "UNH": {
    "price": 359.68,
    "change_pct": -0.53
+  },
+  "UTHR": {
+   "price": 554.61,
+   "change_pct": 0.24
   }
  },
  "tickers": {
@@ -937,6 +937,17 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "00aa90122d1e",
+   "headline": "STAT+: A nontraditional outlook for biotech in 2027",
+   "summary": "2026 was a weird and challenging year for biotech. Stability might be the best antidote for 2027.",
+   "url": "https://www.statnews.com/2026/12/10/biotech-outlook-2027-clinical-trials-to-watch/?utm_campaign=rss",
+   "source": "STAT",
+   "published": "2026-12-10T11:30:00+00:00",
+   "tickers": [],
+   "tag": "News",
+   "sectors": []
+  },
   {
    "id": "477579415d73",
    "headline": "Moderna (NASDAQ:MRNA) Passes Minervini Trend Template and High-Growth Screen, but Entry Setup Still Demands Patience",
@@ -39139,81 +39150,6 @@
    "tag": "Analyst",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "0d191eeabf60",
-   "headline": "How Thermo Fisher Scientific Stacks Up Against Danaher And Waters, And The Rest Of The Life Sciences Tools & Services Sector.",
-   "summary": "Thermo Fisher Scientific Inc (NYSE:TMO) operates in the Life Sciences Tools & Services sector alongside instrument makers, diagnostics suppliers and contract research organizations. Thermo Fisher Scientific carries",
-   "url": "https://finnhub.io/api/news?id=a81d1aaf13adb70347f1f7e3e48fc13d4dcd1d52c200b59349cfb0f09b66260d",
-   "source": "Benzinga",
-   "published": "2026-11-30T11:30:55+00:00",
-   "tickers": [
-    "TMO"
-   ],
-   "tag": "News",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "a35a67f495c3",
-   "headline": "Truist Securities Maintains Hold on Hims & Hers Health, Lowers Price Target to $18",
-   "summary": "Truist Securities analyst Jailendra Singh maintains Hims & Hers Health (NYSE:HIMS) with a Hold and lowers the price target from $32 to $18.",
-   "url": "https://finnhub.io/api/news?id=f80f5ca2e949bf1aa7f063b44ca9a3c1561b048183f2dfedc203fc27c00aad00",
-   "source": "Benzinga",
-   "published": "2026-11-30T11:28:42+00:00",
-   "tickers": [
-    "HIMS"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "healthit"
-   ]
-  },
-  {
-   "id": "d18ceef29167",
-   "headline": "Novartis Reports Rhapsido Meets Primary Endpoint in One of Two Phase III Hidradenitis Suppurativa Trials",
-   "summary": "Novartis (NYSE:NVS) announced on Monday that its oral treatment Rhapsido (remibrutinib) met the primary endpoint in one of two Phase III clinical trials evaluating its efficacy and safety in patients with moderate to severe hidradenitis\u2026",
-   "url": "https://finnhub.io/api/news?id=7fb7bb5702f3aa5e7e58a3c7d34559ae67bf01e108f844fb084969abff2981c6",
-   "source": "Yahoo",
-   "published": "2026-11-30T11:22:08+00:00",
-   "tickers": [
-    "NVS"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "556d0adb07c5",
-   "headline": "Beat the Market Like Zacks: McKesson, Accenture, Walmart in Focus",
-   "summary": "Zacks highlights how its research strategies have delivered strong returns, with ACN, MCK and WMT among the standout performers.",
-   "url": "https://finnhub.io/api/news?id=e5270585b91208d2c89f51683255c6a839c85b52a123bcc567833c230cfeaf37",
-   "source": "Yahoo",
-   "published": "2026-11-30T11:21:00+00:00",
-   "tickers": [
-    "MCK"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharmacy"
-   ]
-  },
-  {
-   "id": "53d09e06d0ac",
-   "headline": "Lindblad, Summit Therapeutics, Western Digital And Other Big Stocks Moving Higher On Monday",
-   "summary": "U.S. stocks rose as Lindblad surged on a $3.2B acquisition deal, while Summit Therapeutics jumped 66% on positive trial results.",
-   "url": "https://finnhub.io/api/news?id=fbed605f7b7279d7e929e75b754708f8b347e1e25502644e2c69831e092ec625",
-   "source": "Benzinga",
-   "published": "2026-11-30T11:17:06+00:00",
-   "tickers": [
-    "SMMT"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "biotech"
    ]
   }
  ]
