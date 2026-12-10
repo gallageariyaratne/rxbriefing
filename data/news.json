@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-10T01:47:39.374743+00:00",
+ "updated": "2026-12-10T02:02:44.435034+00:00",
  "quotes": {
   "A": {
    "price": 182.74,
@@ -126,10 +126,6 @@
    "price": 106.31,
    "change_pct": -0.69
   },
-  "EXEL": {
-   "price": 69.1,
-   "change_pct": 0.63
-  },
   "GEHC": {
    "price": 80.53,
    "change_pct": -2.67
@@ -209,6 +205,10 @@
   "MCK": {
    "price": 1073.41,
    "change_pct": -1.01
+  },
+  "MDGL": {
+   "price": 468.16,
+   "change_pct": 7.54
   },
   "MDT": {
    "price": 93,
@@ -294,6 +294,10 @@
    "price": 62.25,
    "change_pct": 0.13
   },
+  "TGTX": {
+   "price": 69.73,
+   "change_pct": 3.6
+  },
   "TMO": {
    "price": 696.4,
    "change_pct": -2.49
@@ -317,10 +321,6 @@
   "VKTX": {
    "price": 34.95,
    "change_pct": 13.07
-  },
-  "VRTX": {
-   "price": 541.07,
-   "change_pct": 0.2
   }
  },
  "tickers": {
@@ -938,6 +938,21 @@
  },
  "stories": [
   {
+   "id": "09bc37e65fde",
+   "headline": "Nurix Therapeutics (NRIX) Could Be 53% Undervalued As Sanofi Returns STAT6 Rights",
+   "summary": "Nurix Therapeutics (NRIX) drew fresh attention after Sanofi chose to terminate their collaboration on STAT6 programs, returning full rights over NX-3911 and related STAT6 assets to the biotech. The reaction has been sharp. Nurix\u2026",
+   "url": "https://finnhub.io/api/news?id=ef2579cb6c7bd3dea6ea4fbd5f7d9c0474d934371ccc80f8b6b0d95639d134d9",
+   "source": "Yahoo",
+   "published": "2026-12-10T00:29:37+00:00",
+   "tickers": [
+    "SNY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "868a81a4d129",
    "headline": "VKTX Stock Clocks Best Day In Over Two Months On Unconfirmed AbbVie Buyout Speculation",
    "summary": "According to a report from Seeking Alpha, citing flight tracking data, the AbbVie corporate jet visited San Diego, Viking\u2019s headquarters, three times in the last 30 days.",
@@ -1197,7 +1212,8 @@
    "published": "2026-12-09T20:49:48+00:00",
    "tickers": [
     "ENSG",
-    "MRNA"
+    "MRNA",
+    "SNY"
    ],
    "tag": "News",
    "sectors": [
@@ -1566,6 +1582,21 @@
    ]
   },
   {
+   "id": "859cc7cf66f1",
+   "headline": "Inventiva Sinks 85% on Delayed MASH Trial Results: Biopsy Reads \u201cCannot Be Reliably Interpreted\u201d",
+   "summary": "Key TakeawaysInventiva fell 85% after saying the biopsy reads from its Phase 3 lanifibranor trial can\u2019t be reliably interpreted, which delays results. Inventiva expects its cash to last only through the second quarter of 2027.",
+   "url": "https://finnhub.io/api/news?id=55cfc2129ca295b32eac17fe7169788202fa49b493f7794b8f5c4bcae4de9cfa",
+   "source": "Yahoo",
+   "published": "2026-12-09T17:50:52+00:00",
+   "tickers": [
+    "MDGL"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "01c0a0d0070a",
    "headline": "Eli Lilly Is Near a Record High. Novo Nordisk Is Down 70%. Here's My Honest Take on Both",
    "summary": "Don't forget that Eli Lilly and Novo Nordisk have timers ticking in the background.",
@@ -1590,6 +1621,21 @@
    "published": "2026-12-09T17:42:12+00:00",
    "tickers": [
     "JNJ"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "102789f57813",
+   "headline": "Nurix stock rises as Sanofi returns STAT6 program rights",
+   "summary": "Investing.com -- Nurix Therapeutics Inc (NASDAQ:NRIX) stock rose 9.3% on Wednesday after the company announced it will regain full rights to its STAT6 drug discovery and development programs following Sanofi\u2019s decision to terminate its\u2026",
+   "url": "https://finnhub.io/api/news?id=38670833e09f39108f526245f851a8e58b46b610cfaf76f9a7cded69247e2d14",
+   "source": "Yahoo",
+   "published": "2026-12-09T17:30:11+00:00",
+   "tickers": [
+    "SNY"
    ],
    "tag": "News",
    "sectors": [
@@ -1702,6 +1748,21 @@
    "summary": "The company is trimming about a fifth of its clinical research, won\u2019t pursue new investments in common brain diseases or cancer and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday.",
    "url": "https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/",
    "source": "BioPharma Dive",
+   "published": "2026-12-09T16:24:00+00:00",
+   "tickers": [
+    "SNY"
+   ],
+   "tag": "Analyst",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "0e5f2fbc2f0d",
+   "headline": "Sanofi cuts down drug pipeline in an \u2018R&D reset\u2019",
+   "summary": "The company is trimming about a fifth of its clinical research, won\u2019t pursue new investments in common brain diseases and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday.",
+   "url": "https://finnhub.io/api/news?id=c9ee4514195abdd912bc235694b7e42c3d4e3a16121169547702b3c4b9a6be6d",
+   "source": "Yahoo",
    "published": "2026-12-09T16:24:00+00:00",
    "tickers": [
     "SNY"
@@ -1829,7 +1890,8 @@
    "source": "Yahoo",
    "published": "2026-12-09T15:57:40+00:00",
    "tickers": [
-    "INSM"
+    "INSM",
+    "SNY"
    ],
    "tag": "News",
    "sectors": [
@@ -1892,6 +1954,7 @@
    "source": "Yahoo",
    "published": "2026-12-09T15:50:26+00:00",
    "tickers": [
+    "MDGL",
     "NVO"
    ],
    "tag": "GLP-1",
@@ -1981,6 +2044,21 @@
    "published": "2026-12-09T15:30:14+00:00",
    "tickers": [
     "BMRN"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
+   "id": "774136b4ceac",
+   "headline": "TG Therapeutics (TGTX) Up 4.8% Since Last Earnings Report: Can It Continue?",
+   "summary": "TG Therapeutics (TGTX) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
+   "url": "https://finnhub.io/api/news?id=856463c5c9fa645c9983fd30a8ca62e14384600385e6af16bd22c9940d11b4f4",
+   "source": "Yahoo",
+   "published": "2026-12-09T15:30:13+00:00",
+   "tickers": [
+    "TGTX"
    ],
    "tag": "Earnings",
    "sectors": [
@@ -2274,7 +2352,8 @@
    "published": "2026-12-09T14:39:29+00:00",
    "tickers": [
     "INSM",
-    "REGN"
+    "REGN",
+    "SNY"
    ],
    "tag": "News",
    "sectors": [
@@ -2921,6 +3000,21 @@
    ]
   },
   {
+   "id": "8be76f50c424",
+   "headline": "Immunic sinks on Aubagio follow-on\u2019s multiple sclerosis failure",
+   "summary": "While Immunic will discontinue its development efforts for vidofludimus calcium in RMS, it is unclear what the path forward for the drug is in progressive MS.",
+   "url": "https://finnhub.io/api/news?id=542c10db83e133445b523247bdd810821da05281b63da0827f9e41f57c331138",
+   "source": "Yahoo",
+   "published": "2026-12-09T13:08:33+00:00",
+   "tickers": [
+    "SNY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "fd1fb2192c42",
    "headline": "39 Awards, One Science-Driven Portfolio: Allergan Aesthetics Wins Big in 2026",
    "summary": "Allergan Aesthetics, an AbbVie company (NYSE: ABBV), earned 39 beauty and aesthetics awards in 2026 across its science-driven portfolio, with recognition spanning facial injectables, skin hydration, professional-grade skincare and\u2026",
@@ -3143,6 +3237,21 @@
    ]
   },
   {
+   "id": "39e92c3af734",
+   "headline": "Press Release: Sanofi announces focused strategy to deliver profitable, long-term growth",
+   "summary": "Sanofi announces focused strategy to deliver profitable, long-term growth Insmed1 and new launches to diversify growth in the mid-term, with disciplined capital allocation and active portfolio management supporting long-term growth.Resets\u2026",
+   "url": "https://finnhub.io/api/news?id=2d43f8e057838d8ec0027bb7db3efc11eb92d558cc9ad352027e90720008e073",
+   "source": "Yahoo",
+   "published": "2026-12-09T12:30:00+00:00",
+   "tickers": [
+    "SNY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "4a03e51fec7e",
    "headline": "Where Could Intuitive Surgical Stock Be In A Year?",
    "summary": "Intuitive Surgical, the maker of the da Vinci surgical robot, plans to lower what hospitals pay for some of its instruments starting in the first half of 2027. Instruments bring in most of the company's sales, so cutting their price makes\u2026",
@@ -3333,7 +3442,8 @@
    "source": "Yahoo",
    "published": "2026-12-09T11:38:59+00:00",
    "tickers": [
-    "INSM"
+    "INSM",
+    "SNY"
    ],
    "tag": "M&A",
    "sectors": [
@@ -3348,7 +3458,8 @@
    "source": "Yahoo",
    "published": "2026-12-09T11:32:39+00:00",
    "tickers": [
-    "REGN"
+    "REGN",
+    "SNY"
    ],
    "tag": "Earnings",
    "sectors": [
@@ -39435,23 +39546,6 @@
    "tickers": [],
    "tag": "Policy",
    "sectors": []
-  },
-  {
-   "id": "872a73729f2e",
-   "headline": "Dow, S&P 500, Nasdaq Futures Build On Thanksgiving Rally As Nvidia Hearing, Jobs Report Loom: TSLA, SPCX, MRK, JNJ, ABBV, MA Stocks In Focus",
-   "summary": "The Dow and S&P 500 posted their best gains last week in the whole of 2026, while the Nasdaq Composite posted its best weekly gains since April.",
-   "url": "https://finnhub.io/api/news?id=41dd9388f872351a63b85388d4bcba1615e5b793f2243ed2bbc6131f44f95436",
-   "source": "Yahoo",
-   "published": "2026-11-30T01:51:13+00:00",
-   "tickers": [
-    "ABBV",
-    "JNJ",
-    "MRK"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
   }
  ]
 }
