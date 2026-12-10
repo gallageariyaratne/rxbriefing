@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-10T02:47:40.788720+00:00",
+ "updated": "2026-12-10T03:02:46.917953+00:00",
  "quotes": {
   "A": {
    "price": 182.74,
@@ -29,10 +29,6 @@
   "AMGN": {
    "price": 481.92,
    "change_pct": 0.17
-  },
-  "AMWL": {
-   "price": 10.7,
-   "change_pct": -1.2
   },
   "ARGX": {
    "price": 1191.43,
@@ -142,6 +138,10 @@
    "price": 164.7,
    "change_pct": -2.14
   },
+  "GILD": {
+   "price": 171.57,
+   "change_pct": -0.09
+  },
   "GKOS": {
    "price": 250.89,
    "change_pct": -5.42
@@ -189,6 +189,10 @@
   "IONS": {
    "price": 29.66,
    "change_pct": 2.28
+  },
+  "IRTC": {
+   "price": 107.61,
+   "change_pct": 1.86
   },
   "ISRG": {
    "price": 412.63,
@@ -317,10 +321,6 @@
   "TGTX": {
    "price": 69.73,
    "change_pct": 3.6
-  },
-  "TMO": {
-   "price": 696.4,
-   "change_pct": -2.49
   }
  },
  "tickers": {
@@ -937,6 +937,21 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "793520e388be",
+   "headline": "Gilead Sciences: 3 Key Takeaways for Long-Term Investors",
+   "summary": "A $1.5 billion pricing hit to its HIV flagship in 2028 tests whether cancer and prevention launches can sustain earnings growth.",
+   "url": "https://finnhub.io/api/news?id=91186d5eb07b92516b994b172af96e75bf9446b055763fce8732f9fedec2fea4",
+   "source": "Yahoo",
+   "published": "2026-12-10T01:20:02+00:00",
+   "tickers": [
+    "GILD"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "pharma"
+   ]
+  },
   {
    "id": "6c89c3e5c793",
    "headline": "Viking Therapeutics (VKTX) Wins Big Amid M&A Buzz",
@@ -2210,6 +2225,7 @@
    "source": "Yahoo",
    "published": "2026-12-09T15:30:10+00:00",
    "tickers": [
+    "IONS",
     "SMMT"
    ],
    "tag": "Earnings",
@@ -2225,7 +2241,8 @@
    "source": "Yahoo",
    "published": "2026-12-09T15:30:08+00:00",
    "tickers": [
-    "HIMS"
+    "HIMS",
+    "IRTC"
    ],
    "tag": "Earnings",
    "sectors": [
@@ -3741,6 +3758,21 @@
    "tag": "Policy",
    "sectors": [
     "payers"
+   ]
+  },
+  {
+   "id": "bd2b2232aff5",
+   "headline": "Ionis presents positive Phase 3 data for ulefnersen in FUS-ALS at the International Symposium on ALS/MND",
+   "summary": "CARLSBAD, Calif., December 09, 2026--Ionis Pharmaceuticals, Inc. (Nasdaq: IONS), Otsuka Pharmaceutical Development & Commercialization, Inc. (OPDC) and Otsuka Pharmaceutical Co., Ltd. (Otsuka) today announced additional positive results\u2026",
+   "url": "https://finnhub.io/api/news?id=8e780ab078868f845cd17131cf731b6c8346a145d039ed3298aee49a63e28d95",
+   "source": "Yahoo",
+   "published": "2026-12-09T11:00:00+00:00",
+   "tickers": [
+    "IONS"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "biotech"
    ]
   },
   {
