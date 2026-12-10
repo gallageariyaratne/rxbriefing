@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-10T00:32:35.006337+00:00",
+ "updated": "2026-12-10T00:47:27.839356+00:00",
  "quotes": {
   "A": {
    "price": 182.74,
@@ -258,6 +258,10 @@
    "price": 7.3,
    "change_pct": 3.69
   },
+  "SMMT": {
+   "price": 25.7,
+   "change_pct": 0.63
+  },
   "SNY": {
    "price": 53.97,
    "change_pct": 0.47
@@ -273,6 +277,10 @@
   "TMO": {
    "price": 696.4,
    "change_pct": -2.49
+  },
+  "TWST": {
+   "price": 110.51,
+   "change_pct": -3.22
   },
   "UNH": {
    "price": 359.68,
@@ -969,6 +977,36 @@
     "ABBV"
    ],
    "tag": "Health AI",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "c8858a64e287",
+   "headline": "Intuitive Surgical, Inc. (ISRG) Stock Sinks As Market Gains: What You Should Know",
+   "summary": "In the most recent trading session, Intuitive Surgical, Inc. (ISRG) closed at $412.63, indicating a -2.49% shift from the previous trading day.",
+   "url": "https://finnhub.io/api/news?id=b06e4cce7d2ae2da54f46d5c0437ada5f14df958441da1a101f8909c99fe58f8",
+   "source": "Yahoo",
+   "published": "2026-12-09T21:50:01+00:00",
+   "tickers": [
+    "ISRG"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
+   "id": "f5e51772f79c",
+   "headline": "Pfizer (PFE) Stock Slides as Market Rises: Facts to Know Before You Trade",
+   "summary": "In the most recent trading session, Pfizer (PFE) closed at $28.37, indicating a -1.25% shift from the previous trading day.",
+   "url": "https://finnhub.io/api/news?id=d7307b3fa4cd45a820824cbfda911d9fe8b25bcd686ad7b238376c399951d1c1",
+   "source": "Yahoo",
+   "published": "2026-12-09T21:45:03+00:00",
+   "tickers": [
+    "PFE"
+   ],
+   "tag": "News",
    "sectors": [
     "pharma"
    ]
@@ -1756,6 +1794,21 @@
    ]
   },
   {
+   "id": "526826db3492",
+   "headline": "Ionis Pharmaceuticals (IONS) Up 2.9% Since Last Earnings Report: Can It Continue?",
+   "summary": "Ionis Pharmaceuticals (IONS) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
+   "url": "https://finnhub.io/api/news?id=58fc39839e87a636d854d4826e7b35aad8fd5204ed97a8598863f7c5bac96bb4",
+   "source": "Yahoo",
+   "published": "2026-12-09T15:30:10+00:00",
+   "tickers": [
+    "SMMT"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "f34182c75b9e",
    "headline": "Why Is Hims & Hers Health (HIMS) Down 25.6% Since Last Earnings Report?",
    "summary": "Hims & Hers Health (HIMS) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
@@ -2162,6 +2215,21 @@
    ]
   },
   {
+   "id": "310b4a60870b",
+   "headline": "Synthetic DNA Market Forecast to Grow from $1.5 Billion (2025) to $5.3 Billion by 2032, Profiling Twist Bioscience, Integrated DNA Technologies, Codexis, Eurofins Scientific & 6 Other Key Players",
+   "summary": "Gene synthesis, precision medicine and synthetic biology drive demand, with pharmaceuticals and diagnostics forecast to reach $2.2 billion by 2032 and China set to grow at a 24.9% CAGR.Dublin, Dec. 09, 2026 (GLOBE NEWSWIRE) -- \"Synthetic\u2026",
+   "url": "https://finnhub.io/api/news?id=677ac7d37745843b02bfcd304fc5360f472a1906512b77f77350f47e03d9827f",
+   "source": "Yahoo",
+   "published": "2026-12-09T14:29:00+00:00",
+   "tickers": [
+    "TWST"
+   ],
+   "tag": "News",
+   "sectors": [
+    "tools"
+   ]
+  },
+  {
    "id": "f25d548b184f",
    "headline": "Beta Bionics Initiates Pivotal Study of Fully Closed-Loop iLet System",
    "summary": "BBNX launches a pivotal study of its fully closed-loop iLet system, aiming to simplify diabetes management and expand commercial opportunities.",
@@ -2354,7 +2422,8 @@
    "published": "2026-12-09T14:04:00+00:00",
    "tickers": [
     "A",
-    "ILMN"
+    "ILMN",
+    "TWST"
    ],
    "tag": "Health AI",
    "sectors": [
