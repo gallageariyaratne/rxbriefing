@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-10T12:47:42.313398+00:00",
+ "updated": "2026-12-10T13:03:07.759274+00:00",
  "quotes": {
   "A": {
    "price": 182.74,
@@ -282,17 +282,9 @@
    "price": 305.85,
    "change_pct": 0.04
   },
-  "TAK": {
-   "price": 22.27,
-   "change_pct": -1.33
-  },
   "TDOC": {
    "price": 7.7,
    "change_pct": -4.47
-  },
-  "TEM": {
-   "price": 62.25,
-   "change_pct": 0.13
   },
   "TGTX": {
    "price": 69.73,
@@ -321,6 +313,14 @@
   "VEEV": {
    "price": 276.22,
    "change_pct": -1.18
+  },
+  "VKTX": {
+   "price": 34.95,
+   "change_pct": 13.07
+  },
+  "VRTX": {
+   "price": 541.07,
+   "change_pct": 0.2
   }
  },
  "tickers": {
@@ -938,6 +938,17 @@
  },
  "stories": [
   {
+   "id": "f3854d33d249",
+   "headline": "How AI could reshape IVF treatments",
+   "summary": "For the first time, an automated system (called BAIBYS) that combines AI and robotics was able to independently select the right sperm to inject into eggs for IVF.",
+   "url": "https://www.statnews.com/2026/12/10/health-news-how-ai-could-reshape-ivf-treatments/?utm_campaign=rss",
+   "source": "STAT",
+   "published": "2026-12-10T12:46:39+00:00",
+   "tickers": [],
+   "tag": "Health AI",
+   "sectors": []
+  },
+  {
    "id": "5f38cde90e2a",
    "headline": "Celldex Announces Pricing of $250 Million Underwritten Offering of Common Stock",
    "summary": "HAMPTON, N.J., Dec. 10, 2026 (GLOBE NEWSWIRE) -- Celldex Therapeutics, Inc. (\u201cCelldex\u201d or the \u201cCompany\u201d) (Nasdaq: CLDX) today announced the pricing of an underwritten offering of 8,950,000 shares of its common stock at an offering price\u2026",
@@ -950,6 +961,21 @@
    "tag": "News",
    "sectors": [
     "biotech"
+   ]
+  },
+  {
+   "id": "3af5c5182926",
+   "headline": "HealthEquity: 3 Key Takeaways for Long-Term Investors",
+   "summary": "Rising healthcare costs are pushing employers toward HSAs, and HealthEquity's margin gains from automation may matter more to long-term holders than its sales pace.",
+   "url": "https://finnhub.io/api/news?id=59f520b880bdad96a945375117f775d7799ceab9671d80c420baf84462efdf65",
+   "source": "Yahoo",
+   "published": "2026-12-10T11:50:58+00:00",
+   "tickers": [
+    "HQY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "healthit"
    ]
   },
   {
@@ -1051,6 +1077,21 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "5d8bedf8fe85",
+   "headline": "Atour Lifestyle Holdings Heads 3 Top Undervalued Stocks To Watch",
+   "summary": "With the Federal Reserve lifting interest rates again and signaling that borrowing costs may stay higher for longer, investors are being pushed to think harder about what they actually own. Expensive stories can stumble when money is no\u2026",
+   "url": "https://finnhub.io/api/news?id=e8b1368b98ceb620f3c7e0d7f1ce4ad3b127526e6c656f91e55f047c9fec06e4",
+   "source": "Yahoo",
+   "published": "2026-12-10T10:10:42+00:00",
+   "tickers": [
+    "WAY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "healthit"
    ]
   },
   {
@@ -38543,276 +38584,6 @@
     "MDT"
    ],
    "tag": "Earnings",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "682a0d11d286",
-   "headline": "Pinwheel Therapeutics Announces Additional FDA Fast Track Designation for Ciraparantag",
-   "summary": "DANBURY, Conn., November 30, 2026--Pinwheel Therapeutics announces an additional FDA Fast Track designation for ciraparantag, an investigational anticoagulant reversal agent",
-   "url": "https://finnhub.io/api/news?id=f6f92224cfca435434a008ab6bb5998df65120c3ed4da9abc3221308d88592f6",
-   "source": "Yahoo",
-   "published": "2026-11-30T13:01:00+00:00",
-   "tickers": [
-    "AZN"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "ad3314a1e674",
-   "headline": "Investors Heavily Search Johnson & Johnson (JNJ): Here is What You Need to Know",
-   "summary": "Recently, Zacks.com users have been paying close attention to Johnson & Johnson (JNJ). This makes it worthwhile to examine what the stock has in store.",
-   "url": "https://finnhub.io/api/news?id=1cb1674717502b0d6f50f3b7c2fe8d3ba88661b04b202daa30f8187131cff584",
-   "source": "Yahoo",
-   "published": "2026-11-30T13:00:06+00:00",
-   "tickers": [
-    "JNJ"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "1a3893a1044b",
-   "headline": "Intuitive Surgical, Inc. (ISRG) Is a Trending Stock: Facts to Know Before Betting on It",
-   "summary": "Intuitive Surgical (ISRG) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
-   "url": "https://finnhub.io/api/news?id=fcfd5ad33fa342e2dc80749d7d60f2c5ee728bae9a5e80b55d6a1a1d23ca135c",
-   "source": "Yahoo",
-   "published": "2026-11-30T13:00:04+00:00",
-   "tickers": [
-    "ISRG"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "5917e7cb6e40",
-   "headline": "Investors Heavily Search AbbVie Inc. (ABBV): Here is What You Need to Know",
-   "summary": "AbbVie (ABBV) has received quite a bit of attention from Zacks.com users lately. Therefore, it is wise to be aware of the facts that can impact the stock's prospects.",
-   "url": "https://finnhub.io/api/news?id=5e3bbd004da4952ad03ff535456e22a35b680e9e450790f7a61ff2dea362f74a",
-   "source": "Yahoo",
-   "published": "2026-11-30T13:00:03+00:00",
-   "tickers": [
-    "ABBV"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "d9b0b2b2e0c6",
-   "headline": "CRISPR Therapeutics AG (CRSP) Is a Trending Stock: Facts to Know Before Betting on It",
-   "summary": "CRISPR Therapeutics (CRSP) has received quite a bit of attention from Zacks.com users lately. Therefore, it is wise to be aware of the facts that can impact the stock's prospects.",
-   "url": "https://finnhub.io/api/news?id=86599e731472520471df584222590108aa0485acc915131e028ef612f01fc70a",
-   "source": "Yahoo",
-   "published": "2026-11-30T13:00:02+00:00",
-   "tickers": [
-    "CRSP"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "76c53abb9398",
-   "headline": "SOPHiA GENETICS and MGI Tech Bring a Streamlined Sequencing Workflow to Haemalab for Patients with Blood Cancers",
-   "summary": "FREISING, Germany and ROLLE, Switzerland, Nov. 30, 2026 /PRNewswire/ -- SOPHiA GENETICS (NASDAQ: SOPH) and MGI Tech (688114.SH) today announced the launch of a streamlined genomic workflow at Haemalab. Haemalab now offers patients and\u2026",
-   "url": "https://www.prnewswire.com/news-releases/sophia-genetics-and-mgi-tech-bring-a-streamlined-sequencing-workflow-to-haemalab-for-patients-with-blood-cancers-302952578.html",
-   "source": "PR Newswire",
-   "published": "2026-11-30T13:00:00+00:00",
-   "tickers": [
-    "SOPH"
-   ],
-   "tag": "News",
-   "sectors": [
-    "healthai"
-   ]
-  },
-  {
-   "id": "53e00e324786",
-   "headline": "Ibex Expands Biopharma Advisory Board with Precision Medicine and Companion Diagnostics Leaders Dr. Hakan Sakul and Lou Welebob",
-   "summary": "TEL AVIV, Israel & BOSTON, November 30, 2026--Ibex Medical Analytics, the global leader in clinical-grade AI-powered pathology, today announced the appointment of Hakan Sakul, PhD, and Lou Welebob to its Biopharma Advisory Board. Their\u2026",
-   "url": "https://finnhub.io/api/news?id=537d55096906ecf55c28820282cc0260a3f28e3224bceeb227f31510b439976e",
-   "source": "Yahoo",
-   "published": "2026-11-30T13:00:00+00:00",
-   "tickers": [
-    "PFE"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "5d538cd79936",
-   "headline": "Diakonos Oncology Appoints Kaan Certel, Ph.D., as Chief Business Officer",
-   "summary": "Dr. Certel brings more than 20 years of biopharmaceutical leadership experience spanning oncology, strategic partnerships, and drug discoveryDiakonos management, including Dr. Certel, to participate in BIO Partnering\u2122 @JPM Week and the\u2026",
-   "url": "https://finnhub.io/api/news?id=898c85dea6c2d36d7a8c68217280d909731a77e225745abaa0be038b9d22e77f",
-   "source": "Yahoo",
-   "published": "2026-11-30T13:00:00+00:00",
-   "tickers": [
-    "SNY"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "cce7a10840ac",
-   "headline": "SOPHiA GENETICS and MGI Tech Bring a Streamlined Sequencing Workflow to Haemalab for Patients with Blood Cancers",
-   "summary": "SOPHiA GENETICS (NASDAQ: SOPH) and MGI Tech (688114.SH) today announced the launch of a streamlined genomic workflow at Haemalab. Haemalab now offers patients and clinicians a simpler path to genomic answers in hematologic oncology,\u2026",
-   "url": "https://finnhub.io/api/news?id=057056ed963014184ff37682ba446c77582c48708e1102584d4841f768b8fbd3",
-   "source": "Yahoo",
-   "published": "2026-11-30T13:00:00+00:00",
-   "tickers": [
-    "SOPH"
-   ],
-   "tag": "News",
-   "sectors": [
-    "healthai"
-   ]
-  },
-  {
-   "id": "493bcb214bd9",
-   "headline": "Johnson & Johnson's VARIPULSE Pro Platform Receives FDA Approval for the Treatment of Atrial Fibrillation",
-   "summary": "IRVINE, Calif., November 30, 2026--Johnson & Johnson's VARIPULSE Pro Platform receives FDA approval for the treatment of atrial fibrillation",
-   "url": "https://finnhub.io/api/news?id=71b777b8a7a737542e7f3d1a0ddb4bd607e2a2a5ef0c308f53f268952309bfab",
-   "source": "Yahoo",
-   "published": "2026-11-30T13:00:00+00:00",
-   "tickers": [
-    "JNJ"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "bde88e529d73",
-   "headline": "Protara Therapeutics Appoints Biopharma Industry Veteran, Barry Flannelly, Pharm.D., as CEO to Advance the Company\u2019s Transition to Commercialization",
-   "summary": "Dr. Flannelly, former Executive Vice President and General Manager, North America at Incyte Corporation, has served as an independent member of Protara\u2019s Board of Directors since 2020 Jesse Shefferman steps down as CEO and member of the\u2026",
-   "url": "https://finnhub.io/api/news?id=7a3da3ca1b2551649043295b198705341c607b2806d72dfd68fa0a657370938e",
-   "source": "Yahoo",
-   "published": "2026-11-30T13:00:00+00:00",
-   "tickers": [
-    "INCY"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "4f04b076bd31",
-   "headline": "GE HealthCare expands leadership in deep learning solutions to accelerate magnetic resonance imaging technology",
-   "summary": "CHICAGO, November 30, 2026--GE HealthCare (Nasdaq: GEHC) today announced U.S. Food and Drug Administration (FDA) 510(k) clearance of Sonic DL\u2122 for 2D imaging1, the latest expansion of its deep learning reconstruction technology within its\u2026",
-   "url": "https://finnhub.io/api/news?id=6f9ad43c3c0fdcd376c5308e5958b48f88b880e6fe3f321ca05932539e328161",
-   "source": "Yahoo",
-   "published": "2026-11-30T13:00:00+00:00",
-   "tickers": [
-    "GEHC"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "5bb7689d7794",
-   "headline": "Legend Biotech Announces First Patient Dosed in Investigator-Initiated Trial of LB2505, an Investigational BCMA-Targeted In Vivo CAR-T Therapy",
-   "summary": "First-in-human trial evaluating LB2505 in patients with relapsed or refractory multiple myeloma in ChinaProgram advances Legend Biotech\u2019s development of next-generation in vivo CAR-T therapies with the potential to simplify treatment\u2026",
-   "url": "https://finnhub.io/api/news?id=cb511f7c608c5f9d65ac4c156e9210aa5e944a125fcd102ba66cc948fe15b881",
-   "source": "Yahoo",
-   "published": "2026-11-30T13:00:00+00:00",
-   "tickers": [
-    "LEGN"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "9a28b5cbcd59",
-   "headline": "Is Gilead Stock Increasing Your Market Risk?",
-   "summary": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
-   "url": "https://finnhub.io/api/news?id=7231ede76784f43b695ce2e8809ecc94da7c5743b3b56528b157e195efc1dde8",
-   "source": "Yahoo",
-   "published": "2026-11-30T12:59:38+00:00",
-   "tickers": [
-    "GILD"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "f0a8fc14a8df",
-   "headline": "Anthropic's $560M Founder Sale Kicks Off a Year of Staggered Unlocks",
-   "summary": "Anthropic insiders filed their first Form 4s on Nov. 23, and the four filings show a mix of activity \u2014 all tied to the company's IPO.",
-   "url": "https://finnhub.io/api/news?id=9e26e7a559625d928354c0809ffd814839cfbdda30d9924e139a629451756d5a",
-   "source": "Benzinga",
-   "published": "2026-11-30T12:58:43+00:00",
-   "tickers": [
-    "NVS"
-   ],
-   "tag": "Financing",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "3c4788f44873",
-   "headline": "Cathie Wood Keeps Buying SpaceX Stock 41% Below Its High",
-   "summary": "Cathie Wood talks about SpaceX in sweeping terms, but her latest trades tell a quieter story. Two established holdings are footing the bill, and a $1.76 trillion valuation leaves little room for error.",
-   "url": "https://finnhub.io/api/news?id=f99f76b5c4903dc37026eb838558e0ac213a54f541302941a3dbfc3806c8d5af",
-   "source": "Yahoo",
-   "published": "2026-11-30T12:57:17+00:00",
-   "tickers": [
-    "ILMN"
-   ],
-   "tag": "News",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "7f542e2cda26",
-   "headline": "Piper Sandler Maintains Overweight on Edwards Lifesciences, Raises Price Target to $120",
-   "summary": "Piper Sandler analyst Adam Maeder maintains Edwards Lifesciences (NYSE:EW) with a Overweight and raises the price target from $115 to $120.",
-   "url": "https://finnhub.io/api/news?id=b65ca54e50c334a3660e94d07aeb7a67096e52bb02cabba7add3a04e218d4367",
-   "source": "Benzinga",
-   "published": "2026-11-30T12:56:30+00:00",
-   "tickers": [
-    "EW"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "a071c3c7e092",
-   "headline": "Premarket movers: Microchip, Circle and Globus Medical gain",
-   "summary": "Investing.com - U.S. stock index futures advanced on Monday, extending gains from the Asian session as renewed optimism around the artificial intelligence trade lifted technology shares. Rallies in Japan, South Korea and Taiwan helped\u2026",
-   "url": "https://finnhub.io/api/news?id=b9e4b4ea1bb8b32d2d32bd09bc7e653edd393bdd7507ef44f4e1a02119b44d0d",
-   "source": "Yahoo",
-   "published": "2026-11-30T12:51:53+00:00",
-   "tickers": [
-    "GMED"
-   ],
-   "tag": "Health AI",
    "sectors": [
     "medtech"
    ]
