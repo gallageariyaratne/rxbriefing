@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-10T08:47:33.799155+00:00",
+ "updated": "2026-12-10T09:02:42.906069+00:00",
  "quotes": {
   "A": {
    "price": 182.74,
@@ -298,6 +298,10 @@
    "price": 45.8,
    "change_pct": -1.72
   },
+  "RVMD": {
+   "price": 185.34,
+   "change_pct": 5.24
+  },
   "SMMT": {
    "price": 25.7,
    "change_pct": 0.63
@@ -317,10 +321,6 @@
   "TDOC": {
    "price": 7.7,
    "change_pct": -4.47
-  },
-  "TEM": {
-   "price": 62.25,
-   "change_pct": 0.13
   }
  },
  "tickers": {
@@ -1006,6 +1006,7 @@
    "published": "2026-12-10T03:55:58+00:00",
    "tickers": [
     "ABBV",
+    "RVMD",
     "VKTX"
    ],
    "tag": "M&A",
@@ -39636,66 +39637,6 @@
    "tag": "Clinical",
    "sectors": [
     "biotech"
-   ]
-  },
-  {
-   "id": "7fd2aa82007b",
-   "headline": "The FDA Accepts Summit Therapeutics' Biologics License Application Seeking Approval For Ivonescimab In Combination With Chemotherapy For EGFRm NSCLC Post-TKI Therapy, With PDUFA Date Of November 14",
-   "summary": "",
-   "url": "https://finnhub.io/api/news?id=d6c4328004db024075d11926bdb559639b9d6e58d7a4d85960170bab11926626",
-   "source": "Benzinga",
-   "published": "2026-11-30T08:53:16+00:00",
-   "tickers": [
-    "MRK"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "0389f6c972e2",
-   "headline": "Reported Earlier, BioNTech Appoints Hesham Abdullah, M.D., As CMO And Head Of R&D, Effective March 1, 2027",
-   "summary": "In this role, he will assume global responsibility for research and development, translational medicine, as well as Global Medical Affairs and Global Regulatory Affairs. He will be based in Cambridge, USA. Hesham A.",
-   "url": "https://finnhub.io/api/news?id=c4aa3e16ae1e64cdd9494e904442ef10430111ad63b4decb52712fd7c77b1b6c",
-   "source": "Benzinga",
-   "published": "2026-11-30T08:47:17+00:00",
-   "tickers": [
-    "BNTX"
-   ],
-   "tag": "Policy",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "011673ff0ce0",
-   "headline": "Citigroup Upgrades Sanofi to Buy",
-   "summary": "Citigroup analyst Graham Parry upgrades Sanofi (NASDAQ:SNY) from Neutral to Buy.",
-   "url": "https://finnhub.io/api/news?id=1e123e481bd4f4a7099e41fdda8569b93b734a39a2de06e36069f495b6d0f970",
-   "source": "Benzinga",
-   "published": "2026-11-30T08:46:55+00:00",
-   "tickers": [
-    "SNY"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "bdc70761bc2a",
-   "headline": "Novartis Gets Mixed Readout For Rhapsido As One Phase 3 Trial Misses Statistical Mark",
-   "summary": "Novartis shares Week 16 Phase 3 RECHARGE trial results for oral Rhapsido in moderate to severe hidradenitis suppurativa patients.",
-   "url": "https://finnhub.io/api/news?id=ecb959b4e8b2b2ffb6118231168543eb0296695d2ba82b18e5ecd3d9320918c4",
-   "source": "Benzinga",
-   "published": "2026-11-30T08:46:47+00:00",
-   "tickers": [
-    "NVS"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
