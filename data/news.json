@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-10T13:03:07.759274+00:00",
+ "updated": "2026-12-10T13:17:37.842271+00:00",
  "quotes": {
   "A": {
    "price": 182.74,
@@ -49,10 +49,6 @@
   "BMY": {
    "price": 62.35,
    "change_pct": 0.43
-  },
-  "BNTX": {
-   "price": 91.94,
-   "change_pct": -2.52
   },
   "BSX": {
    "price": 43.87,
@@ -218,6 +214,10 @@
    "price": 622.81,
    "change_pct": -1.3
   },
+  "MOH": {
+   "price": 220.08,
+   "change_pct": 5.81
+  },
   "MRK": {
    "price": 141.91,
    "change_pct": -1.35
@@ -318,9 +318,9 @@
    "price": 34.95,
    "change_pct": 13.07
   },
-  "VRTX": {
-   "price": 541.07,
-   "change_pct": 0.2
+  "WAT": {
+   "price": 475.31,
+   "change_pct": -1.02
   }
  },
  "tickers": {
@@ -938,6 +938,51 @@
  },
  "stories": [
   {
+   "id": "ec2f2df65ff6",
+   "headline": "Stryker receives FDA 510(k) clearance for Amplified IVL",
+   "summary": "Clearance adds intravascular lithotripsy technology to Stryker's Peripheral Vascular portfolio Stryker has received U.S. FDA 510(k) clearance for Amplified IVL (Pulse Peripheral Intravascular Lithotripsy System). Amplified IVL is a\u2026",
+   "url": "https://www.prnewswire.com/news-releases/stryker-receives-fda-510k-clearance-for-amplified-ivl-302962738.html",
+   "source": "PR Newswire",
+   "published": "2026-12-10T13:05:00+00:00",
+   "tickers": [
+    "SYK"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
+   "id": "0e8a498da6c1",
+   "headline": "AbbVie and Latent Labs Announce AI Partnership to Advance Design of Novel Therapeutics",
+   "summary": "Partnership provides AbbVie scientists access to Latent Labs' frontier AI models and agents, including co-developed models exclusive to AbbVie Companies applying AI to advance biologics discovery guided by human expertise and a commitment\u2026",
+   "url": "https://www.prnewswire.com/news-releases/abbvie-and-latent-labs-announce-ai-partnership-to-advance-design-of-novel-therapeutics-302962201.html",
+   "source": "PR Newswire",
+   "published": "2026-12-10T13:00:00+00:00",
+   "tickers": [
+    "ABBV"
+   ],
+   "tag": "Health AI",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "aee24687770b",
+   "headline": "Labcorp and First Genomic Insights Collaborate to Bring Next-Generation Prenatal Genetic Screening to Expectant Parents",
+   "summary": "Next-generation prenatal screening platform designed to provide more comprehensive genetic insights from a maternal blood draw Exclusive U.S. collaboration combines FGI's sequencing technology with Labcorp's prenatal screening expertise\u2026",
+   "url": "https://www.prnewswire.com/news-releases/labcorp-and-first-genomic-insights-collaborate-to-bring-next-generation-prenatal-genetic-screening-to-expectant-parents-302962520.html",
+   "source": "PR Newswire",
+   "published": "2026-12-10T13:00:00+00:00",
+   "tickers": [
+    "LH"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
    "id": "f3854d33d249",
    "headline": "How AI could reshape IVF treatments",
    "summary": "For the first time, an automated system (called BAIBYS) that combines AI and robotics was able to independently select the right sperm to inject into eggs for IVF.",
@@ -947,6 +992,21 @@
    "tickers": [],
    "tag": "Health AI",
    "sectors": []
+  },
+  {
+   "id": "0d33e39e63be",
+   "headline": "Becton Dickinson (NYSE:BDX) Technical Breakout Setup Backed by Strong Ratings",
+   "summary": "Becton Dickinson scores 7 for technical strength and 9 for setup quality in ChartMill's breakout screen, signaling a defined consolidation entry.",
+   "url": "https://finnhub.io/api/news?id=cc3e57517e5aaa6a70553562a6295727d0c0dc85aaca13f0f7a99a87203e5bba",
+   "source": "ChartMill",
+   "published": "2026-12-10T12:30:37+00:00",
+   "tickers": [
+    "BDX"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
+   ]
   },
   {
    "id": "5f38cde90e2a",
@@ -961,6 +1021,21 @@
    "tag": "News",
    "sectors": [
     "biotech"
+   ]
+  },
+  {
+   "id": "6839c9ba358f",
+   "headline": "Molina Healthcare of Massachusetts Renews Partnership with Southcoast Health Network",
+   "summary": "WALTHAM, Mass., December 10, 2026--Molina Healthcare of Massachusetts renews partnership with Southcoast Health Network.",
+   "url": "https://finnhub.io/api/news?id=83f69bc4e6c562cc8dba5af8f7ba1dea4a0c6dacc3def4481dda963255edaa5b",
+   "source": "Yahoo",
+   "published": "2026-12-10T12:00:00+00:00",
+   "tickers": [
+    "MOH"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
    ]
   },
   {
@@ -1152,6 +1227,21 @@
    "tickers": [],
    "tag": "News",
    "sectors": []
+  },
+  {
+   "id": "fc4e992ccf31",
+   "headline": "HSBC upgrades AstraZeneca to Buy on 2027 catalysts and deal potential",
+   "summary": "Investing.com -- HSBC upgraded AstraZeneca to Buy from Hold and raised its price target to 165 pounds from 139 pounds, saying a potential deal could address a gap in the drugmaker\u2019s cancer portfolio.",
+   "url": "https://finnhub.io/api/news?id=cad359e76d52fdcdaad0752ebea27c1d18aea188f9a61cf2be30ea5e50bcf79f",
+   "source": "Yahoo",
+   "published": "2026-12-10T08:33:37+00:00",
+   "tickers": [
+    "AZN"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "pharma"
+   ]
   },
   {
    "id": "c2ef035ca6d1",
@@ -38419,173 +38509,6 @@
    "tag": "Legal",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "9099bc5fa90d",
-   "headline": "Built for the Wild: Developing Field Force Continuity in Contract Sales Teams",
-   "summary": "Flexibility is why you build a contract field team. Continuity is how it delivers. Learn how to get both.",
-   "url": "https://www.fiercepharma.com/sponsored/built-wild-developing-field-force-continuity-contract-sales-teams",
-   "source": "Fierce Pharma",
-   "published": "2026-11-30T13:15:23.593412+00:00",
-   "tickers": [],
-   "tag": "News",
-   "sectors": []
-  },
-  {
-   "id": "a74ab0e212d2",
-   "headline": "Novartis (SWX:NOVN) Posted Mixed Phase III Results In Hidradenitis Suppurativa",
-   "summary": "Novartis (SWX:NOVN) reported topline Phase III data for remibrutinib, branded as Rhapsido, in hidradenitis suppurativa on 30 November 2026. One pivotal study, RECHARGE-2, met its primary endpoint and showed a clinically meaningful benefit\u2026",
-   "url": "https://finnhub.io/api/news?id=daa54b2ff48b16e9c67eb72668d7682cae410428a832c4a80bb42e0ce3ee23d6",
-   "source": "Yahoo",
-   "published": "2026-11-30T13:12:57+00:00",
-   "tickers": [
-    "NVS"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "e2d1628a8b2d",
-   "headline": "Johnson & Johnson (JNJ) Loses Louisiana Appeal Over Baby Powder Asbestos Verdict",
-   "summary": "Johnson & Johnson (NYSE:JNJ) lost its appeal in Louisiana as an appellate court upheld a multimillion dollar baby powder verdict. The ruling affirms a jury finding that alleged asbestos in Johnson & Johnson talc products caused\u2026",
-   "url": "https://finnhub.io/api/news?id=784657fea2e0ce416a9dd412d1f4e1953fbaa54474c6fecd705622d6be1da476",
-   "source": "Yahoo",
-   "published": "2026-11-30T13:08:38+00:00",
-   "tickers": [
-    "JNJ"
-   ],
-   "tag": "Legal",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "e760e15ea0f9",
-   "headline": "Where Did Pfizer Stock Fall Behind Viatris?",
-   "summary": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
-   "url": "https://finnhub.io/api/news?id=83e6ec74e5fc25943e2d6bb58823eb2dbfb2e6c4c3c3e9f7e5607a9c82cc3cf7",
-   "source": "Yahoo",
-   "published": "2026-11-30T13:08:11+00:00",
-   "tickers": [
-    "PFE"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "e147a7e163ad",
-   "headline": "Summit Therapeutics: Positive NSCLC Data A Panacea For BLA Rejection (Upgrade)",
-   "summary": "Analyst rates Summit Therapeutics Inc. a Buy: HARMONi-3's four-month PFS gain versus Keytruda plus chemo bolsters ivonescimab's eventual FDA approval case.",
-   "url": "https://finnhub.io/api/news?id=6564d3ef2200dc74d02bb5fba93b7abff295acfcb0ffbb84169838ca43a5b7d7",
-   "source": "SeekingAlpha",
-   "published": "2026-11-30T13:06:19+00:00",
-   "tickers": [
-    "AZN",
-    "SMMT"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "1afa299cf40b",
-   "headline": "12 Health Care Stocks Moving In Monday's Intraday Session",
-   "summary": "Gainers Sol-Gel Technologies (NASDAQ:SLGL) stock moved upwards by 185.8% to $156.56 during Monday's regular session. The company's market cap stands at $179.3 million. Circle8 Group (NASDAQ:CIRC) stock moved",
-   "url": "https://finnhub.io/api/news?id=f7c2c7324c11c070fbf717c416d94a7e27a00cbd0ca6b07a2b87450919802dd3",
-   "source": "Benzinga",
-   "published": "2026-11-30T13:06:08+00:00",
-   "tickers": [
-    "SMMT"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "8547a513d753",
-   "headline": "Is Merck Stock a Good Fit For Your Portfolio Risk?",
-   "summary": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
-   "url": "https://finnhub.io/api/news?id=af32a91454d1493b19f545ff2b6fb2d310cccf7650c29a645f4fee5ce0da1e5c",
-   "source": "Yahoo",
-   "published": "2026-11-30T13:05:54+00:00",
-   "tickers": [
-    "MRK"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "d6cd31c42edf",
-   "headline": "Crude Oil Moves Higher; US Dallas Fed Manufacturing Activity Declines In November",
-   "summary": "U.S. stocks rose: S&P 500 +0.3%, Nasdaq +0.78%; Sol Gel surged 180%, Summit 91%, while Candel plunged 61%. Oil gained, gold slipped.",
-   "url": "https://finnhub.io/api/news?id=8e9f1ef6d4513894904035a6b8084fc6d6e8eae419b46cd8e6529fa8fd267444",
-   "source": "Benzinga",
-   "published": "2026-11-30T13:05:07+00:00",
-   "tickers": [
-    "SMMT"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "99a6ec5349fe",
-   "headline": "STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
-   "summary": "Summit Therapeutics said its experimental drug ivonescimab beat Merck\u2019s megablockbuster Keytruda for the first time in a head-to-head lung cancer study conducted outside of China.",
-   "url": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/?utm_campaign=rss",
-   "source": "STAT",
-   "published": "2026-11-30T13:05:02+00:00",
-   "tickers": [
-    "MRK",
-    "SMMT"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech",
-    "pharma"
-   ]
-  },
-  {
-   "id": "6c12bb7a0142",
-   "headline": "Is UnitedHealth Worth Paying More For Than Its Rivals?",
-   "summary": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
-   "url": "https://finnhub.io/api/news?id=1f1a67a0d59f10f6a9812d6a3a138bf394345a36be308e61b35735eda8336082",
-   "source": "Yahoo",
-   "published": "2026-11-30T13:03:48+00:00",
-   "tickers": [
-    "CNC",
-    "CVS",
-    "UNH"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "1a6a8a397606",
-   "headline": "BSX vs. MDT: Which MedSurg Stock Is the Better Investment Now?",
-   "summary": "Boston Scientific and Medtronic are tapping into the growing MedSurg market, but differences in innovation, financial strength, valuation and earnings prospects set them apart.",
-   "url": "https://finnhub.io/api/news?id=2647772283e9c94f20a82c8e42a545742016f848e53dc2012333eac15da68445",
-   "source": "Yahoo",
-   "published": "2026-11-30T13:02:00+00:00",
-   "tickers": [
-    "BSX",
-    "MDT"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "medtech"
    ]
   }
  ]
