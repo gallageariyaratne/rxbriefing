@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-10T10:47:34.556391+00:00",
+ "updated": "2026-12-10T11:02:41.031840+00:00",
  "quotes": {
   "A": {
    "price": 182.74,
@@ -149,10 +149,6 @@
   "IART": {
    "price": 12.8,
    "change_pct": -1.31
-  },
-  "ICLR": {
-   "price": 207,
-   "change_pct": -0.48
   },
   "IDXX": {
    "price": 719.47,
@@ -321,6 +317,10 @@
   "TWST": {
    "price": 110.51,
    "change_pct": -3.22
+  },
+  "UNH": {
+   "price": 359.68,
+   "change_pct": -0.53
   }
  },
  "tickers": {
@@ -937,6 +937,21 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "477579415d73",
+   "headline": "Moderna (NASDAQ:MRNA) Passes Minervini Trend Template and High-Growth Screen, but Entry Setup Still Demands Patience",
+   "summary": "Moderna clears Minervini\u2019s Trend Template and high-growth momentum screen, but volatile price action calls for patience on a cleaner entry.",
+   "url": "https://finnhub.io/api/news?id=7f19d8fdbb475ef1678862c91fae3f5148f38068a17b6ca4a2350a5c36c6dc9a",
+   "source": "ChartMill",
+   "published": "2026-12-10T10:01:00+00:00",
+   "tickers": [
+    "MRNA"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
   {
    "id": "0571d0686bb1",
    "headline": "Opinion: A chronic pain condition upended my life. It also made me lose the plot",
@@ -39275,66 +39290,6 @@
     "MRNA"
    ],
    "tag": "M&A",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "bec144608676",
-   "headline": "Pfizer rebuked over COVID-19 vaccine ad after being \u2018let down\u2019 by publisher",
-   "summary": "A banner ad for Pfizer\u2019s COVID-19 vaccine broke the rules against advertising prescription-only products to the public, the PMCPA found.",
-   "url": "https://www.fiercepharma.com/marketing/pfizer-rebuked-over-covid-19-vaccine-ad-after-being-let-down-publisher",
-   "source": "Fierce Pharma",
-   "published": "2026-11-30T11:00:29.805428+00:00",
-   "tickers": [
-    "PFE"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "a70439f58db7",
-   "headline": "Phase 1 trial starts dip as China attains \u2018dominant position\u2019 for clinical studies: report",
-   "summary": "Starts of industry-sponsored phase 1 studies have fallen amid near-record levels of overall clinical trial activity, according to a report by EFPIA and IQVIA.",
-   "url": "https://www.fiercebiotech.com/biotech/phase-1-trial-starts-fall-amid-vc-shift-and-fda-dosing-reforms",
-   "source": "Fierce Biotech",
-   "published": "2026-11-30T11:00:29.689845+00:00",
-   "tickers": [
-    "IQV"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "174cce66b818",
-   "headline": "Nasdaq Surges Over 200 Points; US Chicago PMI Rises In November",
-   "summary": "U.S. stocks climbed Monday, led by Nasdaq; communication shares gained, staples fell. Sol Gel surged 210%, while oil rose and gold slipped.",
-   "url": "https://finnhub.io/api/news?id=99a7d3de962ecbc66386f91371ce3c0e6b5ffd0880026e191d7ced958fa695ca",
-   "source": "Benzinga",
-   "published": "2026-11-30T10:57:43+00:00",
-   "tickers": [
-    "SMMT"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "e625e2b756e5",
-   "headline": "FDA Decision Watch: Savara\u2019s Wait Continues, Vertex Faces Regulatory Delay, Five Drugmakers Secured Approvals Last Week",
-   "summary": "Several drugmakers await regulatory decisions this month, but December starts relatively lightly after a series of early approvals and regulatory delays.",
-   "url": "https://finnhub.io/api/news?id=0089c5123990fab7e26d35c154ed4cd251ca7f6f0d62f9ee510b95019d7cce15",
-   "source": "Yahoo",
-   "published": "2026-11-30T10:52:52+00:00",
-   "tickers": [
-    "VRTX"
-   ],
-   "tag": "FDA",
    "sectors": [
     "pharma"
    ]
