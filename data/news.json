@@ -1,15 +1,7 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-11T12:17:47.052536+00:00",
+ "updated": "2026-12-11T12:32:40.740251+00:00",
  "quotes": {
-  "ABBV": {
-   "price": 293.04,
-   "change_pct": 0.51
-  },
-  "ABT": {
-   "price": 103.18,
-   "change_pct": -1.81
-  },
   "ALGN": {
    "price": 144.96,
    "change_pct": -5.79
@@ -145,10 +137,6 @@
   "HUM": {
    "price": 425.25,
    "change_pct": 0.29
-  },
-  "IART": {
-   "price": 12.51,
-   "change_pct": -2.27
   },
   "ICLR": {
    "price": 199.23,
@@ -321,6 +309,10 @@
   "WAY": {
    "price": 27.18,
    "change_pct": -3.24
+  },
+  "XBI": {
+   "price": 156.48,
+   "change_pct": -2.52
   }
  },
  "tickers": {
@@ -949,6 +941,21 @@
    "sectors": []
   },
   {
+   "id": "ff21ffc40b35",
+   "headline": "Is Veeva Systems Stock Overvalued?",
+   "summary": "Today's big story: Why Love The Yo-Yo Economy.",
+   "url": "https://finnhub.io/api/news?id=c88766f8f38bfbae6ec24cf141a2129c33c877e4b46e01f69e8743f3634d6832",
+   "source": "Yahoo",
+   "published": "2026-12-11T11:36:13+00:00",
+   "tickers": [
+    "VEEV"
+   ],
+   "tag": "News",
+   "sectors": [
+    "healthit"
+   ]
+  },
+  {
    "id": "fea17f51c737",
    "headline": "STAT+: Niroda Therapeutics launches with $195 million to rival Vertex\u2019s Journavx with new pain drugs",
    "summary": "Niroda Therapeutics, a biotech looking to develop non-opioid forms of pain relief, launched on Friday",
@@ -972,6 +979,36 @@
    "published": "2026-12-11T11:30:00+00:00",
    "tickers": [
     "VRTX"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "2e2a8139510e",
+   "headline": "Niroda, a well-funded pain drugmaker, debuts with a plan to challenge Vertex",
+   "summary": "Formed by Clive Meanwell\u2019s firm Population Health Partners, the young biotech has multiple types of non-opioid drugs in development for acute and chronic forms of pain.",
+   "url": "https://finnhub.io/api/news?id=50ddd7a2188380d214e5f44e7975009042a3073f5f8835f09ea1f9f9d1b515a1",
+   "source": "Yahoo",
+   "published": "2026-12-11T11:30:00+00:00",
+   "tickers": [
+    "VRTX"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "6249eb2309f5",
+   "headline": "Takeda Aims to Lead in Core Therapeutic Areas and Deliver Top-Tier Growth by 2032",
+   "summary": "",
+   "url": "https://finnhub.io/api/news?id=db64278676c573987ae26348688df15217edcea3131c382065903a11daec3c08",
+   "source": "Fintel",
+   "published": "2026-12-11T11:29:47+00:00",
+   "tickers": [
+    "TAK"
    ],
    "tag": "News",
    "sectors": [
@@ -1019,6 +1056,21 @@
     "PFE"
    ],
    "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "3b698adcc666",
+   "headline": "Caltagirone (BIT:CALT) Stock Still Trades At A Discount Following Its 178% Run",
+   "summary": "Caltagirone has delivered a powerful share price run in recent years, which naturally puts the focus on whether the current valuation is still grounded in its underlying earnings. With that kind of backdrop, you need to ask if the income\u2026",
+   "url": "https://finnhub.io/api/news?id=bfb726fc3ce19e55b4c823b822d6d60d61e16b4678a5a5d446bddc9c2bb0a902",
+   "source": "Yahoo",
+   "published": "2026-12-11T10:15:43+00:00",
+   "tickers": [
+    "NVS"
+   ],
+   "tag": "Earnings",
    "sectors": [
     "pharma"
    ]
@@ -1093,6 +1145,21 @@
    "tickers": [],
    "tag": "News",
    "sectors": []
+  },
+  {
+   "id": "d28e0053dfa4",
+   "headline": "Hera (BIT:HER) Stock Still Looks Undervalued After Its 38% Run",
+   "summary": "Hera has delivered a solid 37.8% share price gain over the past three years, even though the shorter term picture has been softer. That puts a spotlight on whether the current price can be explained by the cash the business is expected to\u2026",
+   "url": "https://finnhub.io/api/news?id=057f2744ead03d8259f7d2fe5b7cac44b12e6350ce816c6d5fd96fcf627ede3a",
+   "source": "Yahoo",
+   "published": "2026-12-11T09:15:17+00:00",
+   "tickers": [
+    "NVS"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
   },
   {
    "id": "14a6afebbaa1",
@@ -1212,6 +1279,21 @@
    "tag": "News",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "b2d4e687b1e2",
+   "headline": "De'Longhi (BIT:DLG) Stock Looks Fairly Valued On Steady Cash Flow",
+   "summary": "De'Longhi has delivered strong long term share price gains, and that rise puts a spotlight on whether the current price is still grounded in the cash it can generate. With the stock now well above where it traded five years ago, the key\u2026",
+   "url": "https://finnhub.io/api/news?id=f1c65692f5a59c721540cadf962c036128166e72da8259687e4cce8d13f612c3",
+   "source": "Yahoo",
+   "published": "2026-12-11T05:17:46+00:00",
+   "tickers": [
+    "NVS"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -38513,128 +38595,6 @@
    "tag": "News",
    "sectors": [
     "medtech"
-   ]
-  },
-  {
-   "id": "f7cc47c9bfba",
-   "headline": "Ozempic Households Could Spend $500 Less a Year on Food \u2014 but Medicare Coverage of Weight-Loss Drugs Could 'Add Close to $18 Billion to the Deficit'",
-   "summary": "Oxford Economics says Medicare GLP-1 coverage could add $18 billion a year to the deficit by 2034 as households cut $500 from food bills.",
-   "url": "https://finnhub.io/api/news?id=937e2412aba0c88ef8332abda254c6868d8dfc18d246d9b06386d13d25454984",
-   "source": "Benzinga",
-   "published": "2026-12-01T12:30:10+00:00",
-   "tickers": [
-    "LLY",
-    "NVO"
-   ],
-   "tag": "GLP-1",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "c0ef8d72d8ed",
-   "headline": "Here's How Much a $1000 Investment in McKesson Made 10 Years Ago Would Be Worth Today",
-   "summary": "Why investing for the long run, especially if you buy certain popular stocks, could reap huge rewards.",
-   "url": "https://finnhub.io/api/news?id=3c63323df681ca959282cfb5444cc9df22cde138f8c8a38a25a30cb1376f16c9",
-   "source": "Yahoo",
-   "published": "2026-12-01T12:30:04+00:00",
-   "tickers": [
-    "MCK"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharmacy"
-   ]
-  },
-  {
-   "id": "0883dcc2ef2c",
-   "headline": "Johnson & Johnson announces ICOTYDE (icotrokinra) study met primary endpoint in first Crohn's disease data readout with nearly 70% of patients achieving clinical response at Week 12",
-   "summary": "Icotrokinra met secondary endpoints of clinical remission and endoscopic response at the highest dose tested, and was well tolerated, with no new safety concerns identified Findings build on long-term Phase 2b data in patients with\u2026",
-   "url": "https://www.prnewswire.com/news-releases/johnson--johnson-announces-icotyde-icotrokinra-study-met-primary-endpoint-in-first-crohns-disease-data-readout-with-nearly-70-of-patients-achieving-clinical-response-at-week-12-302953173.html",
-   "source": "PR Newswire",
-   "published": "2026-12-01T12:30:00+00:00",
-   "tickers": [
-    "JNJ"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "a38a17178ff2",
-   "headline": "Johnson & Johnson announces ICOTYDE (icotrokinra) study met primary endpoint in first Crohn's disease data readout with nearly 70% of patients achieving clinical response at Week 12",
-   "summary": "Johnson & Johnson (NYSE: JNJ) today announced positive topline results from the Phase 2b ICONIC-CD study investigating ICOTYDE (icotrokinra). These findings support the promise of a first-in-class targeted oral peptide that precisely\u2026",
-   "url": "https://finnhub.io/api/news?id=55640fbad80ef72d23375c5b50876e16e99616662c2f2084100ff029fad5112a",
-   "source": "Yahoo",
-   "published": "2026-12-01T12:30:00+00:00",
-   "tickers": [
-    "JNJ"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "c2141990ac66",
-   "headline": "Arrowhead Pharmaceuticals to Present New Data at the Upcoming World Congress of Insulin Resistance, Diabetes, and Cardiovascular Disease",
-   "summary": "PASADENA, Calif., December 01, 2026--Arrowhead Pharmaceuticals, Inc. (NASDAQ: ARWR) announced today that it will present new data on multiple programs in its cardiometabolic pipeline at this week\u2019s World Congress of Insulin Resistance,\u2026",
-   "url": "https://finnhub.io/api/news?id=65ddcb998126fcfd702e590f55d3dd4a22bda3dc46c23982c3910aa2a4469642",
-   "source": "Yahoo",
-   "published": "2026-12-01T12:30:00+00:00",
-   "tickers": [
-    "ARWR"
-   ],
-   "tag": "Policy",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "5c6c707a6935",
-   "headline": "This Sanofi Analyst Turns Bullish; Here Are Top 5 Upgrades For Tuesday",
-   "summary": "Analysts upgraded Cemex, CalciMedica, and more, with several price-target increases.",
-   "url": "https://finnhub.io/api/news?id=c3afc5274161b1ce103085146fd651a730153214ee33a6408ac931da33d45503",
-   "source": "Benzinga",
-   "published": "2026-12-01T12:28:47+00:00",
-   "tickers": [
-    "SNY",
-    "TEM"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "43a7f3e47b1d",
-   "headline": "Stifel Upgrades Tempus AI to Buy, Maintains Price Target to $80",
-   "summary": "Stifel analyst Daniel Arias upgrades Tempus AI (NASDAQ:TEM) from Hold to Buy and maintains the price target from $80 to $80.",
-   "url": "https://finnhub.io/api/news?id=37ad3210407ce6cdb8604a2aaa15849aa14cdd8c93a801a0abc6d74163e749b0",
-   "source": "Benzinga",
-   "published": "2026-12-01T12:23:44+00:00",
-   "tickers": [
-    "TEM"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "healthai"
-   ]
-  },
-  {
-   "id": "2a8dfb67c1d4",
-   "headline": "Neurocrine Biosciences (NASDAQ:NBIX): Strong Growth Meets a Technical Breakout Setup",
-   "summary": "NBIX pairs strong growth, high margins, and no debt with a technical breakout watch above 172.59. See the setup and risks.",
-   "url": "https://finnhub.io/api/news?id=acbef23a271a9d5180a95378d4c4fe50e98c7357862f0295b8a0acdafe4de428",
-   "source": "ChartMill",
-   "published": "2026-12-01T12:21:41+00:00",
-   "tickers": [
-    "NBIX"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
    ]
   }
  ]
