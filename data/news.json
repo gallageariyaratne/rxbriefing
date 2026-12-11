@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-11T11:32:37.797011+00:00",
+ "updated": "2026-12-11T11:47:40.666488+00:00",
  "quotes": {
   "ABBV": {
    "price": 293.04,
@@ -37,6 +37,10 @@
   "BDX": {
    "price": 205.3,
    "change_pct": -2.94
+  },
+  "BEAM": {
+   "price": 27.45,
+   "change_pct": -6.92
   },
   "BIIB": {
    "price": 301.41,
@@ -317,10 +321,6 @@
   "VEEV": {
    "price": 270.39,
    "change_pct": -2.11
-  },
-  "VKTX": {
-   "price": 40.39,
-   "change_pct": 15.57
   }
  },
  "tickers": {
@@ -953,6 +953,21 @@
    ]
   },
   {
+   "id": "50336e89dfc0",
+   "headline": "Niroda, a well-funded pain drugmaker, debuts with a plan to challenge Vertex",
+   "summary": "Formed by Clive Meanwell\u2019s firm Population Health Partners, the young biotech has multiple types of non-opioid drugs in development for acute and chronic forms of pain.",
+   "url": "https://www.biopharmadive.com/news/niroda-pain-sodium-ion-channels-clive-meanwell/876987/",
+   "source": "BioPharma Dive",
+   "published": "2026-12-11T11:30:00+00:00",
+   "tickers": [
+    "VRTX"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "d7342f4f304a",
    "headline": "Medtronic PLC (NYSE:MDT): An Undervalued Value Stock Backed by Strong Cash Flow",
    "summary": "Medtronic fits the Decent Value screen with a steep valuation discount, strong profitability, decent health and growth, and a 3.5% dividend.",
@@ -965,6 +980,21 @@
    "tag": "News",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "e6ecf4b5c805",
+   "headline": "Pfizer (NYSE:PFE) Dividend Quality: High Yield and Strong Profitability, With Sustainability Risks for Income Investors",
+   "summary": "Pfizer clears ChartMill\u2019s Best Dividend screen with a 5.38% yield and strong profitability, though a 242.8% payout ratio warrants monitoring.",
+   "url": "https://finnhub.io/api/news?id=0afb98b6c943641a05f952e400f61a1b4ae6636a58e574242f427ea2d6dce258",
+   "source": "ChartMill",
+   "published": "2026-12-11T10:30:51+00:00",
+   "tickers": [
+    "PFE"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -1211,6 +1241,7 @@
    "source": "Yahoo",
    "published": "2026-12-11T03:39:10+00:00",
    "tickers": [
+    "BEAM",
     "CRSP"
    ],
    "tag": "News",
@@ -38683,66 +38714,6 @@
    "tickers": [],
    "tag": "News",
    "sectors": []
-  },
-  {
-   "id": "9db58ab57002",
-   "headline": "Johnson & Johnson gets FDA green light for atrial fibrillation treatment platform",
-   "summary": "Johnson & Johnson has picked up FDA approval for its VARIPULSE Pro Platform.",
-   "url": "https://www.fiercebiotech.com/medtech/johnson-johnson-gets-fda-green-light-atrial-fibrillation-treatment-platform",
-   "source": "Fierce Biotech",
-   "published": "2026-12-01T11:45:22.447207+00:00",
-   "tickers": [
-    "JNJ"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "6be0dcc48ab4",
-   "headline": "Johnson & Johnson Announces New Manufacturing and R&D Investments as Part of its Unprecedented $55B U.S. Commitment",
-   "summary": "NEW BRUNSWICK, N.J., December 01, 2026--Johnson & Johnson (NYSE: JNJ) (the \"Company\") today announced more than $850 million in new investments across sites in California and Puerto Rico, advancing its $55 billion investment in United\u2026",
-   "url": "https://finnhub.io/api/news?id=cfb3fc24bf497301bf016276332c3e5917ff4bbc55876a94ce1d0dc76073ba58",
-   "source": "Yahoo",
-   "published": "2026-12-01T11:45:00+00:00",
-   "tickers": [
-    "JNJ"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "2cdf1addb559",
-   "headline": "Wolfe Research Upgrades Sanofi to Outperform, Announces $68 Price Target",
-   "summary": "Wolfe Research analyst Alexandria Hammond upgrades Sanofi (NASDAQ:SNY) from Peer Perform to Outperform and announces $68 price target.",
-   "url": "https://finnhub.io/api/news?id=10817491d62d3b7753fdfde4a92e309e07854d03fae9d98484086e6c4ddc5cba",
-   "source": "Benzinga",
-   "published": "2026-12-01T11:44:44+00:00",
-   "tickers": [
-    "SNY"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "ffaa893f5ef5",
-   "headline": "Elon Musk Just Helped Nancy Pelosi Make 2.87x Her Congressional Salary With One SpaceX Announcement",
-   "summary": "Nancy Pelosi is among the investors in Bloom Energy celebrating a higher share price Tuesday. Here's how Elon Musk helped.",
-   "url": "https://finnhub.io/api/news?id=05ca653a949257c2ce8b0cab4b35f7e697a4af84a44311b96847d66e3f6f8119",
-   "source": "Benzinga",
-   "published": "2026-12-01T11:34:57+00:00",
-   "tickers": [
-    "TEM"
-   ],
-   "tag": "News",
-   "sectors": [
-    "healthai"
-   ]
   }
  ]
 }
