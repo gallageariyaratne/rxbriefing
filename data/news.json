@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-11T03:02:46.470762+00:00",
+ "updated": "2026-12-11T03:17:51.184849+00:00",
  "quotes": {
   "A": {
    "price": 176.63,
@@ -198,6 +198,10 @@
    "price": 16.4,
    "change_pct": -3.59
   },
+  "LFST": {
+   "price": 14.38,
+   "change_pct": -1.37
+  },
   "LH": {
    "price": 378.08,
    "change_pct": -2.15
@@ -317,10 +321,6 @@
   "UNH": {
    "price": 346.02,
    "change_pct": -3.8
-  },
-  "VEEV": {
-   "price": 270.39,
-   "change_pct": -2.11
   }
  },
  "tickers": {
@@ -2328,7 +2328,8 @@
    "source": "Yahoo",
    "published": "2026-12-10T16:33:00+00:00",
    "tickers": [
-    "ENSG"
+    "ENSG",
+    "LFST"
    ],
    "tag": "M&A",
    "sectors": [
