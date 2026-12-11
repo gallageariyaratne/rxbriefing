@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-11T07:02:47.245744+00:00",
+ "updated": "2026-12-11T07:17:42.319256+00:00",
  "quotes": {
   "A": {
    "price": 176.63,
@@ -129,6 +129,10 @@
   "HALO": {
    "price": 100.88,
    "change_pct": -1.07
+  },
+  "HCA": {
+   "price": 477.13,
+   "change_pct": 0.23
   },
   "HIMS": {
    "price": 13.32,
@@ -317,10 +321,6 @@
   "WAT": {
    "price": 456.23,
    "change_pct": -4.01
-  },
-  "WAY": {
-   "price": 27.18,
-   "change_pct": -3.24
   }
  },
  "tickers": {
@@ -1095,6 +1095,7 @@
    "source": "SeekingAlpha",
    "published": "2026-12-11T01:05:48+00:00",
    "tickers": [
+    "HCA",
     "LLY",
     "RMD",
     "ZTS"
@@ -39176,21 +39177,6 @@
     "NVS"
    ],
    "tag": "Policy",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "d2c395b473e6",
-   "headline": "Did Leadership Reset Just Shift BioNTech (BNTX) Investment Narrative?",
-   "summary": "BioNTech has confirmed a major leadership overhaul, with co founders Ugur Sahin and Ozlem Tureci ending executive roles in November 2026 and oncology specialist Hesham Ahmed Abdullah set to become President, Chief Research & Development\u2026",
-   "url": "https://finnhub.io/api/news?id=8d20fe6dc982d909c0e87a74797674c26fb8b9cada50301fd236c50931e509ad",
-   "source": "Yahoo",
-   "published": "2026-12-01T07:07:03+00:00",
-   "tickers": [
-    "BNTX"
-   ],
-   "tag": "News",
    "sectors": [
     "pharma"
    ]
