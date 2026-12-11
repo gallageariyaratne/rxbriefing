@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-11T00:47:41.488380+00:00",
+ "updated": "2026-12-11T01:02:59.981799+00:00",
  "quotes": {
   "A": {
    "price": 176.63,
@@ -97,6 +97,10 @@
   "DHR": {
    "price": 222.15,
    "change_pct": -3.69
+  },
+  "DNLI": {
+   "price": 22.46,
+   "change_pct": -2.01
   },
   "ELV": {
    "price": 377.63,
@@ -277,10 +281,6 @@
   "TMO": {
    "price": 673.88,
    "change_pct": -3.23
-  },
-  "TRXB": {
-   "price": 20.47,
-   "change_pct": 3.12
   },
   "UHS": {
    "price": 178.3,
@@ -994,6 +994,22 @@
    ]
   },
   {
+   "id": "39b20480ff51",
+   "headline": "Moderna Has Soared This Year. Its President Just Sold $220 Million in Stock.",
+   "summary": "Moderna President Stephen Hoge unloads 917,341 shares through a same-day exercise-and-sell of stock options under a prearranged trading plan.",
+   "url": "https://finnhub.io/api/news?id=fd454b58607d392363bb3549345f2d6987aaf94434bae86ca3ff399e449947ac",
+   "source": "Yahoo",
+   "published": "2026-12-10T22:51:00+00:00",
+   "tickers": [
+    "MRK",
+    "MRNA"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "584d4dd209f6",
    "headline": "Quest Diagnostics Expands Access to Lab Results and Patient Scheduling Through ChatGPT",
    "summary": "SECAUCUS, N.J., Dec. 10, 2026 /PRNewswire/ -- Through a collaboration with OpenAI, Quest Diagnostics (NYSE: DGX) is now empowering people in the United States to choose to connect their Quest lab data to Health in ChatGPT. They can also\u2026",
@@ -1051,6 +1067,21 @@
    "tag": "Analyst",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "cd6f53e483f0",
+   "headline": "HIMS Stock Sinks After Analyst Warns Of Near-Term Share Losses To Telehealth Rival Ro",
+   "summary": "Bank of America lowered its price target on Hims & Hers Health to $17 from $21 while maintaining a \u2018Neutral\u2019 rating.",
+   "url": "https://finnhub.io/api/news?id=3a5c4dbaa67d386a20ed2275b0912ecb351e46b4f78c027e5c8c8229bf1f23e5",
+   "source": "Yahoo",
+   "published": "2026-12-10T22:10:29+00:00",
+   "tickers": [
+    "HIMS"
+   ],
+   "tag": "Analyst",
+   "sectors": [
+    "healthit"
    ]
   },
   {
@@ -1167,6 +1198,21 @@
    "published": "2026-12-10T21:45:02+00:00",
    "tickers": [
     "JNJ"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "07c97d727e1f",
+   "headline": "Eli Lilly (LLY) Stock Moves -2.68%: What You Should Know",
+   "summary": "Eli Lilly (LLY) closed the most recent trading day at $1, moving 2.68% from the previous trading session.",
+   "url": "https://finnhub.io/api/news?id=e353e577bda33830c627910f3528cf47eae33410c27fb087ba6d523111763b44",
+   "source": "Yahoo",
+   "published": "2026-12-10T21:45:02+00:00",
+   "tickers": [
+    "LLY"
    ],
    "tag": "News",
    "sectors": [
@@ -1835,6 +1881,21 @@
    ]
   },
   {
+   "id": "b56dc65226c1",
+   "headline": "European Equities Traded in the US as American Depositary Receipts Tumble in Thursday Trading",
+   "summary": "European equities traded in the US as American depositary receipts were tumbling lower late Thursday",
+   "url": "https://finnhub.io/api/news?id=ebc5b08d642fbb9ddd085ad834149613976be8b334347d0d2b4c982567f9a537",
+   "source": "Yahoo",
+   "published": "2026-12-10T16:40:06+00:00",
+   "tickers": [
+    "SNY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "7a760fb90455",
    "headline": "Was Regeneron Stock's Run Hiding In Plain Sight?",
    "summary": "Regeneron Pharmaceuticals shares returned about 50% between December 8, 2025 and December 9, 2026, against about 7% for the S&P 500, both with dividends included. Much of the run turned out to be about Dupixent, a drug for allergic\u2026",
@@ -1842,7 +1903,8 @@
    "source": "Yahoo",
    "published": "2026-12-10T16:39:35+00:00",
    "tickers": [
-    "REGN"
+    "REGN",
+    "SNY"
    ],
    "tag": "News",
    "sectors": [
@@ -2839,7 +2901,8 @@
    "source": "Yahoo",
    "published": "2026-12-10T14:29:00+00:00",
    "tickers": [
-    "REGN"
+    "REGN",
+    "SNY"
    ],
    "tag": "News",
    "sectors": [
@@ -3011,7 +3074,8 @@
    "published": "2026-12-10T13:52:00+00:00",
    "tickers": [
     "ABBV",
-    "CYTK"
+    "CYTK",
+    "DNLI"
    ],
    "tag": "Analyst",
    "sectors": [
