@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-11T12:02:57.978633+00:00",
+ "updated": "2026-12-11T12:17:47.052536+00:00",
  "quotes": {
   "ABBV": {
    "price": 293.04,
@@ -61,10 +61,6 @@
   "CI": {
    "price": 265.29,
    "change_pct": -1.08
-  },
-  "CLDX": {
-   "price": 28.06,
-   "change_pct": -0.21
   },
   "CNC": {
    "price": 61.85,
@@ -173,10 +169,6 @@
   "INSM": {
    "price": 170.4,
    "change_pct": 0.08
-  },
-  "IQV": {
-   "price": 254.99,
-   "change_pct": -2.19
   },
   "ISRG": {
    "price": 395.64,
@@ -321,6 +313,14 @@
   "VRTX": {
    "price": 524.58,
    "change_pct": -3.05
+  },
+  "WAT": {
+   "price": 456.23,
+   "change_pct": -4.01
+  },
+  "WAY": {
+   "price": 27.18,
+   "change_pct": -3.24
   }
  },
  "tickers": {
@@ -938,6 +938,17 @@
  },
  "stories": [
   {
+   "id": "1b7a665d850f",
+   "headline": "This week in charts: the year in biotech M&A and IPOs",
+   "summary": "Spending on company acquisitions surged to seven-year highs in 2026, even with a second-half slowdown. Meanwhile, patience paid off for the startups who waited out the sector\u2019s downturn.",
+   "url": "https://www.biopharmadive.com/news/biotech-charts-2026-deals-ipos-mergers-acquisitions/876598/",
+   "source": "BioPharma Dive",
+   "published": "2026-12-11T12:00:00+00:00",
+   "tickers": [],
+   "tag": "News",
+   "sectors": []
+  },
+  {
    "id": "fea17f51c737",
    "headline": "STAT+: Niroda Therapeutics launches with $195 million to rival Vertex\u2019s Journavx with new pain drugs",
    "summary": "Niroda Therapeutics, a biotech looking to develop non-opioid forms of pain relief, launched on Friday",
@@ -965,6 +976,21 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "0c890b4d15ef",
+   "headline": "Is HCA Healthcare Stock Increasing Your Market Risk?",
+   "summary": "Today's big story: Why Love The Yo-Yo Economy.",
+   "url": "https://finnhub.io/api/news?id=57f1d14184d33b6adfd772acee9eaa218da447b4d17908879406829b4692794e",
+   "source": "Yahoo",
+   "published": "2026-12-11T11:27:46+00:00",
+   "tickers": [
+    "HCA"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
    ]
   },
   {
@@ -1277,6 +1303,21 @@
    "tag": "News",
    "sectors": [
     "healthit"
+   ]
+  },
+  {
+   "id": "9d9db4e0511b",
+   "headline": "Tempus AI (TEM) Investors Shrug Off New Launch. Here\u2019s What Happened",
+   "summary": "Tempus AI (NASDAQ:TEM) is one of the 10 Stocks Bearing the Brunt of Wall Street\u2019s Sell-Off. Tempus AI dropped its share price by 12.37 percent on Thursday to close at $54.55 apiece as investors appeared to sell on the news of a new\u2026",
+   "url": "https://finnhub.io/api/news?id=25d66fced3e7d65d09a40e34ce547a1479873db612c564c290e11a30f442bda7",
+   "source": "Yahoo",
+   "published": "2026-12-11T02:58:43+00:00",
+   "tickers": [
+    "TEM"
+   ],
+   "tag": "Health AI",
+   "sectors": [
+    "healthai"
    ]
   },
   {
@@ -38594,21 +38635,6 @@
    "tag": "News",
    "sectors": [
     "biotech"
-   ]
-  },
-  {
-   "id": "d80eb95bd52b",
-   "headline": "Hims & Hers (HIMS): A Short-Squeeze Candidate With a Growing but Costly GLP-1 Business",
-   "summary": "We just published the list of the 10 Stocks That Will Go To The Moon in 2027, and Hims & Hers Health ranked 8th on this list Wall Street has just had one of its wildest weeks of the year. A sell-off last week pushed the main indexes into\u2026",
-   "url": "https://finnhub.io/api/news?id=9b4cf71478d6441d63f7b28bfc07d94118a1be834f0c0f25cb5fc10c5cb4ea9e",
-   "source": "Yahoo",
-   "published": "2026-12-01T12:07:07+00:00",
-   "tickers": [
-    "HIMS"
-   ],
-   "tag": "GLP-1",
-   "sectors": [
-    "healthit"
    ]
   }
  ]
