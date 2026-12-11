@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-11T22:47:32.038323+00:00",
+ "updated": "2026-12-11T23:02:50.875731+00:00",
  "quotes": {
   "ABBV": {
    "price": 290.78,
@@ -82,6 +82,10 @@
    "price": 222.37,
    "change_pct": 0.1
   },
+  "DVA": {
+   "price": 160.51,
+   "change_pct": 0.01
+  },
   "DXCM": {
    "price": 77.64,
    "change_pct": 2.05
@@ -133,6 +137,10 @@
   "IDXX": {
    "price": 710.58,
    "change_pct": 0.42
+  },
+  "IHI": {
+   "price": 55.57,
+   "change_pct": 1.57
   },
   "ILMN": {
    "price": 198.65,
@@ -906,6 +914,32 @@
  },
  "stories": [
   {
+   "id": "c9e7c3189784",
+   "headline": "At IHI Forum, AI's promise takes center stage alongside the human side of healthcare",
+   "summary": "The event drew over 2,300 people from 25 countries to Phoenix, featuring sessions on healthcare costs, AI and an excursion to ASU's AI Cloud Innovation Center.",
+   "url": "https://www.fiercehealthcare.com/providers/ihi-forum-ai-aging-take-center-stage-annual-gathering",
+   "source": "Fierce Healthcare",
+   "published": "2026-12-11T23:00:32.564830+00:00",
+   "tickers": [
+    "IHI"
+   ],
+   "tag": "Health AI",
+   "sectors": [
+    "etf"
+   ]
+  },
+  {
+   "id": "45f450f07e1e",
+   "headline": "CMS delays rule restricting gender-affirming care for minors at hospitals by one year",
+   "summary": "CMS delayed by one year a final rule that would bar Medicare- and Medicaid-certified hospitals from providing gender-affirming care to minors.",
+   "url": "https://www.fiercehealthcare.com/providers/hhs-promises-its-final-rule-barring-pediatric-gender-care-providers-medicare-still-coming",
+   "source": "Fierce Healthcare",
+   "published": "2026-12-11T23:00:32.558436+00:00",
+   "tickers": [],
+   "tag": "Policy",
+   "sectors": []
+  },
+  {
    "id": "9b32fcad8788",
    "headline": "FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency",
    "summary": "The FDA approved Kindosys (sodium dichloroacetate) to treat primary pyruvate dehydrogenase complex deficiency (PDCD), as the first therapy approved for this rare, life-threatening disease.",
@@ -929,6 +963,21 @@
    "tag": "FDA",
    "sectors": [
     "biotech"
+   ]
+  },
+  {
+   "id": "b2463a936b27",
+   "headline": "Eli Lilly and Company Wins FDA Approval for Foundayo Pill to Treat Type 2 Diabetes",
+   "summary": "Eli Lilly and Company (LLY) on Friday said the US Food and Drug Administration approved Foundayo, or",
+   "url": "https://finnhub.io/api/news?id=d69f03e262601e1c20be1abf764c4bb647e4b1b5f2c6724c50c292441a0db3c9",
+   "source": "Yahoo",
+   "published": "2026-12-11T21:33:48+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -1015,6 +1064,21 @@
    ]
   },
   {
+   "id": "074cbf7b05f1",
+   "headline": "FDA approves Lilly's Foundayo (orforglipron), a once-daily GLP-1 pill, for adults with type 2 diabetes",
+   "summary": "Eli Lilly and Company (NYSE: LLY), the maker of Mounjaro (tirzepatide) and Zepbound (tirzepatide), today announced the U.S. Food and Drug Administration (FDA) approved Foundayo (orforglipron), a once-daily GLP-1 pill taken with no\u2026",
+   "url": "https://finnhub.io/api/news?id=87a657a8ef549864e0b9a52fb478072235ad999f04593c232c3e43bf8642df1c",
+   "source": "Yahoo",
+   "published": "2026-12-11T20:44:00+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "51684c25050a",
    "headline": "What Is AbbVie (ABBV) Getting From Its New AI Drug Discovery Partnership?",
    "summary": "AbbVie (NYSE: ABBV) is partnering with Latent Labs to apply advanced AI models to de novo drug design across key therapeutic areas. The collaboration gives AbbVie exclusive access to Latent Labs' AI platforms, including the Latent-X3\u2026",
@@ -1027,6 +1091,21 @@
    "tag": "FDA",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "4bac3b43401d",
+   "headline": "If You Invested $10,000 Alongside Warren Buffett in DaVita 15 Years Ago, You\u2019d Have This Much Today",
+   "summary": "DaVita has quietly shrunk its share count while Berkshire holds its stake steady, yet the balance sheet tells a harsher story. Does the long-term payoff beat the market, or do insurers and debt threaten to erase the gains?",
+   "url": "https://finnhub.io/api/news?id=ee2981bfa398481084e69396b5ebcfac07cf3b6ecd92f41940bb4588750bec21",
+   "source": "Yahoo",
+   "published": "2026-12-11T20:18:40+00:00",
+   "tickers": [
+    "DVA"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
    ]
   },
   {
@@ -38252,36 +38331,6 @@
     "TECH"
    ],
    "tag": "News",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "d19ea19a20ae",
-   "headline": "Boston Scientific Corporation Completes Offerings of Senior Notes",
-   "summary": "",
-   "url": "https://finnhub.io/api/news?id=e89734a75b3876a4a32b25c994ff9d6ef8dc5c3a56a317fdfb2f233529eaca02",
-   "source": "Fintel",
-   "published": "2026-12-01T22:59:45+00:00",
-   "tickers": [
-    "BSX"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "c2f2cd71c214",
-   "headline": "Rocket Companies Set to Join S&P 500",
-   "summary": "Rocket Companies Inc. (NYSE: RKT) will replace Bio-Techne Corp. (NASD: TECH) in the S&P 500 effective prior to the opening of trading on Friday, December 4. Merck KGaA is acquiring Bio-Techne in a deal expected to be completed soon,\u2026",
-   "url": "https://finnhub.io/api/news?id=1e47a89e31e1563070f555a4d3519250af9e0d12afd6b3eb44af4ad77aa7af65",
-   "source": "Yahoo",
-   "published": "2026-12-01T22:47:00+00:00",
-   "tickers": [
-    "TECH"
-   ],
-   "tag": "M&A",
    "sectors": [
     "tools"
    ]
