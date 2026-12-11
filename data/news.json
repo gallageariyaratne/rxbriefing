@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-11T22:17:29.196772+00:00",
+ "updated": "2026-12-11T22:32:41.178866+00:00",
  "quotes": {
   "ABBV": {
    "price": 290.78,
@@ -29,6 +29,10 @@
   "BIIB": {
    "price": 301.84,
    "change_pct": 0.14
+  },
+  "BMRN": {
+   "price": 68.09,
+   "change_pct": 2.21
   },
   "BMY": {
    "price": 59.9,
@@ -902,6 +906,21 @@
  },
  "stories": [
   {
+   "id": "6cfd9fcade3a",
+   "headline": "BioMarin's POMBILITI\u00ae (cipaglucosidase alfa-atga) + OPFOLDA\u00ae (miglustat) Receive U.S. Food and Drug Administration Approval to Expand Treatment to Adolescents 12 Years of Age and Older With Late-Onset Pompe Disease",
+   "summary": "Approval builds on the breadth of established efficacy and safety of POMBILITI + OPFOLDA in adults, supported by pharmacokinetic and safety results from adolescents in the Phase 3 ZIP study SAN RAFAEL, Calif., Dec. 11, 2026 /PRNewswire/\u2026",
+   "url": "https://www.prnewswire.com/news-releases/biomarins-pombiliti-cipaglucosidase-alfa-atga--opfolda-miglustat-receive-us-food-and-drug-administration-approval-to-expand-treatment-to-adolescents-12-years-of-age-and-older-with-late-onset-pompe-disease-302964904.html",
+   "source": "PR Newswire",
+   "published": "2026-12-11T22:15:00+00:00",
+   "tickers": [
+    "BMRN"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "415ed1b3655b",
    "headline": "Weekly Rundown: ChatGPT integrates with Quest Diagnostics, Labcorp; Atlantic Health cuts call wait times in half with Hyro's AI",
    "summary": "The latest news from Zocdoc, OpenAI, Quest Diagnostics, Labcorp, Atlantic Health, Hyro and more.",
@@ -934,6 +953,21 @@
    "summary": "WOONSOCKET, R.I., Dec. 11, 2026 /PRNewswire/ -- CVS Health\u00ae (NYSE: CVS) is working with Ronald McDonald House\u00ae Global to again support families during their children's medical journeys over the holiday season. On December 8, the company\u2026",
    "url": "https://www.prnewswire.com/news-releases/cvs-health-marks-one-year-of-collaboration-with-ronald-mcdonald-house-with-holiday-celebration-for-dallas-families-302964865.html",
    "source": "PR Newswire",
+   "published": "2026-12-11T20:47:00+00:00",
+   "tickers": [
+    "CVS"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
+   "id": "70ea02b8f790",
+   "headline": "CVS Health marks one year of collaboration with Ronald McDonald House with holiday celebration for Dallas families",
+   "summary": "CVS Health\u00ae (NYSE: CVS) is working with Ronald McDonald House\u00ae Global to again support families during their children's medical journeys over the holiday season. On December 8, the company hosted a \"Wrapped in Joy\" celebration at Ronald\u2026",
+   "url": "https://finnhub.io/api/news?id=0f069c52fedbd5c09af0b4de75169a8f89aad60df076985d1dae16e808f1ab57",
+   "source": "Yahoo",
    "published": "2026-12-11T20:47:00+00:00",
    "tickers": [
     "CVS"
@@ -1576,10 +1610,12 @@
    "published": "2026-12-11T16:20:31+00:00",
    "tickers": [
     "BEAM",
+    "BMY",
     "CRSP",
     "KRYS",
     "NTLA",
-    "REGN"
+    "REGN",
+    "VRTX"
    ],
    "tag": "News",
    "sectors": [
@@ -38234,36 +38270,6 @@
    "tickers": [],
    "tag": "FDA",
    "sectors": []
-  },
-  {
-   "id": "39a2052f3315",
-   "headline": "Tenet Healthcare: 3 Key Takeaways for Long-Term Investors",
-   "summary": "Cost discipline and high-acuity surgery are insulating margins even as insurance coverage shifts reshape the broader healthcare landscape.",
-   "url": "https://finnhub.io/api/news?id=acbfc681a95751cf69fc89ea973714ff69ab2d8502b7bd417e60331112dad171",
-   "source": "Yahoo",
-   "published": "2026-12-01T22:22:31+00:00",
-   "tickers": [
-    "THC"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "8a58d9ce8232",
-   "headline": "Viking Therapeutics Now Has an Injection and a Pill in Phase 3. Is the Stock a Buy Near Its 52-Week Low?",
-   "summary": "A lot depends on medium-term sales projections for Viking\u2019s leading candidate.",
-   "url": "https://finnhub.io/api/news?id=4a7f2cee63201b389cf95b985581eb3232b74673a076fc5364636791f6c55dd4",
-   "source": "Yahoo",
-   "published": "2026-12-01T22:20:02+00:00",
-   "tickers": [
-    "VKTX"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "biotech"
-   ]
   }
  ]
 }
