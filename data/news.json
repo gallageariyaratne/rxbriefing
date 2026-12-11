@@ -1,11 +1,7 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-11T11:02:43.622343+00:00",
+ "updated": "2026-12-11T11:17:33.044653+00:00",
  "quotes": {
-  "A": {
-   "price": 176.63,
-   "change_pct": -3.34
-  },
   "ABBV": {
    "price": 293.04,
    "change_pct": 0.51
@@ -321,6 +317,10 @@
   "VEEV": {
    "price": 270.39,
    "change_pct": -2.11
+  },
+  "VKTX": {
+   "price": 40.39,
+   "change_pct": 15.57
   }
  },
  "tickers": {
@@ -937,6 +937,21 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "d7342f4f304a",
+   "headline": "Medtronic PLC (NYSE:MDT): An Undervalued Value Stock Backed by Strong Cash Flow",
+   "summary": "Medtronic fits the Decent Value screen with a steep valuation discount, strong profitability, decent health and growth, and a 3.5% dividend.",
+   "url": "https://finnhub.io/api/news?id=56a414f83cf1d06103f11c1fd7723da52869a437de39f478716e932a9fc736ab",
+   "source": "ChartMill",
+   "published": "2026-12-11T10:40:42+00:00",
+   "tickers": [
+    "MDT"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
+   ]
+  },
   {
    "id": "609893a25663",
    "headline": "These 9 crowded \u2019quality havens\u2019 are exposed to a bond rotation: BofA\u2019s Hartnett",
@@ -38847,32 +38862,6 @@
    "tag": "News",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "4b1dd632defa",
-   "headline": "The GLP-1 Bridge program has an awareness problem, survey finds",
-   "summary": "The GLP-1 Bridge program offers a path to coverage for seniors, but many still are unaware that it's available, according to a new survey.",
-   "url": "https://www.fiercehealthcare.com/regulatory/glp-1-bridge-program-has-awareness-problem-survey-finds",
-   "source": "Fierce Healthcare",
-   "published": "2026-12-01T11:15:21.516399+00:00",
-   "tickers": [],
-   "tag": "GLP-1",
-   "sectors": []
-  },
-  {
-   "id": "8172e65e03d8",
-   "headline": "JP Morgan Maintains Overweight on Guardant Health, Lowers Price Target to $190",
-   "summary": "JP Morgan analyst Casey Woodring maintains Guardant Health (NASDAQ:GH) with a Overweight and lowers the price target from $195 to $190.",
-   "url": "https://finnhub.io/api/news?id=0b3d33066bdf18b76075324b54965b7121897438bbf98a14f8e60e7e852d233f",
-   "source": "Benzinga",
-   "published": "2026-12-01T11:10:47+00:00",
-   "tickers": [
-    "GH"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "tools"
    ]
   }
  ]
