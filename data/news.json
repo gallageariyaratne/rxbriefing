@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-11T22:02:42.463847+00:00",
+ "updated": "2026-12-11T22:17:29.196772+00:00",
  "quotes": {
   "ABBV": {
    "price": 290.78,
@@ -154,6 +154,10 @@
    "price": 258.48,
    "change_pct": 0.5
   },
+  "KRYS": {
+   "price": 353.03,
+   "change_pct": 0.46
+  },
   "LH": {
    "price": 377.94,
    "change_pct": -0.04
@@ -177,6 +181,10 @@
   "MRNA": {
    "price": 235.11,
    "change_pct": -1.5
+  },
+  "NTLA": {
+   "price": 9.95,
+   "change_pct": -0.3
   },
   "NVO": {
    "price": 40.67,
@@ -962,6 +970,21 @@
    ]
   },
   {
+   "id": "51684c25050a",
+   "headline": "What Is AbbVie (ABBV) Getting From Its New AI Drug Discovery Partnership?",
+   "summary": "AbbVie (NYSE: ABBV) is partnering with Latent Labs to apply advanced AI models to de novo drug design across key therapeutic areas. The collaboration gives AbbVie exclusive access to Latent Labs' AI platforms, including the Latent-X3\u2026",
+   "url": "https://finnhub.io/api/news?id=24b7ece9534a2fdb54ebfa767b94cfcac449d8cfe342dae94c59910ca65332fe",
+   "source": "Yahoo",
+   "published": "2026-12-11T20:21:00+00:00",
+   "tickers": [
+    "ABBV"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "dcc9b4888043",
    "headline": "Beyond Treatment: A New Approach to Chronic Disease Management",
    "summary": "Medication is only part of the equation. Managing chronic disease takes treatment, education, lifestyle changes and ongoing support.",
@@ -1553,7 +1576,10 @@
    "published": "2026-12-11T16:20:31+00:00",
    "tickers": [
     "BEAM",
-    "CRSP"
+    "CRSP",
+    "KRYS",
+    "NTLA",
+    "REGN"
    ],
    "tag": "News",
    "sectors": [
@@ -38237,52 +38263,6 @@
    "tag": "Clinical",
    "sectors": [
     "biotech"
-   ]
-  },
-  {
-   "id": "31c0196f2f6a",
-   "headline": "Hancock Whitney And 2 High Growth Stocks To Watch",
-   "summary": "South Korea\u2019s record semiconductor exports and the very large jump in chip shipments show how much money is now chasing data, AI and high-end computing. That kind of spending often flows to companies that can grow earnings quickly while\u2026",
-   "url": "https://finnhub.io/api/news?id=9349ca21ce6fd8fa7f171fb03997e1dd1e188e5bdd7e91f0f1bba4fbdfd113e9",
-   "source": "Yahoo",
-   "published": "2026-12-01T22:10:39+00:00",
-   "tickers": [
-    "SMMT"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "d8feee920cda",
-   "headline": "HealthEquity surges on earnings beat and raised outlook",
-   "summary": "Investing.com -- Healthequity Inc (NASDAQ:HQY) shares jumped 2.4% in after-hours trading Tuesday after the health savings account custodian reported third quarter results that topped analyst estimates and raised its full-year guidance.",
-   "url": "https://finnhub.io/api/news?id=5fa9b4accb6711bc639ccdb5f0f7f7833f162f541de754909e32e023a38e6f12",
-   "source": "Yahoo",
-   "published": "2026-12-01T22:06:29+00:00",
-   "tickers": [
-    "HQY"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "healthit"
-   ]
-  },
-  {
-   "id": "c4df2335d16e",
-   "headline": "2 Beaten-Down Stocks to Buy in December and Hold for 10 Years",
-   "summary": "Intuitive Surgical and Novo Nordisk have the tools to prove the market wrong.",
-   "url": "https://finnhub.io/api/news?id=8d691d47dd5a5e8ee05d16a5cea27f3edc13a7d39b67cf0f1c212e882c5f0a80",
-   "source": "Yahoo",
-   "published": "2026-12-01T22:05:01+00:00",
-   "tickers": [
-    "ISRG",
-    "NVO"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "medtech"
    ]
   }
  ]
