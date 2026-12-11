@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-11T02:32:50.618226+00:00",
+ "updated": "2026-12-11T02:47:33.616222+00:00",
  "quotes": {
   "A": {
    "price": 176.63,
@@ -270,6 +270,10 @@
    "price": 181.04,
    "change_pct": -2.32
   },
+  "SMMT": {
+   "price": 24.77,
+   "change_pct": -3.62
+  },
   "SNY": {
    "price": 52.22,
    "change_pct": -3.24
@@ -317,10 +321,6 @@
   "WAT": {
    "price": 456.23,
    "change_pct": -4.01
-  },
-  "WAY": {
-   "price": 27.18,
-   "change_pct": -3.24
   }
  },
  "tickers": {
@@ -938,6 +938,21 @@
  },
  "stories": [
   {
+   "id": "894631779fa8",
+   "headline": "Why Glaukos Stock Bumped Higher on a Lousy Thursday for the Market",
+   "summary": "The eyecare-focused company had good news to report about a flagship product.",
+   "url": "https://finnhub.io/api/news?id=89d0e63736730abb62e65da23c1298ca97ab540c267aa6a4d9009843908e319c",
+   "source": "Yahoo",
+   "published": "2026-12-11T01:30:43+00:00",
+   "tickers": [
+    "GKOS"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
    "id": "c60fa21455ef",
    "headline": "VKTX Stock Cools Overnight After AbbVie Buyout Buzz Fuels Rally: Retail Bulls Brush Off Director\u2019s $3M Sale Plan",
    "summary": "Retail bulls largely shrugged off the proposed sale after he adopted the trading plan on Sept. 4, 97 days before the filing.",
@@ -965,6 +980,21 @@
    "tag": "News",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "c3fa8f15d68d",
+   "headline": "Charles River Laboratories International, Inc. Completes Offering of Convertible Senior Notes",
+   "summary": "",
+   "url": "https://finnhub.io/api/news?id=be18668ed21d070528b3e8b4d14f4214651aa1622212b54191cb1a61d46de4f7",
+   "source": "Fintel",
+   "published": "2026-12-11T01:08:39+00:00",
+   "tickers": [
+    "CRL"
+   ],
+   "tag": "Financing",
+   "sectors": [
+    "tools"
    ]
   },
   {
@@ -3335,7 +3365,8 @@
    "source": "Yahoo",
    "published": "2026-12-10T13:52:00+00:00",
    "tickers": [
-    "MRK"
+    "MRK",
+    "SMMT"
    ],
    "tag": "News",
    "sectors": [
@@ -39202,26 +39233,6 @@
    "tag": "Clinical",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "4edb3a0f06d0",
-   "headline": "Recursion Pharmaceuticals (RXRX) is Getting a Double Boost From Analysts, Investors",
-   "summary": "Recursion Pharmaceuticals Inc. (NASDAQ:RXRX) is one of the 10 Stocks Delivering Eye-Popping Gains. Recursion Pharmaceuticals climbed by 12.18 percent on Monday to end at $3.04, as growing institutional interest in the biotech company\u2026",
-   "url": "https://finnhub.io/api/news?id=1eeda8da00619367cdf95842dcceebb23755f9e772a551c9b5fcbee92951df8d",
-   "source": "Yahoo",
-   "published": "2026-12-01T02:40:33+00:00",
-   "tickers": [
-    "BEAM",
-    "CRSP",
-    "NTRA",
-    "RXRX",
-    "TEM",
-    "TWST"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "healthai"
    ]
   }
  ]
