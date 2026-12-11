@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-11T12:47:49.993947+00:00",
+ "updated": "2026-12-11T13:03:06.938759+00:00",
  "quotes": {
   "ABBV": {
    "price": 293.04,
@@ -138,10 +138,6 @@
    "price": 13.32,
    "change_pct": -6.2
   },
-  "HSIC": {
-   "price": 84.92,
-   "change_pct": -1.46
-  },
   "HUM": {
    "price": 425.25,
    "change_pct": 0.29
@@ -165,6 +161,10 @@
   "INSM": {
    "price": 170.4,
    "change_pct": 0.08
+  },
+  "IONS": {
+   "price": 28.94,
+   "change_pct": -2.43
   },
   "ISRG": {
    "price": 395.64,
@@ -938,6 +938,17 @@
  },
  "stories": [
   {
+   "id": "e03fa90878b3",
+   "headline": "CMS delays consequential rule on trans youth care",
+   "summary": "CMS will delay a final rule requiring most hospitals to end certain gender-affirming care procedures for minors. The new deadline is Dec. 31, 2027.",
+   "url": "https://www.statnews.com/2026/12/11/health-news-cms-delays-consequential-medicaid-rule-on-trans-youth-care/?utm_campaign=rss",
+   "source": "STAT",
+   "published": "2026-12-11T12:47:37+00:00",
+   "tickers": [],
+   "tag": "Policy",
+   "sectors": []
+  },
+  {
    "id": "1b7a665d850f",
    "headline": "This week in charts: the year in biotech M&A and IPOs",
    "summary": "Spending on company acquisitions surged to seven-year highs in 2026, even with a second-half slowdown. Meanwhile, patience paid off for the startups who waited out the sector\u2019s downturn.",
@@ -947,6 +958,21 @@
    "tickers": [],
    "tag": "News",
    "sectors": []
+  },
+  {
+   "id": "d50071879f1d",
+   "headline": "Biocytogen Enters into a Multi-Antibody Binder License Agreement with Sanofi",
+   "summary": "BEIJING, December 11, 2026--Biocytogen Pharmaceuticals (Beijing) Co., Ltd. (\"Biocytogen\"; SSE: 688796; HKEX: 02315) today announced that it has entered into a multi-binder license agreement with Sanofi for advancing fully human antibodies\u2026",
+   "url": "https://finnhub.io/api/news?id=d951103cee44121a6dfe641ad969b0f7e28828d91374379aa71658c204c3218f",
+   "source": "Yahoo",
+   "published": "2026-12-11T12:00:00+00:00",
+   "tickers": [
+    "SNY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
   },
   {
    "id": "6dd8019b5cc8",
@@ -1069,6 +1095,66 @@
    ]
   },
   {
+   "id": "2c1d5a2aa209",
+   "headline": "Is Ionis Pharmaceuticals (IONS) Undervalued Following Its Phase 3 FUS ALS Trial Win?",
+   "summary": "Ionis Pharmaceuticals (IONS) is in focus after reporting positive Phase 3 results for ulefnersen in people with FUS-ALS, a rare genetic form of amyotrophic lateral sclerosis. The data highlight meaningful survival and functional benefits.\u2026",
+   "url": "https://finnhub.io/api/news?id=94e672b17474a195c5e535751af4b4a4600f81f8f645424622cac9c50831f43c",
+   "source": "Yahoo",
+   "published": "2026-12-11T11:12:29+00:00",
+   "tickers": [
+    "IONS"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
+   "id": "9c760044df3f",
+   "headline": "Alnylam's $1.9 Billion Tax Gain Makes It Look Cheap",
+   "summary": "Alnylam Pharmaceuticals has turned into a business that makes money. It lost money on its operations every year from 2012 through 2024, yet in the four quarters through September it earned close to $1 billion from them. That changes how\u2026",
+   "url": "https://finnhub.io/api/news?id=a84d6506f90b12daed3b215f77687d2d16cfc5903c6e4951192a83d5ccf32600",
+   "source": "Yahoo",
+   "published": "2026-12-11T11:09:03+00:00",
+   "tickers": [
+    "ALNY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
+   "id": "8fa35a4e1a76",
+   "headline": "How Far Could Hims & Hers Stock Fall Next?",
+   "summary": "Today's big story: Why Love The Yo-Yo Economy.",
+   "url": "https://finnhub.io/api/news?id=41994a7e5046d23849d62e2178e0e0bfb216f1244dbb2e734f075374b6ec255c",
+   "source": "Yahoo",
+   "published": "2026-12-11T11:04:52+00:00",
+   "tickers": [
+    "HIMS"
+   ],
+   "tag": "News",
+   "sectors": [
+    "healthit"
+   ]
+  },
+  {
+   "id": "c1ec66b02020",
+   "headline": "Eli Lilly Is Worth More Than $1.2 Trillion. Could Buying It Today Still Set You Up for Life?",
+   "summary": "This stock is likely to continue growing, but it's best to keep your expectations in line with reality.",
+   "url": "https://finnhub.io/api/news?id=8b81c09467a35def5bebbcc3855a439ab6b8f11738deaac5b625c60af70361b4",
+   "source": "Yahoo",
+   "published": "2026-12-11T11:04:02+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "d7342f4f304a",
    "headline": "Medtronic PLC (NYSE:MDT): An Undervalued Value Stock Backed by Strong Cash Flow",
    "summary": "Medtronic fits the Decent Value screen with a steep valuation discount, strong profitability, decent health and growth, and a 3.5% dividend.",
@@ -1109,6 +1195,21 @@
     "NVS"
    ],
    "tag": "Earnings",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "dfbdad680929",
+   "headline": "Partnership Ends Could Be A Turning Point For Nurix Therapeutics Stock",
+   "summary": "Nurix Therapeutics reported that Sanofi has terminated their STAT6 collaboration, with all STAT6 drug discovery and development rights, data and materials now reverting to Nurix over a 90 day transition period. The reversion hands Nurix\u2026",
+   "url": "https://finnhub.io/api/news?id=5cd9844da7050f5a58ddd72a9c6e0f06fdeb5bc7534ba5ed622235a660e6103a",
+   "source": "Yahoo",
+   "published": "2026-12-11T10:13:54+00:00",
+   "tickers": [
+    "SNY"
+   ],
+   "tag": "News",
    "sectors": [
     "pharma"
    ]
@@ -1215,6 +1316,21 @@
    ]
   },
   {
+   "id": "ecd1af4c62ce",
+   "headline": "Phase 3 ALS Trial Success Could Be A Big Moment For Ionis Stock (IONS)",
+   "summary": "Ionis Pharmaceuticals and Otsuka reported positive Phase 3 FUSION data for ulefnersen in FUS-ALS, with the drug meeting primary and key secondary endpoints and showing a favorable safety profile in a 72-week, 73 patient trial. The\u2026",
+   "url": "https://finnhub.io/api/news?id=f129e43cfd26c2825e73461dde73584fc5338e160cb16ce23e1fa4d1361c8a8e",
+   "source": "Yahoo",
+   "published": "2026-12-11T09:13:02+00:00",
+   "tickers": [
+    "IONS"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "d8b56eb49a2d",
    "headline": "Abbott Laboratories (NYSE:ABT) as a Quality Stock Passing Growth, Return, and Cash-Conversion Tests",
    "summary": "ABBOTT (ABT) clears the Caviar Cruise quality screen with strong ROIC and cash conversion, though debt and dividend signals warrant caution.",
@@ -1227,6 +1343,21 @@
    "tag": "News",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "5ad58a6a92fa",
+   "headline": "Ionis Pharmaceuticals (IONS) Lands Positive Phase 3 Ulefnersen Data In Rare ALS",
+   "summary": "Ionis Pharmaceuticals (NasdaqGS: IONS) reported positive Phase 3 FUSION trial data for ulefnersen in patients with FUS-ALS. The study met all primary and key secondary endpoints and showed significant disease-modifying benefit with a\u2026",
+   "url": "https://finnhub.io/api/news?id=bb082479f5b787d61eaf7abfe03392ffc2bb48d2addcb76816dff5f2791191c2",
+   "source": "Yahoo",
+   "published": "2026-12-11T08:17:57+00:00",
+   "tickers": [
+    "IONS"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -38476,129 +38607,6 @@
     "LLY"
    ],
    "tag": "GLP-1",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "d3b861dbe255",
-   "headline": "Pfizer Inc. (PFE) Is a Trending Stock: Facts to Know Before Betting on It",
-   "summary": "Zacks.com users have recently been watching Pfizer (PFE) quite a bit. Thus, it is worth knowing the facts that could determine the stock's prospects.",
-   "url": "https://finnhub.io/api/news?id=3cca770e09d3df91b1b19d2fadac8205e476a3eb24be7f6ffc2b777d85012a1c",
-   "source": "Yahoo",
-   "published": "2026-12-01T13:00:05+00:00",
-   "tickers": [
-    "PFE"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "2345f25131f0",
-   "headline": "Investors Heavily Search Bristol Myers Squibb Company (BMY): Here is What You Need to Know",
-   "summary": "Bristol Myers (BMY) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
-   "url": "https://finnhub.io/api/news?id=b1138d418ce342ecec2c405d19d26f023beeb659d8b1833d668cb71b20be3b8c",
-   "source": "Yahoo",
-   "published": "2026-12-01T13:00:04+00:00",
-   "tickers": [
-    "BMY"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "85bee4a54fa6",
-   "headline": "Amgen Inc. (AMGN) Is a Trending Stock: Facts to Know Before Betting on It",
-   "summary": "Amgen (AMGN) has received quite a bit of attention from Zacks.com users lately. Therefore, it is wise to be aware of the facts that can impact the stock's prospects.",
-   "url": "https://finnhub.io/api/news?id=28e778e4c9915e773e5d57d4d1e03b2bb2e4b9ccf19a4affe771d20ab1e0ec03",
-   "source": "Yahoo",
-   "published": "2026-12-01T13:00:04+00:00",
-   "tickers": [
-    "AMGN"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "eceb7d76be92",
-   "headline": "Zoetis Launches Vetscan OmniMax\u2122, a Multi-Modal In-Clinic Veterinary Chemistry Analyzer",
-   "summary": "PARSIPPANY, N.J., December 01, 2026--Vetscan OmniMax is an in-clinic chemistry platform offering a new approach to chemistry testing.",
-   "url": "https://finnhub.io/api/news?id=e7f759cf2645259dcf25b9d3b4f5caec1bf521aba278bf5a16e0872740d01687",
-   "source": "Yahoo",
-   "published": "2026-12-01T13:00:00+00:00",
-   "tickers": [
-    "ZTS"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "641e51bdfd18",
-   "headline": "GE HealthCare and DeepHealth broaden relationship with expansion into X-ray imaging and further showcase of Thyroid Suite at RSNA 2026",
-   "summary": "CHICAGO, December 01, 2026--At the Radiological Society of North America (RSNA) 2026 Annual Meeting, GE HealthCare (Nasdaq: GEHC) today announced its intention to expand its existing strategic collaboration with DeepHealth, Inc., a global\u2026",
-   "url": "https://finnhub.io/api/news?id=b70551c82fcac482554597a5dfaf6dde17d7068e917875cd12c2ab0f4eece835",
-   "source": "Yahoo",
-   "published": "2026-12-01T13:00:00+00:00",
-   "tickers": [
-    "GEHC"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "d113dcd9dfb7",
-   "headline": "Charles River Laboratories to Present at Evercore Healthcare Conference",
-   "summary": "WILMINGTON, Mass., December 01, 2026--Charles River Laboratories to Present at Evercore Conference",
-   "url": "https://finnhub.io/api/news?id=0da2aee13e1befb046d4adb1a41b938f7421ac4a0157f1a496fb0dd6e5b2e38f",
-   "source": "Yahoo",
-   "published": "2026-12-01T13:00:00+00:00",
-   "tickers": [
-    "CRL"
-   ],
-   "tag": "News",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "2f4531d90a2b",
-   "headline": "CVS Expects Weak Health Services Earnings in 2027: Can Growth Return?",
-   "summary": "CVS expects Health Services earnings to hit a trough in 2027 before returning to growth, supported by specialty pharmacy and Health Care Delivery improvements.",
-   "url": "https://finnhub.io/api/news?id=355ac7fc4462b8c7cdce03f1e59d44148cbaf5f9273ca089f3b023f1d66f178a",
-   "source": "Yahoo",
-   "published": "2026-12-01T12:50:00+00:00",
-   "tickers": [
-    "CI",
-    "CVS",
-    "UNH"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "e45e51c2a155",
-   "headline": "Legend Biotech Advances Next-Generation CAR-T Pipeline With LB2505",
-   "summary": "LEGN advances LB2505 into its first human trial, exploring an in vivo CAR-T approach that could simplify treatment delivery for multiple myeloma.",
-   "url": "https://finnhub.io/api/news?id=ea5703106d6d05f36af8abc6edcf289abbae9233456148b845f1e394c592b3a8",
-   "source": "Yahoo",
-   "published": "2026-12-01T12:47:00+00:00",
-   "tickers": [
-    "JNJ",
-    "LEGN"
-   ],
-   "tag": "News",
    "sectors": [
     "pharma"
    ]
