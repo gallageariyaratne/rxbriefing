@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-11T07:47:30.790368+00:00",
+ "updated": "2026-12-11T08:02:51.956847+00:00",
  "quotes": {
   "A": {
    "price": 176.63,
@@ -77,6 +77,10 @@
   "CRL": {
    "price": 327.65,
    "change_pct": -4.01
+  },
+  "CRSP": {
+   "price": 44.62,
+   "change_pct": -3.79
   },
   "CVS": {
    "price": 82.05,
@@ -317,10 +321,6 @@
   "VKTX": {
    "price": 40.39,
    "change_pct": 15.57
-  },
-  "WAT": {
-   "price": 456.23,
-   "change_pct": -4.01
   }
  },
  "tickers": {
@@ -995,6 +995,21 @@
    "tag": "FDA",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "f0c71208dabd",
+   "headline": "Cathie Wood\u2019s ARK Invest Buys XE, BEAM, CRSP, KTOS Stocks For A Third Straight Day \u2014 Here\u2019s What It Sold",
+   "summary": "Through its ARK Innovation ETF, Cathie Wood\u2019s asset management bought 351,691 X-Energy shares worth roughly $2.7 million.",
+   "url": "https://finnhub.io/api/news?id=776be3d544a82adc84d7db2f6e6a75aba4c19e183db4b9cf8ea8ff2f041f9f0e",
+   "source": "Yahoo",
+   "published": "2026-12-11T03:39:10+00:00",
+   "tickers": [
+    "CRSP"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -39122,51 +39137,6 @@
    "tag": "News",
    "sectors": [
     "biotech"
-   ]
-  },
-  {
-   "id": "bcdba9655f07",
-   "headline": "B of A Securities Downgrades GSK to Underperform",
-   "summary": "B of A Securities analyst Sachin Jain downgrades GSK (NYSE:GSK) from Neutral to Underperform.",
-   "url": "https://finnhub.io/api/news?id=838aa8a993980cddaf4d16651225dcbf69feca77fc056ed887aa2e4015d2c98d",
-   "source": "Benzinga",
-   "published": "2026-12-01T08:01:00+00:00",
-   "tickers": [
-    "GSK"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "6c4ff155b786",
-   "headline": "RQ Bio Appoints Dr Elaine Thomas as Head of R&D to Advance Lead Programme RQB01 into Clinical Development for Flu Prevention",
-   "summary": "Dr Elaine Thomas Dr Elaine Thomas, Head of R&D Appointment brings extensive experience in respiratory virology and antiviral drug development, gained through senior roles at Pfizer and ReViral Further strengthens RQ Bio\u2019s scientific and\u2026",
-   "url": "https://finnhub.io/api/news?id=f8dfbc2b4bc0bea2347b4b2e4006c805d156552ddd9ce906bebe92db97872934",
-   "source": "Yahoo",
-   "published": "2026-12-01T08:00:00+00:00",
-   "tickers": [
-    "PFE"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "751b250ec1f9",
-   "headline": "Johnson & Johnson Announces New Investments Of $850M+ In California And Puerto Rico As Part Of Its $55B U.S. Investment Through Early 2029",
-   "summary": "As a part of the Company\u2019s largest-ever U.S. expansion, Johnson & Johnson has steadily increased its investment in the U.S. and strengthened the American workforce for nearly a decade. The Company expects to have",
-   "url": "https://finnhub.io/api/news?id=9491228c2da05c791be799e827b7db2e41caa89805422d7029ff1d31701297e8",
-   "source": "Benzinga",
-   "published": "2026-12-01T07:47:51+00:00",
-   "tickers": [
-    "JNJ"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
