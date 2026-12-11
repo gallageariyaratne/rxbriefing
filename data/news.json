@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-11T02:47:33.616222+00:00",
+ "updated": "2026-12-11T03:02:46.470762+00:00",
  "quotes": {
   "A": {
    "price": 176.63,
@@ -194,6 +194,10 @@
    "price": 257.19,
    "change_pct": -3.52
   },
+  "LEGN": {
+   "price": 16.4,
+   "change_pct": -3.59
+  },
   "LH": {
    "price": 378.08,
    "change_pct": -2.15
@@ -229,6 +233,10 @@
   "NBIX": {
    "price": 165.35,
    "change_pct": -2.12
+  },
+  "NTRA": {
+   "price": 283.33,
+   "change_pct": -4.95
   },
   "NVO": {
    "price": 40.57,
@@ -313,14 +321,6 @@
   "VEEV": {
    "price": 270.39,
    "change_pct": -2.11
-  },
-  "VKTX": {
-   "price": 40.39,
-   "change_pct": 15.57
-  },
-  "WAT": {
-   "price": 456.23,
-   "change_pct": -4.01
   }
  },
  "tickers": {
@@ -1798,6 +1798,21 @@
    ]
   },
   {
+   "id": "3915027f3f6a",
+   "headline": "Sell Nvidia? Buy these 6 stocks for 2027 instead",
+   "summary": "Key Advisors co-founder and CEO Eddie Ghabour breaks down his 2027 stock market outlook, explaining why he is holding 30% cash ahead of the December Fed meeting and predicting a near-term pullback before a major rate-cut pivot next year.\u2026",
+   "url": "https://finnhub.io/api/news?id=8fe2cdbe3f32b8c116febcdd6a657d215c139a083b9513de71cd8bd2a1730268",
+   "source": "Yahoo",
+   "published": "2026-12-10T17:52:16+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "387805a9dc7d",
    "headline": "Dow Jones Decliners in Today's Session: Caterpillar Leads",
    "summary": "Dow Jones decliners in today's session, led by Caterpillar down 6.26%, with NVIDIA, Sherwin-Williams, Alphabet, and Salesforce among the steepest declines.",
@@ -2506,6 +2521,21 @@
    "sectors": []
   },
   {
+   "id": "c92830efaa47",
+   "headline": "What Sent Natera Stock Lower On Wednesday?",
+   "summary": "Natera stock fell 5% on Wednesday, December 9, 2026, while the S&P 500 ended the session flat. The earnings calendar showed no report from the company from December 6 to December 9, and no S&P index change named it in those days. Most of\u2026",
+   "url": "https://finnhub.io/api/news?id=f4576707f63b6917609c1bded6844210b832c0d624087edf056f924fd7b70c75",
+   "source": "Yahoo",
+   "published": "2026-12-10T15:54:00+00:00",
+   "tickers": [
+    "NTRA"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "tools"
+   ]
+  },
+  {
    "id": "b1fb4a7075eb",
    "headline": "Kevin Warsh Says Investors Are Getting \u201cMore Discerning.\u201d These 3 Stocks Could Benefit",
    "summary": "If investors are becoming choosier, these three healthcare value plays should thrive.",
@@ -2908,6 +2938,7 @@
    "tickers": [
     "BMY",
     "GILD",
+    "LEGN",
     "PFE"
    ],
    "tag": "News",
@@ -3715,7 +3746,8 @@
    "source": "Yahoo",
    "published": "2026-12-10T12:41:00+00:00",
    "tickers": [
-    "JNJ"
+    "JNJ",
+    "LEGN"
    ],
    "tag": "News",
    "sectors": [
@@ -39199,38 +39231,6 @@
     "SMMT"
    ],
    "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "03b011fb67c9",
-   "headline": "Summit Therapeutics (SMMT) is Suddenly Making Investors Rich",
-   "summary": "Summit Therapeutics Inc. (NASDAQ:SMMT) is one of the 10 Stocks Delivering Eye-Popping Gains. Summit Therapeutics nearly doubled its share price on Monday to $20.41 apiece, as investors gobbled up its shares after its treatment candidate\u2026",
-   "url": "https://finnhub.io/api/news?id=5fc599fd68433fb67b6e7ce0a0c4c82a12748fde2e52a3dec73f49476c6eb961",
-   "source": "Yahoo",
-   "published": "2026-12-01T02:57:09+00:00",
-   "tickers": [
-    "MRK",
-    "SMMT"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "56d2a6da6bd1",
-   "headline": "Akeso shares surge to nearly 7-week high after positive lung cancer trial data",
-   "summary": "Investing.com -- Akeso shares surged to near seven-week high on Tuesday after positive late-stage trial results for ivonescimab, the experimental lung cancer drug developed by the Chinese biotech, strengthened its prospects as a potential\u2026",
-   "url": "https://finnhub.io/api/news?id=607e4c70d185bd40570433e03bb433b8b463455675fad682d7b5bf39a3ea4562",
-   "source": "Yahoo",
-   "published": "2026-12-01T02:51:34+00:00",
-   "tickers": [
-    "MRK",
-    "SMMT"
-   ],
-   "tag": "Clinical",
    "sectors": [
     "pharma"
    ]
