@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-12T03:02:39.087119+00:00",
+ "updated": "2026-12-12T03:17:46.070237+00:00",
  "quotes": {
   "ABBV": {
    "price": 290.78,
@@ -262,6 +262,10 @@
    "price": 1041.1,
    "change_pct": 0.53
   },
+  "RGEN": {
+   "price": 171.47,
+   "change_pct": -0.4
+  },
   "RMD": {
    "price": 237.14,
    "change_pct": 2.51
@@ -317,10 +321,6 @@
   "VEEV": {
    "price": 264.62,
    "change_pct": -2.13
-  },
-  "VKTX": {
-   "price": 38.15,
-   "change_pct": -5.55
   }
  },
  "tickers": {
@@ -938,6 +938,21 @@
  },
  "stories": [
   {
+   "id": "fa1e462ec5fb",
+   "headline": "La FDA aprueba Foundayo (orforglipron) de Lilly, una pastilla GLP-1 de una vez al d\u00eda, para adultos con diabetes tipo 2",
+   "summary": "En dos estudios comparativos directos Fase 3 en adultos con diabetes tipo 2, Foundayo (9 mg y 17.2 mg) demostr\u00f3 gran reducci\u00f3n del A1C y mayor p\u00e9rdida de peso que Rybelsus\u00ae (semaglutida oral de 7 mg y 14 mg), disponible como la pastilla\u2026",
+   "url": "https://www.prnewswire.com/news-releases/la-fda-aprueba-foundayo-orforglipron-de-lilly-una-pastilla-glp-1-de-una-vez-al-dia-para-adultos-con-diabetes-tipo-2-811490084.html",
+   "source": "PR Newswire",
+   "published": "2026-12-12T03:00:00+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "a11373541c45",
    "headline": "STAT+: Congress passes stopgap funding bill with \u2018skinny\u2019 health package. Here\u2019s what\u2019s in it",
    "summary": "The Senate passed a short-term government funding bill that leaves out a significant bipartisan health care package, opting instead to extend for three months expiring Medicare programs and doctor pay\u2026",
@@ -961,6 +976,21 @@
    "tag": "FDA",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "df5157baccfb",
+   "headline": "3 U.S. Biotech Stocks Riding The Onshoring Push Investors Should Watch",
+   "summary": "U.S. biotech is suddenly front page again, as Washington weighs BIO\u2019s \u201cBIO Advance\u201d blueprint and fresh limits on China that could reshape where drugs are discovered and produced. That mix of policy support, supply chain stress and active\u2026",
+   "url": "https://finnhub.io/api/news?id=5ae1f32f435ee09891c956578249dea0ae094389a6af244ec887773657cb9bea",
+   "source": "Yahoo",
+   "published": "2026-12-12T01:13:19+00:00",
+   "tickers": [
+    "RGEN"
+   ],
+   "tag": "News",
+   "sectors": [
+    "tools"
    ]
   },
   {
@@ -1849,6 +1879,21 @@
    ]
   },
   {
+   "id": "81867baa093c",
+   "headline": "European Stocks Close Lower in Friday Trading; UK GDP Stagnates Again; Oil Prices Tumble",
+   "summary": "European stock markets closed out the week lower in Friday trading, as the UK economy stagnated agai",
+   "url": "https://finnhub.io/api/news?id=9fab8257044e8ff5eeb56957bb93d63660529bb7679357faa40a699936df3ac7",
+   "source": "Yahoo",
+   "published": "2026-12-11T16:48:26+00:00",
+   "tickers": [
+    "AZN"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "5e0e640d4f38",
    "headline": "Europe Cancer Drugs Market Forecast to Grow from $67.48 Billion (2024) to $147.90 Billion by 2031, Profiling Roche, Pfizer, Novartis, AstraZeneca, Bristol-Myers Squibb & 5 Other Key Players",
    "summary": "Rising cancer incidence, investment in oncology research, improved diagnostics and faster regulatory approvals are driving growth across Germany, the UK, France, Spain and Italy.Dublin, Dec. 11, 2026 (GLOBE NEWSWIRE) -- \"Europe Cancer\u2026",
@@ -1856,6 +1901,7 @@
    "source": "Yahoo",
    "published": "2026-12-11T16:44:00+00:00",
    "tickers": [
+    "AZN",
     "BMY",
     "NVS",
     "PFE"
@@ -2758,6 +2804,21 @@
     "NVO"
    ],
    "tag": "GLP-1",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "0e3c25cf521b",
+   "headline": "These 5 healthcare stocks lead HSBC\u2019s top picks for 2027",
+   "summary": "Investing.com -- Healthcare stocks have outperformed the broader market recently, driven largely by multiple expansion rather than earnings growth. HSBC warns that biopharma multiples are near decade highs, raising the risk of compression\u2026",
+   "url": "https://finnhub.io/api/news?id=7bb53220ce7dd0b7b7c6504570f02a5ba479894c6df92d4e4baa50bab8e67bce",
+   "source": "Yahoo",
+   "published": "2026-12-11T14:25:33+00:00",
+   "tickers": [
+    "AZN"
+   ],
+   "tag": "Earnings",
    "sectors": [
     "pharma"
    ]
@@ -38701,21 +38762,6 @@
    "tag": "M&A",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "5fe163019ee0",
-   "headline": "What Do GE HealthCare Technologies (GEHC) New AI Imaging Tools Mean For Investors?",
-   "summary": "GE HealthCare Technologies (NasdaqGS:GEHC) announced new AI-driven diagnostic imaging tools and workflow platforms across MRI, CT and PET/CT systems. The business recently submitted upgraded AI brain MRI solutions to the FDA for multiple\u2026",
-   "url": "https://finnhub.io/api/news?id=3a835871ae41f22a93fc9c0609bbdb9e6e9675324042666abfcc8cd562d6c706",
-   "source": "Yahoo",
-   "published": "2026-12-02T03:15:58+00:00",
-   "tickers": [
-    "GEHC"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "medtech"
    ]
   }
  ]
