@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-12T20:16:59.171261+00:00",
+ "updated": "2026-12-12T20:32:02.609027+00:00",
  "quotes": {
   "ABBV": {
    "price": 290.78,
@@ -9,6 +9,10 @@
   "ALNY": {
    "price": 170.96,
    "change_pct": -1.48
+  },
+  "ARWR": {
+   "price": 46.85,
+   "change_pct": -0.51
   },
   "BDX": {
    "price": 209.73,
@@ -49,10 +53,6 @@
   "DGX": {
    "price": 264.44,
    "change_pct": -0.56
-  },
-  "DVA": {
-   "price": 160.51,
-   "change_pct": 0.01
   },
   "DXCM": {
    "price": 77.64,
@@ -794,6 +794,21 @@
    "tag": "Clinical",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "511013ef3941",
+   "headline": "Arrowhead Pharmaceuticals\u2019 Obesity Drug Combo Shows Greater Weight Loss in Early Study",
+   "summary": "Arrowhead Pharmaceuticals (NASDAQ:ARWR) reported that its experimental obesity treatment ARO-ALK7, combined with tirzepatide, produced greater average weight loss than tirzepatide alone in an early-stage study of patients with obesity and\u2026",
+   "url": "https://finnhub.io/api/news?id=a891c8c57806534e15fce7d6042516d91312512a39c99ba67cd03a04cef74572",
+   "source": "Yahoo",
+   "published": "2026-12-12T19:12:11+00:00",
+   "tickers": [
+    "ARWR"
+   ],
+   "tag": "GLP-1",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -35687,49 +35702,6 @@
    "sectors": [
     "pharma"
    ]
-  },
-  {
-   "id": "fecbc30e46d1",
-   "headline": "AI Means Big Pharma\u2019s Assets \u201cWill Be Obsolete,\u201d Leopold Aschenbrenner Predicts. Eli Lilly\u2019s Numbers Beg to Differ",
-   "summary": "Key TakeawaysLeopold Aschenbrenner\u2019s 167-page investor letter puts Eli Lilly on his list of stocks to avoid, arguing that AI-discovered drugs will eventually make big pharma\u2019s assets obsolete. Analysts expect Lilly\u2019s revenue to rise from\u2026",
-   "url": "https://finnhub.io/api/news?id=3c1deac49201fd35695f236955fb943b66fafd824879fa9eeb53e3e0af853d51",
-   "source": "Yahoo",
-   "published": "2026-12-02T20:29:51+00:00",
-   "tickers": [
-    "ABBV",
-    "LLY",
-    "NVO"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "6e01617a2599",
-   "headline": "Top Stock Reports for Shell, Amgen & Wells Fargo",
-   "summary": "Shell, Amgen and Wells Fargo are outperforming their respective industries as LNG expansion, drug sales and the removal of an asset cap fuel growth prospects.",
-   "url": "https://finnhub.io/api/news?id=1f2b1bd5adac996c5668ce70809c930cea52eb6f267bd58f0e5320fb4de124b1",
-   "source": "Yahoo",
-   "published": "2026-12-02T20:29:00+00:00",
-   "tickers": [
-    "AMGN"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "be8a99dfe4eb",
-   "headline": "STAT+: RSNA 2026: FDA on generative AI in radiology, legal risks, and whole-body MRI anxiety",
-   "summary": "In this edition of STAT's RSNA in 30 Seconds newsletter: FDA's approach to generative AI, legal liability, and the latest on whole body MRIs.",
-   "url": "https://www.statnews.com/2026/12/02/rsna-fda-generative-ai-radiology-liability-whole-body-mri-anxiety/?utm_campaign=rss",
-   "source": "STAT",
-   "published": "2026-12-02T20:23:44+00:00",
-   "tickers": [],
-   "tag": "FDA",
-   "sectors": []
   }
  ]
 }
