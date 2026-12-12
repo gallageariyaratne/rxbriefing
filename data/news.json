@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-12T16:32:09.046479+00:00",
+ "updated": "2026-12-12T16:47:08.986752+00:00",
  "quotes": {
   "ABBV": {
    "price": 290.78,
@@ -29,6 +29,10 @@
   "BEAM": {
    "price": 27.94,
    "change_pct": 1.79
+  },
+  "BIIB": {
+   "price": 301.84,
+   "change_pct": 0.14
   },
   "BMRN": {
    "price": 68.09,
@@ -98,17 +102,9 @@
    "price": 55.57,
    "change_pct": 1.57
   },
-  "ILMN": {
-   "price": 198.65,
-   "change_pct": -1.46
-  },
   "INSM": {
    "price": 170.09,
    "change_pct": -0.18
-  },
-  "IQV": {
-   "price": 255.74,
-   "change_pct": 0.29
   },
   "ISRG": {
    "price": 402.67,
@@ -201,10 +197,6 @@
   "TAK": {
    "price": 21.93,
    "change_pct": -0.72
-  },
-  "TDOC": {
-   "price": 7.62,
-   "change_pct": 0.26
   },
   "TMO": {
    "price": 671.34,
@@ -865,6 +857,37 @@
    ]
   },
   {
+   "id": "d424eb030f78",
+   "headline": "Bank of America names the \u2018Cloud 9 haven\u2019 stocks that are collectively up 23% this year \u2014 nearly 8x the S&P 500",
+   "summary": "As the AI selloff erodes much of the stock market\u2019s gains for the year, a group of nine companies has largely escaped the turmoil.",
+   "url": "https://finnhub.io/api/news?id=cbe930889245031dc2ca15b9891e3af3798a114396f3836141a24b8c50d0e813",
+   "source": "Yahoo",
+   "published": "2026-12-12T16:00:00+00:00",
+   "tickers": [
+    "BIIB"
+   ],
+   "tag": "Health AI",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "40854526a454",
+   "headline": "UnitedHealthcare Is Exiting 228 Counties for 2027 Medicare Advantage. She Ignores the Letter, Wakes Up January 1 With No Drug Plan, and Loses Her Medigap Window March 4",
+   "summary": "A letter in the drawer can cost a retiree her drug coverage on New Year's Day. Two deadlines after that decide whether she keeps her options or pays for the mistake for the rest of her life.",
+   "url": "https://finnhub.io/api/news?id=8a3a9b6da4a6d63e62594b5d756c153abed4b8be3a9c538835303fc01d8c7520",
+   "source": "Yahoo",
+   "published": "2026-12-12T15:33:25+00:00",
+   "tickers": [
+    "HUM",
+    "UNH"
+   ],
+   "tag": "Policy",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
    "id": "5ae9ba7f028d",
    "headline": "STAT+: Beam Therapeutics\u2019 CRISPR therapy for sickle cell disease post strong results",
    "summary": "A one-time therapy from Beam Therapeutics that uses CRISPR gene editing eliminated episodes of severe pain in people with sickle cell disease in a key study.",
@@ -877,6 +900,21 @@
    "tag": "News",
    "sectors": [
     "biotech"
+   ]
+  },
+  {
+   "id": "81ea492a3692",
+   "headline": "A 65-Year-Old With $350,000 in Hormel, Pfizer and Verizon Collects $1,791 a Month in Dividends. How Safe Is Each Check?",
+   "summary": "Key TakeawaysA $350,000 portfolio split evenly across Hormel Foods, Pfizer and Verizon pays about $21,500 a year in dividends at today\u2019s prices, or about $1,790 a month. Verizon\u2019s dividend looks the safest of the three, taking 52% of its\u2026",
+   "url": "https://finnhub.io/api/news?id=a6d4da2823bd0b067400867276b068f2420ed1f9cabb1d7f275d452ee4aff6c6",
+   "source": "Yahoo",
+   "published": "2026-12-12T14:22:18+00:00",
+   "tickers": [
+    "PFE"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -36148,39 +36186,6 @@
     "SMMT"
    ],
    "tag": "Earnings",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "aab5cd9aa4be",
-   "headline": "Can Oscar Health Balance Membership Growth With Tighter CMS Rules?",
-   "summary": "OSCR's membership surge and improved margins face a tougher test as tighter CMS enrollment rules raise hurdles for sustained, profitable growth.",
-   "url": "https://finnhub.io/api/news?id=541cbbde57ab3188b9f90ba14e2cbfd270228418865a22e5c864b1e6567eadad",
-   "source": "Yahoo",
-   "published": "2026-12-02T16:45:00+00:00",
-   "tickers": [
-    "CNC",
-    "MOH",
-    "OSCR"
-   ],
-   "tag": "Policy",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "67c4ffd53a1a",
-   "headline": "Pfizer vs. Vertex Pharmaceuticals: Which Pharmaceutical Stock Is a Better Buy for 2027?",
-   "summary": "Pfizer's oncology push and Vertex's cystic fibrosis dominance set up a choice between a pharma giant and a specialist biotech.",
-   "url": "https://finnhub.io/api/news?id=63dc859bad44995b195c654a0a0a44b7e626e92c3c41d09ed1fe25605d861d58",
-   "source": "Yahoo",
-   "published": "2026-12-02T16:35:02+00:00",
-   "tickers": [
-    "PFE",
-    "VRTX"
-   ],
-   "tag": "News",
    "sectors": [
     "pharma"
    ]
