@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-12T02:17:34.961975+00:00",
+ "updated": "2026-12-12T02:32:33.642668+00:00",
  "quotes": {
   "ABBV": {
    "price": 290.78,
@@ -33,6 +33,10 @@
   "ARGX": {
    "price": 1143.43,
    "change_pct": -0.18
+  },
+  "ASND": {
+   "price": 269.33,
+   "change_pct": 1.21
   },
   "AZN": {
    "price": 184.69,
@@ -317,10 +321,6 @@
   "VKTX": {
    "price": 38.15,
    "change_pct": -5.55
-  },
-  "VRTX": {
-   "price": 521.38,
-   "change_pct": -0.61
   }
  },
  "tickers": {
@@ -2117,6 +2117,7 @@
    "source": "Yahoo",
    "published": "2026-12-11T16:18:00+00:00",
    "tickers": [
+    "ASND",
     "HALO"
    ],
    "tag": "News",
@@ -38681,21 +38682,6 @@
    "tag": "FDA",
    "sectors": [
     "medtech"
-   ]
-  },
-  {
-   "id": "ed61958fb0fb",
-   "headline": "Argenx Reports Empasiprubart Met Primary Endpoint In First Successful Phase 3 Study Of Targeted Therapy In MMN, Validating C2 Inhibition, Supporting Second Medicine For Argenx",
-   "summary": "Study met primary endpoint (p<0.0001), demonstrating non-inferiority versus IVIg on grip strengthEmpasiprubart was superior to IVIg across all key secondary endpoints; clinically meaningful improvements observed",
-   "url": "https://finnhub.io/api/news?id=aaac2c59ffd7edaf53abed5e264cbb47c9fcfdf4fd4c04fbaebacf0af481a82d",
-   "source": "Benzinga",
-   "published": "2026-12-02T02:19:59+00:00",
-   "tickers": [
-    "ARGX"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "biotech"
    ]
   }
  ]
