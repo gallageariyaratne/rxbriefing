@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-12T16:47:08.986752+00:00",
+ "updated": "2026-12-12T17:02:12.241886+00:00",
  "quotes": {
   "ABBV": {
    "price": 290.78,
@@ -17,10 +17,6 @@
   "AMGN": {
    "price": 472.32,
    "change_pct": 0.14
-  },
-  "AZN": {
-   "price": 184.69,
-   "change_pct": 0.42
   },
   "BDX": {
    "price": 209.73,
@@ -49,6 +45,10 @@
   "CI": {
    "price": 258.95,
    "change_pct": -2.39
+  },
+  "CNC": {
+   "price": 60.89,
+   "change_pct": -1.55
   },
   "COR": {
    "price": 361.72,
@@ -105,10 +105,6 @@
   "INSM": {
    "price": 170.09,
    "change_pct": -0.18
-  },
-  "ISRG": {
-   "price": 402.67,
-   "change_pct": 1.78
   },
   "JAZZ": {
    "price": 245.63,
@@ -872,6 +868,36 @@
    ]
   },
   {
+   "id": "f4b6249b64ab",
+   "headline": "Warren Buffett's 27-Year-Old Investing Rule Could Change How You View Eli Lilly and Novo Nordisk",
+   "summary": "Buffett highlighted the importance of a durable competitive advantage in a Fortune article, which, by design, neither Eli Lilly nor Novo Nordisk have.",
+   "url": "https://finnhub.io/api/news?id=7c4a74c0ee6f45e9bf08a1209dbeebcdb25ef9e6717dfae02382ac91b4d52bf8",
+   "source": "Yahoo",
+   "published": "2026-12-12T15:35:02+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "d103d0844d55",
+   "headline": "If You Invest $5,000 in Eli Lilly Today, Here\u2019s What It Could Be Worth by 2030",
+   "summary": "Eli Lilly dominates the obesity drug boom, yet falling prices and a stock hugging its 52-week high leave little margin for error. One of our three modeled scenarios ends the decade barely ahead of where you start.",
+   "url": "https://finnhub.io/api/news?id=e2e71f4ea2cdadfec5d8869a6edbc376181e9e92bc58f03520ff1af010e0093a",
+   "source": "Yahoo",
+   "published": "2026-12-12T15:33:41+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "tag": "GLP-1",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "40854526a454",
    "headline": "UnitedHealthcare Is Exiting 228 Counties for 2027 Medicare Advantage. She Ignores the Letter, Wakes Up January 1 With No Drug Plan, and Loses Her Medigap Window March 4",
    "summary": "A letter in the drawer can cost a retiree her drug coverage on New Year's Day. Two deadlines after that decide whether she keeps her options or pays for the mistake for the rest of her life.",
@@ -879,6 +905,7 @@
    "source": "Yahoo",
    "published": "2026-12-12T15:33:25+00:00",
    "tickers": [
+    "CNC",
     "HUM",
     "UNH"
    ],
@@ -1158,6 +1185,21 @@
    ]
   },
   {
+   "id": "1003922b9a6a",
+   "headline": "Oracle, Micron To Headline Earnings In A Quiet Week",
+   "summary": "Oracle and Micron earnings headline a quiet week for markets, as inflation fears leave major averages on track for weekly losses.",
+   "url": "https://finnhub.io/api/news?id=626af848281fc55110626135deebd2e0f101fe9789444956ba2846a6a612980f",
+   "source": "SeekingAlpha",
+   "published": "2026-12-12T11:00:00+00:00",
+   "tickers": [
+    "GILD"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "16685b1b9e80",
    "headline": "Does CRISPR Therapeutics (CRSP) CTX310 Award Change The Story For Investors?",
    "summary": "CRISPR Therapeutics (NasdaqGM:CRSP) reported that its in vivo gene editing therapy CTX310 was named a Popular Science Best of What\u2019s New Award winner. The recognition highlights CTX310\u2019s potential role in shifting cardiovascular care\u2026",
@@ -1378,6 +1420,22 @@
    "tag": "Earnings",
    "sectors": [
     "payers"
+   ]
+  },
+  {
+   "id": "b5d5de1c2ebe",
+   "headline": "Moderna Is Up 697% in 2026. Its CEO Says It\u2019s \u201cGoing to Work in More Cancers.\u201d Time to Buy?",
+   "summary": "Key TakeawaysModerna stock is up 697% in 2026, mostly on a Phase 3 melanoma vaccine win it shares with Merck. At about 42x forward sales, the price assumes the vaccine works well beyond melanoma.",
+   "url": "https://finnhub.io/api/news?id=5f05c64cd9ebabda7545a340eabd693c20f33b5c211e5790e96b1a5fafe4de14",
+   "source": "Yahoo",
+   "published": "2026-12-12T03:52:47+00:00",
+   "tickers": [
+    "MRK",
+    "MRNA"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -36153,39 +36211,6 @@
     "AMGN"
    ],
    "tag": "Analyst",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "cc8ea899b3a2",
-   "headline": "Why You Need To Pay Attention To Boston Scientific Stock?",
-   "summary": "Boston Scientific is cutting its costs a little faster than its own plan, and that matters more than usual right now because its sales have stopped growing. You may still think of it as the fast-growing heart-device maker it was for\u2026",
-   "url": "https://finnhub.io/api/news?id=3bdba1b39985b168d6a62d9ea9348fc8f9bdbe711b20a79c0c5bcc4dd53ea65d",
-   "source": "Yahoo",
-   "published": "2026-12-02T16:54:56+00:00",
-   "tickers": [
-    "BSX",
-    "PEN"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "a83341c03265",
-   "headline": "Summit Therapeutics Soars 13% on Wolfe Upgrade After Lung Cancer Drug Beats Keytruda",
-   "summary": "Key TakeawaysSummit Therapeutics rose 13% on a Wolfe Research upgrade after ivonescimab beat Merck\u2019s Keytruda in a global lung cancer trial. The benefit held in Asia and western countries, answering the biggest doubt about ivonescimab\u2019s\u2026",
-   "url": "https://finnhub.io/api/news?id=4ceba778529956d79ff47610178465607e1e36328eb5ac304ad20c13956b2f23",
-   "source": "Yahoo",
-   "published": "2026-12-02T16:49:20+00:00",
-   "tickers": [
-    "MRK",
-    "PFE",
-    "SMMT"
-   ],
-   "tag": "Earnings",
    "sectors": [
     "pharma"
    ]
