@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-12T08:47:34.782280+00:00",
+ "updated": "2026-12-12T09:02:42.396515+00:00",
  "quotes": {
   "ABBV": {
    "price": 290.78,
@@ -274,10 +274,6 @@
    "price": 43.69,
    "change_pct": 1.02
   },
-  "SDGR": {
-   "price": 22.65,
-   "change_pct": -1.52
-  },
   "SMMT": {
    "price": 23.96,
    "change_pct": -3.27
@@ -321,6 +317,10 @@
   "VEEV": {
    "price": 264.62,
    "change_pct": -2.13
+  },
+  "VKTX": {
+   "price": 38.15,
+   "change_pct": -5.55
   }
  },
  "tickers": {
@@ -945,6 +945,7 @@
    "source": "Yahoo",
    "published": "2026-12-12T07:36:07+00:00",
    "tickers": [
+    "ALNY",
     "DXCM"
    ],
    "tag": "News",
@@ -38366,51 +38367,6 @@
    "tag": "News",
    "sectors": [
     "tools"
-   ]
-  },
-  {
-   "id": "f38c9af2809c",
-   "headline": "Wolfe Research Upgrades Summit Therapeutics to Outperform, Announces $37 Price Target",
-   "summary": "Wolfe Research analyst Kalpit Patel upgrades Summit Therapeutics (NASDAQ:SMMT) from Peer Perform to Outperform and announces $37 price target.",
-   "url": "https://finnhub.io/api/news?id=1739aa57f2a0884099b63749139a015b5baf5a272762afab6ec9dadb74fc8925",
-   "source": "Benzinga",
-   "published": "2026-12-02T08:55:38+00:00",
-   "tickers": [
-    "SMMT"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "abd3f299832c",
-   "headline": "Argenx hits record high after study meets main goal in neuromuscular disease",
-   "summary": "Investing.com -- Shares of Argenx hit a record high Wednesday after the Belgium-listed drugmaker said its Phase 3 study of empasiprubart in a rare neuromuscular disease met its primary endpoint.",
-   "url": "https://finnhub.io/api/news?id=31204304a76905c6d0cdd6bc92926e23f1f85a55328b0c3bb983f95d4396118d",
-   "source": "Yahoo",
-   "published": "2026-12-02T08:54:08+00:00",
-   "tickers": [
-    "ARGX"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "56d359dfe8e5",
-   "headline": "Wells Fargo Downgrades Gilead Sciences to Equal-Weight, Maintains Price Target to $190",
-   "summary": "Wells Fargo analyst Mohit Bansal downgrades Gilead Sciences (NASDAQ:GILD) from Overweight to Equal-Weight and maintains the price target from $190 to $190.",
-   "url": "https://finnhub.io/api/news?id=9193b062f7636d98b7db9ea4f804c9046a1e635381c083e2fddf655f48002b6a",
-   "source": "Benzinga",
-   "published": "2026-12-02T08:51:28+00:00",
-   "tickers": [
-    "GILD"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
