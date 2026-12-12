@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-12T15:17:24.194527+00:00",
+ "updated": "2026-12-12T15:32:27.640951+00:00",
  "quotes": {
   "ABBV": {
    "price": 290.78,
@@ -138,10 +138,6 @@
    "price": 170.09,
    "change_pct": -0.18
   },
-  "IONS": {
-   "price": 28.65,
-   "change_pct": -1.0
-  },
   "IQV": {
    "price": 255.74,
    "change_pct": 0.29
@@ -277,10 +273,6 @@
   "WAT": {
    "price": 460.78,
    "change_pct": 1.0
-  },
-  "WAY": {
-   "price": 26.64,
-   "change_pct": -1.99
   },
   "ZBH": {
    "price": 106.69,
@@ -1184,6 +1176,36 @@
    "published": "2026-12-12T09:45:56+00:00",
    "tickers": [
     "ABBV"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "d5184f11b797",
+   "headline": "Johnson & Johnson\u2019s Ramantamig Combination Shows 100% Tumor Response Rate In Phase 2 Newly Diagnosed Multiple Myeloma Trial",
+   "summary": "-Results presented at #ASH meeting",
+   "url": "https://finnhub.io/api/news?id=090467b5c2da8a9e2c0b6eafa29be9f14f873276262f9ec821ebee8e5e430341",
+   "source": "Benzinga",
+   "published": "2026-12-12T09:41:33+00:00",
+   "tickers": [
+    "JNJ"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "464613e173cf",
+   "headline": "Bristol Myers Squibb Announced ZENBEXUS Combination With Daratumumab And Dexamethasone More Than Doubled Progression-Free Survival To 42.1 Months Vs 19.7 Months In Phase 3 EXCALIBER-RRMM Trial",
+   "summary": "-Results presented at #ASH meeting",
+   "url": "https://finnhub.io/api/news?id=6ed7a9c4b0c424d27ff4abe9829b5930daad1894c7a7a8a4e5a9b668dbb313cf",
+   "source": "Benzinga",
+   "published": "2026-12-12T09:39:00+00:00",
+   "tickers": [
+    "BMY"
    ],
    "tag": "Clinical",
    "sectors": [
@@ -3851,8 +3873,10 @@
    "published": "2026-12-11T13:00:33+00:00",
    "tickers": [
     "AZN",
+    "JNJ",
     "LLY",
-    "MRK"
+    "MRK",
+    "NVS"
    ],
    "tag": "Legal",
    "sectors": [
@@ -4068,6 +4092,21 @@
     "MRNA"
    ],
    "tag": "Legal",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "bd5d54bc882a",
+   "headline": "How Johnson & Johnson Stacks Up Against Eli Lilly And Merck, And The Rest Of The Pharmaceuticals Sector",
+   "summary": "Johnson & Johnson (NYSE:JNJ) is the world\u2019s largest and most diverse healthcare firm, competing with drugmakers, animal-health companies, a royalty buyer and biopharmaceutical firms across the Pharmaceuticals",
+   "url": "https://finnhub.io/api/news?id=105d6ffece15cca78238ac34213c3a7a1984058272ba029e0acba8d454e6a9a6",
+   "source": "Benzinga",
+   "published": "2026-12-11T12:30:37+00:00",
+   "tickers": [
+    "JNJ"
+   ],
+   "tag": "News",
    "sectors": [
     "pharma"
    ]
@@ -36682,300 +36721,6 @@
    "tag": "GLP-1",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "ada9fa5c3d84",
-   "headline": "'Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients'- TechCrunch",
-   "summary": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/",
-   "url": "https://finnhub.io/api/news?id=d7305c17f4a0355a92409900b8ec261b1337567480e3ac59f1f5ba7c97dfa40d",
-   "source": "Benzinga",
-   "published": "2026-12-02T15:30:56+00:00",
-   "tickers": [
-    "LFST"
-   ],
-   "tag": "News",
-   "sectors": [
-    "healthit"
-   ]
-  },
-  {
-   "id": "d88a393e7ca5",
-   "headline": "US Gap-Up and Gap-Down Stocks for Dec. 2, 2026",
-   "summary": "Dec. 2, 2026 US market movers: TWG led gap-up stocks with a 128.0% gain, while IMCC led gap-down stocks with a 61.69% decline.",
-   "url": "https://finnhub.io/api/news?id=39ebb45bd4caee01b0ad537a2531925ace4efd8a93ad393f066f231ade6c9b90",
-   "source": "ChartMill",
-   "published": "2026-12-02T15:30:39+00:00",
-   "tickers": [
-    "ARGX"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "7a8b419871d4",
-   "headline": "Vertex (VRTX) Down 2.1% Since Last Earnings Report: Can It Rebound?",
-   "summary": "Vertex (VRTX) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
-   "url": "https://finnhub.io/api/news?id=3f9fd1b19215e725688115d3969ba7a82176e2aa745613268219b046d3edaa3c",
-   "source": "Yahoo",
-   "published": "2026-12-02T15:30:17+00:00",
-   "tickers": [
-    "VRTX"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "dd05865b1edf",
-   "headline": "Why Is Tempus (TEM) Down 20.5% Since Last Earnings Report?",
-   "summary": "Tempus (TEM) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
-   "url": "https://finnhub.io/api/news?id=5bf89d0cbe2e313806305b859e2ffab08841d22cb29a644d3738aaaff1aa5623",
-   "source": "Yahoo",
-   "published": "2026-12-02T15:30:17+00:00",
-   "tickers": [
-    "TEM"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "healthai"
-   ]
-  },
-  {
-   "id": "0a7d7e7ae3ac",
-   "headline": "Why Is Recursion Pharmaceuticals (RXRX) Down 9.5% Since Last Earnings Report?",
-   "summary": "Recursion Pharmaceuticals (RXRX) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
-   "url": "https://finnhub.io/api/news?id=07c28733bb82e62b00352f0d5b0ca44c4189aed1825ed479b7f4db037fa5ebf0",
-   "source": "Yahoo",
-   "published": "2026-12-02T15:30:16+00:00",
-   "tickers": [
-    "BIIB",
-    "RXRX",
-    "SNY"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "9d3905be24e9",
-   "headline": "Neurocrine (NBIX) Up 1.3% Since Last Earnings Report: Can It Continue?",
-   "summary": "Neurocrine (NBIX) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
-   "url": "https://finnhub.io/api/news?id=f1d741b95807256fb7774df05ac90d9cf493352b3e458b29f2d4661129f7a5c0",
-   "source": "Yahoo",
-   "published": "2026-12-02T15:30:15+00:00",
-   "tickers": [
-    "NBIX"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "ca8b09314b32",
-   "headline": "Why Is Jazz (JAZZ) Up 6.4% Since Last Earnings Report?",
-   "summary": "Jazz (JAZZ) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
-   "url": "https://finnhub.io/api/news?id=e04dd118fbe41d8be5672972e85c0ee281fd517e09b615ecf9ce89dadc5a8d2b",
-   "source": "Yahoo",
-   "published": "2026-12-02T15:30:13+00:00",
-   "tickers": [
-    "GILD",
-    "JAZZ"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "cfa4f36d1cb7",
-   "headline": "Krystal Biotech (KRYS) Up 13% Since Last Earnings Report: Can It Continue?",
-   "summary": "Krystal Biotech (KRYS) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
-   "url": "https://finnhub.io/api/news?id=9a86461e61b28ad8191dcc870c08741e4016cf1d763ea6b61b5a48dcfa65a16e",
-   "source": "Yahoo",
-   "published": "2026-12-02T15:30:13+00:00",
-   "tickers": [
-    "KRYS"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "191e604f5e86",
-   "headline": "Why Is Idexx (IDXX) Up 5.6% Since Last Earnings Report?",
-   "summary": "Idexx (IDXX) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
-   "url": "https://finnhub.io/api/news?id=5c93dc842e70543b0b1516723caa2e24544e358a66c646a5df7f1f1ef9ac9b30",
-   "source": "Yahoo",
-   "published": "2026-12-02T15:30:12+00:00",
-   "tickers": [
-    "DXCM",
-    "IDXX"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "380a8cace0a4",
-   "headline": "Why Is CRISPR Therapeutics (CRSP) Down 8.8% Since Last Earnings Report?",
-   "summary": "CRISPR Therapeutics (CRSP) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
-   "url": "https://finnhub.io/api/news?id=252d32d8c6870f537631f2c69b30fa053a5bf18099cdc143fd71036c351001d0",
-   "source": "Yahoo",
-   "published": "2026-12-02T15:30:09+00:00",
-   "tickers": [
-    "CRSP",
-    "VKTX"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "26fda39dbc90",
-   "headline": "BioMarin (BMRN) Up 16.6% Since Last Earnings Report: Can It Continue?",
-   "summary": "BioMarin (BMRN) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
-   "url": "https://finnhub.io/api/news?id=5950cec084b1ddbeef45f39abc01824e94b3e730ddb794d413fbeb9c5bee4201",
-   "source": "Yahoo",
-   "published": "2026-12-02T15:30:06+00:00",
-   "tickers": [
-    "BMRN",
-    "GSK"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "c7b1c8cda69f",
-   "headline": "Why Is Axsome (AXSM) Up 3.8% Since Last Earnings Report?",
-   "summary": "Axsome (AXSM) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
-   "url": "https://finnhub.io/api/news?id=34a2b6bb37ca79ddc2954352d79c65a3ba653e99f152c39d5770b13bc9c88876",
-   "source": "Yahoo",
-   "published": "2026-12-02T15:30:05+00:00",
-   "tickers": [
-    "AXSM",
-    "INSM"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "f6d209ff5d98",
-   "headline": "Rocket\u2019s S&P 500 Entry Rewards a Bet Beyond Home Mortgage Loans",
-   "summary": "Rocket is gaining market share and becoming less reliant on lower interest rates.",
-   "url": "https://finnhub.io/api/news?id=7d960f87b3da467d849b78cfd35c35e80eefff3e3eb74a86bbe9dfc2f65ec076",
-   "source": "Yahoo",
-   "published": "2026-12-02T15:30:00+00:00",
-   "tickers": [
-    "TECH"
-   ],
-   "tag": "News",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "1b198adbf937",
-   "headline": "CVS Pharmacy(R) Names Grand Prize Winners of First Home Team Heroes Youth Soccer Contest",
-   "summary": "Caroline, 9, and Zoe, 12, will appear on limited-edition Well Market snack packaging, and each winner's nonprofit soccer organization will receive a $25,000 grantWOONSOCKET, RI / ACCESS Newswire / December 2, 2026 / CVS Pharmacy\u00ae, the\u2026",
-   "url": "https://finnhub.io/api/news?id=9906b448009855e4508f89fa3ad252a1b00521a37110faf95e216c160d15a4db",
-   "source": "Yahoo",
-   "published": "2026-12-02T15:30:00+00:00",
-   "tickers": [
-    "CVS"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "3e8be6725ea8",
-   "headline": "Longevity Valley Authority Launches to Establish World\u2019s Largest Longevity Research Hub in Italy",
-   "summary": "The Ministry of Enterprises, Made in Italy and the Ministry of Culture, together with the Lazio Region, sign an agreement to establish the \"Silicon Valley of longevity\" in Italy With an estimated total investment value of up to \u20ac2.5\u2026",
-   "url": "https://finnhub.io/api/news?id=1ea8050921b0bde8a54f3e8837efa62d3088a173ed9b2131d57ff0219ec780a3",
-   "source": "Yahoo",
-   "published": "2026-12-02T15:30:00+00:00",
-   "tickers": [
-    "PFE"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "30ec520a884c",
-   "headline": "Three Reasons To Rethink Hims & Hers Stock Now",
-   "summary": "Shares of Hims & Hers Health have lost 61% over the past year, while the S&P 500 gained about 9%, both counting dividends. A fall that steep tempts anyone who liked the business at higher prices. It is not an easy call, though. The\u2026",
-   "url": "https://finnhub.io/api/news?id=84fa3a55a787018f0c9741b052375a608c96280bc519d9cff678e57a1b316049",
-   "source": "Yahoo",
-   "published": "2026-12-02T15:27:24+00:00",
-   "tickers": [
-    "HIMS",
-    "LLY",
-    "NVO"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "84f847aeb734",
-   "headline": "argenx Reports Positive Phase 3 Results for Empasiprubart in Multifocal Motor Neuropathy",
-   "summary": "argenx SE (NASDAQ:ARGX) announced that its investigational C2 inhibitor empasiprubart met the primary endpoint and demonstrated superiority across all key secondary endpoints in the Phase 3 EMPASSION study for adults with multifocal motor\u2026",
-   "url": "https://finnhub.io/api/news?id=aa6eefda572fd2f3d5dd3d7247e91b06f8221e10e33450c8bea55b0421088a95",
-   "source": "Yahoo",
-   "published": "2026-12-02T15:22:52+00:00",
-   "tickers": [
-    "ARGX"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "8586d90214ff",
-   "headline": "Jungfraubahn Holding (SWX:JFN) Stock May Be Reasonable As Tender Offer Looms",
-   "summary": "Jungfraubahn Holding has delivered a powerful 5 year share price run, and with the stock now around CHF 258, the question is whether the cash it can generate over time supports that market value. With a Discounted Cash Flow (DCF) estimate\u2026",
-   "url": "https://finnhub.io/api/news?id=7e6ba921f83ab9b898e8e59a8077b75542b26874308eee2bd9d30718ad21becc",
-   "source": "Yahoo",
-   "published": "2026-12-02T15:16:48+00:00",
-   "tickers": [
-    "NVS"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "33ffd03ec67e",
-   "headline": "Quest Diagnostics (DGX) Stock May Be 30% Undervalued Despite Settlement News",
-   "summary": "Quest Diagnostics has seen its share price move sharply over recent years, and the question now is whether the current US$263.85 price is supported by the cash the business is expected to generate. With sentiment shaped by both legal\u2026",
-   "url": "https://finnhub.io/api/news?id=873b329ce668737de05c11563631548c251c33d1239b79ae82bccf3dfb6c610e",
-   "source": "Yahoo",
-   "published": "2026-12-02T15:16:47+00:00",
-   "tickers": [
-    "DGX"
-   ],
-   "tag": "Legal",
-   "sectors": [
-    "payers"
    ]
   }
  ]
