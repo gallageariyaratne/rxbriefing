@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-12T09:32:39.799890+00:00",
+ "updated": "2026-12-12T09:47:29.827108+00:00",
  "quotes": {
   "ABBV": {
    "price": 290.78,
@@ -242,6 +242,10 @@
    "price": 151.71,
    "change_pct": -0.25
   },
+  "OMCL": {
+   "price": 32.25,
+   "change_pct": 2.61
+  },
   "PFE": {
    "price": 27.82,
    "change_pct": -0.82
@@ -269,10 +273,6 @@
   "RMD": {
    "price": 237.14,
    "change_pct": 2.51
-  },
-  "ROIV": {
-   "price": 43.69,
-   "change_pct": 1.02
   },
   "SMMT": {
    "price": 23.96,
@@ -962,6 +962,21 @@
    "tag": "News",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "fed44178f689",
+   "headline": "How Investors Are Reacting To Omnicell (OMCL) Product Updates Showcased",
+   "summary": "Omnicell recently presented at the ASHP Midyear Clinical Meeting in Orlando and showcased updates across its OmniSphere cloud platform, Titan XT automated dispensing systems, and broader medication management portfolio. The breadth of\u2026",
+   "url": "https://finnhub.io/api/news?id=e21f967f72c97fb684b979f14c1b1c75f6ffc8b9133a0753b6eeb746600e1bb3",
+   "source": "Yahoo",
+   "published": "2026-12-12T06:24:04+00:00",
+   "tickers": [
+    "OMCL"
+   ],
+   "tag": "News",
+   "sectors": [
+    "healthit"
    ]
   },
   {
@@ -38228,52 +38243,6 @@
    "tag": "News",
    "sectors": [
     "payers"
-   ]
-  },
-  {
-   "id": "b5c9a655bf9f",
-   "headline": "This MSA Safety Analyst Turns Bullish; Here Are Top 5 Upgrades For Wednesday",
-   "summary": "Analysts upgraded Vestis, Amgen, Ironwood, MSA Safety and Summit Therapeutics, raising price targets and outlooks.",
-   "url": "https://finnhub.io/api/news?id=1f4ddf93f72ec9ed873e04d768ab7c043cd9bd1b3872053b479dddd7a69c2d81",
-   "source": "Benzinga",
-   "published": "2026-12-02T09:45:30+00:00",
-   "tickers": [
-    "AMGN",
-    "SMMT"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "356f7d1c99c1",
-   "headline": "Amgen To Rally Around 18%? Here Are 10 Top Analyst Forecasts For Wednesday",
-   "summary": "Analysts raised targets for ASAN, OKTA, GTLB, VSTS and AMGN; cut MDB, ABTC and CRDO. VSTS and AMGN were upgraded.",
-   "url": "https://finnhub.io/api/news?id=7a121c6a58d946c6baed9bd007e24a66e86156487eaa0a6b782c1e8480fafba1",
-   "source": "Benzinga",
-   "published": "2026-12-02T09:39:42+00:00",
-   "tickers": [
-    "AMGN"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "79663e61f360",
-   "headline": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Trade Mixed as Trump Hails \u2018Most Significant Bipartisan Victory\u2019 After Permitting Reform Bill\u2014 MRVL, OKTA, CRDO in Focus (UPDATED)",
-   "summary": "U.S. stocks were mixed on Wednesday, as the Dow Jones, S&P 500, and Nasdaq 100 index futures advanced, following Tuesday's higher close.",
-   "url": "https://finnhub.io/api/news?id=49eb60c716998e1ef0cf84fc834dad0634771b4c6e18d641061d4d155dfb8656",
-   "source": "Benzinga",
-   "published": "2026-12-02T09:32:44+00:00",
-   "tickers": [
-    "ARGX"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
    ]
   }
  ]
