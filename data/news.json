@@ -1,10 +1,14 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-12T02:02:54.067762+00:00",
+ "updated": "2026-12-12T02:17:34.961975+00:00",
  "quotes": {
   "ABBV": {
    "price": 290.78,
    "change_pct": -0.77
+  },
+  "ABSI": {
+   "price": 10.53,
+   "change_pct": -0.85
   },
   "ABT": {
    "price": 104.1,
@@ -18,9 +22,17 @@
    "price": 170.96,
    "change_pct": -1.48
   },
+  "ALT": {
+   "price": 1.4,
+   "change_pct": -3.45
+  },
   "AMGN": {
    "price": 472.32,
    "change_pct": 0.14
+  },
+  "ARGX": {
+   "price": 1143.43,
+   "change_pct": -0.18
   },
   "AZN": {
    "price": 184.69,
@@ -105,6 +117,10 @@
   "GEHC": {
    "price": 78.41,
    "change_pct": 0.73
+  },
+  "GH": {
+   "price": 162.03,
+   "change_pct": 3.61
   },
   "GILD": {
    "price": 166.23,
@@ -305,22 +321,6 @@
   "VRTX": {
    "price": 521.38,
    "change_pct": -0.61
-  },
-  "WAT": {
-   "price": 460.78,
-   "change_pct": 1.0
-  },
-  "WAY": {
-   "price": 26.64,
-   "change_pct": -1.99
-  },
-  "ZBH": {
-   "price": 106.69,
-   "change_pct": 2.03
-  },
-  "ZTS": {
-   "price": 81.4,
-   "change_pct": -0.51
   }
  },
  "tickers": {
@@ -938,6 +938,17 @@
  },
  "stories": [
   {
+   "id": "a11373541c45",
+   "headline": "STAT+: Congress passes stopgap funding bill with \u2018skinny\u2019 health package. Here\u2019s what\u2019s in it",
+   "summary": "The Senate passed a short-term government funding bill that leaves out a significant bipartisan health care package, opting instead to extend for three months expiring Medicare programs and doctor pay\u2026",
+   "url": "https://www.statnews.com/2026/12/11/congress-stopgap-funding-bill-health-care/?utm_campaign=rss",
+   "source": "STAT",
+   "published": "2026-12-12T02:04:17+00:00",
+   "tickers": [],
+   "tag": "Policy",
+   "sectors": []
+  },
+  {
    "id": "50023a31a7ee",
    "headline": "Cardinal Health (CAH) Stock Looks Fairly Valued On Earnings",
    "summary": "Cardinal Health has been a powerful performer in recent years, which puts a spotlight on whether the current share price lines up with what the business earns. With that kind of backdrop, the key issue for investors is whether the stock's\u2026",
@@ -960,7 +971,8 @@
    "source": "Yahoo",
    "published": "2026-12-12T01:00:00+00:00",
    "tickers": [
-    "ALNY"
+    "ALNY",
+    "DXCM"
    ],
    "tag": "News",
    "sectors": [
@@ -1628,6 +1640,21 @@
    ]
   },
   {
+   "id": "10ca0014bd93",
+   "headline": "Novo Nordisk and Eli Lilly Drugs Reshape Consumer Spending",
+   "summary": "Oxford Economics expects U.S. GLP-1 users to reach 60 million by 2030 as demand continues to exceed earlier forecasts.",
+   "url": "https://finnhub.io/api/news?id=69e4c7b8bdafeb768fb338fd884ea21d708abcbc95b8677ab046aadbfd2c03df",
+   "source": "Yahoo",
+   "published": "2026-12-11T17:50:27+00:00",
+   "tickers": [
+    "NVO"
+   ],
+   "tag": "GLP-1",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "e5ec2b729cd2",
    "headline": "Kl\u00e9pierre: Disclosure of transactions in own shares from December 7 to 11, 2026",
    "summary": "DISCLOSURE OF TRANSACTIONS IN OWN SHARES FROM DECEMBER 7 TO 11, 2026 Paris \u2013 December 11, 2026 As part of the implementation of the treasury share buyback program authorized by the Shareholders\u2019 General Meeting of May 7, 2026 (16th\u2026",
@@ -1651,7 +1678,8 @@
    "published": "2026-12-11T17:35:49+00:00",
    "tickers": [
     "HIMS",
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "News",
    "sectors": [
@@ -1939,6 +1967,21 @@
    "sectors": []
   },
   {
+   "id": "b35c02667221",
+   "headline": "A $260 Million Reason Why Novo Nordisk Stock Is Rising Today",
+   "summary": "Novo Nordisk Bets $260 Million on UK Clinical Research Expansion",
+   "url": "https://finnhub.io/api/news?id=a87d9eaf42254416be5275c1f13cb8fc0c131a2d009731bf2790baa751d49a6c",
+   "source": "Yahoo",
+   "published": "2026-12-11T16:31:02+00:00",
+   "tickers": [
+    "NVO"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "fb0a0d5e2f60",
    "headline": "3 Stocks to Buy If You Don't Trust Nvidia Anymore",
    "summary": "With turmoil at Nvidia sparking broader volatility in AI stocks, these growth alternatives are worth a look.",
@@ -2052,6 +2095,21 @@
    ]
   },
   {
+   "id": "a9a59b76f388",
+   "headline": "Novo Nordisk (CPSE:NOVO B) Starts Long COVID Trial And Begins Victoza Withdrawal",
+   "summary": "Novo Nordisk (CPSE:NOVO B) has started a phase 2b NIH trial of semaglutide as a potential treatment for Long COVID. The study with the US National Institutes of Health will test semaglutide, the active ingredient in Novo Nordisk's GLP-1\u2026",
+   "url": "https://finnhub.io/api/news?id=8dbfff005c18cc1f1e51741f30557aeeaec66fb625b954cb4c38e9c04ecc0fa4",
+   "source": "Yahoo",
+   "published": "2026-12-11T16:20:05+00:00",
+   "tickers": [
+    "NVO"
+   ],
+   "tag": "GLP-1",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "7cfdd1f37952",
    "headline": "Liberty All-Star\u00ae Growth Fund, Inc. November 2026 Monthly Update",
    "summary": "BOSTON, December 11, 2026--Liberty All-Star\u00ae Growth Fund, Inc. November 2026 Monthly Update",
@@ -2078,6 +2136,21 @@
    "sectors": []
   },
   {
+   "id": "f6a8d52ee7a7",
+   "headline": "European Equities Traded in the US as American Depositary Receipts Fall in Friday Trading, Shed Over 3% for Week",
+   "summary": "European equities traded in the US as American depositary receipts were tracking lower late Friday m",
+   "url": "https://finnhub.io/api/news?id=a051b4c1cd1b50625395b6d1c399680b9a1712665add2f90e27adf04ad05b931",
+   "source": "Yahoo",
+   "published": "2026-12-11T16:11:57+00:00",
+   "tickers": [
+    "ARGX"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "ba75263e893b",
    "headline": "A Couple Will Sell Their Rental House at 66 and Net $500,000. Here\u2019s the Monthly Dividend Paycheck That Replaces the Rent Without the Repair Calls",
    "summary": "A midnight water heater call is the last one this couple plans to answer. Their $500,000 sale could buy a quieter paycheck, but the bigger check isn't always the winner, and the tax bill hides a few surprises.",
@@ -2101,6 +2174,7 @@
    "published": "2026-12-11T16:10:41+00:00",
    "tickers": [
     "LLY",
+    "NVO",
     "PFE"
    ],
    "tag": "GLP-1",
@@ -2206,6 +2280,21 @@
    ]
   },
   {
+   "id": "2457b531c948",
+   "headline": "AI Protein Engineering Market Growth Forecast 2026-2031 | Biopharma Demand and De Novo Design Propel 21.20% CAGR Toward USD 4.75 Billion",
+   "summary": "Dublin, Dec. 11, 2026 (GLOBE NEWSWIRE) -- \"AI Protein Engineering - Market Share Analysis, Industry Trends & Statistics, Growth Forecasts (2026-2031)\" has been added to ResearchAndMarkets.com's offering. The global AI protein engineering\u2026",
+   "url": "https://finnhub.io/api/news?id=bbdb458133e385dcd966f84d893a25b6737f356e2264e4c27f055b2d3974d5e6",
+   "source": "Yahoo",
+   "published": "2026-12-11T15:48:00+00:00",
+   "tickers": [
+    "ABSI"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "healthai"
+   ]
+  },
+  {
    "id": "1084d111a93f",
    "headline": "Viking Therapeutics Stock Rose 16% As Biotech Fell",
    "summary": "Today's big story: Why Love The Yo-Yo Economy.",
@@ -2213,6 +2302,7 @@
    "source": "Yahoo",
    "published": "2026-12-11T15:47:39+00:00",
    "tickers": [
+    "ALT",
     "VKTX"
    ],
    "tag": "News",
@@ -2245,6 +2335,21 @@
    "tickers": [],
    "tag": "News",
    "sectors": []
+  },
+  {
+   "id": "d6e7162ae7bb",
+   "headline": "KMDA vs. ARGX: Which Stock Is the Better Value Option?",
+   "summary": "KMDA vs. ARGX: Which Stock Is the Better Value Option?",
+   "url": "https://finnhub.io/api/news?id=7daee44dd64603abe26e38f3fe9c1e10dd9493af9e89bde7fecaed889841fd8e",
+   "source": "Yahoo",
+   "published": "2026-12-11T15:40:02+00:00",
+   "tickers": [
+    "ARGX"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
   },
   {
    "id": "3f5ed44ba826",
@@ -2610,6 +2715,21 @@
    ]
   },
   {
+   "id": "4163dd0f1ff7",
+   "headline": "Is Novo Nordisk A/S (NVO) Cheap as Obesity Drug Pipeline Expands?",
+   "summary": "We just published our list, 10 Blue-Chip Stocks Smart Money Is Buying While Retail Investors Fall for This Market Trick, and Novo Nordisk A/S ranked 10th on this list. Retail investors are increasingly pulling back from the US stock\u2026",
+   "url": "https://finnhub.io/api/news?id=27b8e65ed7408c02ad8c63fda014d6b97a30f41496ccdeaf8fea905aa5027c6f",
+   "source": "Yahoo",
+   "published": "2026-12-11T14:29:47+00:00",
+   "tickers": [
+    "NVO"
+   ],
+   "tag": "GLP-1",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "ae0992bb708a",
    "headline": "STAT+: Pharmalittle: We\u2019re reading about U.K. pharma rebates, Novo Nordisk leadership changes, and more",
    "summary": "The U.K. is considering cutting drugmaker rebates to the National Health Service in return for greater investment",
@@ -2723,7 +2843,8 @@
    "published": "2026-12-11T14:10:09+00:00",
    "tickers": [
     "HIMS",
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "GLP-1",
    "sectors": [
@@ -2777,6 +2898,21 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "e88c630c01fb",
+   "headline": "What Sent Guardant Health Stock Lower?",
+   "summary": "Today's big story: Why Love The Yo-Yo Economy.",
+   "url": "https://finnhub.io/api/news?id=5a3e39905d74e29e479dff6be7436233d40c338091f218bb51a5bc6a05caeaca",
+   "source": "Yahoo",
+   "published": "2026-12-11T13:49:33+00:00",
+   "tickers": [
+    "GH"
+   ],
+   "tag": "News",
+   "sectors": [
+    "tools"
    ]
   },
   {
@@ -2943,7 +3079,8 @@
    "source": "Yahoo",
    "published": "2026-12-11T13:10:00+00:00",
    "tickers": [
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "GLP-1",
    "sectors": [
@@ -3153,7 +3290,8 @@
    "tickers": [
     "ABBV",
     "GSK",
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "Legal",
    "sectors": [
@@ -5451,7 +5589,8 @@
    "source": "Yahoo",
    "published": "2026-12-10T17:15:00+00:00",
    "tickers": [
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "GLP-1",
    "sectors": [
@@ -38557,53 +38696,6 @@
    "tag": "Clinical",
    "sectors": [
     "biotech"
-   ]
-  },
-  {
-   "id": "c11c9bb18bd5",
-   "headline": "Tempus AI (TEM) Stock May Be 38% Undervalued On Its Oncology Deal",
-   "summary": "Tempus AI has been busy, with an acquisition in precision oncology and fresh partnership commitments, while the share price has declined 16.4% over the past year. That mix of headlines and price pressure leaves a straightforward question\u2026",
-   "url": "https://finnhub.io/api/news?id=a15d292c26b8f87805ba621fabca39c7e4550669e066b7e4339436a51974c28c",
-   "source": "Yahoo",
-   "published": "2026-12-02T02:14:39+00:00",
-   "tickers": [
-    "AZN",
-    "TEM"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "healthai"
-   ]
-  },
-  {
-   "id": "45c3cacf05ae",
-   "headline": "What Does Zoetis (ZTS) USDA Approval For A Horse Lyme Vaccine Mean?",
-   "summary": "Zoetis (NYSE:ZTS) received conditional USDA approval for its Borrelia Burgdorferi Bacterial Extract Lyme disease vaccine for horses. The BBBE product is described as the first Lyme vaccine specifically formulated for equine use using\u2026",
-   "url": "https://finnhub.io/api/news?id=7ce5af24fa45e97946dd2a0503f6e4c7c95917bc4fdec6d32324727d2da70130",
-   "source": "Yahoo",
-   "published": "2026-12-02T02:12:55+00:00",
-   "tickers": [
-    "ZTS"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "a6ebeac29c62",
-   "headline": "Summit Therapeutics (SMMT) Just Soared 15%. Is it Setting Up for a Pivotal Moment?",
-   "summary": "Summit Therapeutics Inc. (NASDAQ:SMMT) is one of the 10 Stocks Making Double-Digit Gains Look Easy. Summit Therapeutics grew its share price by 15.04 percent on Tuesday to end at $16.65 as investors resumed buying positions amid the rosy\u2026",
-   "url": "https://finnhub.io/api/news?id=39dfc33cb1fb02aee8b2cf0a8268c87e8c59c1886903dfb69c1d148cbde7a597",
-   "source": "Yahoo",
-   "published": "2026-12-02T02:06:33+00:00",
-   "tickers": [
-    "MRK",
-    "SMMT"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
