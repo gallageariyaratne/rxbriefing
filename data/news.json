@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-12T03:47:35.720959+00:00",
+ "updated": "2026-12-12T04:02:45.371425+00:00",
  "quotes": {
   "ABBV": {
    "price": 290.78,
@@ -230,6 +230,10 @@
    "price": 9.95,
    "change_pct": -0.3
   },
+  "NTRA": {
+   "price": 284.15,
+   "change_pct": 0.29
+  },
   "NVO": {
    "price": 40.67,
    "change_pct": 0.25
@@ -317,10 +321,6 @@
   "VEEV": {
    "price": 264.62,
    "change_pct": -2.13
-  },
-  "VKTX": {
-   "price": 38.15,
-   "change_pct": -5.55
   }
  },
  "tickers": {
@@ -1151,6 +1151,21 @@
    "tickers": [],
    "tag": "FDA",
    "sectors": []
+  },
+  {
+   "id": "9958fa617fa4",
+   "headline": "Tracking Stanley Druckenmiller's Duquesne Family Office Portfolio - Q3 2026 Update",
+   "summary": "Duquesne\u00e2\u0080\u0099s Q3 2026 13F portfolio fell from $5.21B to $4.47B, led by Natera at 17%; Seagate became a top-three stake at approximately 9%.",
+   "url": "https://finnhub.io/api/news?id=54277510aad1f57299a54fa7e1c57beaff6fb291096acf871ddd17e5e130b29f",
+   "source": "SeekingAlpha",
+   "published": "2026-12-11T22:27:43+00:00",
+   "tickers": [
+    "NTRA"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "tools"
+   ]
   },
   {
    "id": "6cfd9fcade3a",
@@ -38732,32 +38747,6 @@
    "published": "2026-12-02T04:01:58+00:00",
    "tickers": [
     "MRK"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "5df60b6aac19",
-   "headline": "HHS OIG: Hospitals likely taking advantage of Medicare's loose sepsis definition for higher payments",
-   "summary": "A government review of inpatient sepsis stays billed to Medicare found $2.2 billion the program could have repurposed if it embraced a more precise, widely adopted definition of a sepsis diagnosis.",
-   "url": "https://www.fiercehealthcare.com/providers/hhs-oig-hospitals-likely-taking-advantage-medicares-loose-sepsis-definition-higher",
-   "source": "Fierce Healthcare",
-   "published": "2026-12-02T04:00:28.185150+00:00",
-   "tickers": [],
-   "tag": "Policy",
-   "sectors": []
-  },
-  {
-   "id": "d3bd3648fb31",
-   "headline": "Eli Lilly (LLY) Funds New Treatments as Drug Demand Expands",
-   "summary": "Eli Lilly and Company (NYSE:LLY) is seventh on our list of 10 Best Quality Stocks to Buy and Hold for the Next 10 Years. A company\u2019s ability to sustain earnings matters when the intended holding period stretches across a decade. That is\u2026",
-   "url": "https://finnhub.io/api/news?id=3a24b7d991af6a319ee07040ddc1bfb8db65573f4db4513d00cc748f9cb58a22",
-   "source": "Yahoo",
-   "published": "2026-12-02T03:56:52+00:00",
-   "tickers": [
-    "LLY"
    ],
    "tag": "M&A",
    "sectors": [
