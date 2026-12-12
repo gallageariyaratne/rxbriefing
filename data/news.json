@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-12T00:47:45.198574+00:00",
+ "updated": "2026-12-12T01:02:55.724112+00:00",
  "quotes": {
   "ABBV": {
    "price": 290.78,
@@ -162,6 +162,10 @@
    "price": 255.74,
    "change_pct": 0.29
   },
+  "IRTC": {
+   "price": 113.18,
+   "change_pct": 3.99
+  },
   "ISRG": {
    "price": 402.67,
    "change_pct": 1.78
@@ -297,6 +301,10 @@
   "WAT": {
    "price": 460.78,
    "change_pct": 1.0
+  },
+  "WAY": {
+   "price": 26.64,
+   "change_pct": -1.99
   },
   "ZBH": {
    "price": 106.69,
@@ -1001,6 +1009,36 @@
    "tag": "FDA",
    "sectors": [
     "biotech"
+   ]
+  },
+  {
+   "id": "86183f3cd14a",
+   "headline": "HIMS Stock Drops 13% This Week On Price Target Cuts: JPMorgan Says It Favors Internet Companies With \u2018Strong Fundamental Execution\u2019",
+   "summary": "JPMorgan cut its target to $16 from $24 and kept a 'Neutral' rating.",
+   "url": "https://finnhub.io/api/news?id=612655ed42dfef950ee9ef97a33177d5ac160bc38996d684b4566016dce92a6d",
+   "source": "Yahoo",
+   "published": "2026-12-11T22:11:05+00:00",
+   "tickers": [
+    "HIMS"
+   ],
+   "tag": "Analyst",
+   "sectors": [
+    "healthit"
+   ]
+  },
+  {
+   "id": "3c1501a2f244",
+   "headline": "Missed The Pop But Dodged The Chop On Eli Lilly",
+   "summary": "An early entry gave us a healthy gain before earnings. We missed the earnings pop of 6.6%, but also avoided the chop after.",
+   "url": "https://finnhub.io/api/news?id=bddca9631a9874e4eaa6cc6b7c833d87b9b794452caccf9e4055917a2df9cbfe",
+   "source": "Yahoo",
+   "published": "2026-12-11T22:02:47+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -2064,6 +2102,36 @@
    ]
   },
   {
+   "id": "6d3abee1e696",
+   "headline": "Healthcare Revenue Cycle Management Market to Reach USD 505.8 Billion by 2035 as Health Systems Report Measurable Gains from AI-Enabled Revenue Cycles",
+   "summary": "Market grows from USD 189.28 Bn in 2026 at an 11.54% CAGR; North America holds 56% share, integrated solutions lead with 72%, and Asia Pacific is the fastest-growing region at a 15.84% CAGROttawa, Dec. 11, 2026 (GLOBE NEWSWIRE) -- Revenue\u2026",
+   "url": "https://finnhub.io/api/news?id=41fd9f233a3c422f8ac2cefaef298f8f938c9e5b40ae512b5c072742652dd5e4",
+   "source": "Yahoo",
+   "published": "2026-12-11T15:30:00+00:00",
+   "tickers": [
+    "WAY"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "healthit"
+   ]
+  },
+  {
+   "id": "f82fc3b4ad90",
+   "headline": "Ionis Pharmaceuticals (IONS) Stock Could Stay Above Fair Value On FUS ALS Trial News",
+   "summary": "Ionis Pharmaceuticals has had a tough run on the market this year, even as fresh trial data for its ulefnersen therapy for FUS-ALS brings more attention to its drug pipeline. With the share price under pressure, the question now is\u2026",
+   "url": "https://finnhub.io/api/news?id=87add63d871ba2ccc60adde2f55389c6367c20eef17b042532547899ec2d3529",
+   "source": "Yahoo",
+   "published": "2026-12-11T15:17:45+00:00",
+   "tickers": [
+    "IONS"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "eb447a3365c3",
    "headline": "Labcorp Holdings (LH) Just Moved, What Is Driving Attention Now?",
    "summary": "Labcorp Holdings (LH) is back in focus after securing exclusive U.S. rights to commercialize First Genomic Insights' non-invasive fetal sequencing test. This move reshapes its prenatal screening offering for investors to reassess. Recent\u2026",
@@ -2219,6 +2287,7 @@
    "published": "2026-12-11T14:43:00+00:00",
    "tickers": [
     "GEHC",
+    "IRTC",
     "MDT"
    ],
    "tag": "Health AI",
@@ -2708,6 +2777,21 @@
    ]
   },
   {
+   "id": "e6409a031d83",
+   "headline": "CRISPR Therapeutics AG (CRSP) is Attracting Investor Attention: Here is What You Should Know",
+   "summary": "CRISPR Therapeutics (CRSP) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
+   "url": "https://finnhub.io/api/news?id=78af3f9f6179186e3c39c1e7907e55d586f1947d8d54b8929bf4b507c1a6d531",
+   "source": "Yahoo",
+   "published": "2026-12-11T13:00:02+00:00",
+   "tickers": [
+    "CRSP"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "cf109542e22d",
    "headline": "GenieRx Completes Acquisition of Omnicare",
    "summary": "DANVILLE, Calif., Dec. 11, 2026 /PRNewswire/ -- GenieRx Holdings LLC (\"GenieRx\"), today announced the completion of its acquisition of the assets of CVS Health subsidiary, Omnicare, LLC (\"Omnicare\"). GenieRx is a partnership between\u2026",
@@ -2775,6 +2859,7 @@
    "source": "Yahoo",
    "published": "2026-12-11T13:00:00+00:00",
    "tickers": [
+    "CRSP",
     "LLY"
    ],
    "tag": "Clinical",
