@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-12T05:02:56.214781+00:00",
+ "updated": "2026-12-12T05:17:43.547716+00:00",
  "quotes": {
   "ABBV": {
    "price": 290.78,
@@ -258,6 +258,10 @@
    "price": 48.64,
    "change_pct": 0.23
   },
+  "RARE": {
+   "price": 18.96,
+   "change_pct": -0.16
+  },
   "REGN": {
    "price": 1041.1,
    "change_pct": 0.53
@@ -317,10 +321,6 @@
   "UTHR": {
    "price": 539.97,
    "change_pct": -0.94
-  },
-  "VEEV": {
-   "price": 264.62,
-   "change_pct": -2.13
   }
  },
  "tickers": {
@@ -1006,6 +1006,21 @@
    "tag": "News",
    "sectors": [
     "tools"
+   ]
+  },
+  {
+   "id": "c6cad50a6665",
+   "headline": "CEO Retirement Might Change The Case For Investing In Ultragenyx Stock (RARE)",
+   "summary": "Ultragenyx Pharmaceutical reported that founder, president, and CEO Emil D. Kakkis retired from all executive and Board positions as of December 4, 2026. CFO and executive vice president, corporate strategy Howard Horn is stepping in as\u2026",
+   "url": "https://finnhub.io/api/news?id=4479547294f74e6dab067c9ec4e45d9706029c9e6189b36197238b5cffc02dc7",
+   "source": "Yahoo",
+   "published": "2026-12-12T01:11:52+00:00",
+   "tickers": [
+    "RARE"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -38658,36 +38673,6 @@
     "DXCM"
    ],
    "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "0f5549981eb5",
-   "headline": "GE HealthCare (GEHC) Stock Fair Value Edges Higher After Analyst Target Increases",
-   "summary": "The fair value estimate for GE HealthCare Technologies has shifted from US$86.80 to US$88.83, signaling a modest reset in how analysts frame the company\u2019s potential. Much of this reflects recent Street commentary, with many firms lifting\u2026",
-   "url": "https://finnhub.io/api/news?id=cbbfd2204bf5844a58bdbf42551f745c758230adb2ac15b27083116f9687a789",
-   "source": "Yahoo",
-   "published": "2026-12-02T05:15:19+00:00",
-   "tickers": [
-    "GEHC"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "cf31a781b571",
-   "headline": "Intuitive Surgical (ISRG) Stock May Be 11% Undervalued Following AI Surgery Growth News",
-   "summary": "Intuitive Surgical has seen its share price slide in recent months even as attention on surgical robotics and minimally invasive procedures has intensified, which invites a closer look at whether the current market value lines up with the\u2026",
-   "url": "https://finnhub.io/api/news?id=bdd2c4d33a492322a6f77b96ed533a11cd88cb392e3a5584291efb54c3da5300",
-   "source": "Yahoo",
-   "published": "2026-12-02T05:14:53+00:00",
-   "tickers": [
-    "ISRG"
-   ],
-   "tag": "Health AI",
    "sectors": [
     "medtech"
    ]
