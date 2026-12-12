@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-12T08:02:41.283120+00:00",
+ "updated": "2026-12-12T08:17:32.039403+00:00",
  "quotes": {
   "ABBV": {
    "price": 290.78,
@@ -242,10 +242,6 @@
    "price": 151.71,
    "change_pct": -0.25
   },
-  "OSCR": {
-   "price": 23.98,
-   "change_pct": 0.25
-  },
   "PFE": {
    "price": 27.82,
    "change_pct": -0.82
@@ -321,6 +317,10 @@
   "UTHR": {
    "price": 539.97,
    "change_pct": -0.94
+  },
+  "VEEV": {
+   "price": 264.62,
+   "change_pct": -2.13
   }
  },
  "tickers": {
@@ -937,6 +937,36 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "6c782da04954",
+   "headline": "Anthropic to join Nasdaq 100 as CoreWeave drops out in annual reshuffle",
+   "summary": "Investing.com -- Anthropic and four other companies are set to join the Nasdaq 100 index as part of its annual reconstitution, Nasdaq announced Friday.",
+   "url": "https://finnhub.io/api/news?id=e098ba250739d3195a52beddfd682540a509647905a254f5688f38734e325907",
+   "source": "Yahoo",
+   "published": "2026-12-12T07:36:07+00:00",
+   "tickers": [
+    "DXCM"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
+   "id": "c1ce27a05146",
+   "headline": "Why Is Regeneron Pharmaceuticals (REGN) Nearing An EU Green Light For Pasatru?",
+   "summary": "Regeneron Pharmaceuticals (NasdaqGS: REGN) received a positive CHMP opinion backing Pasatru for fibrodysplasia ossificans progressiva related heterotopic ossification prevention in adults. The European Medicines Agency committee\u2026",
+   "url": "https://finnhub.io/api/news?id=7f2c0fde3e632591cb4a89ab8337f0ca53897f091cff920c5e8bbf4fa0e18ec2",
+   "source": "Yahoo",
+   "published": "2026-12-12T06:18:27+00:00",
+   "tickers": [
+    "REGN"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "pharma"
+   ]
+  },
   {
    "id": "a3ab433bfdf3",
    "headline": "Humana Targets $42 in 2028 Earnings as Medicare Advantage Growth Boosts Outlook",
@@ -38441,21 +38471,6 @@
    "tag": "Analyst",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "db0c75273e8f",
-   "headline": "12 Health Care Stocks Moving In Wednesday's Pre-Market Session",
-   "summary": "Gainers Pasithea Therapeutics (NASDAQ:KTTA) stock rose 18.9% to $0.55 during Wednesday's pre-market session. The market value of their outstanding shares is at $17.0 million. MapLight Therapeutics (NASDAQ:MPLT)",
-   "url": "https://finnhub.io/api/news?id=76b8fc438c83e599d4016a3cadb39312a8d29b1844c45b1be70efc40e85489f0",
-   "source": "Benzinga",
-   "published": "2026-12-02T08:05:35+00:00",
-   "tickers": [
-    "ARGX"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
    ]
   }
  ]
