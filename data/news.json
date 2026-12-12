@@ -1,14 +1,10 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-12T17:47:00.869162+00:00",
+ "updated": "2026-12-12T18:02:07.773895+00:00",
  "quotes": {
   "ABBV": {
    "price": 290.78,
    "change_pct": -0.77
-  },
-  "ABT": {
-   "price": 104.1,
-   "change_pct": 0.89
   },
   "ALNY": {
    "price": 170.96,
@@ -42,10 +38,6 @@
    "price": 267.29,
    "change_pct": -0.2
   },
-  "CI": {
-   "price": 258.95,
-   "change_pct": -2.39
-  },
   "CNC": {
    "price": 60.89,
    "change_pct": -1.55
@@ -77,14 +69,6 @@
   "DXCM": {
    "price": 77.64,
    "change_pct": 2.05
-  },
-  "ELV": {
-   "price": 369.68,
-   "change_pct": -2.11
-  },
-  "ENSG": {
-   "price": 196.19,
-   "change_pct": 1.75
   },
   "GILD": {
    "price": 166.23,
@@ -174,10 +158,6 @@
    "price": 171.47,
    "change_pct": -0.4
   },
-  "RMD": {
-   "price": 237.14,
-   "change_pct": 2.51
-  },
   "SMMT": {
    "price": 23.96,
    "change_pct": -3.27
@@ -185,14 +165,6 @@
   "SNY": {
    "price": 52.83,
    "change_pct": 1.17
-  },
-  "SYK": {
-   "price": 300.61,
-   "change_pct": 1.91
-  },
-  "TAK": {
-   "price": 21.93,
-   "change_pct": -0.72
   },
   "TMO": {
    "price": 671.34,
@@ -2525,7 +2497,8 @@
    "source": "CNBC",
    "published": "2026-12-11T16:54:49+00:00",
    "tickers": [
-    "AMGN"
+    "AMGN",
+    "MRNA"
    ],
    "tag": "Analyst",
    "sectors": [
@@ -2561,6 +2534,21 @@
     "PFE"
    ],
    "tag": "Policy",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "e63eb463e7b8",
+   "headline": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+   "summary": "The agency first cleared Foundayo for weight management in April.",
+   "url": "https://finnhub.io/api/news?id=b8d573da909da2a8b0d7048499ffacf5281d62d58a56532a63730cb26f7e344c",
+   "source": "CNBC",
+   "published": "2026-12-11T16:43:06+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "tag": "FDA",
    "sectors": [
     "pharma"
    ]
@@ -3199,6 +3187,21 @@
    "tickers": [],
    "tag": "Health AI",
    "sectors": []
+  },
+  {
+   "id": "84e0eb9652bd",
+   "headline": "Inside Edge Capital's Todd Gordon: Eli Lilly, Bloom Energy, SharkNinja are top picks",
+   "summary": "Todd Gordon, Inside Edge Capital founder, joins 'Power Lunch' to discuss the year-end investing playbook.",
+   "url": "https://finnhub.io/api/news?id=524154d80b711bb70058946d0674c9215106c3d45a2d5f71cdcd0acf15e2e214",
+   "source": "CNBC",
+   "published": "2026-12-11T15:00:38+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
   },
   {
    "id": "8f466983e1b2",
@@ -35994,78 +35997,6 @@
    "tag": "Earnings",
    "sectors": [
     "payers"
-   ]
-  },
-  {
-   "id": "f46294af4cf6",
-   "headline": "How STAT got inside Epic Systems",
-   "summary": "STAT reporters uncovered inside details about how one of health care\u2019s most secretive, and influential, companies operates. Here's how they did it.",
-   "url": "https://www.statnews.com/2026/12/02/stat-epic-systems-investigation-inside-look/?utm_campaign=rss",
-   "source": "STAT",
-   "published": "2026-12-02T18:00:34+00:00",
-   "tickers": [],
-   "tag": "News",
-   "sectors": []
-  },
-  {
-   "id": "ee648f28ebc0",
-   "headline": "UnitedHealth Group Expands Commitment to Continue to Build Georgia\u2019s Healthcare Workforce",
-   "summary": "December 02, 2026--UnitedHealth Group today announced new support for Georgia's workforce through a $3.5 million investment with local organizations to help students and adults in Georgia pursue healthcare careers. The new commitment\u2026",
-   "url": "https://finnhub.io/api/news?id=bc8859385944f3ea2403196fc511cd2b40f47c19914935871261a8ff8929744c",
-   "source": "Yahoo",
-   "published": "2026-12-02T18:00:00+00:00",
-   "tickers": [
-    "UNH"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "b7d516fc8ebf",
-   "headline": "Berlin Heals raises $38m in Medtronic-led financing round",
-   "summary": "The immediate application of the funds will support Berlin Heals' trial evaluating its C-MIC device in HF patients.",
-   "url": "https://finnhub.io/api/news?id=e318ce177cc83857ac8a8be784ed7ee1a979eb58e8cb039f4292297cf1571c06",
-   "source": "Yahoo",
-   "published": "2026-12-02T17:52:38+00:00",
-   "tickers": [
-    "MDT"
-   ],
-   "tag": "Financing",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "8264659968ba",
-   "headline": "Eli Lilly Stocks Rise 2.34% as UBS Lifts Target to $1,720",
-   "summary": "UBS sees more than $50 billion in potential peak sales outside obesity, as Lilly adds an AI antibody deal and positive cancer data.",
-   "url": "https://finnhub.io/api/news?id=b0f80a45baabdcc3885235384a6cbebe5dece4eca120bdcce89558cae3b19172",
-   "source": "Yahoo",
-   "published": "2026-12-02T17:51:44+00:00",
-   "tickers": [
-    "LLY"
-   ],
-   "tag": "GLP-1",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "253bbacbd2df",
-   "headline": "Amgen Stocks Rise 3.64% After Wells Fargo Upgrade and $550 Target",
-   "summary": "Wells Fargo moved Amgen to Overweight from Equal Weight, lifting its target to $550 from $460.",
-   "url": "https://finnhub.io/api/news?id=7580e0d43017ff5f724c7e21d50cf29edf5421351b6c6c7962f9879416aeec3d",
-   "source": "Yahoo",
-   "published": "2026-12-02T17:48:58+00:00",
-   "tickers": [
-    "AMGN",
-    "GILD"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
