@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-13T01:16:39.456339+00:00",
+ "updated": "2026-12-13T01:31:48.039278+00:00",
  "quotes": {
   "ABBV": {
    "price": 290.78,
@@ -69,6 +69,10 @@
   "HUM": {
    "price": 414.77,
    "change_pct": -2.46
+  },
+  "IART": {
+   "price": 13.15,
+   "change_pct": 5.16
   },
   "INCY": {
    "price": 116.58,
@@ -750,6 +754,17 @@
  },
  "stories": [
   {
+   "id": "079536407a41",
+   "headline": "Fabric notches 6th acquisition, acquires virtual primary care provider PlushCare",
+   "summary": "The acquisition advances Fabric's strategy to build a comprehensive, AI-enabled care delivery platform that combines virtual care with ongoing, personalized primary care, executives said.",
+   "url": "https://www.fiercehealthcare.com/health-tech/fabric-notches-6th-acquisition-acquires-virtual-primary-care-provider-plushcare",
+   "source": "Fierce Healthcare",
+   "published": "2026-12-13T01:30:27.025397+00:00",
+   "tickers": [],
+   "tag": "M&A",
+   "sectors": []
+  },
+  {
    "id": "ae16a0a02a68",
    "headline": "Eli Lilly Just Delivered Incredible News to Investors for 2027",
    "summary": "Lilly may be about to greatly expand its revenue opportunity.",
@@ -1305,6 +1320,21 @@
    "tag": "News",
    "sectors": [
     "payers"
+   ]
+  },
+  {
+   "id": "c2e7d194b2c2",
+   "headline": "Can HIVEN Integration Change The Case For Integra LifeSciences Stock",
+   "summary": "Marginum Ltd. reported that its HIVEN device for intraoperative tissue fluorescence detection in high grade glioma surgery now works alongside Integra LifeSciences Holdings' CUSA Clarity ultrasonic aspirator, with CE marking under EU MDR\u2026",
+   "url": "https://finnhub.io/api/news?id=45ba261e12f938045effedd4017d30a025734c90fd54bd9068d838089b6d26f7",
+   "source": "Yahoo",
+   "published": "2026-12-12T12:16:49+00:00",
+   "tickers": [
+    "IART"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
    ]
   },
   {
@@ -35217,21 +35247,6 @@
    "tag": "News",
    "sectors": [
     "tools"
-   ]
-  },
-  {
-   "id": "9ba8aa818398",
-   "headline": "Veeva Systems (VEEV) Draws Earnings Attention, Is The Stock Cheap After The Pullback?",
-   "summary": "Why Veeva Systems Is Back In Focus Ahead Of Earnings Veeva Systems (VEEV) is drawing fresh attention as investors position ahead of its upcoming quarterly report, with sentiment shaped by Commercial Cloud momentum, AI efforts, and recent\u2026",
-   "url": "https://finnhub.io/api/news?id=63328440f42c4e45a696c865951ed2b01b42d7c594b625479560e25b9fc4c70e",
-   "source": "Yahoo",
-   "published": "2026-12-03T01:17:17+00:00",
-   "tickers": [
-    "VEEV"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "healthit"
    ]
   }
  ]
