@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-13T15:01:41.285764+00:00",
+ "updated": "2026-12-13T15:16:36.818351+00:00",
  "quotes": {
   "ABBV": {
    "price": 290.78,
@@ -37,6 +37,10 @@
   "CVS": {
    "price": 80.16,
    "change_pct": -2.3
+  },
+  "DHR": {
+   "price": 222.37,
+   "change_pct": 0.1
   },
   "DXCM": {
    "price": 77.64,
@@ -81,6 +85,10 @@
   "LLY": {
    "price": 1374.86,
    "change_pct": 0.36
+  },
+  "MCK": {
+   "price": 1071,
+   "change_pct": -0.98
   },
   "MDT": {
    "price": 91.3,
@@ -798,7 +806,9 @@
    "source": "SeekingAlpha",
    "published": "2026-12-13T09:30:00+00:00",
    "tickers": [
-    "LLY"
+    "DHR",
+    "LLY",
+    "MCK"
    ],
    "tag": "News",
    "sectors": [
@@ -32393,133 +32403,6 @@
    "tag": "Clinical",
    "sectors": [
     "biotech"
-   ]
-  },
-  {
-   "id": "681d933a81cd",
-   "headline": "NGS-Based RNA-Sequencing - Global Strategic Business Report 2026-2032 Featuring Illumina, Agilent, Qiagen, Oxford Nanopore and Thermo Fisher",
-   "summary": "Dublin, Dec. 03, 2026 (GLOBE NEWSWIRE) -- \"NGS-Based RNA-Sequencing - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global NGS-based RNA-sequencing market was valued at US$3.9 billion in\u2026",
-   "url": "https://finnhub.io/api/news?id=5b8b185f1f856730e116fe94bed5ccb2b860ccf5ff7350085f4400aac0b7842a",
-   "source": "Yahoo",
-   "published": "2026-12-03T15:16:00+00:00",
-   "tickers": [
-    "A",
-    "ILMN",
-    "QGEN",
-    "TMO"
-   ],
-   "tag": "News",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "713bdba2d80a",
-   "headline": "How Is Bristol-Myers Squibb's Stock Performance Compared to Other Pharmaceuticals Stocks?",
-   "summary": "Bristol-Myers Squibb has underperformed the Pharmaceuticals industry over the past year, but analysts are moderately optimistic about the stock\u2019s prospects.",
-   "url": "https://finnhub.io/api/news?id=00366b934d329eb667420cffe58ff21b2d7998e36836e045d398498d285d53c0",
-   "source": "Yahoo",
-   "published": "2026-12-03T15:15:23+00:00",
-   "tickers": [
-    "BMY"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "0b25d9f724a7",
-   "headline": "Has Beam Therapeutics (BEAM) Fallen Far Enough To Be A Bargain?",
-   "summary": "Beam Therapeutics has bounced around in recent years, and with the stock last closing at US$27.78, investors are asking whether that price still lines up with what its sales can reasonably support. The question now is whether the recent\u2026",
-   "url": "https://finnhub.io/api/news?id=1c9937892bc703c9faf33a2b2d14d3ba6b1eb90260a3954d50cf01aeea9332ad",
-   "source": "Yahoo",
-   "published": "2026-12-03T15:11:19+00:00",
-   "tickers": [
-    "BEAM"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "09f7bb0af6d9",
-   "headline": "FDA Signs Off On Novo's New Pill, But Lilly's Lead May Be Ironclad",
-   "summary": "The FDA approved a higher-dose version of Novo Nordisk's Ozempic pill on Thursday. Novo stock jumped, flirting with its 200-day line.",
-   "url": "https://finnhub.io/api/news?id=0fde5def274e61ba22215dc1c2cbf6b723cbe5ee8661c98d5e7f9b16e7cfc2a3",
-   "source": "Yahoo",
-   "published": "2026-12-03T15:10:29+00:00",
-   "tickers": [
-    "LLY",
-    "NVO"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "574fab3e450b",
-   "headline": "Medpace (MEDP) Stock Seems Fairly Valued Following Its 195% Run",
-   "summary": "Medpace Holdings has been a powerful compounder for long term shareholders, and the current share price raises a straightforward question for you as an investor. Do today\u2019s levels still line up with the cash flows that the clinical\u2026",
-   "url": "https://finnhub.io/api/news?id=d68346d0347240c3da87de7e72fd23b35bf08f473bf53c9437417fb58d6cb2a3",
-   "source": "Yahoo",
-   "published": "2026-12-03T15:09:46+00:00",
-   "tickers": [
-    "MEDP"
-   ],
-   "tag": "News",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "a3226544c830",
-   "headline": "Biogen Shares Reverse Losses After Mixed Phase 3 Results for Experimental Lupus Treatment",
-   "summary": "Biogen (NASDAQ:BIIB) shares recovered from an initial 5% decline to trade 2% higher on Thursday after the biotechnology company reported mixed Phase 3 clinical trial results for its investigational lupus treatment, litifilimab. The drug\u2026",
-   "url": "https://finnhub.io/api/news?id=03311ab2a799437148e39920450570be38381642c32360ec0bd03f67fb5e1f74",
-   "source": "Yahoo",
-   "published": "2026-12-03T15:03:43+00:00",
-   "tickers": [
-    "BIIB"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "cd9cc8d748c0",
-   "headline": "Oral Solid Dosage Pharmaceutical Formulation - Global Strategic Business Report 2026: Capitalize on $174M Growth by 2032 as AbbVie, Catalent, Lonza and Pfizer Accelerate Innovation",
-   "summary": "Boost ROI through continuous manufacturing, advanced formulations, generics, and patient-centric dosage forms while targeting chronic therapies and expanding Asia-Pacific demand.Dublin, Dec. 03, 2026 (GLOBE NEWSWIRE) -- \"Oral Solid Dosage\u2026",
-   "url": "https://finnhub.io/api/news?id=7a59b46f3286d0909a7f4f877e5ed11ba554c4bb66bc13089dfda6e50cddb91f",
-   "source": "Yahoo",
-   "published": "2026-12-03T15:03:00+00:00",
-   "tickers": [
-    "ABBV",
-    "PFE"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "6397ca85e969",
-   "headline": "Contract Research and Manufacturing Services (CRAMS) Market Forecast to Grow from $128.8 Billion (2025) to $230.2 Billion by 2032, Profiling Thermo Fisher, Merck KGaA, Novartis, AbbVie & Other Key Players",
-   "summary": "Research services lead growth at a 9.5% CAGR and China is forecast to reach US$50.9 billion by 2032, as biologics, cell and gene therapies and cost pressures drive pharmaceutical outsourcing.Dublin, Dec. 03, 2026 (GLOBE NEWSWIRE) --\u2026",
-   "url": "https://finnhub.io/api/news?id=4f8047236d39d20b710c439cb956e72f7fe1fe812653d6d59b109559c7e30869",
-   "source": "Yahoo",
-   "published": "2026-12-03T15:02:00+00:00",
-   "tickers": [
-    "ABBV",
-    "NVS",
-    "TMO"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
