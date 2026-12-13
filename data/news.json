@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-13T18:16:41.428123+00:00",
+ "updated": "2026-12-13T18:31:39.034620+00:00",
  "quotes": {
   "ABBV": {
    "price": 290.78,
@@ -109,6 +109,10 @@
   "UNH": {
    "price": 341.69,
    "change_pct": -1.25
+  },
+  "VEEV": {
+   "price": 264.62,
+   "change_pct": -2.13
   }
  },
  "tickers": {
@@ -726,6 +730,36 @@
  },
  "stories": [
   {
+   "id": "05db6eda6ec7",
+   "headline": "Veeva Systems Gained Ground After Jim Cramer Flagged a Rival",
+   "summary": "We just published the list of If You Bought Jim Cramer\u2019s Picks 1 Year Ago Today, Here\u2019s What You\u2019d Have, and Veeva Systems Inc. (NYSE:VEEV) ranked 6th on this list. Jim Cramer used his December 9, 2025, episode of Mad Money to make a\u2026",
+   "url": "https://finnhub.io/api/news?id=f42568dabd98b393485e69f5546d289388a7bdecf95e7d3c1d73983f9752ceca",
+   "source": "Yahoo",
+   "published": "2026-12-13T17:21:43+00:00",
+   "tickers": [
+    "VEEV"
+   ],
+   "tag": "News",
+   "sectors": [
+    "healthit"
+   ]
+  },
+  {
+   "id": "06395e11ffbd",
+   "headline": "If You Bought Jim Cramer\u2019s Picks 1 Year Ago Today, Here\u2019s What You\u2019d Have",
+   "summary": "Jim Cramer used his December 9, 2025, episode of Mad Money to make a familiar point about investing. He said shareholders can miss some of the biggest gains in individual stocks if they let bad headlines talk them out of owning those\u2026",
+   "url": "https://finnhub.io/api/news?id=b8b2ac84b403fab519c4dc7cccd9f4d7b8bf0188ba540bce635cfd0aef76ccdc",
+   "source": "Yahoo",
+   "published": "2026-12-13T17:20:55+00:00",
+   "tickers": [
+    "CVS"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
    "id": "97e9eeec1fa8",
    "headline": "I'm Putting My Next $1,000 Into This Pharma ETF",
    "summary": "We're in a golden age for drug innovation.",
@@ -733,7 +767,8 @@
    "source": "Yahoo",
    "published": "2026-12-13T16:28:01+00:00",
    "tickers": [
-    "ABBV"
+    "ABBV",
+    "JNJ"
    ],
    "tag": "News",
    "sectors": [
@@ -31101,36 +31136,6 @@
     "LEGN"
    ],
    "tag": "Clinical",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "ccef821cd4ce",
-   "headline": "Biogen\u2019s Lupus Trial Hits a Snag\u2014Yet the Stock Is Having Its Best Day Since 2022",
-   "summary": "Biogen\u2019s experimental drug falls short for one form of lupus, but delivers a win for another. It\u2019s the pipeline catalyst Wall Street has been waiting for.",
-   "url": "https://finnhub.io/api/news?id=36100fe9cd85f7ea3d32e976678ed3960a0ad3f4d9b403966d563cfd5be4f643",
-   "source": "Yahoo",
-   "published": "2026-12-03T18:21:00+00:00",
-   "tickers": [
-    "BIIB"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "0580195ccff8",
-   "headline": "LPP SA (LPPSY) (Q3 2026) Earnings Call Highlights: Record Revenue and Profit as Gross Margin ...",
-   "summary": "AI-generated: LPP SA (LPPSY) posts its first billion-zloty quarter with net profit at an all-time high, yet management guides 2027 gross margin to normalize near 58% on a weaker zloty and rising sourcing costs.",
-   "url": "https://finnhub.io/api/news?id=b37db857c80db7b03f766dd790c98ea8c444ee3c117ad72cc5f1272b199ab9ad",
-   "source": "Yahoo",
-   "published": "2026-12-03T18:20:28+00:00",
-   "tickers": [
-    "NVS"
-   ],
-   "tag": "Earnings",
    "sectors": [
     "pharma"
    ]
