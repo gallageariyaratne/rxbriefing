@@ -1,7 +1,27 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-13T12:31:40.599907+00:00",
+ "updated": "2026-12-13T12:46:38.268338+00:00",
  "quotes": {
+  "ABBV": {
+   "price": 290.78,
+   "change_pct": -0.77
+  },
+  "ABT": {
+   "price": 104.1,
+   "change_pct": 0.89
+  },
+  "ALNY": {
+   "price": 170.96,
+   "change_pct": -1.48
+  },
+  "ARWR": {
+   "price": 46.85,
+   "change_pct": -0.51
+  },
+  "BEAM": {
+   "price": 27.94,
+   "change_pct": 1.79
+  },
   "BIIB": {
    "price": 301.84,
    "change_pct": 0.14
@@ -49,6 +69,10 @@
   "INCY": {
    "price": 116.58,
    "change_pct": 0.11
+  },
+  "INSM": {
+   "price": 170.09,
+   "change_pct": -0.18
   },
   "JNJ": {
    "price": 258.48,
@@ -783,6 +807,21 @@
    "tag": "Earnings",
    "sectors": [
     "payers"
+   ]
+  },
+  {
+   "id": "ccab4f0b3fe7",
+   "headline": "Sanofi Bets on Insmed and R&D Reset to Drive Growth Beyond Dupixent",
+   "summary": "Sanofi (NASDAQ:SNY) outlined plans to concentrate investment on immunology, rare diseases and vaccines, while overhauling its research operations and relying on its pending acquisition of Insmed to help sustain growth beyond the eventual\u2026",
+   "url": "https://finnhub.io/api/news?id=5b6ee53dae5b5252721c7dabd5ec1820e6f4faa2373a26b7c03665a4a92101d1",
+   "source": "Yahoo",
+   "published": "2026-12-13T05:12:11+00:00",
+   "tickers": [
+    "INSM"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -33723,36 +33762,6 @@
    "published": "2026-12-03T12:46:46+00:00",
    "tickers": [
     "BMY"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "3b8e47479a54",
-   "headline": "Biogen stock whipsaws after mixed Phase 3 lupus results",
-   "summary": "Investing.com -- Biogen (NASDAQ: BIIB) shares reversed sharply on Thursday, recovering from an initial 5% decline to trade 2% higher after the company reported mixed Phase 3 results for its experimental lupus drug litifilimab.",
-   "url": "https://finnhub.io/api/news?id=5487521336907630497b43046f913505ca92f71f989252fcb39eee0fac073a56",
-   "source": "Yahoo",
-   "published": "2026-12-03T12:38:47+00:00",
-   "tickers": [
-    "BIIB"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "2f7a5811213c",
-   "headline": "Has Regeneron Stock Become A Different Bet?",
-   "summary": "If you own Regeneron Pharmaceuticals, you are paying about 21 times its profits over the past year, close to the multiple on the S&P 500. The shares reached their highest close of the past year on Wednesday. At that price it pays to know\u2026",
-   "url": "https://finnhub.io/api/news?id=ff7334a5b4e060c1e84c7a5339042bf5033add4ef0a52a30dd916af5d4c9cb47",
-   "source": "Yahoo",
-   "published": "2026-12-03T12:31:24+00:00",
-   "tickers": [
-    "REGN"
    ],
    "tag": "News",
    "sectors": [
