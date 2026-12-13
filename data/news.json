@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-13T04:01:53.257721+00:00",
+ "updated": "2026-12-13T04:16:46.457364+00:00",
  "quotes": {
   "ABBV": {
    "price": 290.78,
@@ -37,6 +37,10 @@
   "BMY": {
    "price": 59.9,
    "change_pct": -1.8
+  },
+  "CI": {
+   "price": 258.95,
+   "change_pct": -2.39
   },
   "CNC": {
    "price": 60.89,
@@ -765,6 +769,21 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "c2a55182e3d0",
+   "headline": "3 Dividend Stocks Investors Are Watching As The Fed Pushes Money Toward Value",
+   "summary": "The Fed is openly leaning on the stock market to cool inflation, and that puts a spotlight on quieter corners where dividends and value matter more than hype. When rapid policy shifts unsettle growth stories, investors often start hunting\u2026",
+   "url": "https://finnhub.io/api/news?id=2e8148f52c99162c0e331653e4ae3d541f8d73e74920d30f278caae7e345f208",
+   "source": "Yahoo",
+   "published": "2026-12-13T02:07:37+00:00",
+   "tickers": [
+    "CI"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
+   ]
+  },
   {
    "id": "079536407a41",
    "headline": "Fabric notches 6th acquisition, acquires virtual primary care provider PlushCare",
@@ -35118,21 +35137,6 @@
    "tag": "News",
    "sectors": [
     "tools"
-   ]
-  },
-  {
-   "id": "f839c7d29cee",
-   "headline": "Merck & Co. Outlines Growth Plans for WINREVAIR, Cholesterol Drug and HIV Pipeline",
-   "summary": "Merck & Co., Inc. (NYSE:MRK) executives outlined plans to expand sales of recently launched medicines and advance a broad pipeline spanning cardiovascular disease, HIV, immunology and cancer at the Citi Global Healthcare Conference. Brian\u2026",
-   "url": "https://finnhub.io/api/news?id=104f2d9bacd4518d2333be1f546c83d34cfe04ba0853a0ec8b23c52e836ff98c",
-   "source": "Yahoo",
-   "published": "2026-12-03T04:12:09+00:00",
-   "tickers": [
-    "MRK"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
