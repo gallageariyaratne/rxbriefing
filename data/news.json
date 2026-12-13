@@ -1,11 +1,7 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-13T12:46:38.268338+00:00",
+ "updated": "2026-12-13T13:01:45.672140+00:00",
  "quotes": {
-  "ABBV": {
-   "price": 290.78,
-   "change_pct": -0.77
-  },
   "ABT": {
    "price": 104.1,
    "change_pct": 0.89
@@ -113,6 +109,10 @@
   "RXRX": {
    "price": 2.79,
    "change_pct": -1.59
+  },
+  "SNY": {
+   "price": 52.83,
+   "change_pct": 1.17
   },
   "UNH": {
    "price": 341.69,
@@ -817,7 +817,8 @@
    "source": "Yahoo",
    "published": "2026-12-13T05:12:11+00:00",
    "tickers": [
-    "INSM"
+    "INSM",
+    "SNY"
    ],
    "tag": "M&A",
    "sectors": [
@@ -33659,111 +33660,6 @@
     "GILD"
    ],
    "tag": "Analyst",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "ff5eb1ba58ab",
-   "headline": "Johnson & Johnson Launches MONARCH\u2122 Platform for Urology in the U.S.; First Commercial Cases Completed",
-   "summary": "SANTA CLARA, Calif., December 03, 2026--Johnson & Johnson today announced the U.S. launch of the MONARCH Platform for Urology and the completion of the first commercial cases at UCI Health.",
-   "url": "https://finnhub.io/api/news?id=5365bb7d17fe709cfe8bc5a8c93f3090274d01a2953326d2e99984680193dfe3",
-   "source": "Yahoo",
-   "published": "2026-12-03T13:00:00+00:00",
-   "tickers": [
-    "JNJ"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "8f68567b33e9",
-   "headline": "Humana and Ochsner Health Launch Pilot to Simplify Prior Authorization and Speed Access to Care",
-   "summary": "LOUISVILLE, Ky., December 03, 2026--Humana Inc. (NYSE: HUM) and Ochsner Health today announced a new pilot to make prior authorization simpler for clinicians and help patients get needed care more quickly. With technology expertise from\u2026",
-   "url": "https://finnhub.io/api/news?id=8fbddaddc840cfcc94cf6f6be414b50469837663b7eec24e83ffa4de96aa128f",
-   "source": "Yahoo",
-   "published": "2026-12-03T13:00:00+00:00",
-   "tickers": [
-    "HUM"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "252792db0f89",
-   "headline": "Superior HealthPlan Employees Step Up to Help Provide New Shoes to Texas Children",
-   "summary": "As part of its annual employee giving campaign, Superior HealthPlan (Superior), a company of Centene Corporation (NYSE: CNC), is supporting Shoes That Fit, a national nonprofit that provides children with new shoes so they have the\u2026",
-   "url": "https://finnhub.io/api/news?id=85426eb12dcf24e4a32aac0b7cd2ce8a3c5c9ba0ddd995c0e1312fc7893fd271",
-   "source": "Yahoo",
-   "published": "2026-12-03T13:00:00+00:00",
-   "tickers": [
-    "CNC"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "29617c3cb2da",
-   "headline": "ICON 2026 Global Biotech Survey Finds Biotech Early Development Bottlenecks Differ by Region, and Persist Even for the Most Experienced Teams",
-   "summary": "DUBLIN, December 03, 2026--ICON plc (NASDAQ: ICLR), a world-leading clinical research organisation, today released findings from its latest biotech sector survey gathering insights on early-stage drug development and funding challenges.\u2026",
-   "url": "https://finnhub.io/api/news?id=66374a6c787df24afcbba86991bde2861d1d652b9156c3376b73062264bd6b86",
-   "source": "Yahoo",
-   "published": "2026-12-03T13:00:00+00:00",
-   "tickers": [
-    "ICLR"
-   ],
-   "tag": "News",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "2fd4649aa163",
-   "headline": "Is Exelixis Stock Engineered To Make You Money?",
-   "summary": "Exelixis stock closed at $67.68 on Wednesday, and it has returned about 56% over the past year, against about 10% for the S&P 500. It pays no dividend and buys back its own shares instead, so each share you hold owns a bigger slice of a\u2026",
-   "url": "https://finnhub.io/api/news?id=aeea02ff51b139faac7395b31ef6f79e9f62644f21451484d0c9b19d69a3a57f",
-   "source": "Yahoo",
-   "published": "2026-12-03T12:55:23+00:00",
-   "tickers": [
-    "EXEL"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "4815b559de83",
-   "headline": "Kylo Peptides Highlights Retatrutide and GLP-3 Research as Phase 3 Trials Advance",
-   "summary": "SHERIDAN, Wyo. , Dec. 03, 2026 (GLOBE NEWSWIRE) -- Kylo Peptides, a US-based supplier of synthetic research peptides operated by Kylo Labs LLC, is highlighting scientific developments surrounding retatrutide peptide (GLP-3). Research into\u2026",
-   "url": "https://finnhub.io/api/news?id=d60ea907829ae1058b54ce3882aa2a1d0674b22bb76fda2c5ba21aba692a593b",
-   "source": "Yahoo",
-   "published": "2026-12-03T12:54:00+00:00",
-   "tickers": [
-    "LLY"
-   ],
-   "tag": "GLP-1",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "3aa23ddd3f39",
-   "headline": "How Far Can Bristol Myers Squibb Stock Crash In Next 12 Months?",
-   "summary": "For questions about this article or underlying research, email help@trefis.com.",
-   "url": "https://finnhub.io/api/news?id=ffdb1a9917d40aef82ed994d51781b5f151ea1fc79ead858794e06e1c9bd4f91",
-   "source": "Yahoo",
-   "published": "2026-12-03T12:46:46+00:00",
-   "tickers": [
-    "BMY"
-   ],
-   "tag": "News",
    "sectors": [
     "pharma"
    ]
