@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-13T00:16:47.026103+00:00",
+ "updated": "2026-12-13T00:31:47.533893+00:00",
  "quotes": {
   "ABBV": {
    "price": 290.78,
@@ -13,6 +13,10 @@
   "ARWR": {
    "price": 46.85,
    "change_pct": -0.51
+  },
+  "ASND": {
+   "price": 269.33,
+   "change_pct": 1.21
   },
   "BDX": {
    "price": 209.73,
@@ -70,10 +74,6 @@
    "price": 116.58,
    "change_pct": 0.11
   },
-  "INSM": {
-   "price": 170.09,
-   "change_pct": -0.18
-  },
   "JAZZ": {
    "price": 245.63,
    "change_pct": -0.82
@@ -125,10 +125,6 @@
   "RGEN": {
    "price": 171.47,
    "change_pct": -0.4
-  },
-  "SNY": {
-   "price": 52.83,
-   "change_pct": 1.17
   },
   "UNH": {
    "price": 341.69,
@@ -762,6 +758,21 @@
  },
  "stories": [
   {
+   "id": "b3b0cc657fdd",
+   "headline": "Should FDA Cancer Drug Approvals Require Action From Johnson & Johnson (JNJ) Investors?",
+   "summary": "Johnson & Johnson reported a cluster of major hematology and oncology updates, including new FDA approvals for TALVEY combinations and TECVAYLI monotherapy, plus strong clinical data across multiple myeloma programs and bladder cancer and\u2026",
+   "url": "https://finnhub.io/api/news?id=56d653e316be091c13b43c30bf9375fc0ac2367a7e194bfd95fd04354da1edfe",
+   "source": "Yahoo",
+   "published": "2026-12-12T23:13:18+00:00",
+   "tickers": [
+    "JNJ"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "bfb875621e8a",
    "headline": "STAT+: At ASH, excitement over Beam\u2019s sickle cell candidate and advances in multiple myeloma",
    "summary": "The ASH meeting kicked off with promising data on Beam's sickle cell therapy and a debate over whether multiple myeloma might be considered curable.",
@@ -1371,7 +1382,8 @@
    "source": "Yahoo",
    "published": "2026-12-12T10:11:52+00:00",
    "tickers": [
-    "ALNY"
+    "ALNY",
+    "ASND"
    ],
    "tag": "GLP-1",
    "sectors": [
@@ -35181,66 +35193,6 @@
    "tag": "News",
    "sectors": [
     "biotech"
-   ]
-  },
-  {
-   "id": "5884c2762990",
-   "headline": "Madrigal Stock Has The Bull Case Changed After Legal Investigation Opens",
-   "summary": "Sonic Incytes Medical Corp. previously announced a multi year partnership with Madrigal Pharmaceuticals to pair the Velacur ONE AI guided liver assessment platform with efforts to better identify and monitor metabolic dysfunction\u2026",
-   "url": "https://finnhub.io/api/news?id=ea1f0d2b9deb9a37fb0d21ae320475b2ea3407d61e5353ba188fb4edcaa20046",
-   "source": "Yahoo",
-   "published": "2026-12-03T00:20:39+00:00",
-   "tickers": [
-    "MDGL"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "b5e59b652dfd",
-   "headline": "Does National IsoPSA Rollout Change The Bull Case For Quest Diagnostics (DGX)?",
-   "summary": "Cleveland Diagnostics reported a collaboration with Quest Diagnostics to run the FDA approved IsoPSA Assay in Quest laboratories nationwide for men aged 50+ with elevated PSA. The partnership aims to support more informed prostate biopsy\u2026",
-   "url": "https://finnhub.io/api/news?id=b52cd390b1e58170d913373a7d9e02cb43b4e3aa4d28f2886e5b48688fa1b1e8",
-   "source": "Yahoo",
-   "published": "2026-12-03T00:19:59+00:00",
-   "tickers": [
-    "DGX"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "24a1276f6fee",
-   "headline": "Honeywell (HON) Names Udit Batra to Board as Life Sciences Focus Deepens",
-   "summary": "Honeywell International (NasdaqGS:HON) appointed Dr. Udit Batra, CEO of Waters Corporation, as an independent director to its board. Batra currently leads Waters Corporation, a global life sciences tools and analytical instruments company\u2026",
-   "url": "https://finnhub.io/api/news?id=50c040bc0086cb45ccd0b33dba21c02ca28e4082250f06c2be866f75c9229939",
-   "source": "Yahoo",
-   "published": "2026-12-03T00:19:48+00:00",
-   "tickers": [
-    "WAT"
-   ],
-   "tag": "News",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "af817033273b",
-   "headline": "Should Commercial Cloud Strength Require Action From Veeva Systems (VEEV) Investors?",
-   "summary": "Veeva Systems recently drew investor attention after strong coverage of its Commercial Cloud and CRM offerings, with commentary highlighting accelerating revenue, solid margins, and multiple large-enterprise CRM wins, along with ongoing\u2026",
-   "url": "https://finnhub.io/api/news?id=4728620cf46daecadd7fe74dcf88d8d95fe2073fc8d0638c88ed048a1d8ec209",
-   "source": "Yahoo",
-   "published": "2026-12-03T00:17:46+00:00",
-   "tickers": [
-    "VEEV"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "healthit"
    ]
   }
  ]
