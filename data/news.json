@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-13T06:02:02.340226+00:00",
+ "updated": "2026-12-13T06:16:48.569388+00:00",
  "quotes": {
   "ABBV": {
    "price": 290.78,
@@ -102,6 +102,10 @@
    "price": 1374.86,
    "change_pct": 0.36
   },
+  "MDT": {
+   "price": 91.3,
+   "change_pct": 1.6
+  },
   "MRK": {
    "price": 139.17,
    "change_pct": -0.22
@@ -109,10 +113,6 @@
   "MRNA": {
    "price": 235.11,
    "change_pct": -1.5
-  },
-  "NTRA": {
-   "price": 284.15,
-   "change_pct": 0.29
   },
   "NVO": {
    "price": 40.67,
@@ -765,6 +765,21 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "b665fde3faab",
+   "headline": "Medtronic Pulled Off the Largest Spin-Off in Medtech History. Here's What Comes Next",
+   "summary": "Medtronic's MiniMed spin-off was a big deal, but the real story is the growth it unlocks.",
+   "url": "https://finnhub.io/api/news?id=4eb6e0ae60b50395d44371810a013fe999b6ca3931af7160325c2ccedf5871a1",
+   "source": "Yahoo",
+   "published": "2026-12-13T04:05:02+00:00",
+   "tickers": [
+    "MDT"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
+   ]
+  },
   {
    "id": "eba337370815",
    "headline": "5 Best Corporate Breakup Plays: Upcoming Stock Spinoffs in 2027",
