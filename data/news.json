@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-13T01:01:56.631778+00:00",
+ "updated": "2026-12-13T01:16:39.456339+00:00",
  "quotes": {
   "ABBV": {
    "price": 290.78,
@@ -18,6 +18,10 @@
    "price": 269.33,
    "change_pct": 1.21
   },
+  "AZN": {
+   "price": 184.69,
+   "change_pct": 0.42
+  },
   "BDX": {
    "price": 209.73,
    "change_pct": 2.16
@@ -33,10 +37,6 @@
   "BMY": {
    "price": 59.9,
    "change_pct": -1.8
-  },
-  "CAH": {
-   "price": 267.29,
-   "change_pct": -0.2
   },
   "CNC": {
    "price": 60.89,
@@ -98,9 +98,9 @@
    "price": 284.15,
    "change_pct": 0.29
   },
-  "NVS": {
-   "price": 151.71,
-   "change_pct": -0.25
+  "NVO": {
+   "price": 40.67,
+   "change_pct": 0.25
   },
   "OMCL": {
    "price": 32.25,
@@ -114,17 +114,9 @@
    "price": 48.64,
    "change_pct": 0.23
   },
-  "RARE": {
-   "price": 18.96,
-   "change_pct": -0.16
-  },
   "REGN": {
    "price": 1041.1,
    "change_pct": 0.53
-  },
-  "RGEN": {
-   "price": 171.47,
-   "change_pct": -0.4
   },
   "UNH": {
    "price": 341.69,
@@ -1050,7 +1042,8 @@
    "source": "Yahoo",
    "published": "2026-12-12T15:35:02+00:00",
    "tickers": [
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "News",
    "sectors": [
@@ -1322,7 +1315,8 @@
    "source": "Yahoo",
    "published": "2026-12-12T12:00:00+00:00",
    "tickers": [
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "Health AI",
    "sectors": [
@@ -1505,6 +1499,21 @@
    "tickers": [],
    "tag": "News",
    "sectors": []
+  },
+  {
+   "id": "33c496860bcd",
+   "headline": "Top 3 British Healthcare Stocks To Watch In December 2026",
+   "summary": "Young Europeans are increasingly starting their own businesses, and many of those founders need reliable healthcare products, services and drugs to keep their ventures running. That puts high quality British healthcare stocks in a useful\u2026",
+   "url": "https://finnhub.io/api/news?id=c951f590de903bba1e25bcf5e8fed10bbed01d85eeac1a8dc4cb0ea860918d17",
+   "source": "Yahoo",
+   "published": "2026-12-12T09:11:30+00:00",
+   "tickers": [
+    "AZN"
+   ],
+   "tag": "Financing",
+   "sectors": [
+    "pharma"
+   ]
   },
   {
    "id": "b309af98b2f9",
@@ -35223,21 +35232,6 @@
    "tag": "Earnings",
    "sectors": [
     "healthit"
-   ]
-  },
-  {
-   "id": "f4d712a6cfdf",
-   "headline": "Bezos Backed a Brain Shuttle. Is Denali (DNLI) His Next Big Biotech Win?",
-   "summary": "We recently published our list of Jeff Bezos Stock Portfolio: 10 Best Stock Picks, and Denali Therapeutics Inc. (NASDAQ:DNLI) came in at No. 9. Since stepping down as CEO of the company he founded in 2021, Jeff Bezos has spent much of his\u2026",
-   "url": "https://finnhub.io/api/news?id=662fef450772d9bc10a8c9614c2b20af46c228ca714c6c9ef9f15842c07f548d",
-   "source": "Yahoo",
-   "published": "2026-12-03T01:02:11+00:00",
-   "tickers": [
-    "DNLI"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
    ]
   }
  ]
