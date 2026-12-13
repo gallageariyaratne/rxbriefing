@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-13T10:46:39.999918+00:00",
+ "updated": "2026-12-13T11:01:46.838961+00:00",
  "quotes": {
   "ABBV": {
    "price": 290.78,
@@ -61,6 +61,10 @@
   "GILD": {
    "price": 166.23,
    "change_pct": -1.87
+  },
+  "HIMS": {
+   "price": 12.91,
+   "change_pct": -3.08
   },
   "HUM": {
    "price": 414.77,
@@ -880,6 +884,21 @@
    "tag": "News",
    "sectors": [
     "payers"
+   ]
+  },
+  {
+   "id": "204da4efd683",
+   "headline": "JPMorgan Just Cut Its Hims & Hers Target From $24 to $16. Even That Looks Generous",
+   "summary": "Key TakeawaysJPMorgan cut its Hims & Hers price target to $16 from $24 on Dec. 11 and kept its Neutral rating, with the stock down 66% over the past year.",
+   "url": "https://finnhub.io/api/news?id=80adc96f6cbf0ed29155bb94de4b2df808262d908dd81d75330c752c7c4bf38f",
+   "source": "Yahoo",
+   "published": "2026-12-13T01:41:10+00:00",
+   "tickers": [
+    "HIMS"
+   ],
+   "tag": "Analyst",
+   "sectors": [
+    "healthit"
    ]
   },
   {
@@ -34405,82 +34424,6 @@
    "tag": "Analyst",
    "sectors": [
     "biotech"
-   ]
-  },
-  {
-   "id": "e6c044e123e0",
-   "headline": "Can Halozyme Stock Hit $140?",
-   "summary": "For questions about this article or underlying research, email help@trefis.com.",
-   "url": "https://finnhub.io/api/news?id=23be69403727929c073dcb20e38f67a4315a2572cafca74f94da45df4a3944ab",
-   "source": "Yahoo",
-   "published": "2026-12-03T11:01:03+00:00",
-   "tickers": [
-    "HALO",
-    "MRK"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "828a76790186",
-   "headline": "More Timely Access to VYALEV\u00ae for Eligible Quebecers Living with Advanced Parkinson's Disease",
-   "summary": "AbbVie (NYSE: ABBV) announced that the R\u00e9gie de l'assurance maladie du Qu\u00e9bec (RAMQ) has introduced new VYALEV\u00ae (foslevodopa/foscarbidopa)-specific exceptional medication codes, enabling same-day confirmation of reimbursement coverage by\u2026",
-   "url": "https://finnhub.io/api/news?id=54341c6bcec9d6a470f74f62fd0ca9538cabb3db3e09d0a9618b832d65c4dd7a",
-   "source": "Yahoo",
-   "published": "2026-12-03T11:00:00+00:00",
-   "tickers": [
-    "ABBV"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "90480c9b5ed0",
-   "headline": "SAIC, Sealsq, Zscaler And Other Big Stocks Moving Higher On Thursday",
-   "summary": "U.S. stocks fell, but SAIC surged 12.6% after beating estimates. Netskope, quantum and cybersecurity stocks also posted sharp gains.",
-   "url": "https://finnhub.io/api/news?id=034744b488a114197fbfd7d3bf3c9bb59c16beec7b3009bf0eb38b6ee9e84d3a",
-   "source": "Benzinga",
-   "published": "2026-12-03T10:57:51+00:00",
-   "tickers": [
-    "BIIB"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "732a2f78c18f",
-   "headline": "Raymond James Upgrades UnitedHealth Group to Strong Buy, Maintains Price Target to $450",
-   "summary": "Raymond James analyst John Ransom upgrades UnitedHealth Group (NYSE:UNH) from Outperform to Strong Buy and maintains the price target from $450 to $450.",
-   "url": "https://finnhub.io/api/news?id=523624dc73c7274d239fd7bdabd9a8978a13bcec340981c67bf8217701deae02",
-   "source": "Benzinga",
-   "published": "2026-12-03T10:55:05+00:00",
-   "tickers": [
-    "UNH"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "ebb7e0e7f651",
-   "headline": "Raymond James Upgrades Humana to Strong Buy, Maintains Price Target to $520",
-   "summary": "Raymond James analyst John Ransom upgrades Humana (NYSE:HUM) from Outperform to Strong Buy and maintains the price target from $520 to $520.",
-   "url": "https://finnhub.io/api/news?id=48af0092a60154c3093d8c90231d73fcd30c2503f036f330e84bc670d243ab36",
-   "source": "Benzinga",
-   "published": "2026-12-03T10:54:05+00:00",
-   "tickers": [
-    "HUM"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "payers"
    ]
   }
  ]
