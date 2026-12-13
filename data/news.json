@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-13T02:02:00.870892+00:00",
+ "updated": "2026-12-13T02:16:48.406377+00:00",
  "quotes": {
   "ABBV": {
    "price": 290.78,
@@ -58,6 +58,10 @@
    "price": 369.68,
    "change_pct": -2.11
   },
+  "GDRX": {
+   "price": 1.98,
+   "change_pct": 1.54
+  },
   "GILD": {
    "price": 166.23,
    "change_pct": -1.87
@@ -73,6 +77,10 @@
   "IART": {
    "price": 13.15,
    "change_pct": 5.16
+  },
+  "IMVT": {
+   "price": 34.34,
+   "change_pct": 1.93
   },
   "INCY": {
    "price": 116.58,
@@ -133,10 +141,6 @@
   "VEEV": {
    "price": 264.62,
    "change_pct": -2.13
-  },
-  "VKTX": {
-   "price": 38.15,
-   "change_pct": -5.55
   },
   "ZBH": {
    "price": 106.69,
@@ -784,6 +788,21 @@
    ]
   },
   {
+   "id": "7c930c4a1f4a",
+   "headline": "Immunovant (IMVT) Stock Looks Priced For Perfection On Book Value",
+   "summary": "Immunovant has delivered a very large 5 year return, which puts a lot of pressure on today's valuation to hold up against what the balance sheet actually shows. With the share price at US$34.34 after some recent swings, the puzzle for you\u2026",
+   "url": "https://finnhub.io/api/news?id=bd96928f1f710eccf904cbd726cad3a1c8806748ee315fb8c99e03dfe5564ab6",
+   "source": "Yahoo",
+   "published": "2026-12-12T23:15:19+00:00",
+   "tickers": [
+    "IMVT"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "b3b0cc657fdd",
    "headline": "Should FDA Cancer Drug Approvals Require Action From Johnson & Johnson (JNJ) Investors?",
    "summary": "Johnson & Johnson reported a cluster of major hematology and oncology updates, including new FDA approvals for TALVEY combinations and TECVAYLI monotherapy, plus strong clinical data across multiple myeloma programs and bladder cancer and\u2026",
@@ -1369,6 +1388,21 @@
    "tag": "News",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "195299caaab0",
+   "headline": "GoodRx (GDRX) Stock Sees Fair Value Cut As Analysts Turn More Cautious",
+   "summary": "The fair value estimate for GoodRx Holdings has been trimmed from US$3.625 to US$3.00, roughly a 17% cut that has sharpened attention on the stock. This reset aligns with more cautious Street commentary, as several bearish analysts\u2026",
+   "url": "https://finnhub.io/api/news?id=80097b719126e90e65bdfa8bbbd6d483e9f926bf4cba252ef92edb6ef08ab75f",
+   "source": "Yahoo",
+   "published": "2026-12-12T12:11:14+00:00",
+   "tickers": [
+    "GDRX"
+   ],
+   "tag": "Analyst",
+   "sectors": [
+    "pharmacy"
    ]
   },
   {
@@ -35203,39 +35237,6 @@
    "tag": "Analyst",
    "sectors": [
     "medtech"
-   ]
-  },
-  {
-   "id": "fd53a3fae0cd",
-   "headline": "Stock Market: Will S&P 500 Open Up or Down Today?",
-   "summary": "Will the S&P 500 open higher? Polymarket odds hit 55% as tech futures rise, oil eases, and Wall Street eyes services PMI and retail earnings.",
-   "url": "https://finnhub.io/api/news?id=084ba641ac9dd40dee361cc0ba355756cb00d16e16973f58334183eefc514ec6",
-   "source": "Benzinga",
-   "published": "2026-12-03T02:14:28+00:00",
-   "tickers": [
-    "VEEV"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "healthit"
-   ]
-  },
-  {
-   "id": "f5aa576d4374",
-   "headline": "Humana Soars 5% as BofA Says 2028 Outlook Could Rise Ahead of Investor Update",
-   "summary": "Key TakeawaysHumana jumped 5% after Bank of America raised its 2028 EPS estimate to $41 ahead of Humana\u2019s Dec. 10 investor update.",
-   "url": "https://finnhub.io/api/news?id=9c3ecd2b5a2dde1810818c00fea046021a03a740a5c2a24c9a954542aea48c0b",
-   "source": "Yahoo",
-   "published": "2026-12-03T02:12:35+00:00",
-   "tickers": [
-    "CVS",
-    "ELV",
-    "HUM",
-    "UNH"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "payers"
    ]
   }
  ]
