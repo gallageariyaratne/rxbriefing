@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-14T06:01:37.779131+00:00",
+ "updated": "2026-12-14T06:16:25.794031+00:00",
  "quotes": {
   "ABBV": {
    "price": 290.78,
@@ -30,6 +30,10 @@
    "price": 222.37,
    "change_pct": 0.1
   },
+  "DXCM": {
+   "price": 77.64,
+   "change_pct": 2.05
+  },
   "EXEL": {
    "price": 67.78,
    "change_pct": -1.04
@@ -53,10 +57,6 @@
   "MCK": {
    "price": 1071,
    "change_pct": -0.98
-  },
-  "MDT": {
-   "price": 91.3,
-   "change_pct": 1.6
   },
   "MRK": {
    "price": 139.17,
@@ -705,6 +705,36 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "874791f2e14c",
+   "headline": "NBIS Remains Only Neocloud In Nasdaq-100 After CoreWeave Booted Out In Rebalancing",
+   "summary": "CoreWeave will be removed from Nasdaq-100 next week.",
+   "url": "https://finnhub.io/api/news?id=b26edf076a2905437f425b5cd1a211888f119baafd2b572576b6d8f5cca207df",
+   "source": "Yahoo",
+   "published": "2026-12-14T05:40:56+00:00",
+   "tickers": [
+    "DXCM"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
+   "id": "ff51acef28bf",
+   "headline": "Dow Jones Futures Rise In Battered Market. Oracle, Micron Earnings Ahead.",
+   "summary": "Tech stocks bounced Friday but it was an ugly market week. Anthropic and Meta lead seven strong stocks. Oracle and Micron earnings loom.",
+   "url": "https://finnhub.io/api/news?id=2c6d525302324acd0a2b4aa31c2a1be89f986ac0e303b40b21a8428b45766f30",
+   "source": "Yahoo",
+   "published": "2026-12-14T04:05:48+00:00",
+   "tickers": [
+    "ABBV"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "pharma"
+   ]
+  },
   {
    "id": "cc22b7d7116e",
    "headline": "Viking Therapeutics (VKTX) Gets a Powerful Lift From This Potential Deal",
@@ -30202,38 +30232,6 @@
    "tag": "News",
    "sectors": [
     "biotech"
-   ]
-  },
-  {
-   "id": "2b2128a73cb3",
-   "headline": "Hims & Hers Sinks 33% Since Its Profit Outlook Cut: \u201cIntentionally Pacing Marketing Spend\u201d",
-   "summary": "Key TakeawaysHims & Hers Health (HIMS) stock has fallen approximately 33% since its Nov. 9 earnings report, when the company lowered its 2026 profit outlook.",
-   "url": "https://finnhub.io/api/news?id=5092f9fcaf41e11595c683674bd65a226bc1044c1d79f5b3e81d9b73cabadbd4",
-   "source": "Yahoo",
-   "published": "2026-12-04T06:14:35+00:00",
-   "tickers": [
-    "HIMS",
-    "LLY",
-    "NVO"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "b35fac9db1b0",
-   "headline": "Biogen Sees Path to Lupus Drug Filing After Phase 3 Skin Disease Win, SLE Setback",
-   "summary": "Biogen (NASDAQ:BIIB) said its experimental drug litifilimab met its primary and key secondary goals in a Phase 3 study of cutaneous lupus erythematosus, or CLE, while results in systemic lupus erythematosus, or SLE, fell short of the\u2026",
-   "url": "https://finnhub.io/api/news?id=942b14811be8edb09e83c9bed5bf46590a3a67ec4b91434e0661daebc3fb0c1f",
-   "source": "Yahoo",
-   "published": "2026-12-04T06:12:16+00:00",
-   "tickers": [
-    "BIIB"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
