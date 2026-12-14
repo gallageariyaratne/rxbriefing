@@ -1,7 +1,11 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-14T09:16:27.982812+00:00",
+ "updated": "2026-12-14T09:31:41.569174+00:00",
  "quotes": {
+  "A": {
+   "price": 176.13,
+   "change_pct": -0.28
+  },
   "ABBV": {
    "price": 290.78,
    "change_pct": -0.77
@@ -34,10 +38,6 @@
    "price": 80.16,
    "change_pct": -2.3
   },
-  "DHR": {
-   "price": 222.37,
-   "change_pct": 0.1
-  },
   "DXCM": {
    "price": 77.64,
    "change_pct": 2.05
@@ -65,10 +65,6 @@
   "LLY": {
    "price": 1374.86,
    "change_pct": 0.36
-  },
-  "MCK": {
-   "price": 1071,
-   "change_pct": -0.98
   },
   "MRK": {
    "price": 139.17,
@@ -717,6 +713,54 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "36ce4304b426",
+   "headline": "Opinion: Invivyd CEO: The measles discussion-to-innovation ratio is all wrong",
+   "summary": "\u201cLet\u2019s start arguing less about vaccines, and start innovating more for the benefit of human health,\u201d writes Invivyd\u2019s Marc Elia.",
+   "url": "https://www.statnews.com/2026/12/14/measles-vaccine-alternatives-monoclonal-antibodies-invivyd-oped/?utm_campaign=rss",
+   "source": "STAT",
+   "published": "2026-12-14T09:30:00+00:00",
+   "tickers": [],
+   "tag": "News",
+   "sectors": []
+  },
+  {
+   "id": "e4b98c9ca734",
+   "headline": "A teen\u2019s heart stopped after years of drinking Monster. The company fought the family\u2019s lawsuit with studies it sponsored",
+   "summary": "In an injury trial, the maker of Monster energy drinks used studies, funded through a shell company, that found its drinks do not endanger the heart.",
+   "url": "https://www.statnews.com/2026/12/14/monster-energy-drink-injury-lawsuit-funded-studies/?utm_campaign=rss",
+   "source": "STAT",
+   "published": "2026-12-14T09:30:00+00:00",
+   "tickers": [],
+   "tag": "Legal",
+   "sectors": []
+  },
+  {
+   "id": "9a2002e359a9",
+   "headline": "AI could make the biggest impact at safety-net hospitals. Can they implement it safely?",
+   "summary": "AI could be a boon to safety-net hospitals. But with fewer resources, can they implement it safely?",
+   "url": "https://www.statnews.com/2026/12/14/deploying-ai-tools-safety-net-hospitals-lessons-parkland-health/?utm_campaign=rss",
+   "source": "STAT",
+   "published": "2026-12-14T09:30:00+00:00",
+   "tickers": [],
+   "tag": "Health AI",
+   "sectors": []
+  },
+  {
+   "id": "daf3436a21d3",
+   "headline": "Improved Pharma Expands UV/Vis Capabilities for Peptide and Biologics Research",
+   "summary": "Improved Pharma is pleased to announce the acquisition of an Agilent Technologies Cary 60 UV-VIS Spectrophotometer equipped with a SoloVPE\u00ae variable pathlength system. The addition of this advanced analytical technology supports the\u2026",
+   "url": "https://finnhub.io/api/news?id=bd55ed3a03cdaadf7462a0f2411eb70139fba9828c0fb84e018a75a2ee1cda9b",
+   "source": "Yahoo",
+   "published": "2026-12-14T08:37:00+00:00",
+   "tickers": [
+    "A"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "tools"
+   ]
+  },
   {
    "id": "40f91966a800",
    "headline": "ABL Texcell Diagnostics Reports up to 99.90% Tuberculosis Genome Coverage With HybridChek TB, Designed to Maximize Actionable Genomic Information for Worldwide Potential Marketing and Comprehensive Drug-resistance Characterization",
@@ -29755,102 +29799,6 @@
     "JNJ"
    ],
    "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "df4560540ebe",
-   "headline": "STAT+: Science advocates step up efforts to halt rule giving White House more say over research grants",
-   "summary": "Science advocates are pushing lawmakers to permanently block a White House proposal to tighten its grip on research grants and other federal contracts",
-   "url": "https://www.statnews.com/2026/12/04/omb-uniform-guidance-science-advocates-lobby-against-political-control/?utm_campaign=rss",
-   "source": "STAT",
-   "published": "2026-12-04T09:30:00+00:00",
-   "tickers": [],
-   "tag": "News",
-   "sectors": []
-  },
-  {
-   "id": "a636ca8f3034",
-   "headline": "Opinion: Congress could make it easier for physicians to work with tribal patients \u2014 then cut funding",
-   "summary": "\u201cThere is a trust and treaty obligation going unmet, and Congress should close the gap,\u201d write physicians Adriann Begay and Sriram Shamasunder.",
-   "url": "https://www.statnews.com/2026/12/04/indian-health-service-tribal-patients-doctors/?utm_campaign=rss",
-   "source": "STAT",
-   "published": "2026-12-04T09:30:00+00:00",
-   "tickers": [],
-   "tag": "Policy",
-   "sectors": []
-  },
-  {
-   "id": "3b737d94edab",
-   "headline": "Opinion: I\u2019m an ICU physician. This flu season is particularly devastating",
-   "summary": "\u201cShe cooked him dinner. Two nights later, she was gone,\u201d an ICU physician writes about this year\u2019s devastating flu season.",
-   "url": "https://www.statnews.com/2026/12/04/flu-season-influenza-a-h1n1-vaccination-icu-doctor/?utm_campaign=rss",
-   "source": "STAT",
-   "published": "2026-12-04T09:30:00+00:00",
-   "tickers": [],
-   "tag": "News",
-   "sectors": []
-  },
-  {
-   "id": "d7cc573ba91c",
-   "headline": "STAT+: Why food policy experts are side-eying Kennedy\u2019s big ultra-processed foods announcement",
-   "summary": "Big new policies on school lunches and ultra-processed foods leave big questions among nutrition experts.",
-   "url": "https://www.statnews.com/2026/12/04/school-lunch-rules-upf-definition-analysis-new-regulations-impact/?utm_campaign=rss",
-   "source": "STAT",
-   "published": "2026-12-04T09:30:00+00:00",
-   "tickers": [],
-   "tag": "Policy",
-   "sectors": []
-  },
-  {
-   "id": "46c56ceb7bb4",
-   "headline": "Deaths of two young marathoners raise new research questions about rhabdomyolysis",
-   "summary": "After two healthy athletes die, researchers have new questions about the rare muscle condition rhabdomyolysis.",
-   "url": "https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/?utm_campaign=rss",
-   "source": "STAT",
-   "published": "2026-12-04T09:30:00+00:00",
-   "tickers": [],
-   "tag": "News",
-   "sectors": []
-  },
-  {
-   "id": "8c3393c9ecec",
-   "headline": "STAT+: Psychedelic treatments could tip the U.S. health care system into uncharted territory",
-   "summary": "Psychedelics treatments may soon get a nod from the FDA. What happens next?",
-   "url": "https://www.statnews.com/2026/12/04/psychedelic-therapy-insurance-infrastructure-questions-fda-approval/?utm_campaign=rss",
-   "source": "STAT",
-   "published": "2026-12-04T09:30:00+00:00",
-   "tickers": [],
-   "tag": "FDA",
-   "sectors": []
-  },
-  {
-   "id": "5abc15ff8edb",
-   "headline": "1 Unstoppable Growth Stock Down 35% to Buy on the Dip Before 2027",
-   "summary": "TransMedics just posted its best quarter ever, and its biggest growth projects have not started paying off yet.",
-   "url": "https://finnhub.io/api/news?id=b6a24128c1f3279442327b98b21848539ecb20bbda0f3f1516ad672eb3d744c1",
-   "source": "Yahoo",
-   "published": "2026-12-04T09:29:02+00:00",
-   "tickers": [
-    "TMDX"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "86c18087b864",
-   "headline": "Why Is Everyone Talking About Moderna Stock?",
-   "summary": "This biotech stock has gained more than 700% this year.",
-   "url": "https://finnhub.io/api/news?id=bd5c28922f5fa313945ed362d8f9ac556caa3a8d3a389c9ae24ca99c277a3c26",
-   "source": "Yahoo",
-   "published": "2026-12-04T09:22:02+00:00",
-   "tickers": [
-    "MRNA"
-   ],
-   "tag": "News",
    "sectors": [
     "pharma"
    ]
