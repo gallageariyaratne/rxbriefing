@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-14T10:16:35.786229+00:00",
+ "updated": "2026-12-14T10:31:42.428432+00:00",
  "quotes": {
   "A": {
    "price": 176.13,
@@ -29,6 +29,10 @@
   "BMY": {
    "price": 59.9,
    "change_pct": -1.8
+  },
+  "COR": {
+   "price": 361.72,
+   "change_pct": 0.84
   },
   "CRSP": {
    "price": 42.98,
@@ -767,6 +771,21 @@
    "tickers": [],
    "tag": "News",
    "sectors": []
+  },
+  {
+   "id": "4356537805c7",
+   "headline": "Cencora (NYSE:COR) Combines Technical Strength With a Breakout Setup",
+   "summary": "Cencora (COR) scores 9/10 on ChartMill Technical Rating and Setup Quality, signaling a strong trend with a tight consolidation and breakout potential.",
+   "url": "https://finnhub.io/api/news?id=2fc53c0a6b6c81adc1473fef67c6188a2e8567756e274ae7bb2d715a988ac3bd",
+   "source": "ChartMill",
+   "published": "2026-12-14T09:40:37+00:00",
+   "tickers": [
+    "COR"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharmacy"
+   ]
   },
   {
    "id": "81f767f79ecb",
@@ -29656,21 +29675,6 @@
    "tag": "Analyst",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "53441c2ccc59",
-   "headline": "IDEXX Laboratories (IDXX) Authorizes 5 Million More Shares For Repurchase",
-   "summary": "IDEXX Laboratories (NasdaqGS:IDXX) has expanded its ongoing share repurchase program with authorization for an additional 5 million shares. The new authorization increases the total capacity of the current buyback beyond the previously\u2026",
-   "url": "https://finnhub.io/api/news?id=9abbd7338fd36478bf416f3879ec46976314715a74a14823ff9395715905e2a3",
-   "source": "Yahoo",
-   "published": "2026-12-04T10:16:55+00:00",
-   "tickers": [
-    "IDXX"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
    ]
   }
  ]
