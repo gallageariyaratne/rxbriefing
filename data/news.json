@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-14T14:02:01.698817+00:00",
+ "updated": "2026-12-14T14:16:50.724386+00:00",
  "quotes": {
   "A": {
    "price": 176.13,
@@ -66,10 +66,6 @@
    "price": 77.64,
    "change_pct": 2.05
   },
-  "EXEL": {
-   "price": 67.78,
-   "change_pct": -1.04
-  },
   "HALO": {
    "price": 100.24,
    "change_pct": -0.63
@@ -90,6 +86,10 @@
    "price": 1374.86,
    "change_pct": 0.36
   },
+  "MCK": {
+   "price": 1071,
+   "change_pct": -0.98
+  },
   "MDT": {
    "price": 91.3,
    "change_pct": 1.6
@@ -109,6 +109,10 @@
   "PFE": {
    "price": 27.82,
    "change_pct": -0.82
+  },
+  "SNY": {
+   "price": 52.83,
+   "change_pct": 1.17
   },
   "THC": {
    "price": 283.36,
@@ -750,6 +754,23 @@
  },
  "stories": [
   {
+   "id": "e37a56d90a66",
+   "headline": "Blueprint Medicines, a Sanofi Company, Presents Long-Term Data on AYVAKIT\u00ae (avapritinib) and Elenestinib in Indolent Systemic Mastocytosis at 2026 ASH Annual Meeting",
+   "summary": "-- AYVAKIT led to durable benefits across symptoms and quality of life in the PIONEER trial, with a safety profile enabling prolonged treatment -- -- Elenestinib, an investigational next-generation KIT D816V inhibitor, showed symptom\u2026",
+   "url": "https://www.prnewswire.com/news-releases/blueprint-medicines-a-sanofi-company-presents-long-term-data-on-ayvakit-avapritinib-and-elenestinib-in-indolent-systemic-mastocytosis-at-2026-ash-annual-meeting-302966112.html",
+   "source": "PR Newswire",
+   "published": "2026-12-14T14:00:00+00:00",
+   "tickers": [
+    "SNY",
+    "BPMC"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech",
+    "pharma"
+   ]
+  },
+  {
    "id": "1ab15cff2087",
    "headline": "STAT+: Cabaletta Bio pauses CAR-T trials after death in autoimmune study",
    "summary": "A patient with an autoimmune disease died after receiving a CAR-T therapy made by Cabaletta Bio, the latest safety issue in studies testing the approach.",
@@ -759,6 +780,21 @@
    "tickers": [],
    "tag": "News",
    "sectors": []
+  },
+  {
+   "id": "8359e28c9d51",
+   "headline": "Is McKesson Stock Really Expensive?",
+   "summary": "McKesson's shares have returned about 37% over the past year, dividends included, and the stock now costs about 25 times the adjusted profit the company earned over the four quarters to September. That is a high price for one year of\u2026",
+   "url": "https://finnhub.io/api/news?id=c652707ced51e96a23b1e906022ee42892523e99e66edf2c2bd5548e4a1b67da",
+   "source": "Yahoo",
+   "published": "2026-12-14T13:37:46+00:00",
+   "tickers": [
+    "MCK"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharmacy"
+   ]
   },
   {
    "id": "b0f6b5c541d4",
@@ -788,6 +824,51 @@
    "tag": "News",
    "sectors": [
     "tools"
+   ]
+  },
+  {
+   "id": "1e8ffd93f2aa",
+   "headline": "AbbVie's Upadacitinib (RINVOQ\u00ae) Succeeds at Week 16 in Phase 3 Study of Patients with Moderate to Severe Hidradenitis Suppurativa Where Limited Treatment Options Exist",
+   "summary": "AbbVie (NYSE: ABBV) today announced positive topline results from Period 1 of the Phase 3 Step-Up HS study evaluating the safety and efficacy of upadacitinib (RINVOQ\u00ae; 30 mg once daily) in adult and adolescent patients with moderate to\u2026",
+   "url": "https://finnhub.io/api/news?id=d46959230e9a6275248a00e8d3c9acbe5fdc36fdccdf4bcc995edd3f4fa08add",
+   "source": "Yahoo",
+   "published": "2026-12-14T13:30:00+00:00",
+   "tickers": [
+    "ABBV"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "5f226e4c6d3b",
+   "headline": "Danaher Announces Leadership Appointments for Diagnostics and Biotechnology Businesses",
+   "summary": "Danaher Corporation (NYSE: DHR) today announced two leadership appointments, effective January 1: Chris Riley will become Executive Vice President of Diagnostics; Pierre-Alain Ruffieux will become Executive Vice President of Biotechnology\u2026",
+   "url": "https://finnhub.io/api/news?id=f8bbed92f18095b2d62bdcf7455bb2d87609b7c3a8284fbdcb6d6fe6c0dbb1a7",
+   "source": "Yahoo",
+   "published": "2026-12-14T13:30:00+00:00",
+   "tickers": [
+    "DHR"
+   ],
+   "tag": "News",
+   "sectors": [
+    "tools"
+   ]
+  },
+  {
+   "id": "0d7997ca58c5",
+   "headline": "Indices Claw Back Some Losses Friday After a Rough Week of Selling",
+   "summary": "Stock Preachers News Commentary - Stocks closed out a bruising week with Friday's session bringing a rebound off the lows. The S&P 500 rose 19.60 points (0.28%) on the day but still finished down 230.90 points (3.16%) on the week. The\u2026",
+   "url": "https://finnhub.io/api/news?id=40446343e2cc8c77e5c0259c3e7fe249ccd818c1c20eab06a63c8023264d83cc",
+   "source": "Yahoo",
+   "published": "2026-12-14T13:18:00+00:00",
+   "tickers": [
+    "ABBV"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -1173,6 +1254,21 @@
    "sectors": []
   },
   {
+   "id": "9efaaa30f85a",
+   "headline": "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Futures Rise as Trump Hints at Renewed US Offensive Against Iran \u2014 RYTM, XPRO, VNDA in Focus (UPDATED)",
+   "summary": "U.S. stock futures rose on Monday, as the Dow Jones, S&P 500, and Nasdaq 100 indices advanced, following Thursday's mixed close.",
+   "url": "https://finnhub.io/api/news?id=6f17c9218678d925641c0a3562102ba5b1fc292feac511c46ce9b3f525f6349d",
+   "source": "Benzinga",
+   "published": "2026-12-14T09:26:54+00:00",
+   "tickers": [
+    "AZN"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "daf3436a21d3",
    "headline": "Improved Pharma Expands UV/Vis Capabilities for Peptide and Biologics Research",
    "summary": "Improved Pharma is pleased to announce the acquisition of an Agilent Technologies Cary 60 UV-VIS Spectrophotometer equipped with a SoloVPE\u00ae variable pathlength system. The addition of this advanced analytical technology supports the\u2026",
@@ -1185,6 +1281,21 @@
    "tag": "M&A",
    "sectors": [
     "tools"
+   ]
+  },
+  {
+   "id": "012eb49c9179",
+   "headline": "Genmab, AbbVie Say Experimental Therapy Cuts Risk of Death in Lymphoma Patients",
+   "summary": "A late-stage trial of an experimental cancer treatment, involving an antibody co-developed by the two companies, has helped cut the risk of the disease spreading in patients.",
+   "url": "https://finnhub.io/api/news?id=112dbaf533215dd08268e65eac620846187aa58a9851edc52ad66631de1684b0",
+   "source": "Yahoo",
+   "published": "2026-12-14T08:37:00+00:00",
+   "tickers": [
+    "ABBV"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -28907,98 +29018,6 @@
    "tag": "News",
    "sectors": [
     "payers"
-   ]
-  },
-  {
-   "id": "3aae07447178",
-   "headline": "Why AstraZeneca Could Make Sense Through 3 ETFs",
-   "summary": "You might really like AstraZeneca and its science, but owning a single stock means living with that company\u2019s own problems by yourself. Simply Wall St flags a high level of debt, and it also points to a recent failure in a big heart\u2026",
-   "url": "https://finnhub.io/api/news?id=5ff2595686f6b94549763cbe685070ae6c46fa3be9c1c8a2f678961d04777f6a",
-   "source": "Yahoo",
-   "published": "2026-12-04T14:15:50+00:00",
-   "tickers": [
-    "AZN"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "18ab270c2686",
-   "headline": "Chutes & Ladders\u2014Biogen vet tapped to steer Alnylam through market challenges",
-   "summary": "Biogen's head of North America will become the commercial lead at Alnylam. Novartis' oncology development chief is transitioning again after just 14 months. GSK's oncology leader of six years is heading for BioNTech. And more.",
-   "url": "https://www.fiercebiotech.com/biotech/chutes-ladders-biogen-vet-tapped-steer-alnylam-through-rough-waters",
-   "source": "Fierce Biotech",
-   "published": "2026-12-04T14:15:22.400286+00:00",
-   "tickers": [
-    "ALNY",
-    "BIIB",
-    "BNTX",
-    "GSK",
-    "NVS"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech",
-    "pharma"
-   ]
-  },
-  {
-   "id": "fc901dd88188",
-   "headline": "Google deepens clinical AI push with new open model for developers",
-   "summary": "Google has launched MedGemma 2, an open health AI model trained to parse electronic health records and medical literature for developers building clinical tools.",
-   "url": "https://www.biopharmadive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876399/",
-   "source": "BioPharma Dive",
-   "published": "2026-12-04T14:10:00+00:00",
-   "tickers": [],
-   "tag": "Health AI",
-   "sectors": []
-  },
-  {
-   "id": "cee58794ae66",
-   "headline": "Alvotech stock jumps after FDA approves JYELEI as interchangeable biosimilar",
-   "summary": "Investing.com -- Alvotech SA (NASDAQ:ALVO) stock rose 15.6% in premarket trading Friday after the U.S. Food and Drug Administration approved the company's AVT06 as JYELEI (aflibercept-cyyn), an interchangeable biosimilar to Eylea 2 mg\u2026",
-   "url": "https://finnhub.io/api/news?id=a3209ecc2c2973601d48959aaadec58d9e62fa131d37d24a6b39aee58d57e0ff",
-   "source": "Yahoo",
-   "published": "2026-12-04T14:05:07+00:00",
-   "tickers": [
-    "REGN"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "fd708068b07d",
-   "headline": "Was Moderna Stock's Run Hiding In Plain Sight?",
-   "summary": "Moderna stock closed at about $246 on Thursday, December 3, 2026, up from about $24 a year earlier. That is a gain of more than 900%, against about 10% for the S&P 500. If you missed it, the fair question is whether anyone could have seen\u2026",
-   "url": "https://finnhub.io/api/news?id=39d8ef278402b7bfdb7b6b007cde9e6df9850d51f6ff84af8faaf5a1afe0a8cf",
-   "source": "Yahoo",
-   "published": "2026-12-04T14:04:03+00:00",
-   "tickers": [
-    "MRK",
-    "MRNA"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "4e28795fa24c",
-   "headline": "Forget Chasing 8% Yields. These 5 Dividend Stocks Offer Something Different",
-   "summary": "A screener's biggest yield often hides the next dividend cut. Three blue chips with decades of raises and two monthly payers show what income looks like when the payout survives every downturn, and each one carries a catch worth knowing.",
-   "url": "https://finnhub.io/api/news?id=1b85cd68a3170922f6b8a1f3160052216aac909938ade175f06fdb5c984ba734",
-   "source": "Yahoo",
-   "published": "2026-12-04T14:03:31+00:00",
-   "tickers": [
-    "JNJ"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
