@@ -1,19 +1,7 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-14T12:16:40.665276+00:00",
+ "updated": "2026-12-14T12:31:43.488411+00:00",
  "quotes": {
-  "A": {
-   "price": 176.13,
-   "change_pct": -0.28
-  },
-  "ABBV": {
-   "price": 290.78,
-   "change_pct": -0.77
-  },
-  "ALNY": {
-   "price": 170.96,
-   "change_pct": -1.48
-  },
   "AMGN": {
    "price": 472.32,
    "change_pct": 0.14
@@ -93,6 +81,10 @@
   "SDGR": {
    "price": 22.65,
    "change_pct": -1.52
+  },
+  "THC": {
+   "price": 283.36,
+   "change_pct": 1.75
   },
   "UHS": {
    "price": 178.02,
@@ -741,6 +733,21 @@
    "sectors": []
   },
   {
+   "id": "4dea0b957ed6",
+   "headline": "Update on Phase 3 LIBREXIA Stroke Trial",
+   "summary": "PRINCETON, N.J., December 14, 2026--Update on Phase 3 LIBREXIA Stroke Trial",
+   "url": "https://finnhub.io/api/news?id=26ef4910bd2475496f13317eb1301b17ad82dac6c256166c32e8423d15bb480e",
+   "source": "Yahoo",
+   "published": "2026-12-14T11:59:00+00:00",
+   "tickers": [
+    "BMY"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "6b6679933725",
    "headline": "Medtronic completes acquisition of Contego Medical, expanding leadership in next-generation carotid therapies",
    "summary": "Medtronic will soon start commercialization of the newly FDA-approved Neuroguard IEP\u2122 Direct system for transcarotid artery revascularization with integrated embolic protection (TCAR-IEP). GALWAY, Ireland, Dec. 14, 2026 /PRNewswire/ --\u2026",
@@ -809,6 +816,36 @@
    "published": "2026-12-14T11:02:08+00:00",
    "tickers": [
     "ABBV"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "2cecd074f5fb",
+   "headline": "Zacks Industry Outlook Highlights Tenet Healthcare, Encompass Health and Acadia Healthcare",
+   "summary": "Tenet Healthcare, Encompass Health and Acadia Healthcare stand out amid rising hospital costs, reimbursement challenges and growing demand for specialized care.",
+   "url": "https://finnhub.io/api/news?id=ac7a0aa13ade4f6e24035aab35474a7ace0df85f70d6bef9fddad85bed2d0bbd",
+   "source": "Yahoo",
+   "published": "2026-12-14T10:23:00+00:00",
+   "tickers": [
+    "THC"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
+   "id": "d00cd1791a8f",
+   "headline": "ASH 2026: J&J\u2019s Imaavy sustains haemoglobin in Phase II/III wAIHA study",
+   "summary": "The study enrolled 115 adult patients randomised across two dosing schedules of Imaavy or placebo for 24 weeks.",
+   "url": "https://finnhub.io/api/news?id=1a824c6a7d2732afbacd66510abb81bd55a49b34f14881b9cc3539f1af07ae5c",
+   "source": "Yahoo",
+   "published": "2026-12-14T10:18:36+00:00",
+   "tickers": [
+    "JNJ"
    ],
    "tag": "Clinical",
    "sectors": [
@@ -1070,6 +1107,21 @@
    ]
   },
   {
+   "id": "129dc65195e2",
+   "headline": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Weekly Loss, Markets Await Key Inflation Data \u2014 VKTX, PFG, CCMP, ARM, FLUT Stocks In Focus",
+   "summary": "U.S. benchmark indexes ended last week lower amid market pressures including a tech selloff and a hike in benchmark interest rates.",
+   "url": "https://finnhub.io/api/news?id=e587c2ee6404de2ea70d638a110f824949fddf8e2ee57df1c7f9d96cc660d1a1",
+   "source": "Yahoo",
+   "published": "2026-12-14T03:24:56+00:00",
+   "tickers": [
+    "VKTX"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "cc22b7d7116e",
    "headline": "Viking Therapeutics (VKTX) Gets a Powerful Lift From This Potential Deal",
    "summary": "Viking Therapeutics Inc. (NASDAQ:VKTX) is one of the 10 Stocks With Effortless Double-Digit Gains. Viking Therapeutics climbed by 10.8 percent week-on-week, amid renewed speculation of a possible takeover by pharmaceutical giant AbbVie.\u2026",
@@ -1077,7 +1129,8 @@
    "source": "Yahoo",
    "published": "2026-12-14T02:52:41+00:00",
    "tickers": [
-    "ABBV"
+    "ABBV",
+    "VKTX"
    ],
    "tag": "M&A",
    "sectors": [
@@ -29211,100 +29264,6 @@
    "tag": "Earnings",
    "sectors": [
     "healthit"
-   ]
-  },
-  {
-   "id": "5385ccf4b87f",
-   "headline": "INCY's Povorcitinib Meets Goals in 2 Phase III Skin Disease Studies",
-   "summary": "Incyte's povorcitinib meets goals in two phase III prurigo nodularis studies, supporting global filing plans for a potential oral treatment.",
-   "url": "https://finnhub.io/api/news?id=7ccc922dda215f0fcf4919705782fb80ed81d8e9d9b7406c06723ec2e26b71fd",
-   "source": "Yahoo",
-   "published": "2026-12-04T12:25:00+00:00",
-   "tickers": [
-    "INCY"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "3038609f7f57",
-   "headline": "Can Medtronic's Spyral+ FDA Approval Accelerate Hypertension Growth?",
-   "summary": "MDT's Spyral+ FDA approval adds a radial-access catalyst to its hypertension franchise, but can procedure momentum, clinical evidence and reimbursement support accelerate growth?",
-   "url": "https://finnhub.io/api/news?id=1493d13268e8352ab0f748e7540ea5093f0badcd83b92f41f67c203a5afef867",
-   "source": "Yahoo",
-   "published": "2026-12-04T12:24:00+00:00",
-   "tickers": [
-    "BSX",
-    "JNJ",
-    "MDT"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "3b5cac6e5249",
-   "headline": "Neogen Stock Surges 84% Over the Past Year: What's Fueling It?",
-   "summary": "NEOG's 83.6% stock rally reflects strong Food Safety growth, progress in 3M integration, innovative product launches and strategic technology partnerships.",
-   "url": "https://finnhub.io/api/news?id=605cec42a92448be2ae1b10aff9ff9f3c411c064b9dafbcd8ed1809bc3ffb19d",
-   "source": "Yahoo",
-   "published": "2026-12-04T12:22:00+00:00",
-   "tickers": [
-    "IDXX",
-    "PODD"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "ebd2674a74d4",
-   "headline": "Barclays Maintains Overweight on Veeva Systems, Lowers Price Target to $370",
-   "summary": "Barclays analyst Saket Kalia maintains Veeva Systems (NYSE:VEEV) with a Overweight and lowers the price target from $375 to $370.",
-   "url": "https://finnhub.io/api/news?id=61f07f2819c0300b1d13f95d8be73e3672bee84e19a3af464ad052e64f6bff28",
-   "source": "Benzinga",
-   "published": "2026-12-04T12:20:04+00:00",
-   "tickers": [
-    "VEEV"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "healthit"
-   ]
-  },
-  {
-   "id": "02b845778978",
-   "headline": "Thermo Fisher Scientific (TMO) Wins Wider FDA Clearance For Blood Cancer Monitoring",
-   "summary": "Thermo Fisher Scientific (NYSE:TMO) received expanded FDA clearance for its EXENT Analyser GAM Assay for blood cancer monitoring. The decision allows clinical laboratories to use the EXENT system to monitor multiple myeloma and\u2026",
-   "url": "https://finnhub.io/api/news?id=b693fda3efe1796ebcb8d5e7008e96a81f385d6e1f8958181c6f9e51d93fc07d",
-   "source": "Yahoo",
-   "published": "2026-12-04T12:19:26+00:00",
-   "tickers": [
-    "TMO"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "c652381a0f41",
-   "headline": "What Could Send Regeneron Stock Higher In The Next Six Months?",
-   "summary": "For questions about this article or underlying research, email help@trefis.com.",
-   "url": "https://finnhub.io/api/news?id=f5afc2d5b4141f888f0ffc0f579cf7752f5f342c30a364fd2c1b50b5b1d27207",
-   "source": "Yahoo",
-   "published": "2026-12-04T12:17:02+00:00",
-   "tickers": [
-    "REGN",
-    "SNY"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
