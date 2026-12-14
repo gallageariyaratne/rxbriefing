@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-14T11:46:34.481444+00:00",
+ "updated": "2026-12-14T12:01:46.608977+00:00",
  "quotes": {
   "A": {
    "price": 176.13,
@@ -70,6 +70,10 @@
    "price": 1374.86,
    "change_pct": 0.36
   },
+  "MDT": {
+   "price": 91.3,
+   "change_pct": 1.6
+  },
   "MRK": {
    "price": 139.17,
    "change_pct": -0.22
@@ -105,6 +109,10 @@
   "VKTX": {
    "price": 38.15,
    "change_pct": -5.55
+  },
+  "WAT": {
+   "price": 460.78,
+   "change_pct": 1.0
   }
  },
  "tickers": {
@@ -721,6 +729,77 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "ffb6fc45c3e7",
+   "headline": "STAT+: From two investors, a look at the future of medical data",
+   "summary": "Amy Abernethy and Brad Hirsch of Highlander Health are pursuing multiple ways of speeding clinical trials to keep drug development competitive with China.",
+   "url": "https://www.statnews.com/2026/12/14/highlander-health-amy-abernethy-invest-clinical-trials-medical-data/?utm_campaign=rss",
+   "source": "STAT",
+   "published": "2026-12-14T12:00:00+00:00",
+   "tickers": [],
+   "tag": "Clinical",
+   "sectors": []
+  },
+  {
+   "id": "6b6679933725",
+   "headline": "Medtronic completes acquisition of Contego Medical, expanding leadership in next-generation carotid therapies",
+   "summary": "Medtronic will soon start commercialization of the newly FDA-approved Neuroguard IEP\u2122 Direct system for transcarotid artery revascularization with integrated embolic protection (TCAR-IEP). GALWAY, Ireland, Dec. 14, 2026 /PRNewswire/ --\u2026",
+   "url": "https://www.prnewswire.com/news-releases/medtronic-completes-acquisition-of-contego-medical-expanding-leadership-in-next-generation-carotid-therapies-302966280.html",
+   "source": "PR Newswire",
+   "published": "2026-12-14T11:45:00+00:00",
+   "tickers": [
+    "MDT"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
+   "id": "d5cd593dbeb0",
+   "headline": "Waters Corp (NYSE:WAT) Fits Minervini Trend Template With Strong Revenue Acceleration",
+   "summary": "Waters Corp (WAT) qualifies for Minervini Trend Template and high-growth momentum screens, with strong relative strength and revenue acceleration.",
+   "url": "https://finnhub.io/api/news?id=fb95f48118de3202c648c0ed68484ac99b4c3f5bd07222b975ab13f5469214a9",
+   "source": "ChartMill",
+   "published": "2026-12-14T11:10:42+00:00",
+   "tickers": [
+    "WAT"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "tools"
+   ]
+  },
+  {
+   "id": "02629538e5e0",
+   "headline": "Brown-Forman Fell 57%. Blame Weight-Loss Drugs?",
+   "summary": "For questions about this article or underlying research, email help@trefis.com.",
+   "url": "https://finnhub.io/api/news?id=5b1a0b52da3d12db7e6a14427f4b6dda31282702dd1060d8a40b29f34335ae07",
+   "source": "Yahoo",
+   "published": "2026-12-14T11:05:08+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "tag": "GLP-1",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "254fea3d6c67",
+   "headline": "Bye, Bye American AI? Markets Adjust, Painfully, to the Big Change in Tech Stocks.",
+   "summary": "AI stocks once dominated the market. We\u2019re not there any longer.",
+   "url": "https://finnhub.io/api/news?id=840f6316eb0026f4d8b8811c3c11020f8310e72b9482f2018c995846775d6d61",
+   "source": "Yahoo",
+   "published": "2026-12-14T10:15:00+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "tag": "Health AI",
+   "sectors": [
+    "pharma"
+   ]
+  },
   {
    "id": "45016ca6b0f6",
    "headline": "The expanding role of testing in clinical trial design",
@@ -29334,147 +29413,6 @@
    "tickers": [
     "ISRG",
     "MDT"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "43dce47df624",
-   "headline": "Defensives Lead Sectors Friday As Cyclicals Trail",
-   "summary": "Six sectors are higher and five are lower in Friday's regular session, with defensive sectors holding the top two positions and Materials in third. Health Care sits well clear of the rest, separated from the next sector by a margin\u2026",
-   "url": "https://finnhub.io/api/news?id=387ac85329b7fc4232559b174fda668b04e55d7eacfccc65b64caef0d262c966",
-   "source": "Benzinga",
-   "published": "2026-12-04T12:00:22+00:00",
-   "tickers": [
-    "JNJ",
-    "LLY",
-    "MRK"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "659cbaf1bd15",
-   "headline": "Insmed Reports Inducement Grants Under NASDAQ Listing Rule 5635(c)(4)",
-   "summary": "BRIDGEWATER, N.J., Dec. 4, 2026 /PRNewswire/ -- Insmed Incorporated (Nasdaq: INSM), a people-first global biopharmaceutical company striving to deliver first- and best-in-class therapies to transform the lives of patients facing serious\u2026",
-   "url": "https://www.prnewswire.com/news-releases/insmed-reports-inducement-grants-under-nasdaq-listing-rule-5635c4-302957703.html",
-   "source": "PR Newswire",
-   "published": "2026-12-04T12:00:00+00:00",
-   "tickers": [
-    "INSM"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "ca727af47db8",
-   "headline": "Pulse Biosciences Named 2026 Medtech Company of the Year by Medical Device and Diagnostic Industry",
-   "summary": "HAYWARD, Calif., December 04, 2026--Pulse Biosciences, Inc. (Nasdaq: PLSE), the company leveraging its ever evolving novel and proprietary Nanosecond Pulsed Field Ablation\u2122 (nano-PFA or nsPFA\u2122) technology, today announced it has been\u2026",
-   "url": "https://finnhub.io/api/news?id=943d30dc406a9772dfe13cab46c0e2051015c2831bc5ff925e1fd048a5dcdbca",
-   "source": "Yahoo",
-   "published": "2026-12-04T12:00:00+00:00",
-   "tickers": [
-    "EW",
-    "MDT",
-    "RMD"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "f66fa255d5c0",
-   "headline": "Insmed Reports Inducement Grants Under NASDAQ Listing Rule 5635(c)(4)",
-   "summary": "Insmed Incorporated (Nasdaq: INSM), a people-first global biopharmaceutical company striving to deliver first- and best-in-class therapies to transform the lives of patients facing serious diseases, today announced the granting of\u2026",
-   "url": "https://finnhub.io/api/news?id=0df4d14296af9ab679f94b975f5f02ff005efcfefd3dd5259513de8189baacff",
-   "source": "Yahoo",
-   "published": "2026-12-04T12:00:00+00:00",
-   "tickers": [
-    "INSM"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "1f7724229799",
-   "headline": "Edwards Lifesciences Outlines Strategy to Advance Structural Heart Patient Care at Annual Investor Conference",
-   "summary": "NEW YORK, December 04, 2026--Edwards Lifesciences (NYSE: EW) will outline its proven strategy and differentiated financial outlook during its annual investor conference today. With a clear focus on structural heart disease, the company\u2019s\u2026",
-   "url": "https://finnhub.io/api/news?id=15cba9b72a924382774dacee2b7d73e4e23795c671fac404a4a5da4855adddeb",
-   "source": "Yahoo",
-   "published": "2026-12-04T12:00:00+00:00",
-   "tickers": [
-    "EW"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "85d11ef3575c",
-   "headline": "TAGRISSO\u00ae (osimertinib) plus chemotherapy demonstrated unprecedented landmark survival in EGFR-mutated advanced lung cancer with more than 40% of patients alive at five years\u200b",
-   "summary": "WILMINGTON, Del., December 04, 2026--Updated exploratory results from the FLAURA2 Phase III trial showed AstraZeneca\u2019s TAGRISSO\u00ae (osimertinib) in combination with platinum-pemetrexed chemotherapy demonstrated sustained, clinically\u2026",
-   "url": "https://finnhub.io/api/news?id=a8653d5dc55dd09f7dfbe64e00115690ed96cb92a0cdaf6122633e0e44e2ede4",
-   "source": "Yahoo",
-   "published": "2026-12-04T12:00:00+00:00",
-   "tickers": [
-    "AZN"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "6f42e2e256ad",
-   "headline": "Raymond James Just Upgraded UnitedHealth to Strong Buy With a $450 Target. Here\u2019s What Changed",
-   "summary": "Key TakeawaysRaymond James upgraded UnitedHealth and Humana to Strong Buy on Dec. 3 and kept its $450 target on UnitedHealth, 24% above the Dec.",
-   "url": "https://finnhub.io/api/news?id=0e628b6fae6bf64dee8e69f20a13e19f74d1836d7b0cbc92764cb67e721fbb12",
-   "source": "Yahoo",
-   "published": "2026-12-04T11:50:35+00:00",
-   "tickers": [
-    "CVS",
-    "HUM",
-    "UNH"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "f3813ab631f9",
-   "headline": "JP Morgan Maintains Overweight on Veeva Systems, Raises Price Target to $303",
-   "summary": "JP Morgan analyst Alexei Gogolev maintains Veeva Systems (NYSE:VEEV) with a Overweight and raises the price target from $299 to $303.",
-   "url": "https://finnhub.io/api/news?id=cfff97cc432d5ce3e0cf8a137447142ccebbfcfe06603feea1f1e43c6aa6a30e",
-   "source": "Benzinga",
-   "published": "2026-12-04T11:49:41+00:00",
-   "tickers": [
-    "VEEV"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "healthit"
-   ]
-  },
-  {
-   "id": "7dcc1dcafe7c",
-   "headline": "Is Abbott Stock's Fall A Bargain Or A Warning?",
-   "summary": "For questions about this article or underlying research, email help@trefis.com.",
-   "url": "https://finnhub.io/api/news?id=ac49366b3bce6e91fad87560cf3b7b0006eb3dffcc34c1a45de63d8c387a06f4",
-   "source": "Yahoo",
-   "published": "2026-12-04T11:47:23+00:00",
-   "tickers": [
-    "ABT"
    ],
    "tag": "News",
    "sectors": [
