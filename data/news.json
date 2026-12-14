@@ -1,7 +1,23 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-14T12:31:43.488411+00:00",
+ "updated": "2026-12-14T12:46:41.263924+00:00",
  "quotes": {
+  "A": {
+   "price": 176.13,
+   "change_pct": -0.28
+  },
+  "ABBV": {
+   "price": 290.78,
+   "change_pct": -0.77
+  },
+  "ABT": {
+   "price": 104.1,
+   "change_pct": 0.89
+  },
+  "ALNY": {
+   "price": 170.96,
+   "change_pct": -1.48
+  },
   "AMGN": {
    "price": 472.32,
    "change_pct": 0.14
@@ -14,9 +30,17 @@
    "price": 209.73,
    "change_pct": 2.16
   },
+  "BIIB": {
+   "price": 301.84,
+   "change_pct": 0.14
+  },
   "BMY": {
    "price": 59.9,
    "change_pct": -1.8
+  },
+  "BRKR": {
+   "price": 53.77,
+   "change_pct": -1.54
   },
   "COR": {
    "price": 361.72,
@@ -733,6 +757,21 @@
    "sectors": []
   },
   {
+   "id": "7f5097a4b45e",
+   "headline": "Bruker Launches Multimodal Imaging Platform to Advance 3D Research of Organoids and Complex Tissues",
+   "summary": "SAN DIEGO, December 14, 2026--Today at Cell Bio 2026, Bruker Corporation (Nasdaq: BRKR) announced the launch of OpenVue, a single-objective, oblique-plane light-sheet microscope that combines confocal-like resolution, low phototoxicity,\u2026",
+   "url": "https://finnhub.io/api/news?id=19c12a002ecefb8ebfa368898d31b055ebc9f374bd77499a3d55cf411a19035d",
+   "source": "Yahoo",
+   "published": "2026-12-14T12:00:00+00:00",
+   "tickers": [
+    "BRKR"
+   ],
+   "tag": "News",
+   "sectors": [
+    "tools"
+   ]
+  },
+  {
    "id": "4dea0b957ed6",
    "headline": "Update on Phase 3 LIBREXIA Stroke Trial",
    "summary": "PRINCETON, N.J., December 14, 2026--Update on Phase 3 LIBREXIA Stroke Trial",
@@ -808,6 +847,21 @@
    ]
   },
   {
+   "id": "61af72aabfa1",
+   "headline": "Why Did Abbott Stop Talking About This Business?",
+   "summary": "Abbott Laboratories stock trades at about 38 times its earnings over the past year, against 21 for the S&P 500, so owners are paying for a business they expect to keep growing. Through 2025, management kept explaining a drag in China. On\u2026",
+   "url": "https://finnhub.io/api/news?id=214cce0556a52814d09f7ed2fe523fb67d03e93c9339192bcfd5e619aceca226",
+   "source": "Yahoo",
+   "published": "2026-12-14T11:02:58+00:00",
+   "tickers": [
+    "ABT"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
    "id": "c746f335a361",
    "headline": "AbbVie and Genmab Report 60% Reduction in Risk of Disease Progression or Death in Late-Stage Lymphoma Trial",
    "summary": "AbbVie (NYSE:ABBV) and Genmab (NASDAQ:GMAB) announced on Saturday that a late-stage clinical trial of their jointly developed antibody treatment, epcoritamab, demonstrated a 60% reduction in the risk of disease progression or death\u2026",
@@ -860,6 +914,7 @@
    "source": "Yahoo",
    "published": "2026-12-14T10:15:00+00:00",
    "tickers": [
+    "BIIB",
     "LLY"
    ],
    "tag": "Health AI",
@@ -29215,55 +29270,6 @@
    "tag": "Earnings",
    "sectors": [
     "medtech"
-   ]
-  },
-  {
-   "id": "d77cc84d65df",
-   "headline": "Vaxcyte data sparks investor angst; Ardelyx cuts staff",
-   "summary": "New results indicated Pfizer\u2019s next-generation pneumococcal vaccine might have an edge over Vaxcyte\u2019s in infants. Elsewhere, Incyte is eyeing a label expansion and GSK is testing whether Shingrix might protect heart health.",
-   "url": "https://www.biopharmadive.com/news/vaxcyte-infant-ardelyx-layoffs-gsk-shingrix-incyte-ozempic/876220/",
-   "source": "BioPharma Dive",
-   "published": "2026-12-04T12:41:00+00:00",
-   "tickers": [
-    "GSK",
-    "INCY",
-    "PFE"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech",
-    "pharma"
-   ]
-  },
-  {
-   "id": "e6418f8b3358",
-   "headline": "Vaxcyte data sparks investor angst; Ardelyx cuts staff",
-   "summary": "New results indicated Pfizer\u2019s next-generation pneumococcal vaccine might have an edge over Vaxcyte\u2019s in infants. Elsewhere, Incyte is eyeing a label expansion and GSK is testing whether Shingrix might protect heart health.",
-   "url": "https://finnhub.io/api/news?id=9ac3091a65b57b189403948d9ce133803aee159b1ecbe25a779a1e9017879a79",
-   "source": "Yahoo",
-   "published": "2026-12-04T12:41:00+00:00",
-   "tickers": [
-    "INCY",
-    "PFE"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "549d0feb35bc",
-   "headline": "Microsoft, Oracle, Nvidia, Anthropic, and More Stocks That Explain Today\u2019s Market",
-   "summary": "The AI trade takes a hit after The Wall Street Journal reports OpenAI is in danger of missing its internal fourth-quarter revenue targets.",
-   "url": "https://finnhub.io/api/news?id=82b48d33bd9e5516a35bce8cc3fdf4046c39c6604856fd16fdca2061ffb5fc00",
-   "source": "Yahoo",
-   "published": "2026-12-04T12:36:00+00:00",
-   "tickers": [
-    "VEEV"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "healthit"
    ]
   }
  ]
