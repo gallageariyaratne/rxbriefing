@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-14T00:01:38.476083+00:00",
+ "updated": "2026-12-14T00:16:27.531203+00:00",
  "quotes": {
   "ABBV": {
    "price": 290.78,
@@ -13,6 +13,10 @@
   "AZN": {
    "price": 184.69,
    "change_pct": 0.42
+  },
+  "BDX": {
+   "price": 209.73,
+   "change_pct": 2.16
   },
   "CI": {
    "price": 258.95,
@@ -710,6 +714,37 @@
  },
  "stories": [
   {
+   "id": "c0782e2debc6",
+   "headline": "Dow Jones Futures Rise: Can Market Rebound? Oracle, Micron Earnings Ahead",
+   "summary": "Tech stocks bounced Friday but it was an ugly market week. Anthropic and Meta lead seven strong stocks. Oracle and Micron earnings loom.",
+   "url": "https://finnhub.io/api/news?id=d91c05fa85b5b8bfb2bbee819c6ebd5a9f8f5deec40b9c7baedf99d535b9e9b1",
+   "source": "Yahoo",
+   "published": "2026-12-13T23:56:34+00:00",
+   "tickers": [
+    "ABBV"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "423798dd4ab0",
+   "headline": "2 Dividend Kings to Buy in December and Hold for 20 Years",
+   "summary": "AbbVie and Becton, Dickinson could set up long-term investors.",
+   "url": "https://finnhub.io/api/news?id=801852acbb78a583048fde0b3bc4955265c0ecd1b6d16d24e93edbf397abd152",
+   "source": "Yahoo",
+   "published": "2026-12-13T23:20:02+00:00",
+   "tickers": [
+    "ABBV",
+    "BDX"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "fc4e6d6ea188",
    "headline": "Johnson & Johnson reports strong remission rates in relapsed or refractory acute myeloid leukemia with bleximenib, an investigational menin inhibitor",
    "summary": "More than half of patients with KMT2A-rearranged and 40.4% with NPM1-mutated relapsed or refractory acute myeloid leukemia achieved complete remission, with full or partial recovery of blood counts Safety data support low rates of serious\u2026",
@@ -748,6 +783,7 @@
    "published": "2026-12-13T20:50:02+00:00",
    "tickers": [
     "LLY",
+    "NVO",
     "PFE"
    ],
    "tag": "GLP-1",
@@ -856,6 +892,21 @@
     "LLY"
    ],
    "tag": "Health AI",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "bf4b6f01ad95",
+   "headline": "5 Dirt-Cheap Activist Stocks Down 25% or More Since Campaigns Began",
+   "summary": "Activist investors often target companies they believe are trading significantly below their intrinsic value, seeking to unlock shareholder value through operational improvements, strategic changes, management shake-ups, or capital\u2026",
+   "url": "https://finnhub.io/api/news?id=d56f2baa834ab0aa5e1ecd76fa35f3ab7248269fbfb53ea032ce215455db191d",
+   "source": "Yahoo",
+   "published": "2026-12-13T17:13:42+00:00",
+   "tickers": [
+    "NVO"
+   ],
+   "tag": "News",
    "sectors": [
     "pharma"
    ]
@@ -30311,22 +30362,6 @@
    "published": "2026-12-04T00:16:12+00:00",
    "tickers": [
     "REGN"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "73665ea9b133",
-   "headline": "Prediction: Novo Stock Will Be Worth This Much by 2030",
-   "summary": "Novo\u2019s pipeline could drive the stock higher by the end of the decade.",
-   "url": "https://finnhub.io/api/news?id=c95123d72296583e9fbb8072b2cbce6e768e3646d2bcc3b4ea2b14f3f003bb41",
-   "source": "Yahoo",
-   "published": "2026-12-04T00:15:02+00:00",
-   "tickers": [
-    "LLY",
-    "NVO"
    ],
    "tag": "News",
    "sectors": [
