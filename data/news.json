@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-14T22:17:34.123865+00:00",
+ "updated": "2026-12-14T22:32:26.331487+00:00",
  "quotes": {
   "A": {
    "price": 174.7,
@@ -53,6 +53,10 @@
   "BRKR": {
    "price": 53.23,
    "change_pct": -1.0
+  },
+  "BSX": {
+   "price": 45.16,
+   "change_pct": 2.73
   },
   "CAH": {
    "price": 265.02,
@@ -882,6 +886,36 @@
  },
  "stories": [
   {
+   "id": "4e2738d1e158",
+   "headline": "Jim Cramer on 5 Stocks After the Sell-Off and the Dips He\u2019d Buy",
+   "summary": "Nearly 95% of the stocks in the S&P 500 fell on Thursday, December 10, after a fresh inflation report and renewed concerns about financing for AI infrastructure projects. The Dow Jones Industrial Average lost 1,586 points, and the S&P 500\u2026",
+   "url": "https://finnhub.io/api/news?id=62e9f171359549863cf179d928b391ed0200af90c53d5b1d3b719737d5697d13",
+   "source": "Yahoo",
+   "published": "2026-12-14T21:33:15+00:00",
+   "tickers": [
+    "JNJ"
+   ],
+   "tag": "Financing",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "a781ebc7e9e0",
+   "headline": "Cencora Completes EyeSouth Partners Transaction",
+   "summary": "CONSHOHOCKEN, Pa., December 14, 2026--Cencora, Inc. (NYSE: COR) today announced the closing of its transaction with EyeSouth Partners for approximately $900 million. Under the transaction, Cencora\u2019s Retina Consultants of America, a\u2026",
+   "url": "https://finnhub.io/api/news?id=9a08b028563cff4f96370f295ffefff73020c22e39c44a1dc9f4b2df31e670fa",
+   "source": "Yahoo",
+   "published": "2026-12-14T21:30:00+00:00",
+   "tickers": [
+    "COR"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharmacy"
+   ]
+  },
+  {
    "id": "33432c206a76",
    "headline": "STAT+: ASH highlights: Data on a drug for a rare blood vessel disorder and a look at \u2018financial toxicity\u2019",
    "summary": "Highlights from a hematology meeting include fresh data on a drug for a rare blood vessel disorder and Merck\u2019s acquired treatment for chronic myeloid leukemia.",
@@ -912,6 +946,21 @@
    ]
   },
   {
+   "id": "2e6b8e93470d",
+   "headline": "Resmed Announces Participation in the 45th Annual J.P. Morgan Healthcare Conference",
+   "summary": "SAN DIEGO, Dec. 14, 2026 (GLOBE NEWSWIRE) -- Resmed (NYSE: RMD, ASX: RMD) today announced Mick Farrell, chairman and chief executive officer, and Aaron Bloomer, chief financial officer, will present at the 45th Annual J.P. Morgan\u2026",
+   "url": "https://finnhub.io/api/news?id=db74e710a2ea4910f936c6efef8786ca35613220c58aea78381b2b225df050c6",
+   "source": "Yahoo",
+   "published": "2026-12-14T21:05:00+00:00",
+   "tickers": [
+    "RMD"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
    "id": "d04d13ae225b",
    "headline": "STAT+: Relay Therapeutics drug shrinks lesions in patients with rare blood vessel disorder",
    "summary": "Vascular anomalies, a rare blood vessel disorder, could get a second treatment if promising data from Relay holds up in an expanded trial.",
@@ -921,6 +970,21 @@
    "tickers": [],
    "tag": "News",
    "sectors": []
+  },
+  {
+   "id": "f572fdbece5a",
+   "headline": "Vertex to Present at the J.P. Morgan 2027 Healthcare Conference on January 11",
+   "summary": "BOSTON, December 14, 2026--Vertex Pharmaceuticals Incorporated (Nasdaq: VRTX) today announced that Dr. Reshma Kewalramani, Chief Executive Officer and President, will present at the J.P. Morgan 2027 Healthcare Conference on Monday,\u2026",
+   "url": "https://finnhub.io/api/news?id=fd9a40053b51bab261c2a82734f4fb8746b35770229ffd654c91b142d75f2428",
+   "source": "Yahoo",
+   "published": "2026-12-14T21:00:00+00:00",
+   "tickers": [
+    "VRTX"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
   },
   {
    "id": "3bf88fa16fcc",
@@ -935,6 +999,37 @@
    "tag": "FDA",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "dd698bd5c3b5",
+   "headline": "Bristol-Myers Shares Fall After Milvexian Misses Goal in Stroke Trial",
+   "summary": "Bristol-Myers Squibb's (BMY) shares plunged in Monday trading as its investigational blood thinner m",
+   "url": "https://finnhub.io/api/news?id=a046bd131079f32c81608c193c8fa6b2ec2655f5bc1855025a769adf376d0e2c",
+   "source": "Yahoo",
+   "published": "2026-12-14T20:35:25+00:00",
+   "tickers": [
+    "BMY",
+    "JNJ"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "79ef0f2f0e37",
+   "headline": "Is Boston Scientific Stock Too Dependent On A Turnaround?",
+   "summary": "Boston Scientific sells catheters and mapping systems that doctors use to treat irregular heartbeats, and sales of that heart-rhythm business fell 5% from a year earlier in the quarter that ended in September. That is the number a holder\u2026",
+   "url": "https://finnhub.io/api/news?id=f28d0a9b48d2ab33a2de19307bfceccb46de23de1637978f63a8c08aec2af331",
+   "source": "Yahoo",
+   "published": "2026-12-14T20:25:22+00:00",
+   "tickers": [
+    "BSX"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
    ]
   },
   {
@@ -2646,6 +2741,21 @@
    "tag": "FDA",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "75471e809871",
+   "headline": "How Is ResMed's Stock Performance Compared to Other Medical Devices Stocks?",
+   "summary": "ResMed has outperformed the Medical Devices industry over the past year, and analysts are cautiously optimistic about the stock\u2019s prospects.",
+   "url": "https://finnhub.io/api/news?id=4e17a0dda68c21753e8fce058f62fc95e0cbfc491d3ecfcb689bd3bbec709929",
+   "source": "Yahoo",
+   "published": "2026-12-14T14:05:35+00:00",
+   "tickers": [
+    "RMD"
+   ],
+   "tag": "Analyst",
+   "sectors": [
+    "medtech"
    ]
   },
   {
@@ -29718,50 +29828,6 @@
    "sectors": [
     "payers"
    ]
-  },
-  {
-   "id": "cce8b6146446",
-   "headline": "Industry Voices\u2014Who is accountable when AI states a price?",
-   "summary": "Like most things with AI, the government hasn\u2019t caught up yet on the issue of price transparency accountability. For now it's up to the industry to police itself, writes Turquoise Health President Chris O'Dell.",
-   "url": "https://www.fiercehealthcare.com/regulatory/industry-voices-who-accountable-when-ai-states-price",
-   "source": "Fierce Healthcare",
-   "published": "2026-12-04T22:30:27.862514+00:00",
-   "tickers": [],
-   "tag": "Health AI",
-   "sectors": []
-  },
-  {
-   "id": "3986306f6b75",
-   "headline": "Fierce Health Payer Summit 2026: SCAN CEO Sachin Jain calls for 'moral renewal' in healthcare leadership",
-   "summary": "SCAN Group CEO Sachin Jain, M.D., has a strong take on the healthcare industry's biggest obstacle: it's not regulation, incentives or technology, but leaders\u2019 unwillingness to acknowledge their own role in a dysfunctional system.",
-   "url": "https://www.fiercehealthcare.com/payers/fierce-health-payer-summit-2026-scan-ceo-sachin-jain-calls-moral-renewal-healthcare",
-   "source": "Fierce Healthcare",
-   "published": "2026-12-04T22:30:27.860928+00:00",
-   "tickers": [],
-   "tag": "News",
-   "sectors": []
-  },
-  {
-   "id": "135defc7c0ac",
-   "headline": "Judge rejects hospitals' bid to block impending 340B rebate pilot",
-   "summary": "The American Hospital Association and others said they plan to appeal the decision, in which a judge said the hospitals' legal arguments are unlikely to succeed.",
-   "url": "https://www.fiercehealthcare.com/providers/hospital-industry-files-lawsuit-block-hhs-340b-rebate-pilot-again",
-   "source": "Fierce Healthcare",
-   "published": "2026-12-04T22:30:27.859687+00:00",
-   "tickers": [],
-   "tag": "Policy",
-   "sectors": []
-  },
-  {
-   "id": "08373ac688b3",
-   "headline": "Judge rejects hospitals' bid to block impending 340B rebate pilot",
-   "summary": "The American Hospital Association and others said they plan to appeal the decision, in which a judge said the hospitals' legal arguments are unlikely to succeed.",
-   "url": "https://www.fiercepharma.com/providers/hospital-industry-files-lawsuit-block-hhs-340b-rebate-pilot-again",
-   "source": "Fierce Pharma",
-   "published": "2026-12-04T22:30:27.716259+00:00",
-   "tickers": [],
-   "tag": "Policy",
-   "sectors": []
   }
  ]
 }
