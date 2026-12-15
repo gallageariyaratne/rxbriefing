@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-15T01:47:41.615342+00:00",
+ "updated": "2026-12-15T02:02:50.594026+00:00",
  "quotes": {
   "A": {
    "price": 174.7,
@@ -77,6 +77,10 @@
   "CERT": {
    "price": 9.98,
    "change_pct": -1.77
+  },
+  "CLOV": {
+   "price": 3.76,
+   "change_pct": -4.08
   },
   "CNC": {
    "price": 60.08,
@@ -190,6 +194,10 @@
    "price": 259.54,
    "change_pct": 0.41
   },
+  "LEGN": {
+   "price": 16.05,
+   "change_pct": -4.41
+  },
   "LH": {
    "price": 375.32,
    "change_pct": -0.69
@@ -201,6 +209,10 @@
   "MCK": {
    "price": 1054.81,
    "change_pct": -1.51
+  },
+  "MDGL": {
+   "price": 460.51,
+   "change_pct": -2.39
   },
   "MDT": {
    "price": 93.36,
@@ -217,6 +229,10 @@
   "NBIX": {
    "price": 168.62,
    "change_pct": 1.19
+  },
+  "NTRA": {
+   "price": 289.65,
+   "change_pct": 1.94
   },
   "NVO": {
    "price": 39.51,
@@ -301,22 +317,6 @@
   "UTHR": {
    "price": 569.93,
    "change_pct": 5.55
-  },
-  "VKTX": {
-   "price": 39.69,
-   "change_pct": 4.04
-  },
-  "VRTX": {
-   "price": 529.5,
-   "change_pct": 1.56
-  },
-  "WAT": {
-   "price": 460.01,
-   "change_pct": -0.17
-  },
-  "ZBH": {
-   "price": 106.33,
-   "change_pct": -0.34
   }
  },
  "tickers": {
@@ -994,6 +994,21 @@
    ]
   },
   {
+   "id": "77aec4f1fe9d",
+   "headline": "Legend Biotech (LEGN) Clinical Updates Recast The Outlook As Undervaluation Narrative Holds",
+   "summary": "Legend Biotech (LEGN) is back in focus after fresh clinical data on its in vivo CAR T pipeline and new CARVYKTI findings in multiple myeloma, which have sharpened the picture around its oncology portfolio. Despite the positive LB2501 and\u2026",
+   "url": "https://finnhub.io/api/news?id=f685474be9ea0f7c7ada17728492c4625d5c9185d33cc4ebf53e8f7b147a70ef",
+   "source": "Yahoo",
+   "published": "2026-12-14T23:16:06+00:00",
+   "tickers": [
+    "LEGN"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "3fb67e6773ea",
    "headline": "Tampa General Hospital reignites court fight with Eli Lilly over 340B discounts in new suit",
    "summary": "The hospital initially sued the pharmaceutical company over a policy it implemented that requires providers to submit claims-level data on pharmacy and medical dispensing if they participate in 340B.",
@@ -1408,6 +1423,7 @@
    "source": "Yahoo",
    "published": "2026-12-14T20:06:06+00:00",
    "tickers": [
+    "NTRA",
     "TEM"
    ],
    "tag": "Health AI",
@@ -1474,6 +1490,7 @@
     "IMVT",
     "INCY",
     "INSM",
+    "MDGL",
     "SMMT"
    ],
    "tag": "Earnings",
@@ -2182,7 +2199,8 @@
    "source": "Yahoo",
    "published": "2026-12-14T16:18:00+00:00",
    "tickers": [
-    "ILMN"
+    "ILMN",
+    "SOPH"
    ],
    "tag": "Health AI",
    "sectors": [
@@ -2272,6 +2290,7 @@
    "source": "Yahoo",
    "published": "2026-12-14T16:07:00+00:00",
    "tickers": [
+    "CLOV",
     "OSCR"
    ],
    "tag": "News",
@@ -2667,7 +2686,8 @@
    "source": "Yahoo",
    "published": "2026-12-14T15:12:00+00:00",
    "tickers": [
-    "ILMN"
+    "ILMN",
+    "NTRA"
    ],
    "tag": "News",
    "sectors": [
@@ -2822,6 +2842,21 @@
    "sectors": []
   },
   {
+   "id": "bbca6a408672",
+   "headline": "Legend Biotech stock rises on LB2501 data showing 100% response rate",
+   "summary": "Investing.com -- Legend Biotech Corporation (NASDAQ: LEGN) stock rose 2.9% in Monday trading after the company presented expanded clinical data for its investigational therapy LB2501 at the 68th American Society of Hematology (ASH) Annual\u2026",
+   "url": "https://finnhub.io/api/news?id=e94c570d674c1948a6a01c381fe07db1706354d5c26dff943be06ead63d40a4e",
+   "source": "Yahoo",
+   "published": "2026-12-14T15:01:05+00:00",
+   "tickers": [
+    "LEGN"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "310a20bb60cd",
    "headline": "REGN's Pasatru Secures Positive CHMP Opinion for Rare Bone Disorder",
    "summary": "REGN moves closer to European approval for Pasatru as strong FOP study results support its rare disease expansion.",
@@ -2891,7 +2926,8 @@
    "source": "Yahoo",
    "published": "2026-12-14T14:51:00+00:00",
    "tickers": [
-    "ALHC"
+    "ALHC",
+    "CLOV"
    ],
    "tag": "News",
    "sectors": [
@@ -2994,6 +3030,21 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "f17945a8b257",
+   "headline": "Why Is Legend Biotech Stock Surging Today?",
+   "summary": "Shares of Legend Biotech Corp (NASDAQ:LEGN) rose nearly 9. 6% in premarket trading on Monday after the biotechnology company presented new clinical data at the 68th American Society of Hematology (ASH) Annual Meeting, taking place from\u2026",
+   "url": "https://finnhub.io/api/news?id=b3ed2e5c87ac945290a00518428c05a50e7a3e2416be874f518a1b5cea039495",
+   "source": "Yahoo",
+   "published": "2026-12-14T14:41:26+00:00",
+   "tickers": [
+    "LEGN"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -3953,6 +4004,21 @@
    "tag": "Earnings",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "adff786b2e35",
+   "headline": "What Is Behind Natera Stock's Lead Over Its Industry?",
+   "summary": "Over the past five years, one stock beat 106 of the 108 companies in its industry it can be compared with. It is Natera (NTRA), a life sciences tools and services company whose blood tests look for cancer left after treatment and screen\u2026",
+   "url": "https://finnhub.io/api/news?id=e211294814a3af5328c4feb1821d4b9c1d64f5ae0349b46d188b97991c86846f",
+   "source": "Yahoo",
+   "published": "2026-12-14T12:00:59+00:00",
+   "tickers": [
+    "NTRA"
+   ],
+   "tag": "News",
+   "sectors": [
+    "tools"
    ]
   },
   {
