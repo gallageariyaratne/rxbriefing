@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-15T02:02:50.594026+00:00",
+ "updated": "2026-12-15T02:17:45.354046+00:00",
  "quotes": {
   "A": {
    "price": 174.7,
@@ -9,6 +9,10 @@
   "ABBV": {
    "price": 286.58,
    "change_pct": -1.44
+  },
+  "ABSI": {
+   "price": 10.28,
+   "change_pct": -2.37
   },
   "ABT": {
    "price": 103.67,
@@ -313,10 +317,6 @@
   "UNH": {
    "price": 339.82,
    "change_pct": -0.55
-  },
-  "UTHR": {
-   "price": 569.93,
-   "change_pct": 5.55
   }
  },
  "tickers": {
@@ -934,6 +934,21 @@
  },
  "stories": [
   {
+   "id": "f50b970dfaa9",
+   "headline": "AbbVie (ABBV) Replaced Humira. Is That Enough for the Next Five Years?",
+   "summary": "We recently published 10 Best Non-AI Stocks to Buy and Hold for Next 5 Years, and AbbVie Inc. (NYSE:ABBV) ranked 10th on that list. It spent three years replacing the biggest-selling drug in its history. Whether that is enough to carry\u2026",
+   "url": "https://finnhub.io/api/news?id=6e49bd3aa0943ecca66204b6dc9f851efaf560cfb0f2dc37a81a4141013291ac",
+   "source": "Yahoo",
+   "published": "2026-12-15T01:44:18+00:00",
+   "tickers": [
+    "ABBV"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "58a02ece094c",
    "headline": "Johnson & Johnson Announces Executive Committee Retirements and Appointments",
    "summary": "",
@@ -1266,6 +1281,21 @@
    ]
   },
   {
+   "id": "394998d37ccf",
+   "headline": "Absci to Announce Interim Data from the Phase 1/2a HEADLINE\u2122 Trial of ABS-201 for Pattern Hair Loss on Tuesday, December 15",
+   "summary": "Conference call and live webcast at 8:00 a.m. ET VANCOUVER, Wash. and NEW YORK, Dec. 14, 2026 (GLOBE NEWSWIRE) -- Absci Corporation (Nasdaq: ABSI), a clinical-stage biopharmaceutical company advancing breakthrough therapeutics designed\u2026",
+   "url": "https://finnhub.io/api/news?id=df5a03eac9d95b347ba2fd81bba3c878bc9b2504fffbe33ec2ec6afa42b78439",
+   "source": "Yahoo",
+   "published": "2026-12-14T21:05:00+00:00",
+   "tickers": [
+    "ABSI"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "healthai"
+   ]
+  },
+  {
    "id": "8fb2abe7bd60",
    "headline": "Pyxis Oncology to Host Webcast to Present Preliminary Data for MICVO in Combination with KEYTRUDA (pembrolizumab) in 1L R/M HNSCC",
    "summary": "Event to be webcast live on December 15, 2026 at 7:30 a.m. ESTBOSTON, Dec. 14, 2026 (GLOBE NEWSWIRE) -- Pyxis Oncology, Inc. (Nasdaq: PYXS), a clinical-stage company developing next-generation therapeutics for difficult-to-treat cancers,\u2026",
@@ -1423,6 +1453,7 @@
    "source": "Yahoo",
    "published": "2026-12-14T20:06:06+00:00",
    "tickers": [
+    "AZN",
     "NTRA",
     "TEM"
    ],
@@ -1620,6 +1651,7 @@
    "source": "Yahoo",
    "published": "2026-12-14T18:46:38+00:00",
    "tickers": [
+    "AZN",
     "BMY",
     "JNJ"
    ],
@@ -1712,6 +1744,21 @@
     "MRK"
    ],
    "tag": "Clinical",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "5746a8724ee4",
+   "headline": "AstraZeneca (LSE:AZN) Could Be 13% Undervalued Following Reported Rhythm Deal Talks",
+   "summary": "AstraZeneca (LSE:AZN) is back in focus after reports it is closing in on a roughly $10b acquisition of Rhythm Pharmaceuticals. The potential deal would deepen its presence in rare disease and obesity treatments. Investors have already\u2026",
+   "url": "https://finnhub.io/api/news?id=5535a55fb0cfdd6914ae3b9d982ac1ad56d64321bc962acfac3fe0ab35a4b91f",
+   "source": "Yahoo",
+   "published": "2026-12-14T18:12:03+00:00",
+   "tickers": [
+    "AZN"
+   ],
+   "tag": "M&A",
    "sectors": [
     "pharma"
    ]
@@ -1916,6 +1963,21 @@
    ]
   },
   {
+   "id": "a909863254a5",
+   "headline": "AstraZeneca Stocks Move Lower 1.68% as It Nears a $10 Billion Rhythm Deal",
+   "summary": "A sweetened cash offer for the rare-obesity specialist would be the biggest acquisition under Pascal Soriot since Alexion in 2020.",
+   "url": "https://finnhub.io/api/news?id=22fce5a2323efaf74c018da9f507234354334153e9b112c6f3d8c43fa4c202d9",
+   "source": "Yahoo",
+   "published": "2026-12-14T17:35:50+00:00",
+   "tickers": [
+    "AZN"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "a265a0ada4eb",
    "headline": "S&P 500 Top Gainers and Decliners in Today's US Session",
    "summary": "S&P 500 components with the largest moves in today's US session include Datadog, up 7.72%, and Bristol-Myers Squibb, down 8.56%, among top gainers and losers.",
@@ -2016,6 +2078,21 @@
    "tickers": [],
    "tag": "News",
    "sectors": []
+  },
+  {
+   "id": "a78572b413cf",
+   "headline": "What Could AstraZeneca (LSE:AZN) Gain From A $10.5 Billion Obesity Drug Deal?",
+   "summary": "AstraZeneca (LSE:AZN) is nearing a US$10.5b deal to acquire obesity drugmaker Rhythm Pharmaceuticals. The proposed transaction would add Rhythm's rare genetic obesity treatments to AstraZeneca's existing metabolic and endocrine portfolio.\u2026",
+   "url": "https://finnhub.io/api/news?id=ecad60370e1fe9c028e365a6e46cec9c5c16430e6d54aa2ea69ee378758d82ff",
+   "source": "Yahoo",
+   "published": "2026-12-14T17:10:48+00:00",
+   "tickers": [
+    "AZN"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "pharma"
+   ]
   },
   {
    "id": "a5d5da3142a9",
@@ -2205,6 +2282,21 @@
    "tag": "Health AI",
    "sectors": [
     "tools"
+   ]
+  },
+  {
+   "id": "4fea67146bb8",
+   "headline": "3 European Pharma Giants Paying Dividends Backed by Blockbuster Drugs",
+   "summary": "Three European drugmakers send dividends to US investors, but only one has cash to spare after paying for it. Currency swings, foreign tax withholding, and patent cliffs decide which payout you can actually count on.",
+   "url": "https://finnhub.io/api/news?id=0e847fa79151dd562a69b56d384a8c3411cf8674b09a6246d62b65667595758c",
+   "source": "Yahoo",
+   "published": "2026-12-14T16:17:35+00:00",
+   "tickers": [
+    "AZN"
+   ],
+   "tag": "Legal",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -2534,6 +2626,7 @@
    "published": "2026-12-14T15:24:00+00:00",
    "tickers": [
     "ABBV",
+    "AZN",
     "PFE"
    ],
    "tag": "FDA",
@@ -2594,6 +2687,7 @@
    "source": "Yahoo",
    "published": "2026-12-14T15:21:00+00:00",
    "tickers": [
+    "AZN",
     "PFE"
    ],
    "tag": "News",
@@ -2952,6 +3046,21 @@
    ]
   },
   {
+   "id": "df30ac44fce7",
+   "headline": "Why Is Rhythm Pharmaceuticals Stock Surging Today?",
+   "summary": "Shares of Rhythm Pharmaceuticals (NASDAQ:RYTM) rose 3. 5% in premarket trading on Monday following reports that AstraZeneca (NASDAQ:AZN) is nearing an agreement to acquire the Boston-based rare disease biotechnology company in a\u2026",
+   "url": "https://finnhub.io/api/news?id=0b09712c4d60d270b7585debb31375b81da63aef846b9a46cf7ca07437200a3a",
+   "source": "Yahoo",
+   "published": "2026-12-14T14:49:56+00:00",
+   "tickers": [
+    "AZN"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "d204ab5f46f7",
    "headline": "Intel downgraded, Marvell upgraded: Wall Street's top analyst calls",
    "summary": "Intel downgraded, Marvell upgraded: Wall Street's top analyst calls",
@@ -2965,6 +3074,21 @@
     "VRTX"
    ],
    "tag": "Analyst",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "c7d2e59b50fa",
+   "headline": "Protein-Ligand Binding Prediction AI Market Forecast to Grow from $1.88 Billion (2026) to $4.63 Billion by 2030, Profiling AstraZeneca, Evotec, XtalPi & 22 Other Key Players",
+   "summary": "Precision medicine, cloud-based screening and graph neural networks support demand; North America led in 2025, with Asia-Pacific forecast to grow fastest.Dublin, Dec. 14, 2026 (GLOBE NEWSWIRE) -- \"Protein-Ligand Binding Prediction AI\u2026",
+   "url": "https://finnhub.io/api/news?id=1028f8baa9abd788d7675ec547e889d9dc91a3ca5a95ad85144564f56c6d5ca8",
+   "source": "Yahoo",
+   "published": "2026-12-14T14:48:00+00:00",
+   "tickers": [
+    "AZN"
+   ],
+   "tag": "Health AI",
    "sectors": [
     "pharma"
    ]
@@ -3722,6 +3846,21 @@
    ]
   },
   {
+   "id": "149c142a2b9d",
+   "headline": "AstraZeneca Is Close to a $10 Billion-Plus Deal for Rhythm Pharmaceuticals",
+   "summary": "Rhythm's stock already sits within a few dollars of the reported offer, and its board believes the number is too low. One filing deadline will show whether shareholders get a real premium or the talks simply die.",
+   "url": "https://finnhub.io/api/news?id=ea3f7135a4b534624cc89b10fdceef6369ff5ffac4693d274bf03a98d833c104",
+   "source": "Yahoo",
+   "published": "2026-12-14T13:03:02+00:00",
+   "tickers": [
+    "AZN"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "c849485484f5",
    "headline": "Is Eli Lilly Stock's Winning Streak Skill Or Luck?",
    "summary": "Eli Lilly, the maker of the diabetes and weight-loss drugs Mounjaro and Zepbound, has beaten the S&P 500 in each of the last five years. A record like that looks like proof of an exceptional company. So take a guess: of the S&P 500's\u2026",
@@ -3953,6 +4092,7 @@
    "source": "Yahoo",
    "published": "2026-12-14T12:09:47+00:00",
    "tickers": [
+    "AZN",
     "LLY"
    ],
    "tag": "FDA",
@@ -3988,6 +4128,21 @@
    "tag": "News",
    "sectors": [
     "payers"
+   ]
+  },
+  {
+   "id": "2a09d1b4834f",
+   "headline": "AstraZeneca Nears $10.5 Billion Takeover of Rhythm Pharmaceuticals",
+   "summary": "The acquisition would expand the drugmaker's presence in the growing obesity treatment market.",
+   "url": "https://finnhub.io/api/news?id=ff71745873ae51e5c38b4e2a3855581a85c1cd006d6f8d17c2c51a6ce1001bf0",
+   "source": "Yahoo",
+   "published": "2026-12-14T12:04:26+00:00",
+   "tickers": [
+    "AZN"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -30323,53 +30478,6 @@
    "tag": "News",
    "sectors": [
     "tools"
-   ]
-  },
-  {
-   "id": "ac3f2232625a",
-   "headline": "Exelixis Eyes Growth Beyond CABOMETYX With Potential Zanzalintinib Launch",
-   "summary": "Exelixis (NASDAQ:EXEL) is working to expand beyond its established cancer drug CABOMETYX as it prepares for a potential launch of zanzalintinib and advances a series of studies across multiple tumor types, Head of Strategy Andrew Peters\u2026",
-   "url": "https://finnhub.io/api/news?id=3432b4643e5fc945d23a37fe215ad9b637e7fbdaf5ba4fa2fe7657943f65b3f0",
-   "source": "Yahoo",
-   "published": "2026-12-05T02:12:15+00:00",
-   "tickers": [
-    "BMY",
-    "EXEL"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "fd30b3df38d6",
-   "headline": "Can Skyrizi and Rinvoq Replace Humira and Sustain AbbVie\u2019s (ABBV) Long-Term Growth?",
-   "summary": "We just published our list of the 10 Most Popular Recession-Proof Stocks Among Hedge Funds Heading into 2027, and AbbVie Inc. (NYSE:ABBV) ranked 6th on this list. A November report by The Wall Street Journal said October\u2019s market rout\u2026",
-   "url": "https://finnhub.io/api/news?id=45212d54f048a92e571188897903e1f7d517fce5487b6b7fa1f76984b4b4d4d6",
-   "source": "Yahoo",
-   "published": "2026-12-05T02:08:31+00:00",
-   "tickers": [
-    "ABBV"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "69657b5ce420",
-   "headline": "5 Most Popular Recession-Proof Stocks Among Hedge Funds Heading into 2027",
-   "summary": "A November report by The Wall Street Journal said October\u2019s market rout forced hedge funds to unwind positions at their fastest pace in more than a decade, reduce leverage and cut staff. Morgan Stanley estimated that stock-picking funds\u2019\u2026",
-   "url": "https://finnhub.io/api/news?id=932ce39e7b43e202f8093b5c65bebd254d408762e154c50d55922427dd484f6b",
-   "source": "Yahoo",
-   "published": "2026-12-05T02:01:35+00:00",
-   "tickers": [
-    "JNJ",
-    "MRK"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
