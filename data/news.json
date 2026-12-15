@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-15T02:47:44.154185+00:00",
+ "updated": "2026-12-15T03:02:45.469043+00:00",
  "quotes": {
   "A": {
    "price": 174.7,
@@ -93,6 +93,10 @@
   "CRL": {
    "price": 321.46,
    "change_pct": -1.61
+  },
+  "CRSP": {
+   "price": 39.43,
+   "change_pct": -8.26
   },
   "CVS": {
    "price": 79.7,
@@ -270,6 +274,10 @@
    "price": 239.58,
    "change_pct": 1.03
   },
+  "RVMD": {
+   "price": 177.53,
+   "change_pct": -0.75
+  },
   "SMMT": {
    "price": 23,
    "change_pct": -4.01
@@ -309,14 +317,6 @@
   "TWST": {
    "price": 98.34,
    "change_pct": -0.1
-  },
-  "TXG": {
-   "price": 60.35,
-   "change_pct": 0.65
-  },
-  "UHS": {
-   "price": 178.03,
-   "change_pct": 0.01
   }
  },
  "tickers": {
@@ -934,6 +934,36 @@
  },
  "stories": [
   {
+   "id": "a7a775edce8e",
+   "headline": "CRISPR Therapeutics (CRSP) is Suddenly Under Pressure. What Sent Investors Running?",
+   "summary": "CRISPR Therapeutics AG (NASDAQ:CRSP) is one of the 10 Stocks Investors Are Dumping Across Wall Street Right Now. CRISPR Therapeutics dropped its share price by 8.26 percent on Monday to close at $39.43 amid broader market pessimism\u2026",
+   "url": "https://finnhub.io/api/news?id=3dfe13b1271ab774d0e622921537db3fec88287c509cc10e3761d26d7c6754e7",
+   "source": "Yahoo",
+   "published": "2026-12-15T01:57:31+00:00",
+   "tickers": [
+    "CRSP"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
+   "id": "8a6aed80df97",
+   "headline": "Intellia Therapeutics (NTLA) 1. Takes a Beating. What Spooked Investors?",
+   "summary": "Intellia Therapeutics (NASDAQ:NTLA) is one of the 10 Stocks Investors Are Dumping Across Wall Street Right Now. Intellia Therapeutics (NASDAQ:NTLA) dropped its share price by 7.74 percent on Monday to close at $9.18 apiece, as investors\u2026",
+   "url": "https://finnhub.io/api/news?id=5932a4a69a999d5fc52a1e5d574e4b27ce127b95c8feb328de78def9048c2b41",
+   "source": "Yahoo",
+   "published": "2026-12-15T01:49:48+00:00",
+   "tickers": [
+    "CRSP"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "f50b970dfaa9",
    "headline": "AbbVie (ABBV) Replaced Humira. Is That Enough for the Next Five Years?",
    "summary": "We recently published 10 Best Non-AI Stocks to Buy and Hold for Next 5 Years, and AbbVie Inc. (NYSE:ABBV) ranked 10th on that list. It spent three years replacing the biggest-selling drug in its history. Whether that is enough to carry\u2026",
@@ -942,6 +972,21 @@
    "published": "2026-12-15T01:44:18+00:00",
    "tickers": [
     "ABBV"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "9cf3c52b4f86",
+   "headline": "Top 5 Non-AI Stocks to Buy and Hold for Next 5 Years",
+   "summary": "In this article, we look at the top 5 non-AI stocks to buy and hold for the next 5 years. If you are buying a stock to hold for five years, one of the more expensive mistakes available to you is paying for a story the company never told\u2026",
+   "url": "https://finnhub.io/api/news?id=37d94904f32c76962abb26718a29e3afd375f5f5aeab122f5b8b89ed4c162a9c",
+   "source": "Yahoo",
+   "published": "2026-12-15T01:42:24+00:00",
+   "tickers": [
+    "LLY"
    ],
    "tag": "M&A",
    "sectors": [
@@ -964,6 +1009,21 @@
    ]
   },
   {
+   "id": "0b41f3a50a61",
+   "headline": "5 Best High Growth Stocks to Buy as Investors Look Beyond Big Tech",
+   "summary": "For years, owning a growth portfolio implied investing in some mega-cap names within the broader technology space. 2026 has surely tested that assumption to a great extent. Investors have been keen to explore whether leadership across\u2026",
+   "url": "https://finnhub.io/api/news?id=5750568f7101c931557d081a1550626eebd3e6081bd5b0a070d14b82d7cd5be2",
+   "source": "Yahoo",
+   "published": "2026-12-15T01:28:42+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "3f8a614b2080",
    "headline": "Here is Why Tenet Healthcare (THC) is One of The Most Compelling Stocks Outside Big Tech",
    "summary": "We just published the list of the 10 Best High Growth Stocks to Buy as Investors Look Beyond Big Tech and Tenet Healthcare Corp. (NYSE:THC) ranked 9th on this list. For years, owning a growth portfolio implied investing in some mega-cap\u2026",
@@ -976,6 +1036,21 @@
    "tag": "M&A",
    "sectors": [
     "payers"
+   ]
+  },
+  {
+   "id": "8ba23e9368d9",
+   "headline": "Henry Schein: 3 Key Takeaways for Long-Term Investors",
+   "summary": "Its cost-cutting plan and software push both aim to lift margins, but the call leaves open whether they can offset softer discretionary dental demand.",
+   "url": "https://finnhub.io/api/news?id=b7c0aafcd0da6cd9afa27432f544343dd8a720139668716792b234ca95d1f088",
+   "source": "Yahoo",
+   "published": "2026-12-15T01:20:02+00:00",
+   "tickers": [
+    "HSIC"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharmacy"
    ]
   },
   {
@@ -1276,6 +1351,21 @@
     "INCY"
    ],
    "tag": "Earnings",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
+   "id": "917d505bef2b",
+   "headline": "Sarepta Sinks As Investors Digest Its Gene-Silencing Efforts",
+   "summary": "Sarepta stock culled its steep premarket gains Monday, settling for a small rise, on mixed test results in muscular dystrophy.",
+   "url": "https://finnhub.io/api/news?id=9ed5a1eb34c95d8850f5321c5a1e9fe7dfb7e0fe5a24ed99d611f1e9d58a9b13",
+   "source": "Yahoo",
+   "published": "2026-12-14T21:16:43+00:00",
+   "tickers": [
+    "SRPT"
+   ],
+   "tag": "News",
    "sectors": [
     "biotech"
    ]
@@ -2140,6 +2230,21 @@
    "sectors": []
   },
   {
+   "id": "357d9e568a9d",
+   "headline": "Sarepta Therapeutics Targets 2027 for FSHD Pivotal Study as DM1 Results Raise Questions",
+   "summary": "Sarepta Therapeutics (NASDAQ:SRPT) plans to advance its experimental treatment for facioscapulohumeral muscular dystrophy, or FSHD, into registrational development in 2027 after reporting biomarker reductions and early signs of functional\u2026",
+   "url": "https://finnhub.io/api/news?id=98669fa545d84fbae31b67ed065a6eb971adf7251ff9ca35ad19763fd0ddbfde",
+   "source": "Yahoo",
+   "published": "2026-12-14T17:12:22+00:00",
+   "tickers": [
+    "SRPT"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "a78572b413cf",
    "headline": "What Could AstraZeneca (LSE:AZN) Gain From A $10.5 Billion Obesity Drug Deal?",
    "summary": "AstraZeneca (LSE:AZN) is nearing a US$10.5b deal to acquire obesity drugmaker Rhythm Pharmaceuticals. The proposed transaction would add Rhythm's rare genetic obesity treatments to AstraZeneca's existing metabolic and endocrine portfolio.\u2026",
@@ -2336,7 +2441,8 @@
    "published": "2026-12-14T16:19:00+00:00",
    "tickers": [
     "GSK",
-    "MRNA"
+    "MRNA",
+    "SNY"
    ],
    "tag": "FDA",
    "sectors": [
@@ -2368,7 +2474,8 @@
    "source": "Yahoo",
    "published": "2026-12-14T16:17:35+00:00",
    "tickers": [
-    "AZN"
+    "AZN",
+    "SNY"
    ],
    "tag": "Legal",
    "sectors": [
@@ -3036,7 +3143,8 @@
    "source": "Yahoo",
    "published": "2026-12-14T15:01:00+00:00",
    "tickers": [
-    "REGN"
+    "REGN",
+    "SNY"
    ],
    "tag": "FDA",
    "sectors": [
@@ -3148,6 +3256,7 @@
    "tickers": [
     "BIIB",
     "HIMS",
+    "RVMD",
     "UTHR",
     "VRTX"
    ],
@@ -3637,6 +3746,21 @@
    "tag": "News",
    "sectors": [
     "tools"
+   ]
+  },
+  {
+   "id": "8c7978d34c9d",
+   "headline": "Blueprint Medicines, a Sanofi Company, Presents Long-Term Data on AYVAKIT\u00ae (avapritinib) and Elenestinib in Indolent Systemic Mastocytosis at 2026 ASH Annual Meeting",
+   "summary": "Blueprint Medicines, a Sanofi company, today announced clinical data from PIONEER reinforcing the sustained efficacy of AYVAKIT\u00ae (avapritinib) across symptoms and quality of life, and underscoring its proven long-term safety profile in\u2026",
+   "url": "https://finnhub.io/api/news?id=ff2e01e2282834dca2a05ca5fc8412957bddceda1b7f50ae7ffbe1a25a9fcab6",
+   "source": "Yahoo",
+   "published": "2026-12-14T14:00:00+00:00",
+   "tickers": [
+    "SNY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -4298,6 +4422,21 @@
    ]
   },
   {
+   "id": "d0f3de48da47",
+   "headline": "Sarepta Announces New Clinical Data from Multiple Ascending Dose Studies of Investigational Treatments for FSHD1 and DM1",
+   "summary": "CAMBRIDGE, Mass., December 14, 2026--Sarepta Therapeutics, Inc. (NASDAQ:SRPT), the leader in precision genetic medicine for rare diseases, today announced results from multiple-ascending dose (MAD) cohorts in its Phase 1/2 clinical\u2026",
+   "url": "https://finnhub.io/api/news?id=8fed93d9f6ea6f05fde43a46dfb1eaf0be8801f24c5cdf076434a52803ca746f",
+   "source": "Yahoo",
+   "published": "2026-12-14T12:00:00+00:00",
+   "tickers": [
+    "SRPT"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "4dea0b957ed6",
    "headline": "Update on Phase 3 LIBREXIA Stroke Trial",
    "summary": "PRINCETON, N.J., December 14, 2026--Update on Phase 3 LIBREXIA Stroke Trial",
@@ -4335,7 +4474,8 @@
    "source": "Yahoo",
    "published": "2026-12-14T11:45:57+00:00",
    "tickers": [
-    "INSM"
+    "INSM",
+    "SNY"
    ],
    "tag": "M&A",
    "sectors": [
@@ -30543,21 +30683,6 @@
    "tag": "News",
    "sectors": [
     "healthit"
-   ]
-  },
-  {
-   "id": "23f5e61b347a",
-   "headline": "Bristol-Myers Squibb Company Announces Compensation Arrangements for Executive Appointment",
-   "summary": "",
-   "url": "https://finnhub.io/api/news?id=d59d835637847aa6054f4ae846c8900542b45ad7df3a716252c25f2cf737c719",
-   "source": "Fintel",
-   "published": "2026-12-05T02:48:35+00:00",
-   "tickers": [
-    "BMY"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
