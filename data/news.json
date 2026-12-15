@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-15T01:17:37.983385+00:00",
+ "updated": "2026-12-15T01:32:45.893862+00:00",
  "quotes": {
   "A": {
    "price": 174.7,
@@ -217,6 +217,10 @@
   "OMCL": {
    "price": 33.49,
    "change_pct": 3.86
+  },
+  "OSCR": {
+   "price": 23.44,
+   "change_pct": -2.25
   },
   "PFE": {
    "price": 27.96,
@@ -922,6 +926,21 @@
  },
  "stories": [
   {
+   "id": "58a02ece094c",
+   "headline": "Johnson & Johnson Announces Executive Committee Retirements and Appointments",
+   "summary": "",
+   "url": "https://finnhub.io/api/news?id=3c768f8de1df67aa0af8d491e3743a4eb60535f36ecb2b5fe4a4a67c5e603aa8",
+   "source": "Fintel",
+   "published": "2026-12-15T00:20:38+00:00",
+   "tickers": [
+    "JNJ"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "7774b8896590",
    "headline": "What Cytokinetics (CYTK)'s MYQORZO Commercialization Deal Means For Shareholders",
    "summary": "Cytokinetics announced a global collaboration with Medison Pharma to commercialize MYQORZO for obstructive hypertrophic cardiomyopathy in new territories, with US$100 million upfront, up to US$485 million in milestones, and royalties on\u2026",
@@ -1272,7 +1291,8 @@
    "source": "Yahoo",
    "published": "2026-12-14T20:59:23+00:00",
    "tickers": [
-    "JNJ"
+    "JNJ",
+    "PODD"
    ],
    "tag": "FDA",
    "sectors": [
@@ -2216,6 +2236,21 @@
    "tag": "Analyst",
    "sectors": [
     "healthit"
+   ]
+  },
+  {
+   "id": "bbca40b6098a",
+   "headline": "Oscar vs. Clover: Which Healthcare Stock Is the Better Buy?",
+   "summary": "Oscar and Clover are growing membership and investing in healthcare technology. Which stock offers the stronger case for long-term investors?",
+   "url": "https://finnhub.io/api/news?id=ce5bba040c868ce289b4885dc48ddc2de8463ed364dcb307f0f4d9a95810493f",
+   "source": "Yahoo",
+   "published": "2026-12-14T16:07:00+00:00",
+   "tickers": [
+    "OSCR"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
    ]
   },
   {
