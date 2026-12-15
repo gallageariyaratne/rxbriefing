@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-15T01:02:38.981737+00:00",
+ "updated": "2026-12-15T01:17:37.983385+00:00",
  "quotes": {
   "A": {
    "price": 174.7,
@@ -14,9 +14,17 @@
    "price": 103.67,
    "change_pct": -0.41
   },
+  "ACAD": {
+   "price": 19,
+   "change_pct": 6.03
+  },
   "ALNY": {
    "price": 168.07,
    "change_pct": -1.69
+  },
+  "ALT": {
+   "price": 1.28,
+   "change_pct": -8.57
   },
   "AMGN": {
    "price": 474.83,
@@ -82,6 +90,10 @@
    "price": 79.7,
    "change_pct": -0.57
   },
+  "CYTK": {
+   "price": 50.39,
+   "change_pct": 1.51
+  },
   "DGX": {
    "price": 262.49,
    "change_pct": -0.74
@@ -145,6 +157,10 @@
   "ILMN": {
    "price": 200.84,
    "change_pct": 1.1
+  },
+  "IMVT": {
+   "price": 35.17,
+   "change_pct": 2.42
   },
   "INCY": {
    "price": 123.46,
@@ -253,6 +269,10 @@
   "TMO": {
    "price": 672.39,
    "change_pct": 0.16
+  },
+  "TXG": {
+   "price": 60.35,
+   "change_pct": 0.65
   },
   "UHS": {
    "price": 178.03,
@@ -902,6 +922,21 @@
  },
  "stories": [
   {
+   "id": "7774b8896590",
+   "headline": "What Cytokinetics (CYTK)'s MYQORZO Commercialization Deal Means For Shareholders",
+   "summary": "Cytokinetics announced a global collaboration with Medison Pharma to commercialize MYQORZO for obstructive hypertrophic cardiomyopathy in new territories, with US$100 million upfront, up to US$485 million in milestones, and royalties on\u2026",
+   "url": "https://finnhub.io/api/news?id=831eca48f5dcbfac0ba42a20add1b34b9565b07fd0774c3c5325519afefb1226",
+   "source": "Yahoo",
+   "published": "2026-12-15T00:13:53+00:00",
+   "tickers": [
+    "CYTK"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "df6e866f953b",
    "headline": "Prediction: NXP Semiconductors Will Be One of the S&P 500's Best Stocks of 2027. Here's Why It's a Buy Before the End of the Year.",
    "summary": "Can NXP Semiconductors finish among the S&P 500's top 10% performers in 2027? Surging earnings, expanding margins, and a bargain forward valuation point to a long-overdue re-rating.",
@@ -1323,6 +1358,21 @@
    ]
   },
   {
+   "id": "2838fee49c63",
+   "headline": "Tempus AI Lost 23% in a Month. Cantor Fitzgerald Sees 66% Upside From Here",
+   "summary": "Key TakeawaysTempus AI shares fell 23% over the past month as AI stocks sold off, and none of its worst days came with bad news from the company. In the same month, AstraZeneca extended its collaboration with Tempus for five years, and\u2026",
+   "url": "https://finnhub.io/api/news?id=6a20719ae2f35cd7a3b1c9b489785774d73cc710882d665eec566ec45babb614",
+   "source": "Yahoo",
+   "published": "2026-12-14T20:06:06+00:00",
+   "tickers": [
+    "TEM"
+   ],
+   "tag": "Health AI",
+   "sectors": [
+    "healthai"
+   ]
+  },
+  {
    "id": "db4654610428",
    "headline": "S&P 500 Top Movers for December 14, 2026: Datadog, Incyte Gain; Bristol-Myers, Take-Two Fall",
    "summary": "S&P 500 top movers on December 14, 2026: Datadog rose 7.17%, Incyte 6.59%; Bristol-Myers Squibb fell 10.07% and Take-Two 7.13%.",
@@ -1367,6 +1417,22 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "8faf9ee821c4",
+   "headline": "Tracking Baker Brothers Portfolio - Q3 2026 Update",
+   "summary": "Baker Brothers' 13F portfolio rose to $21.04B in Q3 2026, with Incyte and BeOne Medicines at approximately 18% and 15% of assets.",
+   "url": "https://finnhub.io/api/news?id=185a1e84c0e63f5f154916a313dcf398c666a3da251764da8819f80658506d27",
+   "source": "SeekingAlpha",
+   "published": "2026-12-14T19:53:36+00:00",
+   "tickers": [
+    "ACAD",
+    "IMVT"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -1451,6 +1517,21 @@
    "tag": "News",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "78b74de46985",
+   "headline": "AI in Clinical Trials Market Forecast to Grow from $2.56 Billion (2026) to $16.39 Billion by 2036, Profiling IQVIA, Medidata, Tempus AI & 14 Other Key Players",
+   "summary": "Patient recruitment leads applications in 2026, while generative and agentic AI is forecast to grow fastest as sponsors tackle protocol amendments and under-enrolling sites.Dublin, Dec. 14, 2026 (GLOBE NEWSWIRE) -- \"AI in Clinical Trials\u2026",
+   "url": "https://finnhub.io/api/news?id=1d98dd4a8cdb8fd8a3701a5ec51ff4d20348bfb5dcab0553e06098057f60c229",
+   "source": "Yahoo",
+   "published": "2026-12-14T18:54:00+00:00",
+   "tickers": [
+    "TEM"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "healthai"
    ]
   },
   {
@@ -2240,6 +2321,21 @@
    ]
   },
   {
+   "id": "334ab79f8ca5",
+   "headline": "AI-Based Patient Recruitment and Retention Market Forecast to Grow from $1.07 Billion (2026) to $3.36 Billion by 2031, Profiling IQVIA, Medidata, Tempus AI & 19 Other Key Players",
+   "summary": "Decentralized trials, diversity requirements and EHR interoperability drive adoption, while retention analytics attract growing investment as dropout costs rise.Dublin, Dec. 14, 2026 (GLOBE NEWSWIRE) -- \"AI-Based Patient Recruitment And\u2026",
+   "url": "https://finnhub.io/api/news?id=d8b2855d6b501ffa74ebb5b3e76088e38196d51c6e53791755d57e636fd8a505",
+   "source": "Yahoo",
+   "published": "2026-12-14T15:50:00+00:00",
+   "tickers": [
+    "TEM"
+   ],
+   "tag": "Health AI",
+   "sectors": [
+    "healthai"
+   ]
+  },
+  {
    "id": "6f5a14bedd78",
    "headline": "Hims & Hers Sinks 6% to 2.5-Year Low as Barclays Slashes Its Price Target by 60%",
    "summary": "Key TakeawaysHims & Hers shares fell 6% to their lowest level since May 2024 after Barclays downgraded the stock and cut its price target to $14 from $35. Consensus normalized EPS for 2027 has fallen to $0.",
@@ -2433,7 +2529,8 @@
    "source": "Yahoo",
    "published": "2026-12-14T15:16:00+00:00",
    "tickers": [
-    "ILMN"
+    "ILMN",
+    "TXG"
    ],
    "tag": "News",
    "sectors": [
@@ -2601,7 +2698,8 @@
    "source": "Yahoo",
    "published": "2026-12-14T15:08:00+00:00",
    "tickers": [
-    "ILMN"
+    "ILMN",
+    "TXG"
    ],
    "tag": "News",
    "sectors": [
@@ -3193,6 +3291,21 @@
    "sectors": [
     "biotech",
     "pharma"
+   ]
+  },
+  {
+   "id": "4f2e00701243",
+   "headline": "CLISEQ and Weizmann Institute of Science Present Early Results Showing Potential of Single Cell Blood Test to Transform Hematological Disease Diagnostics",
+   "summary": "REHOVOT, Israel, December 14, 2026--CLISEQ, Weizmann Institute of Science Present Early Results Showing Potential of Single Cell Blood Test to Transform Hematological Disease Diagnostics",
+   "url": "https://finnhub.io/api/news?id=bbd02116bf895969b47825ef7df88c075b041bf2f160bc8569c601705044f138",
+   "source": "Yahoo",
+   "published": "2026-12-14T14:00:00+00:00",
+   "tickers": [
+    "TXG"
+   ],
+   "tag": "News",
+   "sectors": [
+    "tools"
    ]
   },
   {
@@ -4294,6 +4407,7 @@
    "source": "Yahoo",
    "published": "2026-12-14T09:56:00+00:00",
    "tickers": [
+    "ALT",
     "LLY"
    ],
    "tag": "News",
@@ -30112,21 +30226,6 @@
     "AMGN"
    ],
    "tag": "M&A",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "3b9f8a29314e",
-   "headline": "Gossan Resources Announces Flow-Through Private Placement",
-   "summary": "Winnipeg, Manitoba--(Newsfile Corp. - December 4, 2026) - Gossan Resources Limited (TSXV: GSS) (FSE: GSR) (XETRA: GSR) (the \"Company\") is pleased to announce a non-brokered private placement offering (the \"Offering\") of up to 12,222,222\u2026",
-   "url": "https://finnhub.io/api/news?id=ca9b0ab84b476bdfc19497cb38313fec1c0adb6a8583f82135c8f3ce4c4b7f21",
-   "source": "Yahoo",
-   "published": "2026-12-05T01:07:00+00:00",
-   "tickers": [
-    "NVS"
-   ],
-   "tag": "News",
    "sectors": [
     "pharma"
    ]
