@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-15T01:32:45.893862+00:00",
+ "updated": "2026-12-15T01:47:41.615342+00:00",
  "quotes": {
   "A": {
    "price": 174.7,
@@ -17,6 +17,10 @@
   "ACAD": {
    "price": 19,
    "change_pct": 6.03
+  },
+  "ALHC": {
+   "price": 6.6,
+   "change_pct": 1.23
   },
   "ALNY": {
    "price": 168.07,
@@ -166,6 +170,10 @@
    "price": 123.46,
    "change_pct": 5.9
   },
+  "INSM": {
+   "price": 170.47,
+   "change_pct": 0.22
+  },
   "IQV": {
    "price": 256.59,
    "change_pct": 0.33
@@ -274,6 +282,10 @@
    "price": 672.39,
    "change_pct": 0.16
   },
+  "TWST": {
+   "price": 98.34,
+   "change_pct": -0.1
+  },
   "TXG": {
    "price": 60.35,
    "change_pct": 0.65
@@ -305,10 +317,6 @@
   "ZBH": {
    "price": 106.33,
    "change_pct": -0.34
-  },
-  "ZTS": {
-   "price": 80.36,
-   "change_pct": -1.28
   }
  },
  "tickers": {
@@ -971,6 +979,21 @@
    ]
   },
   {
+   "id": "ea06df6fdbe9",
+   "headline": "Missed Twist Bioscience's 217% Rally? Here's The Bet Holders Made",
+   "summary": "If you only skimmed the headlines about Twist Bioscience still reporting losses and issuing new stock, the past year might look like a grind with little to show for the risk. Holding Twist Bioscience over the past year would have returned\u2026",
+   "url": "https://finnhub.io/api/news?id=f32b8768240f34ac63781f6e57035943c78c100c1c9f9aa40d290058acf8024a",
+   "source": "Yahoo",
+   "published": "2026-12-14T23:17:11+00:00",
+   "tickers": [
+    "TWST"
+   ],
+   "tag": "News",
+   "sectors": [
+    "tools"
+   ]
+  },
+  {
    "id": "3fb67e6773ea",
    "headline": "Tampa General Hospital reignites court fight with Eli Lilly over 340B discounts in new suit",
    "summary": "The hospital initially sued the pharmaceutical company over a policy it implemented that requires providers to submit claims-level data on pharmacy and medical dispensing if they participate in 340B.",
@@ -1448,7 +1471,10 @@
    "published": "2026-12-14T19:53:36+00:00",
    "tickers": [
     "ACAD",
-    "IMVT"
+    "IMVT",
+    "INCY",
+    "INSM",
+    "SMMT"
    ],
    "tag": "Earnings",
    "sectors": [
@@ -2858,6 +2884,21 @@
    ]
   },
   {
+   "id": "ccc45882f3b7",
+   "headline": "Here's How AGL's Tech and Clinical Initiatives Aid Medical Economics",
+   "summary": "agilon health is expanding clinical pathways, virtual pharmacy and data tools to support care coordination and medical cost management.",
+   "url": "https://finnhub.io/api/news?id=9c91b48bba92631c7d69fbb0e2aded020b91c74a27089036f1c5c4bd02eb77f0",
+   "source": "Yahoo",
+   "published": "2026-12-14T14:51:00+00:00",
+   "tickers": [
+    "ALHC"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
    "id": "54b9092b127a",
    "headline": "Will ISRG's Cost Savings Offset Pricing Pressure and Drive Margins?",
    "summary": "Can Intuitive Surgical's manufacturing efficiencies offset instrument pricing cuts and rising costs as it targets stronger margins in 2027?",
@@ -3983,6 +4024,21 @@
    "tag": "Earnings",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "e79bd04c78f6",
+   "headline": "Is Insmed Stock Increasing Your Market Risk?",
+   "summary": "If you own Insmed, the lung-disease drugmaker that Sanofi agreed to buy on November 24, it most likely sits beside funds that already rise and fall with the market. How much risk a single stock adds to the rest of your money depends on\u2026",
+   "url": "https://finnhub.io/api/news?id=070ed1d93953ef6ed7be1b4f8bd23df7919e1af16403d0c5d5c16e9ac603c848",
+   "source": "Yahoo",
+   "published": "2026-12-14T11:45:57+00:00",
+   "tickers": [
+    "INSM"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -30246,21 +30302,6 @@
     "MRK"
    ],
    "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "da53fb54eebc",
-   "headline": "5 Worst Dow Jones Stocks to Buy Right Now",
-   "summary": "During the first quarter of 2026, the Dow Jones Industrial Average index crossed 50,000 for the first time and has repeatedly broken its record highs this year. This shows how the rally continued throughout 2026. However, it is possible\u2026",
-   "url": "https://finnhub.io/api/news?id=c3714090d4583509d08e5a239684318d0eb8a8ba966ef16829876bd29e7b2386",
-   "source": "Yahoo",
-   "published": "2026-12-05T01:44:47+00:00",
-   "tickers": [
-    "AMGN"
-   ],
-   "tag": "M&A",
    "sectors": [
     "pharma"
    ]
