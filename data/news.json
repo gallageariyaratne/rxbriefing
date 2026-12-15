@@ -1,11 +1,7 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-15T13:03:07.841426+00:00",
+ "updated": "2026-12-15T13:17:42.535174+00:00",
  "quotes": {
-  "A": {
-   "price": 174.7,
-   "change_pct": -0.81
-  },
   "ABBV": {
    "price": 286.58,
    "change_pct": -1.44
@@ -97,10 +93,6 @@
   "CYTK": {
    "price": 50.39,
    "change_pct": 1.51
-  },
-  "DGX": {
-   "price": 262.49,
-   "change_pct": -0.74
   },
   "DHR": {
    "price": 223.59,
@@ -210,6 +202,10 @@
    "price": 227.18,
    "change_pct": -3.38
   },
+  "NTLA": {
+   "price": 9.18,
+   "change_pct": -7.74
+  },
   "NTRA": {
    "price": 289.65,
    "change_pct": 1.94
@@ -317,6 +313,10 @@
   "ZBH": {
    "price": 106.33,
    "change_pct": -0.34
+  },
+  "ZTS": {
+   "price": 80.36,
+   "change_pct": -1.28
   }
  },
  "tickers": {
@@ -934,6 +934,47 @@
  },
  "stories": [
   {
+   "id": "2507b8f74a23",
+   "headline": "Glimmer Health, Rural Health Hub partner to expand rural chronic pain care access in Texas",
+   "summary": "The partnership will allows patients to see pain specialists directly from local clinics via telehealth appointments.",
+   "url": "https://www.fiercehealthcare.com/telehealth/glimmer-health-rural-health-hub-partner-expand-rural-chronic-pain-care-access-texas",
+   "source": "Fierce Healthcare",
+   "published": "2026-12-15T13:15:23.165206+00:00",
+   "tickers": [],
+   "tag": "News",
+   "sectors": []
+  },
+  {
+   "id": "ef580c9b0c95",
+   "headline": "Novavax Announces that Pfizer has Exercised its Second Field Option Under Matrix-M\u00ae Adjuvant License Agreement",
+   "summary": "Novavax and Pfizer have amended their license agreement to expand the licensed field, enabling development in a second field With the second field option exercised, Novavax is eligible to receive milestone payments and royalties in both\u2026",
+   "url": "https://www.prnewswire.com/news-releases/novavax-announces-that-pfizer-has-exercised-its-second-field-option-under-matrix-m-adjuvant-license-agreement-302966922.html",
+   "source": "PR Newswire",
+   "published": "2026-12-15T13:00:00+00:00",
+   "tickers": [
+    "PFE"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "87da745e1fb6",
+   "headline": "Novo Nordisk A/S \u2013 Share repurchase programme",
+   "summary": "",
+   "url": "https://finnhub.io/api/news?id=25b0e0d7c66d889cd3d43beca20e1cba43a72acc0d4d611e4e3d036611bc391b",
+   "source": "Fintel",
+   "published": "2026-12-15T12:29:57+00:00",
+   "tickers": [
+    "NVO"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "3b45e2ca95d9",
    "headline": "Premarket movers: Oracle rises; Kodak, Cloudflare and Dave & Buster\u2019s jump",
    "summary": "Investing.com -U.S. stock index futures rose on Tuesday as Oracle\u2019s stronger-than-expected quarterly results and upbeat revenue outlook helped ease concerns about the sustainability of artificial intelligence infrastructure spending,\u2026",
@@ -959,6 +1000,21 @@
     "MRK"
    ],
    "tag": "Analyst",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "0f076ceca3f5",
+   "headline": "What Could Go Wrong With Hims & Hers Stock?",
+   "summary": "Hims & Hers Health stock has lost more than two-thirds of its value over the past year, even though the company is selling almost 50% more than it did a year ago. If you own it, the biggest worry is that each sale is leaving less and less\u2026",
+   "url": "https://finnhub.io/api/news?id=94b9f2aa4f7b6c15a9e85769131696add5d28ad038e46dcc9d89e0d5b85632a3",
+   "source": "Yahoo",
+   "published": "2026-12-15T12:02:35+00:00",
+   "tickers": [
+    "NVO"
+   ],
+   "tag": "News",
    "sectors": [
     "pharma"
    ]
@@ -991,6 +1047,21 @@
    "tag": "FDA",
    "sectors": [
     "tools"
+   ]
+  },
+  {
+   "id": "d7c1397de80d",
+   "headline": "Absci Announces Positive Interim Proof-of-Concept Phase 1/2a Data from the HEADLINE\u2122 Trial of ABS-201 in Pattern Hair Loss",
+   "summary": "+30.6 hairs/cm\u00b2 placebo-adjusted mean increase in non-vellus target area hair count (TAHC) observed in lowest dose cohort (300mg) at 26 weeks +52.3 hairs/cm\u00b2 placebo-adjusted mean increase in total hair count (THC) observed in lowest dose\u2026",
+   "url": "https://finnhub.io/api/news?id=8a02e96861fd5ee2a95c4d4f99985e37a485ba39bd4ed1a38c3e6d2a820a6692",
+   "source": "Yahoo",
+   "published": "2026-12-15T12:00:00+00:00",
+   "tickers": [
+    "ABSI"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "healthai"
    ]
   },
   {
@@ -1237,7 +1308,8 @@
    "source": "Yahoo",
    "published": "2026-12-15T10:11:08+00:00",
    "tickers": [
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "Earnings",
    "sectors": [
@@ -1258,6 +1330,50 @@
    "sectors": [
     "payers"
    ]
+  },
+  {
+   "id": "7ff3c89733d0",
+   "headline": "Opinion: Medical school should split into physician and surgery tracks",
+   "summary": "\"At what point does mutual understanding between physicians and surgeons compromise foundational learning of each discipline?\"",
+   "url": "https://www.statnews.com/2026/12/15/medical-school-physician-surgery-tracks-proposal/?utm_campaign=rss",
+   "source": "STAT",
+   "published": "2026-12-15T09:30:00+00:00",
+   "tickers": [],
+   "tag": "News",
+   "sectors": []
+  },
+  {
+   "id": "d6adc08a69f1",
+   "headline": "Opinion: Medicare will end coverage of obesity drugs after 2027. It needs a new plan",
+   "summary": "The Trump administration needs to fix Medicare\u2019s approach to obesity drugs, a policy expert writes.",
+   "url": "https://www.statnews.com/2026/12/15/medicare-obesity-drugs-coverage-glp-1-bridge-program/?utm_campaign=rss",
+   "source": "STAT",
+   "published": "2026-12-15T09:30:00+00:00",
+   "tickers": [],
+   "tag": "GLP-1",
+   "sectors": []
+  },
+  {
+   "id": "e7a85498f2f2",
+   "headline": "STAT+: The nation\u2019s biggest anti-weed advocate is playing the long game",
+   "summary": "The nation\u2019s most prominent critic of legalized marijuana is playing the long game: \"Not going to have a drug-free America tomorrow.\"",
+   "url": "https://www.statnews.com/2026/12/15/kevin-sabet-profile-founder-smart-approaches-to-marijuana/?utm_campaign=rss",
+   "source": "STAT",
+   "published": "2026-12-15T09:30:00+00:00",
+   "tickers": [],
+   "tag": "News",
+   "sectors": []
+  },
+  {
+   "id": "10bf916878dc",
+   "headline": "STAT+: Dupixent is a blockbuster drug. For a relative few, is it also risky?",
+   "summary": "Dupixent is a blockbuster drug. For a relative few, is it also risky?",
+   "url": "https://www.statnews.com/pharmalot/2026/12/15/dupixent-side-effects-lymphoma-lawsuits-ctcl-sanofi-regeneron/?utm_campaign=rss",
+   "source": "STAT",
+   "published": "2026-12-15T09:30:00+00:00",
+   "tickers": [],
+   "tag": "News",
+   "sectors": []
   },
   {
    "id": "edfc61f8d150",
@@ -1283,6 +1399,36 @@
    "published": "2026-12-15T09:00:03+00:00",
    "tickers": [
     "LLY"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "6d7bc92721bd",
+   "headline": "STAT+: UnitedHealth wins dismissal of Medicare Advantage fraud lawsuit",
+   "summary": "A judge has tossed out a federal lawsuit against UnitedHealth Group over Medicare Advantage payments, a major victory for the insurer.",
+   "url": "https://www.statnews.com/2026/12/15/medicare-advantage-lawsuit-dismissal-unitedhealth-justice-department/?utm_campaign=rss",
+   "source": "STAT",
+   "published": "2026-12-15T08:59:50+00:00",
+   "tickers": [
+    "UNH"
+   ],
+   "tag": "Legal",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
+   "id": "2b151e1219b1",
+   "headline": "STAT+: AstraZeneca to buy Rhythm Pharmaceuticals for $10.1B upfront",
+   "summary": "AstraZeneca is buying Rhythm Pharmaceuticals, the maker of a drug for rare forms of obesity, for $10.1 billion, expanding its rare disease portfolio.",
+   "url": "https://www.statnews.com/2026/12/15/astrazeneca-acquires-rhythm-pharmaceuticals-obesity-imcivree/?utm_campaign=rss",
+   "source": "STAT",
+   "published": "2026-12-15T08:39:46+00:00",
+   "tickers": [
+    "AZN"
    ],
    "tag": "M&A",
    "sectors": [
@@ -1348,6 +1494,17 @@
    "sectors": [
     "payers"
    ]
+  },
+  {
+   "id": "3a6574e17477",
+   "headline": "STAT+: Sleuths sicced AI on a million papers. Now, a Nobel laureate\u2019s work is in question",
+   "summary": "Hundreds of peer-reviewed papers allegedly contained data created through random number generators but presented as the results of real experiments",
+   "url": "https://www.statnews.com/2026/12/14/science-sleuths-using-ai-flag-nobel-winner-david-baker-paper/?utm_campaign=rss",
+   "source": "STAT",
+   "published": "2026-12-15T03:52:00+00:00",
+   "tickers": [],
+   "tag": "Health AI",
+   "sectors": []
   },
   {
    "id": "50e4d772f935",
@@ -1434,7 +1591,8 @@
    "source": "Yahoo",
    "published": "2026-12-15T01:57:31+00:00",
    "tickers": [
-    "CRSP"
+    "CRSP",
+    "NTLA"
    ],
    "tag": "News",
    "sectors": [
@@ -1449,7 +1607,8 @@
    "source": "Yahoo",
    "published": "2026-12-15T01:49:48+00:00",
    "tickers": [
-    "CRSP"
+    "CRSP",
+    "NTLA"
    ],
    "tag": "News",
    "sectors": [
@@ -30662,53 +30821,6 @@
    "tag": "Earnings",
    "sectors": [
     "healthit"
-   ]
-  },
-  {
-   "id": "30acc37a899b",
-   "headline": "Intellia Therapeutics (NTLA) Stock Looks Fully Priced As AI Drug Cost Hopes Grow",
-   "summary": "Intellia Therapeutics has had a volatile ride in recent years, and the question now is whether the current US$11.11 share price lines up with what its sales can reasonably support. For anyone looking at the stock today, the key issue is\u2026",
-   "url": "https://finnhub.io/api/news?id=28421062adc3f3fad9d76c56a184a488bfdfa2ee5749a633fecad41db5b5cd47",
-   "source": "Yahoo",
-   "published": "2026-12-05T13:15:03+00:00",
-   "tickers": [
-    "NTLA"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "dd6319216b9d",
-   "headline": "Moderna\u2019s President Just Sold $220 Million of Stock in a Single Day",
-   "summary": "A nine-figure insider sale after a 759% rally looks like a flashing warning light. One footnote in the Form 4 changes how that sale should be read, and it points investors toward a different concern about Moderna.",
-   "url": "https://finnhub.io/api/news?id=8eb6197e29aea31841f8da688a1e859c95d975c24e9cb0911b0b80eb970e480b",
-   "source": "Yahoo",
-   "published": "2026-12-05T13:13:41+00:00",
-   "tickers": [
-    "MRK",
-    "MRNA"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "d6f095ff4d6a",
-   "headline": "Cannabis Stocks Split: Profitable Adjacent Names Carry the Theme as Pure-Plays Lag",
-   "summary": "Cannabis stocks show narrow leadership: weighted returns beat the average as profitable healthcare and consumer names lead while pure-play operators lag.",
-   "url": "https://finnhub.io/api/news?id=3e1827e91c2d9b9f618310e839f09696e5498afc4498989176290570695ecb0b",
-   "source": "ChartMill",
-   "published": "2026-12-05T13:05:49+00:00",
-   "tickers": [
-    "ABBV",
-    "JAZZ"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
    ]
   }
  ]
