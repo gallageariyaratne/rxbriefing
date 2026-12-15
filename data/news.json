@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-15T02:17:45.354046+00:00",
+ "updated": "2026-12-15T02:32:40.378001+00:00",
  "quotes": {
   "A": {
    "price": 174.7,
@@ -242,6 +242,10 @@
    "price": 39.51,
    "change_pct": -2.85
   },
+  "NVS": {
+   "price": 149.52,
+   "change_pct": -1.44
+  },
   "OMCL": {
    "price": 33.49,
    "change_pct": 3.86
@@ -257,6 +261,10 @@
   "PODD": {
    "price": 137.24,
    "change_pct": 1.81
+  },
+  "QGEN": {
+   "price": 48.51,
+   "change_pct": -0.27
   },
   "REGN": {
    "price": 1034.47,
@@ -309,14 +317,6 @@
   "TXG": {
    "price": 60.35,
    "change_pct": 0.65
-  },
-  "UHS": {
-   "price": 178.03,
-   "change_pct": 0.01
-  },
-  "UNH": {
-   "price": 339.82,
-   "change_pct": -0.55
   }
  },
  "tickers": {
@@ -942,6 +942,51 @@
    "published": "2026-12-15T01:44:18+00:00",
    "tickers": [
     "ABBV"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "6ed7d838cdcd",
+   "headline": "5 Large-Cap Stocks That Have Taken the Biggest Beating This Year",
+   "summary": "As 2026 enters its final quarter, investors are already looking forward to what the coming year may offer. The New York Stock Exchange (NYSE) is home to some of the most influential and established businesses, and is also the largest\u2026",
+   "url": "https://finnhub.io/api/news?id=d881265fbf8f8c78aefe0d969595b284517c70dcfff1d20ef306c00260edd261",
+   "source": "Yahoo",
+   "published": "2026-12-15T01:32:22+00:00",
+   "tickers": [
+    "BSX"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
+   "id": "3f8a614b2080",
+   "headline": "Here is Why Tenet Healthcare (THC) is One of The Most Compelling Stocks Outside Big Tech",
+   "summary": "We just published the list of the 10 Best High Growth Stocks to Buy as Investors Look Beyond Big Tech and Tenet Healthcare Corp. (NYSE:THC) ranked 9th on this list. For years, owning a growth portfolio implied investing in some mega-cap\u2026",
+   "url": "https://finnhub.io/api/news?id=4092dab0ad1ac7181561661cca06e632e9c210233e1adbe8aaa4cec36c9d5fb1",
+   "source": "Yahoo",
+   "published": "2026-12-15T01:27:44+00:00",
+   "tickers": [
+    "THC"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
+   "id": "f344f78a32d3",
+   "headline": "Johnson & Johnson (JNJ) Just Raised Its Long-Term Outlook. Is It a 5-Year Buy?",
+   "summary": "Johnson & Johnson (NYSE:JNJ) ranks sixth on our list of the 10 Best Blue Chip Stocks to Buy for Next 5 Years. Five years is long enough for a good business to grow through a full economic cycle, and short enough that the price you pay\u2026",
+   "url": "https://finnhub.io/api/news?id=26e1dcb9e9db37e4942656af7bd07e23d645a1a1560b7515e26a53d19e5d3594",
+   "source": "Yahoo",
+   "published": "2026-12-15T01:18:34+00:00",
+   "tickers": [
+    "JNJ"
    ],
    "tag": "M&A",
    "sectors": [
@@ -1708,6 +1753,21 @@
    ]
   },
   {
+   "id": "3cccdf4cfed8",
+   "headline": "CORPWATCH: IFC tops 2026 Ukraine target with $1.9bn of business financing",
+   "summary": "The International Finance Corporation (IFC), the World Bank's private-sector arm, beat its 2026 Ukraine target with about $1. 9bn of financing for local businesses, its country head said on December 11.",
+   "url": "https://finnhub.io/api/news?id=b4ff24dbc07699735abfd52ad58895557dd1de92253bb9a1d246bdccab2c49d3",
+   "source": "Yahoo",
+   "published": "2026-12-14T18:36:24+00:00",
+   "tickers": [
+    "NVS"
+   ],
+   "tag": "Financing",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "e1fd543e9fcd",
    "headline": "Current Health raises $17M to scale AI platform for advanced cancer therapies",
    "summary": "Eighteen months since co-founder Christopher McGhee reacquired Current Health from Best Buy, the company secured $17 million to expand its advanced therapy monitoring business.",
@@ -2154,6 +2214,21 @@
    "sectors": []
   },
   {
+   "id": "347beb303c86",
+   "headline": "Melexis: update on the share buy-back program",
+   "summary": "Press release - Regulated Information Melexis: update on the share buy-back program Ieper, Belgium \u2013 14 December 2026, 17.45 hrs CET Melexis reports the purchase of 27,200 Melexis shares on Euronext Brussels in the period from 7 December\u2026",
+   "url": "https://finnhub.io/api/news?id=068687fcc21dbac455fdb87a62b52705dea5467de54811fde05198aab1ad3b15",
+   "source": "Yahoo",
+   "published": "2026-12-14T16:45:00+00:00",
+   "tickers": [
+    "NVS"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "fd1030eebcbe",
    "headline": "Oura closes acquisition of Counsel Health",
    "summary": "Oura bought the virtual primary care company for $625 million, hoping to turn health insights from its wearables into clinical decisions.",
@@ -2277,6 +2352,7 @@
    "published": "2026-12-14T16:18:00+00:00",
    "tickers": [
     "ILMN",
+    "QGEN",
     "SOPH"
    ],
    "tag": "Health AI",
@@ -2688,6 +2764,7 @@
    "published": "2026-12-14T15:21:00+00:00",
    "tickers": [
     "AZN",
+    "NVS",
     "PFE"
    ],
    "tag": "News",
@@ -2765,7 +2842,8 @@
    "source": "Yahoo",
    "published": "2026-12-14T15:13:00+00:00",
    "tickers": [
-    "ILMN"
+    "ILMN",
+    "QGEN"
    ],
    "tag": "Health AI",
    "sectors": [
@@ -3226,6 +3304,7 @@
    "tickers": [
     "BMY",
     "JNJ",
+    "NVS",
     "REGN"
    ],
    "tag": "Clinical",
@@ -3505,7 +3584,8 @@
    "source": "Yahoo",
    "published": "2026-12-14T14:07:00+00:00",
    "tickers": [
-    "LLY"
+    "LLY",
+    "VKTX"
    ],
    "tag": "FDA",
    "sectors": [
@@ -4364,6 +4444,21 @@
    "tickers": [],
    "tag": "News",
    "sectors": []
+  },
+  {
+   "id": "75055ff5bd3b",
+   "headline": "Novartis (SWX:NOVN) Stock Could Trade At A Discount To Fair Value",
+   "summary": "Novartis has delivered a strong multi year run, so the real question today is whether the current share price still lines up with what the business earns. Recent drug trial updates and a solid pipeline story keep attention on the stock,\u2026",
+   "url": "https://finnhub.io/api/news?id=7c5458ac1d4a8282e774ddebe4ec042c3f0275adbf95602b377d36f44d1eba83",
+   "source": "Yahoo",
+   "published": "2026-12-14T11:11:47+00:00",
+   "tickers": [
+    "NVS"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
   },
   {
    "id": "d5cd593dbeb0",
@@ -30463,21 +30558,6 @@
    "tag": "News",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "38744376f7b4",
-   "headline": "Is Guardant Health Stock Paying You Enough For The Swings?",
-   "summary": "For questions about this article or underlying research, email help@trefis.com.",
-   "url": "https://finnhub.io/api/news?id=85c02bc91d40701fe9af0902b15b2517e6b651a02b93b2103b460cc4b9156000",
-   "source": "Yahoo",
-   "published": "2026-12-05T02:20:41+00:00",
-   "tickers": [
-    "GH"
-   ],
-   "tag": "News",
-   "sectors": [
-    "tools"
    ]
   }
  ]
