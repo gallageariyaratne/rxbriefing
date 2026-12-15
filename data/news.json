@@ -1,15 +1,7 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-15T12:17:38.166348+00:00",
+ "updated": "2026-12-15T12:32:47.060944+00:00",
  "quotes": {
-  "A": {
-   "price": 174.7,
-   "change_pct": -0.81
-  },
-  "ABBV": {
-   "price": 286.58,
-   "change_pct": -1.44
-  },
   "ABSI": {
    "price": 10.28,
    "change_pct": -2.37
@@ -33,10 +25,6 @@
   "AMGN": {
    "price": 474.83,
    "change_pct": 0.53
-  },
-  "ARWR": {
-   "price": 45.81,
-   "change_pct": -2.22
   },
   "AZN": {
    "price": 180.5,
@@ -317,6 +305,10 @@
   "ZBH": {
    "price": 106.33,
    "change_pct": -0.34
+  },
+  "ZTS": {
+   "price": 80.36,
+   "change_pct": -1.28
   }
  },
  "tickers": {
@@ -964,6 +956,21 @@
    ]
   },
   {
+   "id": "32d1251b34ff",
+   "headline": "How Risky Is Bristol-Myers Squibb Stock?",
+   "summary": "If you own Bristol Myers Squibb, you may have bought it as one of the steadier stocks in your account. Then on Monday, December 14, it lost 8.4%, its biggest one-day move in a year. The S&P 500 slipped only about 1% that day, so this\u2026",
+   "url": "https://finnhub.io/api/news?id=094036d13818a5b9fbf76ca0b39a84b3f5b1a53c94871108411bfb4ee009e25f",
+   "source": "Yahoo",
+   "published": "2026-12-15T11:24:01+00:00",
+   "tickers": [
+    "BMY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "b2024c4db225",
    "headline": "How Much Upside Is Left In AbbVie Stock?",
    "summary": "A lot of growth is already in the price of AbbVie stock. At Monday's close it cost about 49 times what the company earned over the past year, against about 21 times for the S&P 500. That came after a year in which it returned about 32%\u2026",
@@ -974,6 +981,36 @@
     "ABBV"
    ],
    "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "8c0a90087133",
+   "headline": "Is United Therapeutics Stock Worth The Swings?",
+   "summary": "If you own United Therapeutics stock, you may wonder whether a company that lost about 7% of its value in one day on November 30 belongs next to your index funds. Those funds already rise and fall with the market, so a stock this jumpy\u2026",
+   "url": "https://finnhub.io/api/news?id=04f0e56659d197180d364361917c846578c915aa84a34b98c3c8e158f8e2a48e",
+   "source": "Yahoo",
+   "published": "2026-12-15T11:13:28+00:00",
+   "tickers": [
+    "UTHR"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
+   "id": "f38e429e743f",
+   "headline": "Can Johnson & Johnson Stock Jump 30%?",
+   "summary": "If you own Johnson & Johnson stock, you've had a good year. It returned about 26% with dividends, far more than the S&P 500. If you're thinking of buying now, you'd pay about 39 times the past year's earnings, a year in which a large\u2026",
+   "url": "https://finnhub.io/api/news?id=fee494120dabb6b24e13ba69d57827dff4f5dea99bc81b8a770d6ee2d56d0814",
+   "source": "Yahoo",
+   "published": "2026-12-15T11:02:45+00:00",
+   "tickers": [
+    "JNJ"
+   ],
+   "tag": "Earnings",
    "sectors": [
     "pharma"
    ]
@@ -1133,7 +1170,8 @@
    "source": "Yahoo",
    "published": "2026-12-15T01:58:21+00:00",
    "tickers": [
-    "ABBV"
+    "ABBV",
+    "VKTX"
    ],
    "tag": "M&A",
    "sectors": [
@@ -30517,36 +30555,6 @@
    "tag": "News",
    "sectors": [
     "tools"
-   ]
-  },
-  {
-   "id": "e0178ef53c27",
-   "headline": "Consumer Tech (Nov 30-Dec 4): Nvidia CEO Admits Affair, Trump Wants AI Data Centers & Bitcoin To Pay More For Electricity & More",
-   "summary": "Trump introduces new electricity cost requirements for AI data centers and Bitcoin miners, while his AI task force sets safety and compliance deadlines for Big Tech.",
-   "url": "https://finnhub.io/api/news?id=cf8a54c60778d74d17be762c6dc0cef627f6d5d3a672170b8802c4119402a72e",
-   "source": "Benzinga",
-   "published": "2026-12-05T12:30:09+00:00",
-   "tickers": [
-    "VEEV"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "healthit"
-   ]
-  },
-  {
-   "id": "edf52ccc85dd",
-   "headline": "These 3 Dividend Stocks Pay Out Less Than 55% of Their Earnings and Keep Raising Their Dividends",
-   "summary": "An industrial-gas giant, a surgical-device maker, and a rural retailer share almost nothing except a habit of raising payouts. Each carries a different risk that could test that streak, and one of them could force dividend raises to shrink.",
-   "url": "https://finnhub.io/api/news?id=a37666a00c43e6cebe21b85daadd7da51baf19d83e85efc570317587d235a9ee",
-   "source": "Yahoo",
-   "published": "2026-12-05T12:17:08+00:00",
-   "tickers": [
-    "SYK"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "medtech"
    ]
   }
  ]
