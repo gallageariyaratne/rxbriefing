@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-15T12:02:46.112061+00:00",
+ "updated": "2026-12-15T12:17:38.166348+00:00",
  "quotes": {
   "A": {
    "price": 174.7,
@@ -174,10 +174,6 @@
    "price": 410.35,
    "change_pct": 1.91
   },
-  "JAZZ": {
-   "price": 241.74,
-   "change_pct": -1.58
-  },
   "JNJ": {
    "price": 259.54,
    "change_pct": 0.41
@@ -278,10 +274,6 @@
    "price": 292.94,
    "change_pct": -2.55
   },
-  "TAK": {
-   "price": 22.33,
-   "change_pct": 1.82
-  },
   "TEM": {
    "price": 54.82,
    "change_pct": -0.42
@@ -317,6 +309,14 @@
   "VKTX": {
    "price": 39.69,
    "change_pct": 4.04
+  },
+  "VRTX": {
+   "price": 529.5,
+   "change_pct": 1.56
+  },
+  "ZBH": {
+   "price": 106.33,
+   "change_pct": -0.34
   }
  },
  "tickers": {
@@ -933,6 +933,51 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "d4926f853638",
+   "headline": "Nyra Medical Closes $77 Million Series B Financing to Advance Novel Mitral Valve Repair Technology",
+   "summary": "Financing co-led by Norwest and Arboretum Ventures, with participation from new investor Gilmartin Capital, and existing investors including Vensana Capital & Medtronic Allison Toman of Norwest and Jeff Terrell of Arboretum join Nyra\u2026",
+   "url": "https://www.prnewswire.com/news-releases/nyra-medical-closes-77-million-series-b-financing-to-advance-novel-mitral-valve-repair-technology-302967060.html",
+   "source": "PR Newswire",
+   "published": "2026-12-15T12:00:00+00:00",
+   "tickers": [
+    "MDT"
+   ],
+   "tag": "Financing",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
+   "id": "427d26bb4bc3",
+   "headline": "AstraZeneca (NYSE:AZN) as a GARP Candidate: Growth at a Reasonable Price With Thin Margin of Safety",
+   "summary": "AstraZeneca fits Peter Lynch\u2019s growth-at-a-reasonable-price screen, with solid ROE and PEG near 1, but thin liquidity and slowing growth.",
+   "url": "https://finnhub.io/api/news?id=ed6351bf9b405f802378715722508781819269a48cc9afe20a617f5d3a1a750f",
+   "source": "ChartMill",
+   "published": "2026-12-15T11:30:35+00:00",
+   "tickers": [
+    "AZN"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "b2024c4db225",
+   "headline": "How Much Upside Is Left In AbbVie Stock?",
+   "summary": "A lot of growth is already in the price of AbbVie stock. At Monday's close it cost about 49 times what the company earned over the past year, against about 21 times for the S&P 500. That came after a year in which it returned about 32%\u2026",
+   "url": "https://finnhub.io/api/news?id=a69ef3520497137b3256867d576b6fd904596b4eef6cb0e69a4e77091233287e",
+   "source": "Yahoo",
+   "published": "2026-12-15T11:17:42+00:00",
+   "tickers": [
+    "ABBV"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
   {
    "id": "a3641b9cae98",
    "headline": "Portfolio editing may be the next big trend in healthcare M&A: PwC",
@@ -30502,36 +30547,6 @@
    "tag": "Earnings",
    "sectors": [
     "medtech"
-   ]
-  },
-  {
-   "id": "390247ad9199",
-   "headline": "Eli Lilly (NYSE:LLY) Sets Up for Breakout With Top Technical Strength",
-   "summary": "Eli Lilly (LLY) scores 10/10 on technical strength and 9/10 on setup quality, consolidating below resistance with a defined breakout trigger.",
-   "url": "https://finnhub.io/api/news?id=d6643ab87f002d1d68b2a7e48af3422a83394d19a3d56ae3668ce92badc9b683",
-   "source": "ChartMill",
-   "published": "2026-12-05T12:11:00+00:00",
-   "tickers": [
-    "LLY"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "d2b257b7e5bd",
-   "headline": "Alnylam Pharmaceuticals (ALNY), What Is Driving Fresh Attention Now?",
-   "summary": "Alnylam Pharmaceuticals (ALNY) is back in focus after naming Alisha Alaimo as Chief Commercialization Officer. This leadership shift centers on global drug launches and the RNA interference specialist's existing portfolio. Recent trading\u2026",
-   "url": "https://finnhub.io/api/news?id=774d20a694c4d938592a633de8e151b21626599665b7b5d20de227ae6395406e",
-   "source": "Yahoo",
-   "published": "2026-12-05T12:10:01+00:00",
-   "tickers": [
-    "ALNY"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
    ]
   }
  ]
