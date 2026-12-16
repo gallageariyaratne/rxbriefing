@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-16T02:02:46.850386+00:00",
+ "updated": "2026-12-16T02:17:32.589806+00:00",
  "quotes": {
   "A": {
    "price": 175.58,
@@ -106,9 +106,17 @@
    "price": 356.3,
    "change_pct": -2.38
   },
+  "GDRX": {
+   "price": 1.83,
+   "change_pct": -7.11
+  },
   "GEHC": {
    "price": 75.92,
    "change_pct": -0.81
+  },
+  "GH": {
+   "price": 167.2,
+   "change_pct": 0.79
   },
   "GILD": {
    "price": 154.43,
@@ -129,6 +137,10 @@
   "HCA": {
    "price": 470.28,
    "change_pct": -1.93
+  },
+  "HCAT": {
+   "price": 1.27,
+   "change_pct": -2.31
   },
   "HIMS": {
    "price": 12.04,
@@ -173,6 +185,10 @@
   "LEGN": {
    "price": 15.73,
    "change_pct": -1.99
+  },
+  "LFST": {
+   "price": 14.7,
+   "change_pct": 0.2
   },
   "LH": {
    "price": 374.04,
@@ -282,6 +298,10 @@
    "price": 101.34,
    "change_pct": 3.05
   },
+  "TXG": {
+   "price": 61.01,
+   "change_pct": 1.09
+  },
   "UHS": {
    "price": 180.99,
    "change_pct": 1.66
@@ -301,18 +321,6 @@
   "VRTX": {
    "price": 519.85,
    "change_pct": -1.82
-  },
-  "WAT": {
-   "price": 460.6,
-   "change_pct": 0.13
-  },
-  "ZBH": {
-   "price": 104.67,
-   "change_pct": -1.56
-  },
-  "ZTS": {
-   "price": 77.62,
-   "change_pct": -3.41
   }
  },
  "tickers": {
@@ -1016,6 +1024,21 @@
    ]
   },
   {
+   "id": "7cfda94e8036",
+   "headline": "Novo Nordisk (CPSE:NOVO B) Stock Looks Like A Bargain As Shares Fell 56%",
+   "summary": "Novo Nordisk has seen its share price slide in recent years, which naturally puts the spotlight on whether the current valuation still lines up with the earnings the business is generating. With the stock now trading at DKK 274.35, the\u2026",
+   "url": "https://finnhub.io/api/news?id=0487a64766f783bed77083025b0c01f3a89721083a9e602b689d5b28d9e3e4aa",
+   "source": "Yahoo",
+   "published": "2026-12-15T23:20:52+00:00",
+   "tickers": [
+    "NVO"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "262e810cedb8",
    "headline": "3 US Stocks Built For Higher Interest Rates And A Stronger Dollar",
    "summary": "Interest rates are back in the spotlight, with markets now pricing an 80% chance of another Fed hike in January and policymakers signaling a longer period of tighter money. That combination, plus a stronger US dollar, can reward companies\u2026",
@@ -1320,6 +1343,36 @@
    ]
   },
   {
+   "id": "56be498d9bcb",
+   "headline": "Guardant Health Announces Partnership with Pheast Therapeutics to Guide Early Clinical Development with Insights from Guardant Infinity\u2122 Platform",
+   "summary": "PALO ALTO, Calif., December 15, 2026--Guardant Health, Inc. (Nasdaq: GH), a leading precision oncology company, today announced a partnership with Pheast Therapeutics, a clinical-stage biotechnology company using the latest advances in\u2026",
+   "url": "https://finnhub.io/api/news?id=d6dbad9394e314fef2f19ce4d3e65bfeb6def2fc9d8decfa12b0a693ce385e07",
+   "source": "Yahoo",
+   "published": "2026-12-15T21:30:00+00:00",
+   "tickers": [
+    "GH"
+   ],
+   "tag": "News",
+   "sectors": [
+    "tools"
+   ]
+  },
+  {
+   "id": "1a3cb540c831",
+   "headline": "AstraZeneca Scoops Up Rhythm, Landing Rare Obesity Drug For $11.2 Billion",
+   "summary": "AstraZeneca said Tuesday it would buy Rhythm Pharmaceuticals for up to $11.2 billion in a deal that expands its focus on obesity treatments.",
+   "url": "https://finnhub.io/api/news?id=01ce8c49d7d12f9482130567fe9058a17400e60f70e8594352a9309a8b5f5faa",
+   "source": "Yahoo",
+   "published": "2026-12-15T21:27:44+00:00",
+   "tickers": [
+    "AZN"
+   ],
+   "tag": "GLP-1",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "6f2308cea836",
    "headline": "Absci Plummets, Helping The Best-Performing IPO Of 2026 To Surge \u2014 Again",
    "summary": "Absci stock plummeted Tuesday on mixed test results in pattern hair-loss treatment, sending rival Veradermics shooting higher.",
@@ -1455,6 +1508,21 @@
    ]
   },
   {
+   "id": "27d02ea8f7df",
+   "headline": "GoodRx to Participate in the 45th Annual J.P. Morgan Healthcare Conference",
+   "summary": "SANTA MONICA, Calif., December 15, 2026--GoodRx Holdings, Inc. (Nasdaq: GDRX) (\"GoodRx\" or the \"Company\"), the trusted platform for prescription access and affordability in the U.S., today announced that executives from the Company will\u2026",
+   "url": "https://finnhub.io/api/news?id=0af46d4931c53bd74fb21c36e1bca920ab7188f0caf66123e12c6224e0efec03",
+   "source": "Yahoo",
+   "published": "2026-12-15T21:05:00+00:00",
+   "tickers": [
+    "GDRX"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharmacy"
+   ]
+  },
+  {
    "id": "9d78b5958854",
    "headline": "CMS touts early success of AI prior auth model but patient impact remains unclear",
    "summary": "CMS touting the first six months of its technology-assisted prior authorization model as an early success in reducing unnecessary Medicare services and preventing fraud.",
@@ -1515,7 +1583,8 @@
    "source": "Yahoo",
    "published": "2026-12-15T20:20:49+00:00",
    "tickers": [
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "M&A",
    "sectors": [
@@ -1607,7 +1676,8 @@
    "published": "2026-12-15T19:43:46+00:00",
    "tickers": [
     "HIMS",
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "Analyst",
    "sectors": [
@@ -1642,6 +1712,21 @@
    "tag": "News",
    "sectors": [
     "biotech"
+   ]
+  },
+  {
+   "id": "312ccf5cdb92",
+   "headline": "Why Rhythm Pharmaceuticals (RYTM) Is Back In The Spotlight",
+   "summary": "AstraZeneca PLC has agreed to acquire Rhythm Pharmaceuticals (NasdaqGM:RYTM) in a cash and contingent value right deal worth about $9.3 billion, putting a clear event-driven spotlight on Rhythm shares today. The confirmed AstraZeneca bid\u2026",
+   "url": "https://finnhub.io/api/news?id=d66ab411bcc0616695a3fff3d72a6db5df88a3ae80a6617a47ff8fff234bcb59",
+   "source": "Yahoo",
+   "published": "2026-12-15T19:10:25+00:00",
+   "tickers": [
+    "AZN"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -1717,6 +1802,21 @@
    "sectors": []
   },
   {
+   "id": "ffc66dc1ead9",
+   "headline": "AstraZeneca Stocks Move Lower After $11.2 Billion Deal to Buy Rhythm Pharmaceuticals",
+   "summary": "The offer is $128 per share in cash plus a $14 contingent right, funded with new debt.",
+   "url": "https://finnhub.io/api/news?id=01955a12155d4e3bfb0b14aaf33912a9e220f8be38e1df953eba3a474c78f3aa",
+   "source": "Yahoo",
+   "published": "2026-12-15T18:53:58+00:00",
+   "tickers": [
+    "AZN"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "740660a2c747",
    "headline": "Why Is United Therapeutics Stock Going Up?",
    "summary": "United Therapeutics stock rose 5.5% on Monday, December 14, after Bank of America upgraded the shares to Buy from Neutral and raised its price target to $676 on expectations for a 2027 Tyvaso launch in idiopathic pulmonary fibrosis. The\u2026",
@@ -1766,6 +1866,7 @@
    "published": "2026-12-15T18:32:03+00:00",
    "tickers": [
     "LLY",
+    "NVO",
     "PFE",
     "SMMT"
    ],
@@ -1782,6 +1883,7 @@
    "source": "Yahoo",
    "published": "2026-12-15T18:23:26+00:00",
    "tickers": [
+    "AZN",
     "PFE",
     "UNH"
    ],
@@ -1800,6 +1902,21 @@
    "tickers": [],
    "tag": "Legal",
    "sectors": []
+  },
+  {
+   "id": "c945ca04eb84",
+   "headline": "How AstraZeneca Is Buying Its Way Into Weight Loss",
+   "summary": "AstraZeneca is buying Rhythm Pharmaceuticals for up to $11.2 billion, sidestepping the crowded GLP-1 market to corner a specialized niche of rare obesity.",
+   "url": "https://finnhub.io/api/news?id=abec69aeffc4c9bf27d4dceb9113bdb3d68b58922df6361b2a8fada941c8cca3",
+   "source": "Yahoo",
+   "published": "2026-12-15T18:02:00+00:00",
+   "tickers": [
+    "AZN"
+   ],
+   "tag": "GLP-1",
+   "sectors": [
+    "pharma"
+   ]
   },
   {
    "id": "684c6206a2a2",
@@ -1972,6 +2089,21 @@
    ]
   },
   {
+   "id": "4aafaeb93f3c",
+   "headline": "AstraZeneca, with $10B Rhythm buy, doubles down on rare disease",
+   "summary": "The acquisition hands AstraZeneca a drug franchise that builds upon a 2020 buyout of Alexion and could generate more than $5 billion in yearly sales, executives said on a conference call.",
+   "url": "https://finnhub.io/api/news?id=9c1f77fa4bbe6a0c79434b2d5aa2ac5a8a971b07b9a563292a3b97ddd8f8bf60",
+   "source": "Yahoo",
+   "published": "2026-12-15T17:17:00+00:00",
+   "tickers": [
+    "AZN"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "ff943390977a",
    "headline": "The Zacks Analyst Blog Highlights Abivax, Relmada Therapeutics and Gossamer Bio",
    "summary": "ABVX, RLMD and GOSS could stage a turnaround in 2027, driven by upcoming clinical trial results, regulatory milestones and improving earnings estimates.",
@@ -1998,6 +2130,21 @@
     "LLY"
    ],
    "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "e4dc7c0807b3",
+   "headline": "AstraZeneca Bets Up to $11.3 Billion on Rhythm\u2019s Rare Disease Drugs",
+   "summary": "AstraZeneca (NYSE:AZN) has proposed acquiring Rhythm Pharmaceuticals for $128 per share in cash, or approximately $10.1 billion upfront, in a deal aimed at expanding its rare disease business into treatments for rare forms of obesity.\u2026",
+   "url": "https://finnhub.io/api/news?id=4fcf5a754cd856a18a437b3f36040add8eb6e90a7e1393ac726a9f8482f94dec",
+   "source": "Yahoo",
+   "published": "2026-12-15T17:12:27+00:00",
+   "tickers": [
+    "AZN"
+   ],
+   "tag": "M&A",
    "sectors": [
     "pharma"
    ]
@@ -2086,7 +2233,8 @@
    "source": "Yahoo",
    "published": "2026-12-15T17:00:00+00:00",
    "tickers": [
-    "ILMN"
+    "ILMN",
+    "TXG"
    ],
    "tag": "News",
    "sectors": [
@@ -2213,6 +2361,21 @@
    "sectors": []
   },
   {
+   "id": "c8257cff6c37",
+   "headline": "European Stocks Close Lower in Tuesday Trading; Investors Monitor Tech Stocks, Await ECB Rate Decision",
+   "summary": "European stock markets closed lower in Tuesday trading amid concernes over artificial intelligence s",
+   "url": "https://finnhub.io/api/news?id=75b88b0839497be46cd22bace02f66de07b86f24ce6547adcf4dd2ba7922fcfe",
+   "source": "Yahoo",
+   "published": "2026-12-15T16:42:49+00:00",
+   "tickers": [
+    "AZN"
+   ],
+   "tag": "Health AI",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "a809fc7dbde5",
    "headline": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older",
    "summary": "The FDA approved Galleri, a prescription blood test that uses a single blood draw to screen for multiple types of cancer in adults aged 50 years and older who are not already being evaluated for suspected cancer.",
@@ -2231,7 +2394,8 @@
    "source": "Yahoo",
    "published": "2026-12-15T16:35:02+00:00",
    "tickers": [
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "GLP-1",
    "sectors": [
@@ -2302,6 +2466,7 @@
    "source": "Yahoo",
    "published": "2026-12-15T16:15:00+00:00",
    "tickers": [
+    "AZN",
     "LLY"
    ],
    "tag": "Legal",
@@ -2388,6 +2553,21 @@
    "tag": "Clinical",
    "sectors": [
     "healthai"
+   ]
+  },
+  {
+   "id": "fc7ed9f947a7",
+   "headline": "AstraZeneca Agrees to Acquire Rhythm Pharma in $10.1B Deal",
+   "summary": "AZN's $10.1-billion Rhythm deal adds an approved rare obesity drug and pipeline candidates, with earnings accretion expected from 2030.",
+   "url": "https://finnhub.io/api/news?id=e5a06647f628054d3df5f6faa7768e9d57743b0f9ec17896d9c70a3c06e5a311",
+   "source": "Yahoo",
+   "published": "2026-12-15T16:06:00+00:00",
+   "tickers": [
+    "AZN"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -2504,7 +2684,8 @@
    "published": "2026-12-15T15:51:44+00:00",
    "tickers": [
     "JNJ",
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "News",
    "sectors": [
@@ -3065,6 +3246,21 @@
    ]
   },
   {
+   "id": "116712460221",
+   "headline": "AstraZeneca Pays for a Different Kind of Obesity Bet",
+   "summary": "AstraZeneca is spending up to $11.2 billion on Rhythm Pharmaceuticals, buying its way deeper into obesity without trying to beat Novo Nordisk and Eli Lilly at their own game.",
+   "url": "https://finnhub.io/api/news?id=65000094caee87a54a83f3ea23fb3aa7c509e14299dccaf9d1995b72b56b4c1c",
+   "source": "Yahoo",
+   "published": "2026-12-15T14:46:42+00:00",
+   "tickers": [
+    "AZN"
+   ],
+   "tag": "GLP-1",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "7ddff84d6278",
    "headline": "CMS plans to strip federal approval of 10 organ donation agencies",
    "summary": "The agency will send notices to the affected organ procurement organizations early next year after finding lagging donation and transplantation rates. Critics warn the move could disrupt the transplant system.",
@@ -3089,6 +3285,21 @@
    "tag": "News",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "d7a13da6b524",
+   "headline": "AI in Patient Engagement Market Forecast to Grow from $8.6 Billion (2025) to $30 Billion by 2032, Profiling Microsoft, Innovaccer, Health Catalyst & 7 Other Key Players",
+   "summary": "Cloud-based delivery is forecast to reach $24.6 billion by 2032, as chatbots, predictive analytics and telemedicine reshape patient communication and treatment adherence.Dublin, Dec. 15, 2026 (GLOBE NEWSWIRE) -- \"AI in Patient Engagement\u2026",
+   "url": "https://finnhub.io/api/news?id=8c016db8448b7e08b4e96e9d00f4c84d8b85dc57421adaf00bfd469007c00fdc",
+   "source": "Yahoo",
+   "published": "2026-12-15T14:46:00+00:00",
+   "tickers": [
+    "HCAT"
+   ],
+   "tag": "Health AI",
+   "sectors": [
+    "healthai"
    ]
   },
   {
@@ -3128,6 +3339,21 @@
     "PFE"
    ],
    "tag": "Legal",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "d97b3e7e8301",
+   "headline": "AstraZeneca strikes $11.2B deal for obesity drug maker Rhythm Pharmaceuticals",
+   "summary": "AstraZeneca PLC (LSE:AZN, NYSE:AZN) said Tuesday it agreed to buy Rhythm Pharmaceuticals, a developer of treatments for rare forms of obesity, for up to about $11.2 billion. Rhythm shareholders would receive $128 per share in cash,\u2026",
+   "url": "https://finnhub.io/api/news?id=111d09ec4b67bad5720a48e24ecc24e63947bdd4c163c7712680f174d0fdecfd",
+   "source": "Yahoo",
+   "published": "2026-12-15T14:42:00+00:00",
+   "tickers": [
+    "AZN"
+   ],
+   "tag": "M&A",
    "sectors": [
     "pharma"
    ]
@@ -3214,6 +3440,21 @@
    ]
   },
   {
+   "id": "aa5fd725c053",
+   "headline": "Billionaire Jim Coulter\u2019s TPG Reported a $4.1 Billion 13F Portfolio, Down Nearly 18%, With LifeStance, Jackson Financial and SpaceX on Top",
+   "summary": "TPG's public stock picks shrank by billions in a single quarter, yet one holding comes with a business partnership that ordinary shareholders never get to share. Here is what the filing reveals, and what it hides.",
+   "url": "https://finnhub.io/api/news?id=e697726abcfc2349d0ffa41271c2dc1bdec8e737e1a64d54cfffa6e0ad8b98fa",
+   "source": "Yahoo",
+   "published": "2026-12-15T14:26:30+00:00",
+   "tickers": [
+    "LFST"
+   ],
+   "tag": "News",
+   "sectors": [
+    "healthit"
+   ]
+  },
+  {
    "id": "1ff72adf3036",
    "headline": "Pharma 5.0 Market Forecast to Grow from $78.3 Billion (2025) to $1.72 Trillion by 2035, Profiling Pfizer, AstraZeneca, Roche & Other Key Players",
    "summary": "AI-driven drug discovery was the largest segment in 2025 at $25.61 billion, while oncology applications are forecast to grow fastest, at 53.2% a year to 2030.Dublin, Dec. 15, 2026 (GLOBE NEWSWIRE) -- \"Pharma 5.0 Global Market\u2026",
@@ -3221,6 +3462,7 @@
    "source": "Yahoo",
    "published": "2026-12-15T14:21:00+00:00",
    "tickers": [
+    "AZN",
     "PFE"
    ],
    "tag": "Health AI",
@@ -3913,6 +4155,21 @@
    ]
   },
   {
+   "id": "767984079aa0",
+   "headline": "Novo's investigational etavopivat demonstrated significant improvements in both vaso-occlusive crises (VOCs) and hemoglobin (Hb) response in adolescents and adults living with sickle cell disease as presented at ASH",
+   "summary": "Today, Novo Nordisk announced results from the phase 3 HIBISCUS trial involving investigational etavopivat, a once-daily, orally available, selective activator of pyruvate kinase red blood cell isozyme (PKR) being evaluated in adolescents\u2026",
+   "url": "https://finnhub.io/api/news?id=3123ad1d1371cb5305e3a9bcdf26e68bbd95eeb705b9a6c09bccf8fff97f3d88",
+   "source": "Yahoo",
+   "published": "2026-12-15T13:30:00+00:00",
+   "tickers": [
+    "NVO"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "2507b8f74a23",
    "headline": "Glimmer Health, Rural Health Hub partner to expand rural chronic pain care access in Texas",
    "summary": "The partnership will allows patients to see pain specialists directly from local clinics via telehealth appointments.",
@@ -4100,6 +4357,7 @@
    "published": "2026-12-15T12:44:00+00:00",
    "tickers": [
     "LLY",
+    "NVO",
     "PFE"
    ],
    "tag": "GLP-1",
@@ -4170,6 +4428,21 @@
    ]
   },
   {
+   "id": "5c2a88a61bf4",
+   "headline": "International Biotechnology Trust sees eleventh takeover in its porfolio this year as AstraZeneca buys Rhythm",
+   "summary": "International Biotechnology Trust Plc (LSE:IBT, OTC:IBITF) has chalked up its eleventh portfolio takeover of 2026, a record in its 32-year history, after AstraZeneca agreed to buy Rhythm Pharmaceuticals for up to US$11.2 billion. Rhythm\u2026",
+   "url": "https://finnhub.io/api/news?id=218d35aa26bc8d501a6ca67fca6019442b0169f2785cd9018256ee2ec1b39a00",
+   "source": "Yahoo",
+   "published": "2026-12-15T12:36:00+00:00",
+   "tickers": [
+    "AZN"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "c2bdd0eb1a2f",
    "headline": "CVS or Qualcomm: The One Dividend Stock I\u2019d Hold for the Next 20 Years",
    "summary": "Key TakeawaysCVS Health and Qualcomm both reported on Nov. 4, and both stocks fell afterward: CVS on its plan to split into two companies, Qualcomm on a weak quarterly forecast.",
@@ -4193,7 +4466,8 @@
    "published": "2026-12-15T12:30:24+00:00",
    "tickers": [
     "HIMS",
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "GLP-1",
    "sectors": [
@@ -34942,37 +35216,6 @@
     "ARWR"
    ],
    "tag": "FDA",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "1e13ec691975",
-   "headline": "Schr\u00f6dinger (SDGR) Could Be 24% Undervalued After Fresh Analyst Attention",
-   "summary": "Schr\u00f6dinger (SDGR) is back in focus after a fresh analyst report from Argus, which has drawn attention to the company\u2019s physics-based drug discovery platform and software business for healthcare and materials clients. Schr\u00f6dinger\u2019s share\u2026",
-   "url": "https://finnhub.io/api/news?id=32109bfb22d11227cc9c64fbebf6afc3bc19ad7d357e086de945b966f559f73e",
-   "source": "Yahoo",
-   "published": "2026-12-06T02:11:44+00:00",
-   "tickers": [
-    "SDGR"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "healthai"
-   ]
-  },
-  {
-   "id": "fe2608a8a80d",
-   "headline": "Krystal Biotech And 2 Elite Healthcare Stocks",
-   "summary": "The Federal Reserve is preparing more rate hikes as inflation stays stubborn, which keeps pressure on borrowing costs and squeezes weaker balance sheets. Stronger healthcare businesses with solid finances and recurring demand can look\u2026",
-   "url": "https://finnhub.io/api/news?id=14b1268d7a3d06730e7198a7e491620c0a2215f934b6000a5c1737932e4fc7cc",
-   "source": "Yahoo",
-   "published": "2026-12-06T02:09:33+00:00",
-   "tickers": [
-    "JAZZ",
-    "KRYS"
-   ],
-   "tag": "News",
    "sectors": [
     "biotech"
    ]
