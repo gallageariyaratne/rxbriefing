@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-16T13:03:02.454603+00:00",
+ "updated": "2026-12-16T13:17:45.171925+00:00",
  "quotes": {
   "A": {
    "price": 175.58,
@@ -21,10 +21,6 @@
   "ALHC": {
    "price": 6.48,
    "change_pct": -1.82
-  },
-  "ALNY": {
-   "price": 166.35,
-   "change_pct": -1.02
   },
   "AMGN": {
    "price": 464.08,
@@ -214,6 +210,10 @@
    "price": 163.86,
    "change_pct": -2.82
   },
+  "NTLA": {
+   "price": 9.09,
+   "change_pct": -0.98
+  },
   "NTRA": {
    "price": 297.44,
    "change_pct": 2.69
@@ -318,9 +318,9 @@
    "price": 262.99,
    "change_pct": -0.83
   },
-  "VRTX": {
-   "price": 519.85,
-   "change_pct": -1.82
+  "WAT": {
+   "price": 460.6,
+   "change_pct": 0.13
   }
  },
  "tickers": {
@@ -938,6 +938,43 @@
  },
  "stories": [
   {
+   "id": "f2afe89de023",
+   "headline": "Grail\u2019s Galleri gains FDA approval as first multi-cancer detection test",
+   "summary": "Grail has made it to the finish line with an historic FDA approval for its multi-cancer detection test, making it the first and only U.S. test designed to screen for multiple types of cancer with a single blood draw.",
+   "url": "https://www.fiercehealthcare.com/medtech/grails-galleri-gains-fda-approval-first-multi-cancer-detection-test",
+   "source": "Fierce Healthcare",
+   "published": "2026-12-16T13:15:25.949871+00:00",
+   "tickers": [],
+   "tag": "FDA",
+   "sectors": []
+  },
+  {
+   "id": "4ee01e29ee02",
+   "headline": "Doctronic renews Utah AI sandbox deal, eyes greater AI autonomy in 2027",
+   "summary": "Doctronic has secured another year in Utah's AI regulatory sandbox and plans to use 2027 to move its AI-powered system for prescription renewals closer to autonomous care.",
+   "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/doctronic-renews-utah-ai-sandbox-deal-eyes-greater-ai-autonomy-2027",
+   "source": "Fierce Healthcare",
+   "published": "2026-12-16T13:15:25.948681+00:00",
+   "tickers": [],
+   "tag": "Policy",
+   "sectors": []
+  },
+  {
+   "id": "9f58a493dbb0",
+   "headline": "/D I S R E G A R D - Eli Lilly and Company/",
+   "summary": "The news release titled \"European Commission approves Lilly's Foundayo (orforglipron), the first non-peptide, once-daily GLP-1 pill for weight management and type 2 diabetes in adults\" issued Dec. 16 is being retracted and should be\u2026",
+   "url": "https://www.prnewswire.com/news-releases/d-i-s-r-e-g-a-r-d--eli-lilly-and-company-302969285.html",
+   "source": "PR Newswire",
+   "published": "2026-12-16T13:06:00+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "86b5b8268a63",
    "headline": "Senate hearing puts pressure on whole-leaf kratom",
    "summary": "Some Congress members continue to push restrictions on all kratom products, beyond the recent bans to 7-OH and MGPI.",
@@ -1274,6 +1311,21 @@
    ]
   },
   {
+   "id": "efb2eec6e5e9",
+   "headline": "Neurocrine Biosciences, Inc. (NBIX) R&D Day: Prader-Willi Syndrome and Neuroscience, Immunology Pipeline Transcript",
+   "summary": "Neurocrine Biosciences, Inc. (NBIX) R&D Day: Prader-Willi Syndrome and Neuroscience, Immunology Pipeline December 15, 2026 1:00 PM ESTCompany...",
+   "url": "https://finnhub.io/api/news?id=044fa0b2de8b2c0e0e65f2191a2e235000a2f54284fb59f1f8b60c8839df7f51",
+   "source": "SeekingAlpha",
+   "published": "2026-12-16T06:59:55+00:00",
+   "tickers": [
+    "NBIX"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "47a687be9e75",
    "headline": "Absci: Despite Stock Price Decline, Maintaining 'Buy' On Q2 Inflection Point",
    "summary": "The bull case for Absci: interim ABS-201 data showed a 52.3 hairs/cm\u00c2\u00b2 placebo-adjusted gain at 26 weeks; full data are due in Q2 2027.",
@@ -1331,6 +1383,21 @@
    "tag": "Earnings",
    "sectors": [
     "payers"
+   ]
+  },
+  {
+   "id": "7d3eacbe8730",
+   "headline": "Intellia Therapeutics (NTLA) Stock Sees Fair Value Cut As Analysts Flag Commercial Risks",
+   "summary": "Intellia Therapeutics is back in focus as JPMorgan lifts its price target to US$9 from US$8, reflecting a modest shift in how some analysts frame the company\u2019s risk and reward. The move comes even as broader commentary stays cautious,\u2026",
+   "url": "https://finnhub.io/api/news?id=4174ef80bcb17531f67436744a57f2820c87f72e092483073a66ade033cb235a",
+   "source": "Yahoo",
+   "published": "2026-12-16T03:13:39+00:00",
+   "tickers": [
+    "NTLA"
+   ],
+   "tag": "Analyst",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -35667,21 +35734,6 @@
    "tag": "News",
    "sectors": [
     "tools"
-   ]
-  },
-  {
-   "id": "5a37ce6f41bb",
-   "headline": "Ionis Pharmaceuticals Pushes TRYNGOLZA Launch, Targets 2029 Cash-Flow Breakeven",
-   "summary": "Ionis Pharmaceuticals (NASDAQ:IONS) is focusing on expanding access to its newly launched TRYNGOLZA treatment and advancing a slate of neurological disease therapies, as it works toward cash-flow breakeven in 2029, CEO Brett Monia said\u2026",
-   "url": "https://finnhub.io/api/news?id=742480e8f3f24264ec7241a8e98ae88f19607f46d4718dc7546a364880fa5a25",
-   "source": "Yahoo",
-   "published": "2026-12-06T13:12:06+00:00",
-   "tickers": [
-    "IONS"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
    ]
   }
  ]
