@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-16T03:02:45.054469+00:00",
+ "updated": "2026-12-16T03:17:36.897866+00:00",
  "quotes": {
   "A": {
    "price": 175.58,
@@ -49,6 +49,10 @@
   "BMY": {
    "price": 53.5,
    "change_pct": -2.5
+  },
+  "BNTX": {
+   "price": 83.33,
+   "change_pct": -4.63
   },
   "BRKR": {
    "price": 54.83,
@@ -317,10 +321,6 @@
   "TXG": {
    "price": 61.01,
    "change_pct": 1.09
-  },
-  "UHS": {
-   "price": 180.99,
-   "change_pct": 1.66
   }
  },
  "tickers": {
@@ -1009,6 +1009,21 @@
    ]
   },
   {
+   "id": "5c41f01244d6",
+   "headline": "Neurocrine Biosciences Maps 2027 Trial Readouts, Addresses VYKAT XR Safety Concerns",
+   "summary": "Neurocrine Biosciences (NASDAQ:NBIX) outlined plans for a series of clinical trial readouts in 2027 and presented early-stage research in immunology and neurological diseases at its 2026 R&D Day, while addressing safety concerns\u2026",
+   "url": "https://finnhub.io/api/news?id=5807eae06a4a82d09b2721ecd85e99ad8c27dfe059497d8526af91b989b9de7d",
+   "source": "Yahoo",
+   "published": "2026-12-16T01:12:19+00:00",
+   "tickers": [
+    "NBIX"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "8c34f246fb20",
    "headline": "Incyte (INCY) Could Be 13% Undervalued As INCA033989 Data Lifts Pipeline Hopes",
    "summary": "Incyte stock reacts to new INCA033989 data Incyte (INCY) is back in focus after fresh Phase 1 results for its antibody INCA033989 in myelofibrosis and related CALR driven diseases, supported by Breakthrough Therapy designation and plans\u2026",
@@ -1640,6 +1655,21 @@
    "tag": "Clinical",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "9d5b7571830d",
+   "headline": "Absci Corporation (ABSI) Discusses Interim HEADLINE Trial Data for ABS-201 in Pattern Hair Loss - Slideshow",
+   "summary": "2026-12-15. The following slide deck was published by Absci Corporation in conjunction with this event.",
+   "url": "https://finnhub.io/api/news?id=9f3d1acacfd469b88fe84d6e48610f950cb8012f1412f611908a21c7f9026ed0",
+   "source": "SeekingAlpha",
+   "published": "2026-12-15T21:03:22+00:00",
+   "tickers": [
+    "ABSI"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "healthai"
    ]
   },
   {
@@ -3538,6 +3568,7 @@
    "source": "Yahoo",
    "published": "2026-12-15T14:35:52+00:00",
    "tickers": [
+    "BNTX",
     "SRPT",
     "ZBH"
    ],
@@ -35312,36 +35343,6 @@
    "tag": "Analyst",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "c2f6aae2672a",
-   "headline": "Personalis (PSNL) Stock Looks Rich Against Its Current Sales Base",
-   "summary": "Personalis has delivered very strong long term gains for shareholders, and the latest takeover by Tempus AI puts a fresh spotlight on whether its current price really lines up with its sales. With the stock last closing at US$15.27, the\u2026",
-   "url": "https://finnhub.io/api/news?id=f401306b0225a2ed2346e57f04640ba071a31bdfe6c80f70e918edce5fcc3f1b",
-   "source": "Yahoo",
-   "published": "2026-12-06T03:14:37+00:00",
-   "tickers": [
-    "TEM"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "healthai"
-   ]
-  },
-  {
-   "id": "e38d7a878ef8",
-   "headline": "Arrowhead Pharmaceuticals Awaits FDA Decision on REDEMPLO Expansion as Pipeline Advances",
-   "summary": "Arrowhead Pharmaceuticals (NASDAQ:ARWR) is awaiting a U.S. regulatory decision on expanding the use of its first approved RNA interference medicine, REDEMPLO, while advancing a pipeline of cardiovascular and other drug candidates,\u2026",
-   "url": "https://finnhub.io/api/news?id=7407ba897ef63af8ef7c549769c8d2dfb5813099ccc5e279a5cf16e7b34c8eb7",
-   "source": "Yahoo",
-   "published": "2026-12-06T03:12:06+00:00",
-   "tickers": [
-    "ARWR"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "biotech"
    ]
   }
  ]
