@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-16T00:47:33.937617+00:00",
+ "updated": "2026-12-16T01:02:56.048392+00:00",
  "quotes": {
   "A": {
    "price": 175.58,
@@ -142,6 +142,10 @@
    "price": 12.04,
    "change_pct": -0.08
   },
+  "HQY": {
+   "price": 96.03,
+   "change_pct": -3.53
+  },
   "HSIC": {
    "price": 83.61,
    "change_pct": -2.11
@@ -253,6 +257,10 @@
   "RXRX": {
    "price": 2.69,
    "change_pct": -2.89
+  },
+  "SOPH": {
+   "price": 6.38,
+   "change_pct": 0
   },
   "SRPT": {
    "price": 13.3,
@@ -941,6 +949,21 @@
    ]
   },
   {
+   "id": "262e810cedb8",
+   "headline": "3 US Stocks Built For Higher Interest Rates And A Stronger Dollar",
+   "summary": "Interest rates are back in the spotlight, with markets now pricing an 80% chance of another Fed hike in January and policymakers signaling a longer period of tighter money. That combination, plus a stronger US dollar, can reward companies\u2026",
+   "url": "https://finnhub.io/api/news?id=a49b8e7239be57b36690f0298ef23e559cf766e6e0afb885947843a761ba19d6",
+   "source": "Yahoo",
+   "published": "2026-12-15T23:18:05+00:00",
+   "tickers": [
+    "HQY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "healthit"
+   ]
+  },
+  {
    "id": "a29064063a7b",
    "headline": "Incyte (INCY) Stock Could Be Overvalued After Fresh Trial Wins",
    "summary": "Incyte has delivered a strong multi year share price performance, and with the stock recently closing at US$117.50 the question now is how far that move can be explained by its earnings power. Recent clinical wins have sharpened interest\u2026",
@@ -964,6 +987,7 @@
    "published": "2026-12-15T22:58:02+00:00",
    "tickers": [
     "BMY",
+    "MRK",
     "PFE"
    ],
    "tag": "Analyst",
@@ -1001,6 +1025,51 @@
    "tag": "News",
    "sectors": [
     "healthit"
+   ]
+  },
+  {
+   "id": "ea6d760c51aa",
+   "headline": "Learn Why The Bull Case For Zimmer Biomet Stock Could Change Following Faster Monogram Launch",
+   "summary": "Zimmer Biomet Holdings recently secured an upgrade to Outperform from BMO Capital, as the firm reported progress restructuring its U.S. sales force, updated its 2026 organic growth guidance, and filed a 510(k) submission that supports an\u2026",
+   "url": "https://finnhub.io/api/news?id=671c00bb3b79d8b0ca50c2807bf237390c5612d721ee172eb3fcbd9289ce79e3",
+   "source": "Yahoo",
+   "published": "2026-12-15T22:10:07+00:00",
+   "tickers": [
+    "ZBH"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
+   "id": "0987fe990459",
+   "headline": "Here's Why DaVita HealthCare (DVA) Fell More Than Broader Market",
+   "summary": "The latest trading day saw DaVita HealthCare (DVA) settling at $157.54, representing a -2.23% change from its previous close.",
+   "url": "https://finnhub.io/api/news?id=d1fe4aac7a56bb7aa07c9a312a0b1c207c4b009abc2a84d8900a7ca484eac600",
+   "source": "Yahoo",
+   "published": "2026-12-15T22:00:04+00:00",
+   "tickers": [
+    "DVA"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
+   "id": "764893464fe7",
+   "headline": "Here's Why Merck (MRK) Fell More Than Broader Market",
+   "summary": "Merck (MRK) closed at $135.94 in the latest trading session, marking a -2.19% move from the prior day.",
+   "url": "https://finnhub.io/api/news?id=b51976f118dcbea6d4ab56fb668e10082d9dda23c09cf700387643fbd98437e6",
+   "source": "Yahoo",
+   "published": "2026-12-15T21:50:05+00:00",
+   "tickers": [
+    "MRK"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -1273,6 +1342,21 @@
    ]
   },
   {
+   "id": "7413f478c151",
+   "headline": "Natera\u2019s ASH Program Adds to Growing Evidence on MRD Utility in Lymphoma",
+   "summary": "AUSTIN, Texas, December 15, 2026--Natera, Inc. (Nasdaq:NTRA), a global leader in cell-free DNA and precision medicine, today shared results from the 2026 American Society of Hematology (ASH) Annual Meeting. The program consisted of 12\u2026",
+   "url": "https://finnhub.io/api/news?id=c4c0faceb45c7d1c85b7d77b43dcf5c8eb27ab05423813bf323e009680dac373",
+   "source": "Yahoo",
+   "published": "2026-12-15T21:05:00+00:00",
+   "tickers": [
+    "NTRA"
+   ],
+   "tag": "News",
+   "sectors": [
+    "tools"
+   ]
+  },
+  {
    "id": "9d78b5958854",
    "headline": "CMS touts early success of AI prior auth model but patient impact remains unclear",
    "summary": "CMS touting the first six months of its technology-assisted prior authorization model as an early success in reducing unnecessary Medicare services and preventing fraud.",
@@ -1430,6 +1514,36 @@
    "tag": "Analyst",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "3f3677c994d3",
+   "headline": "SOPHiA Genetics: Growth Is Accelerating, But Profitability Remains The Real Test",
+   "summary": "The bull case for Sophia Genetics: Q3 revenue rose 25%, and retention hit 118%; management targets positive adjusted EBITDA for H2 2027.",
+   "url": "https://finnhub.io/api/news?id=dd901c9502a1c3ac04a675a67bd011f0677868089f590c943507a838d70be965",
+   "source": "SeekingAlpha",
+   "published": "2026-12-15T19:28:18+00:00",
+   "tickers": [
+    "SOPH"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "healthai"
+   ]
+  },
+  {
+   "id": "d9ad0652d959",
+   "headline": "Cathie Wood Sold $5.26M in Nvidia Stock. Here\u2019s What She Bought on the Same Day",
+   "summary": "On Monday, Cathie Wood\u2019s ARK Invest sold 42,518 shares of Nvidia (NVDA) through its flagship ARK Innovation ETF (ARKK), worth about $5.26 million based on Monday\u2019s closing price of $123.62. Instead, ARK made notable purchases in biotech\u2026",
+   "url": "https://finnhub.io/api/news?id=f290725c0485f06da0da49739ecca79007e5c5b666147e391b04686a7bce09e3",
+   "source": "Yahoo",
+   "published": "2026-12-15T19:15:00+00:00",
+   "tickers": [
+    "CRSP"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -2139,6 +2253,7 @@
    "source": "Yahoo",
    "published": "2026-12-15T16:01:55+00:00",
    "tickers": [
+    "CRSP",
     "MRNA"
    ],
    "tag": "News",
@@ -2237,6 +2352,21 @@
    ]
   },
   {
+   "id": "ed94ac17dc33",
+   "headline": "Strong Signatera\u2122 Demand Positioned Natera (NTRA) for Multi-Year Growth",
+   "summary": "Zevenbergen Capital Investments, an investment management firm, released its Q3 2026 investor letter for \u201cZevenbergen Growth Equity Strategy.\u201d The letter can be downloaded here. U.S. equity markets posted modest gains in the third\u2026",
+   "url": "https://finnhub.io/api/news?id=bf0c86fb548d179851e93eae1c3f6b4948171b90120d244cdf8efcdeaaaa2f03",
+   "source": "Yahoo",
+   "published": "2026-12-15T15:49:16+00:00",
+   "tickers": [
+    "NTRA"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "tools"
+   ]
+  },
+  {
    "id": "c879994d87fb",
    "headline": "Most hospitals use AI for billing, sparking questions about healthcare costs: KFF",
    "summary": "Large hospitals, nonprofits and Epic users are more likely to report using AI for billing, according to the KFF. But ongoing adoption continues to raise questions about the technology\u2019s impact on healthcare costs.",
@@ -2275,6 +2405,21 @@
    "tag": "M&A",
    "sectors": [
     "pharmacy"
+   ]
+  },
+  {
+   "id": "59b532239fae",
+   "headline": "AI in In Vitro Diagnostics Market Forecast to Grow from $2.2 Billion (2026) to $5.1 Billion by 2031, Profiling Veracyte, Natera, GRAIL & 43 Other Key Players",
+   "summary": "Oncology accounts for 87.5% of 2026 revenue, while Software & SaaS is the fastest-growing product line and hospital labs the fastest-growing end users.Dublin, Dec. 15, 2026 (GLOBE NEWSWIRE) -- \"AI in In Vitro Diagnostics Markets. Market\u2026",
+   "url": "https://finnhub.io/api/news?id=6ef5615a4525120963e725dca8b380862dc76d798e6907d1c11753da00ea56ae",
+   "source": "Yahoo",
+   "published": "2026-12-15T15:41:00+00:00",
+   "tickers": [
+    "NTRA"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "tools"
    ]
   },
   {
@@ -2777,7 +2922,8 @@
    "tickers": [
     "BMY",
     "ISRG",
-    "JNJ"
+    "JNJ",
+    "LEGN"
    ],
    "tag": "Analyst",
    "sectors": [
@@ -3748,6 +3894,7 @@
    "source": "Yahoo",
    "published": "2026-12-15T12:36:50+00:00",
    "tickers": [
+    "CRSP",
     "VRTX"
    ],
    "tag": "News",
@@ -34591,21 +34738,6 @@
    "tag": "News",
    "sectors": [
     "medtech"
-   ]
-  },
-  {
-   "id": "39eeb6286df9",
-   "headline": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
-   "summary": "A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers\u2019 hands, even when operations keep running.",
-   "url": "https://finnhub.io/api/news?id=a993ee3fe0593a6f7c427a6749bdfc106e61c699492f429a382e3c064390d3f4",
-   "source": "CNBC",
-   "published": "2026-12-06T01:00:01+00:00",
-   "tickers": [
-    "AMGN"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
