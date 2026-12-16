@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-16T00:32:34.125373+00:00",
+ "updated": "2026-12-16T00:47:33.937617+00:00",
  "quotes": {
   "A": {
    "price": 175.58,
@@ -17,6 +17,10 @@
   "ABT": {
    "price": 103.45,
    "change_pct": -0.21
+  },
+  "ALHC": {
+   "price": 6.48,
+   "change_pct": -1.82
   },
   "ALNY": {
    "price": 166.35,
@@ -62,6 +66,10 @@
    "price": 263.89,
    "change_pct": -0.43
   },
+  "CLDX": {
+   "price": 28.51,
+   "change_pct": -1.28
+  },
   "CNC": {
    "price": 58.88,
    "change_pct": -2.0
@@ -89,6 +97,10 @@
   "DHR": {
    "price": 221.93,
    "change_pct": -0.74
+  },
+  "DOCS": {
+   "price": 28.33,
+   "change_pct": -1.08
   },
   "DVA": {
    "price": 157.44,
@@ -914,6 +926,36 @@
  },
  "stories": [
   {
+   "id": "51a5b75bfa85",
+   "headline": "UnitedHealth sets 2027 earnings floor above consensus, revenue view trails Street",
+   "summary": "Investing.com -- Unitedhealth Group (NYSE:UNH) outlined a 2027 adjusted earnings floor just ahead of Wall Street expectations on Tuesday, signaling gradual stabilization as the healthcare giant works to recover from last year\u2019s steep\u2026",
+   "url": "https://finnhub.io/api/news?id=147f0bce94dcb1196ef9cb085c7d9c00f5cbe2eb506b9678558aca6678057f83",
+   "source": "Yahoo",
+   "published": "2026-12-15T23:26:18+00:00",
+   "tickers": [
+    "UNH"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
+   "id": "a29064063a7b",
+   "headline": "Incyte (INCY) Stock Could Be Overvalued After Fresh Trial Wins",
+   "summary": "Incyte has delivered a strong multi year share price performance, and with the stock recently closing at US$117.50 the question now is how far that move can be explained by its earnings power. Recent clinical wins have sharpened interest\u2026",
+   "url": "https://finnhub.io/api/news?id=e2662fa9d7cd36df8f780dd3c079792ee8e63486e1745b56604d16708cd38ade",
+   "source": "Yahoo",
+   "published": "2026-12-15T23:15:07+00:00",
+   "tickers": [
+    "INCY"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "a422fc1ff4f1",
    "headline": "Stock Market Today, Dec. 15: Pfizer Falls After Issuing 2027 Guidance Below Wall Street Estimates",
    "summary": "Pfizer shares slid as the company's 2027 forecast came in short, and investors are now looking to the analyst call for detail. Today, Dec. 15, 2026, the stock is weighing a patent-driven hit.",
@@ -921,7 +963,8 @@
    "source": "Yahoo",
    "published": "2026-12-15T22:58:02+00:00",
    "tickers": [
-    "BMY"
+    "BMY",
+    "PFE"
    ],
    "tag": "Analyst",
    "sectors": [
@@ -936,11 +979,43 @@
    "source": "Yahoo",
    "published": "2026-12-15T22:51:22+00:00",
    "tickers": [
-    "CVS"
+    "CVS",
+    "HUM",
+    "UNH"
    ],
    "tag": "Analyst",
    "sectors": [
     "payers"
+   ]
+  },
+  {
+   "id": "4ac94fceba00",
+   "headline": "Doximity (DOCS) Stock Moves -1.08%: What You Should Know",
+   "summary": "Doximity (DOCS) reached $28.33 at the closing of the latest trading day, reflecting a -1.08% change compared to its last close.",
+   "url": "https://finnhub.io/api/news?id=8c0e76b0ddabf34e46bc5821b293fa81ac29d4c608a527964c010ebecda71d99",
+   "source": "Yahoo",
+   "published": "2026-12-15T22:15:02+00:00",
+   "tickers": [
+    "DOCS"
+   ],
+   "tag": "News",
+   "sectors": [
+    "healthit"
+   ]
+  },
+  {
+   "id": "effc40179562",
+   "headline": "Intuitive Surgical, Inc. (ISRG) Declines More Than Market: Some Information for Investors",
+   "summary": "The latest trading day saw Intuitive Surgical, Inc. (ISRG) settling at $401.95, representing a -2.05% change from its previous close.",
+   "url": "https://finnhub.io/api/news?id=6ac037afe65c446de5aab015178801be6c92ebb14b23dbd29d298530291cedfb",
+   "source": "Yahoo",
+   "published": "2026-12-15T21:50:04+00:00",
+   "tickers": [
+    "ISRG"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
    ]
   },
   {
@@ -967,6 +1042,21 @@
    "published": "2026-12-15T21:45:04+00:00",
    "tickers": [
     "ABBV"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "e5d888779440",
+   "headline": "Pfizer (PFE) Dips More Than Broader Market: What You Should Know",
+   "summary": "In the closing of the recent trading day, Pfizer (PFE) stood at $26.59, denoting a -4.9% move from the preceding trading day.",
+   "url": "https://finnhub.io/api/news?id=0b3b5648ef92aa99ea8ce66d54e148707c3929fa688c54fcd2bdfe3e7d0badfc",
+   "source": "Yahoo",
+   "published": "2026-12-15T21:45:03+00:00",
+   "tickers": [
+    "PFE"
    ],
    "tag": "News",
    "sectors": [
@@ -1001,6 +1091,36 @@
    "tag": "Analyst",
    "sectors": [
     "tools"
+   ]
+  },
+  {
+   "id": "8118cc565265",
+   "headline": "UnitedHealth Boosts Earnings Expectations for 2027. These Key Regulatory Tests Are Coming.",
+   "summary": "UnitedHealth will use a planned investor meeting Wednesday to discuss key policy tests coming from Washington.",
+   "url": "https://finnhub.io/api/news?id=42102696fe9cc95113e4c11eec8c353d9bcbc08ef50052a5c5b860bd07341655",
+   "source": "Yahoo",
+   "published": "2026-12-15T21:35:00+00:00",
+   "tickers": [
+    "UNH"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
+   "id": "e35f1a630c11",
+   "headline": "UnitedHealth\u2019s 2027 Profit View Tops Estimates by a Hair",
+   "summary": "UnitedHealth Group Inc. forecast an initial earnings floor for next year slightly above the average Wall Street analyst view, a sign of progress in company\u2019s multiyear recovery from a collapse in profits last year.",
+   "url": "https://finnhub.io/api/news?id=23b0ab698b6248a541e16813e6efc25d7ab1fdd74bf8a45a2166d1950b258e7a",
+   "source": "Yahoo",
+   "published": "2026-12-15T21:34:56+00:00",
+   "tickers": [
+    "UNH"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "payers"
    ]
   },
   {
@@ -1730,6 +1850,21 @@
    ]
   },
   {
+   "id": "c2b5c5313a28",
+   "headline": "Alignment Health Named One of America\u2019s Greatest Workplaces for Culture & Belonging for a Third Consecutive Year",
+   "summary": "Honor highlights a workplace culture united by a purpose of caring for seniors with a serving heartORANGE, Calif., Dec. 15, 2026 (GLOBE NEWSWIRE) -- Alignment Health, an award-winning Medicare Advantage company, has been named one of\u2026",
+   "url": "https://finnhub.io/api/news?id=529f64cdef03eafb40d8beda2bf73308d23628e4c997668cd50a24e0b514bc96",
+   "source": "Yahoo",
+   "published": "2026-12-15T17:00:00+00:00",
+   "tickers": [
+    "ALHC"
+   ],
+   "tag": "Policy",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
    "id": "991fa27fcee2",
    "headline": "Merck\u2019s next-gen immune drug \u2018underwhelms\u2019 in ulcerative colitis study",
    "summary": "While tulisokibart succeeded in Phase 3 testing, analysts questioned the drug\u2019s effect size as well as its ability to compete with emerging and marketed medicines for inflammatory bowel disease.",
@@ -1862,6 +1997,21 @@
    "url": "https://finnhub.io/api/news?id=1c568f5395ef0c74489e87f2b6ea287dcd0a809caffa5012bf13e2197eed02f8",
    "source": "Yahoo",
    "published": "2026-12-15T16:22:24+00:00",
+   "tickers": [
+    "PFE"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "107b4e918280",
+   "headline": "Stocks Turn Lower as Fed Angst Pushes Bond Yields Higher",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) is down -0.51% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -1.00%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is up +0.31%. December E-mini S&P futures (ESZ26 ) are down -0.46%, and\u2026",
+   "url": "https://finnhub.io/api/news?id=07a6ae5dc976b6cd513d3452b724353e8051242dc8cede26a0ce1f90c0f19251",
+   "source": "Yahoo",
+   "published": "2026-12-15T16:19:47+00:00",
    "tickers": [
     "PFE"
    ],
@@ -2387,6 +2537,7 @@
    "published": "2026-12-15T15:08:00+00:00",
    "tickers": [
     "GILD",
+    "GSK",
     "MRK"
    ],
    "tag": "FDA",
@@ -2759,6 +2910,21 @@
    "tickers": [],
    "tag": "Health AI",
    "sectors": []
+  },
+  {
+   "id": "a313a7f0a91d",
+   "headline": "5 Boring Stocks to Buy for a Steady Income",
+   "summary": "The Dow Jones Industrial Average dropped by more than 1,500 points, or about 3.1%, on December 10, as sticky inflation, a hawkish Federal Reserve outlook and renewed worries about the artificial intelligence boom weighed on stocks. The\u2026",
+   "url": "https://finnhub.io/api/news?id=2df0ade3d867abb2919d8340ef819a89964d4d2a7e5edb347e69634129a97197",
+   "source": "Yahoo",
+   "published": "2026-12-15T14:11:47+00:00",
+   "tickers": [
+    "GSK"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "pharma"
+   ]
   },
   {
    "id": "3db3a4fa8bd8",
@@ -3405,6 +3571,21 @@
    "tag": "News",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "cc81bf974d73",
+   "headline": "Celldex Announces Appointment of Robert Mecca as Chief Financial Officer",
+   "summary": "HAMPTON, N.J., Dec. 15, 2026 (GLOBE NEWSWIRE) -- Celldex (NASDAQ:CLDX) today announced the appointment of Robert Mecca as Senior Vice President and Chief Financial Officer, effective January 4, 2027. Mr. Mecca is an accomplished global\u2026",
+   "url": "https://finnhub.io/api/news?id=4629d6d6ebf4f6b7dd82e2c794bedfbaa28919cdaa526dd7baa43312fd759453",
+   "source": "Yahoo",
+   "published": "2026-12-15T13:01:00+00:00",
+   "tickers": [
+    "CLDX"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
    ]
   },
   {
