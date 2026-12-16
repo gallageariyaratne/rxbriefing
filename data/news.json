@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-16T11:47:40.815750+00:00",
+ "updated": "2026-12-16T12:03:09.090527+00:00",
  "quotes": {
   "A": {
    "price": 175.58,
@@ -194,10 +194,6 @@
    "price": 1043.31,
    "change_pct": -1.09
   },
-  "MDT": {
-   "price": 94.28,
-   "change_pct": 0.99
-  },
   "MEDP": {
    "price": 603.3,
    "change_pct": -0.87
@@ -321,6 +317,10 @@
   "VRTX": {
    "price": 519.85,
    "change_pct": -1.82
+  },
+  "WAT": {
+   "price": 460.6,
+   "change_pct": 0.13
   }
  },
  "tickers": {
@@ -937,6 +937,51 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "e2ad163dd91c",
+   "headline": "STAT+: GSK, hungry for data to fuel AI models of the immune system, strikes deal with Onyx Bio",
+   "summary": "GSK has signed a data license deal with Onyx Bio that gives it access to data on the immune responses of healthy people and autoimmune patients",
+   "url": "https://www.statnews.com/2026/12/16/gsk-onyx-bio-ai-immune-data-deal/?utm_campaign=rss",
+   "source": "STAT",
+   "published": "2026-12-16T12:00:00+00:00",
+   "tickers": [
+    "GSK"
+   ],
+   "tag": "Health AI",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "9f704dd31aea",
+   "headline": "TYLENOL\u00ae with Naproxen Hits Shelves Nationwide, Bringing Potent, Opioid-Free Pain Relief to Millions of Americans",
+   "summary": "New campaign, SHUT PAIN UP\u2122, brings to life the insight that persistent pain is like a noise you can't escape TYLENOL\u00ae with Naproxen is now available both online and in-store at Walgreens, Walmart, CVS and Amazon with additional major\u2026",
+   "url": "https://www.prnewswire.com/news-releases/tylenol-with-naproxen-hits-shelves-nationwide-bringing-potent-opioid-free-pain-relief-to-millions-of-americans-302968595.html",
+   "source": "PR Newswire",
+   "published": "2026-12-16T11:45:00+00:00",
+   "tickers": [
+    "CVS"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
+   "id": "b17651a8ccb5",
+   "headline": "European Commission approves Lilly's Foundayo (orforglipron), the first non-peptide, once-daily GLP-1 pill for weight management and type 2 diabetes in adults",
+   "summary": "Adults taking orforglipron lost an average of 12.4 kg (27.3 lbs) on the highest dose among those who stayed on treatment, and 11.3 kg (24.9 lbs) regardless of trial completion, in the ATTAIN-1 clinical trial at 72 weeks1,2,3 In the\u2026",
+   "url": "https://www.prnewswire.com/news-releases/european-commission-approves-lillys-foundayo-orforglipron-the-first-non-peptide-once-daily-glp-1-pill-for-weight-management-and-type-2-diabetes-in-adults-302968518.html",
+   "source": "PR Newswire",
+   "published": "2026-12-16T11:45:00+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "pharma"
+   ]
+  },
   {
    "id": "d5d75e9c9e09",
    "headline": "Opinion: Pennsylvania is at the center of the measles outbreak. Here\u2019s how we\u2019re fighting it",
