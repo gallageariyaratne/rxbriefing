@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-16T01:32:39.785739+00:00",
+ "updated": "2026-12-16T01:47:35.049399+00:00",
  "quotes": {
   "A": {
    "price": 175.58,
@@ -57,10 +57,6 @@
   "BRKR": {
    "price": 54.83,
    "change_pct": 3.01
-  },
-  "BSX": {
-   "price": 45.65,
-   "change_pct": 1.08
   },
   "CAH": {
    "price": 263.89,
@@ -261,6 +257,10 @@
   "RXRX": {
    "price": 2.69,
    "change_pct": -2.89
+  },
+  "SMMT": {
+   "price": 22.6,
+   "change_pct": -1.74
   },
   "SOPH": {
    "price": 6.38,
@@ -937,6 +937,17 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "02e32591bfa6",
+   "headline": "Insurers set for a 'neutral' 2027 outlook as cost management efforts take effect: Fitch Ratings",
+   "summary": "Fitch Ratings has assigned insurers a \"neutral\" outlook for 2027, with rising medical costs set to carry forward as the primary pressure point for the industry.",
+   "url": "https://www.fiercehealthcare.com/payers/insurers-set-neutral-2027-outlook-cost-management-efforts-take-effect-fitch-ratings",
+   "source": "Fierce Healthcare",
+   "published": "2026-12-16T01:45:20.475659+00:00",
+   "tickers": [],
+   "tag": "News",
+   "sectors": []
+  },
   {
    "id": "f1393d979ee0",
    "headline": "Nidra\u2122 Therapy Gains Additional Clinical Recognition for Treatment of Restless Legs Syndrome",
@@ -1732,7 +1743,8 @@
    "published": "2026-12-15T18:32:03+00:00",
    "tickers": [
     "LLY",
-    "PFE"
+    "PFE",
+    "SMMT"
    ],
    "tag": "Earnings",
    "sectors": [
