@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-16T02:32:37.525342+00:00",
+ "updated": "2026-12-16T02:47:47.895497+00:00",
  "quotes": {
   "A": {
    "price": 175.58,
@@ -270,6 +270,10 @@
    "price": 2.69,
    "change_pct": -2.89
   },
+  "SDGR": {
+   "price": 22.67,
+   "change_pct": 0.09
+  },
   "SMMT": {
    "price": 22.6,
    "change_pct": -1.74
@@ -289,6 +293,10 @@
   "SYK": {
    "price": 293.49,
    "change_pct": 0.19
+  },
+  "TDOC": {
+   "price": 7.78,
+   "change_pct": 3.32
   },
   "THC": {
    "price": 282.75,
@@ -313,14 +321,6 @@
   "UNH": {
    "price": 337.76,
    "change_pct": -0.61
-  },
-  "UTHR": {
-   "price": 549.83,
-   "change_pct": -3.53
-  },
-  "VEEV": {
-   "price": 262.99,
-   "change_pct": -0.83
   }
  },
  "tickers": {
@@ -949,6 +949,36 @@
    "sectors": []
   },
   {
+   "id": "c141dad166f8",
+   "headline": "High-Deductible Medigap Plan G Comes With a $3,050 Deductible in 2027. Here\u2019s How Much SPHD It Takes to Cover It",
+   "summary": "High-deductible Medigap Plan G has a $3,050 deductible in 2027. Here's how much SPHD it takes for a year of monthly checks to cover it.",
+   "url": "https://finnhub.io/api/news?id=8093c2797696c96a3f9ca3f0825178db0472dd59c42da20fc2e01e2221352d31",
+   "source": "Yahoo",
+   "published": "2026-12-16T01:33:15+00:00",
+   "tickers": [
+    "PFE"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "ef541929d600",
+   "headline": "UnitedHealth Group Incorporated Announces 2026 Projections and 2027 Outlook",
+   "summary": "",
+   "url": "https://finnhub.io/api/news?id=e62b97a2507312ccae4f8ca88782cb5957557f55ad02ae71f0a56c0edc3043bf",
+   "source": "Fintel",
+   "published": "2026-12-16T01:30:20+00:00",
+   "tickers": [
+    "UNH"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
    "id": "fa61c1dd306e",
    "headline": "How Investors May Respond To SI-BONE (SIBN) Adding Ray Baker To Its Board",
    "summary": "SI-BONE recently appointed Ray Baker, M.D., a spine and pain medicine leader with executive roles at Boston Scientific and Relievant Medsystems, to its board and compensation committee, effective 3 December 2026. Dr. Baker\u2019s mix of\u2026",
@@ -976,6 +1006,36 @@
    "tag": "News",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "8c34f246fb20",
+   "headline": "Incyte (INCY) Could Be 13% Undervalued As INCA033989 Data Lifts Pipeline Hopes",
+   "summary": "Incyte stock reacts to new INCA033989 data Incyte (INCY) is back in focus after fresh Phase 1 results for its antibody INCA033989 in myelofibrosis and related CALR driven diseases, supported by Breakthrough Therapy designation and plans\u2026",
+   "url": "https://finnhub.io/api/news?id=a0b142ac35e169786dc88413327c882f2403df315a5c489f612f1026e7640ec9",
+   "source": "Yahoo",
+   "published": "2026-12-16T01:11:15+00:00",
+   "tickers": [
+    "INCY"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
+   "id": "0e3811c62746",
+   "headline": "Teladoc Health, Inc. Enters Into Repurchase Transactions for 1.25% Convertible Senior Notes Due 2027",
+   "summary": "",
+   "url": "https://finnhub.io/api/news?id=60d6f67307a1a1e74f1b6c5e9dd245ff14c74fd75f8066974baa19d7e7c7e9b1",
+   "source": "Fintel",
+   "published": "2026-12-16T00:59:42+00:00",
+   "tickers": [
+    "TDOC"
+   ],
+   "tag": "Financing",
+   "sectors": [
+    "healthit"
    ]
   },
   {
@@ -1019,6 +1079,21 @@
     "NVS"
    ],
    "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "eee6f665a7b0",
+   "headline": "Pfizer Targets 2027 ELREXFIO Label Expansion After Two Phase 3 Trial Wins",
+   "summary": "Pfizer (NYSE:PFE) plans to submit results from two late-stage trials of its multiple myeloma treatment ELREXFIO to global regulators, targeting a potential U.S. label expansion in 2027 for use after earlier relapses. The company said the\u2026",
+   "url": "https://finnhub.io/api/news?id=7c5dfd398dbba3b6f5b3a8431963656a3e85b3d2d378a231ff5401d24777539f",
+   "source": "Yahoo",
+   "published": "2026-12-16T00:12:06+00:00",
+   "tickers": [
+    "PFE"
+   ],
+   "tag": "Clinical",
    "sectors": [
     "pharma"
    ]
@@ -1722,7 +1797,8 @@
    "source": "Yahoo",
    "published": "2026-12-15T19:15:00+00:00",
    "tickers": [
-    "CRSP"
+    "CRSP",
+    "SDGR"
    ],
    "tag": "News",
    "sectors": [
@@ -2593,7 +2669,8 @@
    "source": "Yahoo",
    "published": "2026-12-15T16:02:00+00:00",
    "tickers": [
-    "HIMS"
+    "HIMS",
+    "TDOC"
    ],
    "tag": "Health AI",
    "sectors": [
