@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-17T10:02:52.051221+00:00",
+ "updated": "2026-12-17T10:17:39.335962+00:00",
  "quotes": {
   "A": {
    "price": 183.41,
@@ -198,6 +198,10 @@
    "price": 339.3,
    "change_pct": -6.39
   },
+  "LFST": {
+   "price": 14.82,
+   "change_pct": 0.82
+  },
   "LLY": {
    "price": 1331.11,
    "change_pct": -1.21
@@ -317,10 +321,6 @@
   "TXG": {
    "price": 71.67,
    "change_pct": 17.47
-  },
-  "UNH": {
-   "price": 338.88,
-   "change_pct": 0.33
   }
  },
  "tickers": {
@@ -938,6 +938,21 @@
  },
  "stories": [
   {
+   "id": "0057446ee9e7",
+   "headline": "LifeStance Health (NASDAQ:LFST): A Minervini Trend Template and High-Growth Momentum Test Case",
+   "summary": "LifeStance Health (LFST) nears a Minervini Trend Template setup with strong relative strength and high-growth momentum, but entry risk remains.",
+   "url": "https://finnhub.io/api/news?id=1c978eac147add3712c2f708b700b29c13bf089270d7c790a1a527b0c9bc6b0e",
+   "source": "ChartMill",
+   "published": "2026-12-17T09:50:58+00:00",
+   "tickers": [
+    "LFST"
+   ],
+   "tag": "News",
+   "sectors": [
+    "healthit"
+   ]
+  },
+  {
    "id": "55277ae29a6f",
    "headline": "Opinion: Family medicine is a lifestyle specialty. Why don\u2019t medical schools see it that way?",
    "summary": "When it comes to family medicine, \u201cmedical schools have a messaging problem.\u201d",
@@ -1174,7 +1189,8 @@
    "published": "2026-12-17T01:55:04+00:00",
    "tickers": [
     "A",
-    "EXEL"
+    "EXEL",
+    "GH"
    ],
    "tag": "Earnings",
    "sectors": [
@@ -38860,36 +38876,6 @@
    "tag": "Analyst",
    "sectors": [
     "healthit"
-   ]
-  },
-  {
-   "id": "facfb7485de5",
-   "headline": "Ultragenyx Pharmaceutical Inc. (RARE) Presents at Piper Sandler 38th Annual Healthcare Conference Transcript",
-   "summary": "Ultragenyx Pharmaceutical Inc. (RARE) Piper Sandler 38th Annual Healthcare Conference December 3, 2026 10:30 AM ESTCompany ParticipantsEric Crombez - Chief...",
-   "url": "https://finnhub.io/api/news?id=b4df0fee1ce3de3a3b8bd8ba29463de0af441192b88b792b7aa0455fd38285c7",
-   "source": "SeekingAlpha",
-   "published": "2026-12-07T10:15:16+00:00",
-   "tickers": [
-    "RARE"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "722abc22fc1f",
-   "headline": "Align Technology (NASDAQ:ALGN): A Decent Value Stock With Strong Fundamentals",
-   "summary": "Align Technology screens as decent value: low P/E, no debt and strong profitability, though slowing growth and margin trends warrant watching.",
-   "url": "https://finnhub.io/api/news?id=a4d3532a95a0938fde48bd1a8b57a085d47b9e578ca6d61f2337f5e84b1b3cbd",
-   "source": "ChartMill",
-   "published": "2026-12-07T10:01:33+00:00",
-   "tickers": [
-    "ALGN"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
    ]
   }
  ]
