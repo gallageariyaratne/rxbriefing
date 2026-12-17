@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-17T05:02:46.864409+00:00",
+ "updated": "2026-12-17T05:17:30.494282+00:00",
  "quotes": {
   "A": {
    "price": 183.41,
@@ -202,10 +202,6 @@
    "price": 16.7,
    "change_pct": 6.17
   },
-  "LFST": {
-   "price": 14.82,
-   "change_pct": 0.82
-  },
   "LLY": {
    "price": 1331.11,
    "change_pct": -1.21
@@ -321,6 +317,10 @@
   "TWST": {
    "price": 115.91,
    "change_pct": 14.38
+  },
+  "TXG": {
+   "price": 71.67,
+   "change_pct": 17.47
   }
  },
  "tickers": {
@@ -1054,6 +1054,21 @@
     "NVS"
    ],
    "tag": "Earnings",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "fea93d89c8ca",
+   "headline": "December Undervalued Winners With Yield Up To 7.9% While Even Overvalued Have Yields Near 6%",
+   "summary": "Rose\u00e2\u0080\u0099s Income Portfolio pairs 52-week prices with historic yields, citing VICI at 7.84% and elevated valuations for KO and AMGN.",
+   "url": "https://finnhub.io/api/news?id=b356a5bb488a3ea75eeadb80ccc99b9cef9619da3c1466f632a70553d3ee14f5",
+   "source": "SeekingAlpha",
+   "published": "2026-12-16T23:36:52+00:00",
+   "tickers": [
+    "ABBV"
+   ],
+   "tag": "News",
    "sectors": [
     "pharma"
    ]
@@ -39269,17 +39284,6 @@
    "sectors": [
     "medtech"
    ]
-  },
-  {
-   "id": "c5cb206e42c3",
-   "headline": "The hidden cost of fragmentation in pharma manufacturing",
-   "summary": "Pharmaceutical manufacturers are investing heavily in new technologies, more efficient processes and increasingly sophisticated capabilities. Yet some of the biggest barriers to progress have little to do with the capabilities of\u2026",
-   "url": "https://www.fiercepharma.com/sponsored/hidden-cost-fragmentation-pharma-manufacturing",
-   "source": "Fierce Pharma",
-   "published": "2026-12-07T05:15:20.317999+00:00",
-   "tickers": [],
-   "tag": "News",
-   "sectors": []
   }
  ]
 }
