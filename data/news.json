@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-17T02:32:36.777086+00:00",
+ "updated": "2026-12-17T02:47:49.415215+00:00",
  "quotes": {
   "A": {
    "price": 183.41,
@@ -17,6 +17,10 @@
   "ABT": {
    "price": 104.79,
    "change_pct": 1.3
+  },
+  "ALHC": {
+   "price": 6.54,
+   "change_pct": 0.93
   },
   "ARGX": {
    "price": 1132.99,
@@ -41,6 +45,10 @@
   "BDX": {
    "price": 207.59,
    "change_pct": 1.78
+  },
+  "BEAM": {
+   "price": 26.93,
+   "change_pct": -3.99
   },
   "BIIB": {
    "price": 298.86,
@@ -306,21 +314,13 @@
    "price": 698.45,
    "change_pct": 5.4
   },
+  "TWST": {
+   "price": 115.91,
+   "change_pct": 14.38
+  },
   "TXG": {
    "price": 71.67,
    "change_pct": 17.47
-  },
-  "UNH": {
-   "price": 338.88,
-   "change_pct": 0.33
-  },
-  "VRTX": {
-   "price": 516.94,
-   "change_pct": -0.56
-  },
-  "ZBH": {
-   "price": 104.15,
-   "change_pct": -0.5
   }
  },
  "tickers": {
@@ -945,7 +945,8 @@
    "source": "Yahoo",
    "published": "2026-12-17T01:55:04+00:00",
    "tickers": [
-    "A"
+    "A",
+    "EXEL"
    ],
    "tag": "Earnings",
    "sectors": [
@@ -1107,6 +1108,21 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "14153e6cb271",
+   "headline": "Editas Medicine Announces Beam Therapeutics\u2019 Exercise of Cas9 Patent Option",
+   "summary": "Beam exercises $30 million option to license certain Cas9 patent rights for development and commercialization Option exercise fee reinforces strategic value of Editas\u2019 CRISPR/Cas9 intellectual property and further supports cash runway\u2026",
+   "url": "https://finnhub.io/api/news?id=53f366ac1792497b2d340592a505c319d0b71e8cedce7dfc8aeaa8123f588ff9",
+   "source": "Yahoo",
+   "published": "2026-12-16T22:14:00+00:00",
+   "tickers": [
+    "BEAM"
+   ],
+   "tag": "Legal",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -1494,6 +1510,7 @@
    "published": "2026-12-16T19:25:40+00:00",
    "tickers": [
     "BRKR",
+    "TWST",
     "TXG"
    ],
    "tag": "News",
@@ -2111,6 +2128,21 @@
    "sectors": []
   },
   {
+   "id": "c098a690d475",
+   "headline": "Privia Health (PRVA) is an Incredible Growth Stock: 3 Reasons Why",
+   "summary": "Privia Health (PRVA) is well positioned to outperform the market, as it exhibits above-average growth in financials.",
+   "url": "https://finnhub.io/api/news?id=1376ac492513bb3be0b4c855e7f72dea7ec5f099577b4228fdd2e8b434611060",
+   "source": "Yahoo",
+   "published": "2026-12-16T16:45:02+00:00",
+   "tickers": [
+    "PRVA"
+   ],
+   "tag": "Analyst",
+   "sectors": [
+    "healthit"
+   ]
+  },
+  {
    "id": "28033d35d2ad",
    "headline": "UnitedHealth's comeback faces a costly new challenge",
    "summary": "Morgan Stanley sees room for further upside, but stubborn medical costs and shrinking Medicare benefits could complicate UnitedHealth\u2019s recovery.",
@@ -2562,6 +2594,7 @@
    "source": "Yahoo",
    "published": "2026-12-16T15:39:00+00:00",
    "tickers": [
+    "GSK",
     "MRNA",
     "SNY"
    ],
@@ -3099,6 +3132,21 @@
    "tag": "News",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "0e3b608947cb",
+   "headline": "The Soda, the Toothpaste and the Nicotine Pouch: $90,000 Across These 3 European Consumer Giants Pays More Than $2,800 a Year",
+   "summary": "One European tobacco giant carries most of the income in this trio, yet its cash flow dropped sharply last year while fewer people smoke every year. Is that payout safe enough for a retirement plan built on dividends alone?",
+   "url": "https://finnhub.io/api/news?id=ae225d597ecdf4903f006d872fc4ad73f76d8b3735013eb31da72135eec9708a",
+   "source": "Yahoo",
+   "published": "2026-12-16T14:31:54+00:00",
+   "tickers": [
+    "GSK"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -3691,6 +3739,21 @@
     "CVS"
    ],
    "tag": "Earnings",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
+   "id": "9b117809fe02",
+   "headline": "Alignment Healthcare to Present at the 2027 J.P. Morgan Healthcare Conference",
+   "summary": "ORANGE, Calif., Dec. 16, 2026 (GLOBE NEWSWIRE) -- Alignment Healthcare, Inc. (NASDAQ: ALHC), today announced that it will present at the 2027 J.P. Morgan Healthcare Conference in San Francisco, California on Tuesday, Jan. 12, at 5:15 p.m.\u2026",
+   "url": "https://finnhub.io/api/news?id=ca5d7862f9475b1780dae8d18900c4893234678703136fc739ec39d7669b346c",
+   "source": "Yahoo",
+   "published": "2026-12-16T13:00:00+00:00",
+   "tickers": [
+    "ALHC"
+   ],
+   "tag": "News",
    "sectors": [
     "payers"
    ]
