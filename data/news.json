@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-17T11:17:37.826117+00:00",
+ "updated": "2026-12-17T11:32:38.798429+00:00",
  "quotes": {
   "A": {
    "price": 183.41,
@@ -33,6 +33,10 @@
   "ARWR": {
    "price": 46.33,
    "change_pct": 2.39
+  },
+  "ASND": {
+   "price": 266.07,
+   "change_pct": 0.4
   },
   "AXSM": {
    "price": 135.61,
@@ -317,10 +321,6 @@
   "VRTX": {
    "price": 516.94,
    "change_pct": -0.56
-  },
-  "ZBH": {
-   "price": 104.15,
-   "change_pct": -0.5
   }
  },
  "tickers": {
@@ -937,6 +937,21 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "0876beaf733e",
+   "headline": "Ascendis Pharma (NASDAQ:ASND) Offers Strong Growth and a High-Quality Technical Setup",
+   "summary": "Ascendis Pharma (ASND) shows strong growth and technical strength with a constructive pullback setup, though valuation and market risks warrant caution.",
+   "url": "https://finnhub.io/api/news?id=27b1f6c29702b88db3b1c054d87e7298bec48c54ad8c6ac4fefc5fa6b69d1f9a",
+   "source": "ChartMill",
+   "published": "2026-12-17T10:40:52+00:00",
+   "tickers": [
+    "ASND"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
   {
    "id": "0057446ee9e7",
    "headline": "LifeStance Health (NASDAQ:LFST): A Minervini Trend Template and High-Growth Momentum Test Case",
@@ -38557,98 +38572,6 @@
    "tag": "Analyst",
    "sectors": [
     "medtech"
-   ]
-  },
-  {
-   "id": "f294a5f43c60",
-   "headline": "$1000 Invested In AstraZeneca 10 Years Ago Would Be Worth This Much Today",
-   "summary": "AstraZeneca (NYSE:AZN) has outperformed the market over the past 10 years by 1.11% on an annualized basis producing an average annual return of 13.35%. Currently, AstraZeneca has a market capitalization of $293.33",
-   "url": "https://finnhub.io/api/news?id=08088565cc9426cc61a9ca1a41439cb872679178babd8cb4890ed497a8f5e369",
-   "source": "Benzinga",
-   "published": "2026-12-07T11:30:42+00:00",
-   "tickers": [
-    "AZN"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "dc03f2179866",
-   "headline": "Lilly's retatrutide is the first therapy to deliver superior weight loss vs. Zepbound (tirzepatide) in head-to-head Phase 3 trial",
-   "summary": "In TRIUMPH-5, participants with obesity and without type 2 diabetes lost an average of 77.4 lbs (28.9%) with retatrutide vs. 62.2 lbs (23.5%) with Zepbound at 80 weeks Participants with obesity and type 2 diabetes lost an average of 59.1\u2026",
-   "url": "https://www.prnewswire.com/news-releases/lillys-retatrutide-is-the-first-therapy-to-deliver-superior-weight-loss-vs-zepbound-tirzepatide-in-head-to-head-phase-3-trial-302958333.html",
-   "source": "PR Newswire",
-   "published": "2026-12-07T11:30:00+00:00",
-   "tickers": [
-    "LLY"
-   ],
-   "tag": "GLP-1",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "32be65db8c72",
-   "headline": "Lilly's retatrutide is the first therapy to deliver superior weight loss vs. Zepbound (tirzepatide) in head-to-head Phase 3 trial",
-   "summary": "Eli Lilly and Company (NYSE: LLY), the maker of Zepbound (tirzepatide) and Foundayo (orforglipron), today announced positive topline results from TRIUMPH-5, a head-to-head Phase 3 trial comparing retatrutide, an investigational GIP, GLP-1\u2026",
-   "url": "https://finnhub.io/api/news?id=dfbfa273f57cf5950e48767b401e4f933a025f025cf25174721e5524f2f807ed",
-   "source": "Yahoo",
-   "published": "2026-12-07T11:30:00+00:00",
-   "tickers": [
-    "LLY"
-   ],
-   "tag": "GLP-1",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "b286e2c4689d",
-   "headline": "Novo Nordisk to Launch Oral Wegovy in Denmark and Sweden in December",
-   "summary": "Novo Nordisk (NYSE:NVO) announced on Monday that it will launch the oral version of its obesity treatment Wegovy in Denmark on 21 December, as the pharmaceutical company accelerates the international rollout of its once-daily semaglutide\u2026",
-   "url": "https://finnhub.io/api/news?id=cad2ad60671ef9f680ac7467088a56813bcd59e940d791e911c6508f0b1916aa",
-   "source": "Yahoo",
-   "published": "2026-12-07T11:26:51+00:00",
-   "tickers": [
-    "LLY",
-    "NVO"
-   ],
-   "tag": "GLP-1",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "effabccdc1cf",
-   "headline": "CRL Vs TMO: Which Stock Is The Better Buy?",
-   "summary": "If you want to own a share of what drug companies spend developing new medicines, Charles River Laboratories International and Thermo Fisher Scientific are two ways to do it. Charles River is the narrower bet, since most of its business\u2026",
-   "url": "https://finnhub.io/api/news?id=6ff6004fa7ffb48f16a4deaa0310c4b2b72b8b25a07565b66ad71ffd4e188dc1",
-   "source": "Yahoo",
-   "published": "2026-12-07T11:22:45+00:00",
-   "tickers": [
-    "CRL",
-    "TMO"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "c0192e12b512",
-   "headline": "'Sanofi races to reinvent itself \u2014 and win back investor confidence \u2014 as patent cliff looms; In an interview, the company\u2019s new R&D chief says the acquisition of Insmed was only a start' - STAT News",
-   "summary": "statnews.com/2026/12/07/sanofi-research-development-chief-paulo-fontoura-interview",
-   "url": "https://finnhub.io/api/news?id=99243b00186fab39d71654e5d05128c4736d101a47db41e51773d6000532eeac",
-   "source": "Benzinga",
-   "published": "2026-12-07T11:16:44+00:00",
-   "tickers": [
-    "SNY"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
