@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-17T22:32:33.493085+00:00",
+ "updated": "2026-12-17T22:47:33.999909+00:00",
  "quotes": {
   "A": {
    "price": 185.19,
@@ -217,6 +217,10 @@
   "REGN": {
    "price": 1023.72,
    "change_pct": 0.12
+  },
+  "ROIV": {
+   "price": 42.3,
+   "change_pct": -0.42
   },
   "SNY": {
    "price": 51.72,
@@ -949,7 +953,8 @@
    "source": "Yahoo",
    "published": "2026-12-17T21:16:41+00:00",
    "tickers": [
-    "DXCM"
+    "DXCM",
+    "ROIV"
    ],
    "tag": "News",
    "sectors": [
@@ -969,6 +974,21 @@
    "tag": "News",
    "sectors": [
     "tools"
+   ]
+  },
+  {
+   "id": "f81aec12d824",
+   "headline": "GE HealthCare (GEHC) Stock May Be Undervalued After A 10 Year Care Alliance",
+   "summary": "GE HealthCare Technologies has slipped in recent weeks, with the stock easing back while investors digest what its earnings profile really justifies. With the shares now trading around the mid US$70s, the question is how well that price\u2026",
+   "url": "https://finnhub.io/api/news?id=44625d94b772719392588336194f453b19311a8ca87f5e3f232862f36d45f80d",
+   "source": "Yahoo",
+   "published": "2026-12-17T21:09:10+00:00",
+   "tickers": [
+    "GEHC"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "medtech"
    ]
   },
   {
@@ -996,6 +1016,36 @@
    "tickers": [],
    "tag": "Policy",
    "sectors": []
+  },
+  {
+   "id": "f8222a62ae4f",
+   "headline": "Iambic Therapeutics Soars 30% on AI-Designed Cancer Drug Filing: CEO Sees a \u201cHoly Grail\u201d Profile",
+   "summary": "Key TakeawaysIambic Therapeutics jumped 30% after filing to start human trials of IAM-C1, its third AI-designed drug candidate, and earning a $4 million Takeda milestone. In preclinical tests, IAM-C1 beat Pfizer\u2019s Ibrance on tumors that\u2026",
+   "url": "https://finnhub.io/api/news?id=e1bccff915f2c4c9297155f9c10112f25880fb7d8bab7ca9b260befbd6d7ef33",
+   "source": "Yahoo",
+   "published": "2026-12-17T20:14:07+00:00",
+   "tickers": [
+    "PFE"
+   ],
+   "tag": "Health AI",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "a10a02205bc8",
+   "headline": "How AI Imaging Partnerships Will Impact GE HealthCare Technologies (GEHC) Investors",
+   "summary": "GE HealthCare Technologies recently backed Elucid\u2019s upsized US$80 million Series D round, deepened a 10 year Care Alliance with Tufts Medicine, and continued rolling out cleared AI imaging tools such as AIR Recon DL and Sonic DL. The mix\u2026",
+   "url": "https://finnhub.io/api/news?id=2525bbe34043e737fd2966ba5724505e3ab44bdcbac2b65394b14d0015a288a5",
+   "source": "Yahoo",
+   "published": "2026-12-17T20:08:48+00:00",
+   "tickers": [
+    "GEHC"
+   ],
+   "tag": "Financing",
+   "sectors": [
+    "medtech"
+   ]
   },
   {
    "id": "9a443199f7fe",
