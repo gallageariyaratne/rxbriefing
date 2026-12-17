@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-17T06:32:47.664061+00:00",
+ "updated": "2026-12-17T06:47:49.400080+00:00",
  "quotes": {
   "A": {
    "price": 183.41,
@@ -21,6 +21,10 @@
   "ALHC": {
    "price": 6.54,
    "change_pct": 0.93
+  },
+  "AMGN": {
+   "price": 466.91,
+   "change_pct": 0.61
   },
   "ARGX": {
    "price": 1132.99,
@@ -317,10 +321,6 @@
   "TWST": {
    "price": 115.91,
    "change_pct": 14.38
-  },
-  "TXG": {
-   "price": 71.67,
-   "change_pct": 17.47
   }
  },
  "tickers": {
@@ -938,6 +938,51 @@
  },
  "stories": [
   {
+   "id": "69c54d6b29b7",
+   "headline": "Is UnitedHealth Group (UNH) Undervalued As A Judge Dismisses Its Medicare Overpayment Case?",
+   "summary": "UnitedHealth Group (UNH) has moved back into the spotlight after a federal judge dismissed a long running US government lawsuit over alleged Medicare Advantage overpayments, closing a multibillion dollar legal overhang for the insurer.\u2026",
+   "url": "https://finnhub.io/api/news?id=322cf8c9a94badff2b9a7e4d7af7c6b0b563455e6660945a58cf3af05da7b535",
+   "source": "Yahoo",
+   "published": "2026-12-17T05:10:41+00:00",
+   "tickers": [
+    "UNH"
+   ],
+   "tag": "Legal",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
+   "id": "eab938b97779",
+   "headline": "Does Russell 1000 Inclusion Change The Bull Case For Glaukos Stock?",
+   "summary": "Glaukos Corporation was added to several larger Russell benchmarks in December 2026, including the Russell 1000, Russell Midcap, and related growth and dynamic indexes, while being removed from the Russell 2000 suite. This shift moves\u2026",
+   "url": "https://finnhub.io/api/news?id=169036188ef1a586bb56035d964348df78cf6446b56277331e5e25f9a556d1f3",
+   "source": "Yahoo",
+   "published": "2026-12-17T05:09:57+00:00",
+   "tickers": [
+    "GKOS"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
+   "id": "f63213b810f0",
+   "headline": "Glaukos (GKOS) Joins Russell 1000, Is The Stock Fully Priced?",
+   "summary": "Glaukos (GKOS) is being reshuffled across Russell indices, exiting several Russell 2000 benchmarks while entering Russell 1000 and Midcap indices. This represents a broad reclassification that can influence institutional flows and trading\u2026",
+   "url": "https://finnhub.io/api/news?id=0f2d7498229f78db8b65363f368b8e0d76104316950551f62498057af04b8eb0",
+   "source": "Yahoo",
+   "published": "2026-12-17T04:23:35+00:00",
+   "tickers": [
+    "GKOS"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
    "id": "2402b88ada6f",
    "headline": "Glaukos (GKOS) Stock Looks Fully Priced After Its 487% Run",
    "summary": "Glaukos has delivered a powerful run in recent years, and the share price now embeds a lot of optimism about the future of its eye-care franchise. The live question for anyone looking at the stock today is whether that optimism is\u2026",
@@ -1067,12 +1112,28 @@
    "published": "2026-12-16T23:36:52+00:00",
    "tickers": [
     "ABBV",
+    "AMGN",
     "BMY",
     "MRK"
    ],
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "59ed00a10374",
+   "headline": "Intuitive Surgical: The Multiple Took The Hit But Not The Business",
+   "summary": "",
+   "url": "https://finnhub.io/api/news?id=1e39e43a93913fe6ca7ac2848c905e2aab296d0d9052c3784588f0cdbe4a1b0d",
+   "source": "SeekingAlpha",
+   "published": "2026-12-16T23:31:55+00:00",
+   "tickers": [
+    "ISRG"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
    ]
   },
   {
