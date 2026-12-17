@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-17T00:47:26.755630+00:00",
+ "updated": "2026-12-17T01:02:37.257239+00:00",
  "quotes": {
   "A": {
    "price": 183.41,
@@ -65,6 +65,10 @@
   "COR": {
    "price": 349.42,
    "change_pct": -1.04
+  },
+  "CRSP": {
+   "price": 39.05,
+   "change_pct": -0.89
   },
   "CVS": {
    "price": 76.74,
@@ -145,6 +149,10 @@
   "IONS": {
    "price": 27.3,
    "change_pct": 1.0
+  },
+  "IRTC": {
+   "price": 116,
+   "change_pct": 1.84
   },
   "ISRG": {
    "price": 407.17,
@@ -241,10 +249,6 @@
   "SYK": {
    "price": 291.2,
    "change_pct": -0.78
-  },
-  "TDOC": {
-   "price": 8.19,
-   "change_pct": 5.27
   },
   "TEM": {
    "price": 58.37,
@@ -963,6 +967,36 @@
    ]
   },
   {
+   "id": "ea8398cb6053",
+   "headline": "Merck (MRK) Stock Declines While Market Improves: Some Information for Investors",
+   "summary": "In the most recent trading session, Merck (MRK) closed at $134.4, indicating a -1.13% shift from the previous trading day.",
+   "url": "https://finnhub.io/api/news?id=6ae116acffa65033d8d65eb94d4e792ffbe17c1117a79df6f079b420ac4e33c6",
+   "source": "Yahoo",
+   "published": "2026-12-16T21:45:05+00:00",
+   "tickers": [
+    "MRK"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "f51a4921b99c",
+   "headline": "Eli Lilly (LLY) Stock Declines While Market Improves: Some Information for Investors",
+   "summary": "Eli Lilly (LLY) closed the most recent trading day at $1, moving 1.59% from the previous trading session.",
+   "url": "https://finnhub.io/api/news?id=4a99fc10509b8f22c4518db4fce4d48eea375a6fd0a9c7136bc8915bb3020897",
+   "source": "Yahoo",
+   "published": "2026-12-16T21:45:04+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "88da704d3355",
    "headline": "October's tight margins, bad debt burden threaten hospitals' cash reserves",
    "summary": "Culprits of weak operating margins reported in October\u2014higher expenses on the non-labor side, eroding payer mix and the rising burden of bad debt and charity care services hospitals are shouldering due to policy changes\u2014have been a\u2026",
@@ -1136,6 +1170,21 @@
    "tickers": [],
    "tag": "News",
    "sectors": []
+  },
+  {
+   "id": "7b03fd693dba",
+   "headline": "Does IRHYTHM HLDGS (IRTC) Have the Potential to Rally 31.86% as Wall Street Analysts Expect?",
+   "summary": "The mean of analysts' price targets for IRHYTHM HLDGS (IRTC) points to a 31.9% upside in the stock. While this highly sought-after metric has not proven reasonably effective, strong agreement among analysts in raising earnings estimates\u2026",
+   "url": "https://finnhub.io/api/news?id=c28d10e9e258acb1943d4fa8cc54c93c4cc6f4329c6371b30e05dcf81de9aa7f",
+   "source": "Yahoo",
+   "published": "2026-12-16T19:47:07+00:00",
+   "tickers": [
+    "IRTC"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "medtech"
+   ]
   },
   {
    "id": "009d82eb016f",
@@ -1975,6 +2024,21 @@
    "sectors": []
   },
   {
+   "id": "e3bc21b33cf1",
+   "headline": "IRHYTHM HLDGS (IRTC) Upgraded to Buy: Here's Why",
+   "summary": "IRHYTHM HLDGS (IRTC) might move higher on growing optimism about its earnings prospects, which is reflected by its upgrade to a Zacks Rank #2 (Buy).",
+   "url": "https://finnhub.io/api/news?id=6f96af49fdf2dd701caa1a5c01f5b1c52efff23a4e494e061c0d4b10dd4b63b0",
+   "source": "Yahoo",
+   "published": "2026-12-16T16:00:06+00:00",
+   "tickers": [
+    "IRTC"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
    "id": "f2ee2cfe2f60",
    "headline": "Drug Device Combination Products Market Forecast to Grow from $265.17 Billion (2026) to $415.22 Billion by 2031, Profiling Abbott, Medtronic, Novo Nordisk & 24 Other Key Players",
    "summary": "Injectable drug delivery devices led the market in 2025, while Asia Pacific is expected to record the fastest growth as self-administration of complex therapies gains ground.Dublin, Dec. 16, 2026 (GLOBE NEWSWIRE) -- \"Drug Device\u2026",
@@ -2045,7 +2109,8 @@
    "source": "Yahoo",
    "published": "2026-12-16T15:39:00+00:00",
    "tickers": [
-    "MRNA"
+    "MRNA",
+    "SNY"
    ],
    "tag": "News",
    "sectors": [
@@ -3068,6 +3133,7 @@
    "source": "Yahoo",
    "published": "2026-12-16T13:00:39+00:00",
    "tickers": [
+    "CRSP",
     "REGN",
     "VRTX"
    ],
