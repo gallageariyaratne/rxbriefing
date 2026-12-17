@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-17T00:08:40.617171+00:00",
+ "updated": "2026-12-17T00:17:43.872131+00:00",
  "quotes": {
   "ABBV": {
    "price": 284.5,
@@ -93,6 +93,10 @@
   "GEHC": {
    "price": 77.18,
    "change_pct": 1.66
+  },
+  "GH": {
+   "price": 175.28,
+   "change_pct": 4.83
   },
   "GILD": {
    "price": 155.24,
@@ -915,7 +919,8 @@
    "source": "Yahoo",
    "published": "2026-12-16T21:52:59+00:00",
    "tickers": [
-    "EXEL"
+    "EXEL",
+    "GH"
    ],
    "tag": "Earnings",
    "sectors": [
@@ -2036,6 +2041,7 @@
    "source": "Yahoo",
    "published": "2026-12-16T15:35:00+00:00",
    "tickers": [
+    "GH",
     "ILMN"
    ],
    "tag": "News",
@@ -38631,36 +38637,6 @@
    "published": "2026-12-07T01:14:09+00:00",
    "tickers": [
     "EXEL"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "65b33d0ecca6",
-   "headline": "Ionis Pharmaceuticals Tackles TRYNGOLZA Prescription Hurdle, Eyes 2027 Trial Results",
-   "summary": "Ionis Pharmaceuticals (NASDAQ:IONS) is working to expand prescribing and insurance coverage for TRYNGOLZA following its launch for severe hypertriglyceridemia, while preparing for a pivotal Angelman syndrome trial readout in the second\u2026",
-   "url": "https://finnhub.io/api/news?id=ce9c2c2288f9aee92900428661df4d05e8ff0b021d00151a4766c61c32f919ba",
-   "source": "Yahoo",
-   "published": "2026-12-07T00:12:09+00:00",
-   "tickers": [
-    "IONS"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "c543c71aa7cb",
-   "headline": "Prime Medicine: Paying For Hope Before The Liver Data",
-   "summary": "",
-   "url": "https://finnhub.io/api/news?id=b7d5f27700a19e1a676110484aa84b31526093ba9521d7f756b3174a1ba46f07",
-   "source": "SeekingAlpha",
-   "published": "2026-12-07T00:07:36+00:00",
-   "tickers": [
-    "BEAM"
    ],
    "tag": "News",
    "sectors": [
