@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-17T02:17:50.059676+00:00",
+ "updated": "2026-12-17T02:32:36.777086+00:00",
  "quotes": {
   "A": {
    "price": 183.41,
@@ -142,6 +142,10 @@
    "price": 425.89,
    "change_pct": 2.12
   },
+  "IART": {
+   "price": 13.31,
+   "change_pct": 2.7
+  },
   "ICLR": {
    "price": 209.78,
    "change_pct": 6.34
@@ -254,6 +258,10 @@
    "price": 61.36,
    "change_pct": 1.22
   },
+  "QGEN": {
+   "price": 48.37,
+   "change_pct": -0.53
+  },
   "RARE": {
    "price": 18.56,
    "change_pct": -2.32
@@ -313,10 +321,6 @@
   "ZBH": {
    "price": 104.15,
    "change_pct": -0.5
-  },
-  "ZTS": {
-   "price": 76.37,
-   "change_pct": -1.61
   }
  },
  "tickers": {
@@ -934,6 +938,36 @@
  },
  "stories": [
   {
+   "id": "ff4920767c4d",
+   "headline": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
+   "summary": "AI stocks fueled a market bounce with Micron earnings and Commerce Secretary Lutnick's testimony ahead. F5 Networks, 10X Genomics led new buys.",
+   "url": "https://finnhub.io/api/news?id=f0b663bbfbd68fb6479356b8b23cf0f435b5903b1ef60517c6ccd9b3f9298697",
+   "source": "Yahoo",
+   "published": "2026-12-17T01:55:04+00:00",
+   "tickers": [
+    "A"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "tools"
+   ]
+  },
+  {
+   "id": "3114af5ac70c",
+   "headline": "What Does Novartis (SWX:NOVN) FDA Approval In Severe Sj\u00f6gren's Mean?",
+   "summary": "Novartis (SWX:NOVN) received US FDA approval for Khondaya (ianalumab) as a treatment for adults with severe Sj\u00f6gren's disease. Khondaya is now the only FDA approved targeted therapy specifically indicated for severe Sj\u00f6gren's, addressing\u2026",
+   "url": "https://finnhub.io/api/news?id=f102c557ac576e07614a80cfc407552d8f5b9e255903cfa8e42ed75e68ce75b3",
+   "source": "Yahoo",
+   "published": "2026-12-17T00:18:36+00:00",
+   "tickers": [
+    "NVS"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "4decab2caa97",
    "headline": "Absci (ABSI) Stock Could Be Pricey As Hair Loss Trial News Lands",
    "summary": "Absci has seen its share price move sharply in recent years. After a fresh bout of volatility, the key issue for investors is whether the current market value lines up with what its balance sheet supports. With book value under the\u2026",
@@ -964,6 +998,21 @@
    ]
   },
   {
+   "id": "c7c73a3f1804",
+   "headline": "Norwegian Air Shuttle (OB:NAS) Traffic Improves, Is The Stock Fully Valued?",
+   "summary": "Traffic improvement puts Norwegian Air Shuttle stock in focus Norwegian Air Shuttle (OB:NAS) just released November 2026 traffic figures, with year over year gains in passengers, revenue passenger kilometers and load factor, putting fresh\u2026",
+   "url": "https://finnhub.io/api/news?id=8dc9821053c7e5bb3e9734d5a17dcf879e5d2f16eade38d4ae4646e46b02e79e",
+   "source": "Yahoo",
+   "published": "2026-12-17T00:15:59+00:00",
+   "tickers": [
+    "NVS"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "c502300bd79e",
    "headline": "Why Axsome Therapeutics Slumped by 9% Today",
    "summary": "The company's chief commercial officer is stepping down.",
@@ -976,6 +1025,21 @@
    "tag": "News",
    "sectors": [
     "biotech"
+   ]
+  },
+  {
+   "id": "8021fc3a4b16",
+   "headline": "SCHWEIZER Expects Revenue and Profit to be at the Upper end of Its 2026 Annual Forecast and Provides an Initial Outlook for 2027",
+   "summary": "Revenue and adjusted EBITDA expected to be at the upper end of the previous forecast ranges Order book rises to over EUR 300 million Very positive business outlook for 2027 SCHRAMBERG, GERMANY - December 16, 2026 (NEWMEDIAWIRE) - Based on\u2026",
+   "url": "https://finnhub.io/api/news?id=f428f47381c7dbd39e58ca7263bed27cd1ea9a6623478f7862b6cfc159a117d6",
+   "source": "Yahoo",
+   "published": "2026-12-16T23:45:44+00:00",
+   "tickers": [
+    "NVS"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -1188,6 +1252,7 @@
    "published": "2026-12-16T20:57:00+00:00",
    "tickers": [
     "AZN",
+    "NVS",
     "PFE"
    ],
    "tag": "News",
@@ -1248,6 +1313,7 @@
    "source": "Yahoo",
    "published": "2026-12-16T20:43:00+00:00",
    "tickers": [
+    "QGEN",
     "TMO"
    ],
    "tag": "Earnings",
@@ -1567,6 +1633,21 @@
    "tickers": [
     "JNJ",
     "REGN"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "7887e2b2d7b1",
+   "headline": "Vector at CES 2027: Open Ecosystem Approach in Action",
+   "summary": "NOVI, Mich. and LAS VEGAS, Dec. 16, 2026 (GLOBE NEWSWIRE) -- At CES 2027, taking place January 6\u20139, Vector will showcase how its open ecosystem approach advances the development of next-generation software-defined systems. Together with\u2026",
+   "url": "https://finnhub.io/api/news?id=c0e800d7953e6bb372a0c421469e841bad9ba58e6d22e303250c88f6b6291382",
+   "source": "Yahoo",
+   "published": "2026-12-16T18:55:00+00:00",
+   "tickers": [
+    "NVS"
    ],
    "tag": "News",
    "sectors": [
@@ -2397,6 +2478,21 @@
    ]
   },
   {
+   "id": "1e888288ceae",
+   "headline": "Novartis Wins FDA Nod for Khondaya for Autoimmune Condition",
+   "summary": "NVS Khondaya wins FDA approval for severe Sj??gren???s disease, opening a new growth opportunity as pipeline setbacks persist.",
+   "url": "https://finnhub.io/api/news?id=a5fec8f8a412a27700fb4a28de1b89f09887f70645242b5102c5ea527b9a98cf",
+   "source": "Yahoo",
+   "published": "2026-12-16T15:49:00+00:00",
+   "tickers": [
+    "NVS"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "1c4bfaa064a7",
    "headline": "This Vanguard Bond ETF Yields Over 4.5% but Its Total Return Is Just 1.18% This Year",
    "summary": "A bond fund that pays monthly can beat a blue-chip dividend stock on safety, yet one tax rule and one payout that never stays put can flip the verdict for retirees. Which income stream actually keeps more of your money?",
@@ -2531,6 +2627,7 @@
    "published": "2026-12-16T15:26:00+00:00",
    "tickers": [
     "GEHC",
+    "IART",
     "PODD"
    ],
    "tag": "Policy",
@@ -2618,6 +2715,21 @@
    ]
   },
   {
+   "id": "3454d452c721",
+   "headline": "Palantir, Chevron upgraded: Wall Street's top analyst calls",
+   "summary": "Palantir, Chevron upgraded: Wall Street's top analyst calls",
+   "url": "https://finnhub.io/api/news?id=c2a6fba140873409e3a6d36bf473847ba984473d3641a25461bdc2f68fa1d183",
+   "source": "Yahoo",
+   "published": "2026-12-16T15:19:35+00:00",
+   "tickers": [
+    "ICLR"
+   ],
+   "tag": "Analyst",
+   "sectors": [
+    "tools"
+   ]
+  },
+  {
    "id": "f369e05894e8",
    "headline": "IDBS launches Polar Co-Scientist with built-in AI to help scientists unlock the value of connected knowledge",
    "summary": "WOKING, England, Dec. 16, 2026 /PRNewswire/ -- IDBS, a Danaher company and leading provider of trusted cloud software for biopharma, today announces the launch of IDBS Polar Co-Scientist, an AI co-scientist that gives biopharma scientists\u2026",
@@ -2658,7 +2770,8 @@
    "published": "2026-12-16T15:13:00+00:00",
    "tickers": [
     "ABSI",
-    "ARWR"
+    "ARWR",
+    "NVS"
    ],
    "tag": "FDA",
    "sectors": [
@@ -2784,7 +2897,8 @@
    "tickers": [
     "AZN",
     "JNJ",
-    "LLY"
+    "LLY",
+    "NVS"
    ],
    "tag": "Earnings",
    "sectors": [
@@ -3085,6 +3199,7 @@
    "source": "Yahoo",
    "published": "2026-12-16T14:07:00+00:00",
    "tickers": [
+    "QGEN",
     "TMO"
    ],
    "tag": "Health AI",
@@ -3394,6 +3509,21 @@
    "tag": "News",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "a30d75a8d9e0",
+   "headline": "Novartis lands Sj\u00f6gren\u2019s first-to-market advantage on Khondaya approval",
+   "summary": "While Khondaya may hold the first-mover advantage, some analysts are concerned about the implications of its restriction to the severe Sj\u00f6gren's population.",
+   "url": "https://finnhub.io/api/news?id=366f8bbe3bc0de902646834bdc4196a74be4e4ea1b7976cd837212cd8bb22ebe",
+   "source": "Yahoo",
+   "published": "2026-12-16T13:21:33+00:00",
+   "tickers": [
+    "NVS"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -3744,6 +3874,21 @@
    "tag": "News",
    "sectors": [
     "biotech"
+   ]
+  },
+  {
+   "id": "c6b9d3a9c69f",
+   "headline": "CalciMedica Announces Appointment of Dr. Mike Exton to Board of Directors",
+   "summary": "Dr. Exton is Chief Executive Officer of Lexicon Pharmaceuticals and previously led global cardiovascular and metabolic therapeutic areas at Novartis Dr. Exton brings experience in cardiovascular and metabolic drug discovery, development\u2026",
+   "url": "https://finnhub.io/api/news?id=ce98fc841fc3b6c9b72ec88bd77a7448b477c4db085b3b5713f82fd0ad5387e1",
+   "source": "Yahoo",
+   "published": "2026-12-16T12:00:00+00:00",
+   "tickers": [
+    "NVS"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -4364,6 +4509,21 @@
    "tag": "Clinical",
    "sectors": [
     "healthai"
+   ]
+  },
+  {
+   "id": "4fcbc71f8011",
+   "headline": "KN Energies will provide services at the Barcarena LNG terminal in Brazil",
+   "summary": "International energy terminal operator AB KN Energies (hereinafter \u2013 the Company, through its group company operating in Brazil, has signed a 10-year agreement with Brazilian company CELBA (Centrais El\u00e9tricas Barcarena S.A.), part of\u2026",
+   "url": "https://finnhub.io/api/news?id=c7b2d49e401cfe3f16e88f68dc5ba409f3f50e0fedd158cd5e61735328342ebf",
+   "source": "Yahoo",
+   "published": "2026-12-16T07:04:00+00:00",
+   "tickers": [
+    "NVS"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
    ]
   },
   {
