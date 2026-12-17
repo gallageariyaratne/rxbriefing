@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-17T22:17:33.038640+00:00",
+ "updated": "2026-12-17T22:32:33.493085+00:00",
  "quotes": {
   "A": {
    "price": 185.19,
@@ -193,6 +193,10 @@
   "NTRA": {
    "price": 324.29,
    "change_pct": -0.55
+  },
+  "NVO": {
+   "price": 40.21,
+   "change_pct": 1.51
   },
   "NVS": {
    "price": 149.7,
@@ -886,6 +890,32 @@
  },
  "stories": [
   {
+   "id": "27b7aa670d95",
+   "headline": "Coalition for Health AI shares AI cybersecurity playbooks for healthcare orgs",
+   "summary": "The playbooks aim to provide organizations with offensive and defensive guidance against AI cyberattacks.",
+   "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/coalition-health-ai-develops-ai-cybersecurity-playbooks-healthcare-orgs",
+   "source": "Fierce Healthcare",
+   "published": "2026-12-17T22:30:30.723070+00:00",
+   "tickers": [],
+   "tag": "Health AI",
+   "sectors": []
+  },
+  {
+   "id": "5a65f26e6538",
+   "headline": "STAT+: FDA approves next-generation weight loss treatment from Novo Nordisk",
+   "summary": "A next-generation weight loss treatment from Novo Nordisk received FDA approval, making it the first approved obesity drug to target the amylin hormone.",
+   "url": "https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway/?utm_campaign=rss",
+   "source": "STAT",
+   "published": "2026-12-17T22:22:42+00:00",
+   "tickers": [
+    "NVO"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "ddc7af313524",
    "headline": "STAT+: Trump administration will restrict 340B eligibility for clinics serving people with STDs and tuberculosis",
    "summary": "The Trump administration is tightening eligibility for a federal drug discount program after finding some clinics serving people with STD and tuberculosis \u201cmisused\u201d it.",
@@ -895,6 +925,21 @@
    "tickers": [],
    "tag": "Policy",
    "sectors": []
+  },
+  {
+   "id": "a94203bd93b8",
+   "headline": "Tenet Announces Results of Its 2026 Annual General Meeting of Shareholders",
+   "summary": "Toronto, Ontario--(Newsfile Corp. - December 17, 2026) - Tenet Fintech Group Inc. (CSE: PKK) (OTCQB: PKKFF) (FSE: P0T) (\"Tenet\" or the \"Company\"), an innovative analytics service provider, owner and operator of the Cubeler Business Hub,\u2026",
+   "url": "https://finnhub.io/api/news?id=504a278587ae896087a4cdc0b34a5986fc7e8ee68a1b3b2abee403163bd793f1",
+   "source": "Yahoo",
+   "published": "2026-12-17T21:49:00+00:00",
+   "tickers": [
+    "THC"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
+   ]
   },
   {
    "id": "99f0b863ea74",
@@ -909,6 +954,36 @@
    "tag": "News",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "7d8f73bf18c0",
+   "headline": "Agilent to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+   "summary": "SANTA CLARA, Calif., December 17, 2026--Agilent Technologies, Inc. (NYSE: A) today announced that CEO Padraig McDonnell and CFO Adam Elinoff will present at the 45th Annual J.P. Morgan Healthcare Conference at 8:15 a.m. to 8:55 a.m. PST\u2026",
+   "url": "https://finnhub.io/api/news?id=0fbd29ca8c7a04902659766cbe0180c7c3d842c8ad1d4d1f79656eff247b3115",
+   "source": "Yahoo",
+   "published": "2026-12-17T21:15:00+00:00",
+   "tickers": [
+    "A"
+   ],
+   "tag": "News",
+   "sectors": [
+    "tools"
+   ]
+  },
+  {
+   "id": "492ff3a10966",
+   "headline": "Home Depot or Johnson & Johnson: Only One Gets My Dividend Dollars for the Next 20 Years",
+   "summary": "Key TakeawaysHome Depot yields 2. 8% and Johnson & Johnson 2.",
+   "url": "https://finnhub.io/api/news?id=626b2a24f839ca999d65f06a4abd874412d9043be5f06d1648d0e344a0d2ce19",
+   "source": "Yahoo",
+   "published": "2026-12-17T20:21:13+00:00",
+   "tickers": [
+    "JNJ"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -38664,47 +38739,6 @@
    "published": "2026-12-07T23:00:00+00:00",
    "tickers": [
     "CVS"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "d591f0bdb8c4",
-   "headline": "Epic opens the door to third-party AI agents as competition over clinical workflows grows",
-   "summary": "Epic is expanding its AI interoperability strategy with bidirectional connectors that will allow outside AI agents to access clinical data while enabling Epic's own AI tools to work across third-party applications.",
-   "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/epic-opens-door-third-party-ai-agents-competition-over-clinical-workflows",
-   "source": "Fierce Healthcare",
-   "published": "2026-12-07T22:30:24.539921+00:00",
-   "tickers": [],
-   "tag": "Health AI",
-   "sectors": []
-  },
-  {
-   "id": "fa1553eb6316",
-   "headline": "Claude Stock Portfolio: Top 5 Stock Picks and Performance Six Months Later",
-   "summary": "Asking a chatbot what to buy has stopped being a novelty. In a survey of United States retail investors published this year by Investing.com, 62% said they already use AI tools to help make investment decisions. The sample came from the\u2026",
-   "url": "https://finnhub.io/api/news?id=0c5e7e57296bcd2e306cfd1f486b9564e901dac2f313e121b5c05b14434a2ca6",
-   "source": "Yahoo",
-   "published": "2026-12-07T22:18:40+00:00",
-   "tickers": [
-    "LLY"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "6ae10a4e4ab3",
-   "headline": "The Case for One Medical Record per Patient",
-   "summary": "At the WSJ Leadership Institute CEO Council Summit, DaVita CEO Javier Rodriguez, Bayer U.S. President Sebastian Guth and CommonSpirit Health President and CEO Wright Lassiter III explain what happens when medical records don\u2019t follow\u2026",
-   "url": "https://finnhub.io/api/news?id=bab6470d28b2b76816dd943a85b9b33e9c5c17cb21ca292f2a14bce4c3054fab",
-   "source": "Yahoo",
-   "published": "2026-12-07T22:17:00+00:00",
-   "tickers": [
-    "DVA"
    ],
    "tag": "News",
    "sectors": [
