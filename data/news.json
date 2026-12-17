@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-17T22:02:44.146641+00:00",
+ "updated": "2026-12-17T22:17:33.038640+00:00",
  "quotes": {
   "A": {
    "price": 185.19,
@@ -46,10 +46,6 @@
    "price": 207.3,
    "change_pct": -0.14
   },
-  "BEAM": {
-   "price": 28.62,
-   "change_pct": 6.28
-  },
   "BMY": {
    "price": 53.93,
    "change_pct": 0.88
@@ -77,6 +73,10 @@
   "DHR": {
    "price": 234.16,
    "change_pct": 1.26
+  },
+  "DXCM": {
+   "price": 79.5,
+   "change_pct": 2.09
   },
   "ELV": {
    "price": 366.95,
@@ -895,6 +895,21 @@
    "tickers": [],
    "tag": "Policy",
    "sectors": []
+  },
+  {
+   "id": "99f0b863ea74",
+   "headline": "For Friday: Triple Witching Volume, Anthropic Joins Nasdaq-100",
+   "summary": "The S&P 500 and the Nasdaq 100 will rebalance after the close on Friday.",
+   "url": "https://finnhub.io/api/news?id=efb4efb887d5c1eb926953b620f23c531ec5a3c2174fd26f1caaef42ffa829af",
+   "source": "Yahoo",
+   "published": "2026-12-17T21:16:41+00:00",
+   "tickers": [
+    "DXCM"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
+   ]
   },
   {
    "id": "ee599799f96f",
@@ -38694,21 +38709,6 @@
    "tag": "News",
    "sectors": [
     "payers"
-   ]
-  },
-  {
-   "id": "7e3061a4fd21",
-   "headline": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
-   "summary": "The Nasdaq nearly triggered a highly bearish market signal Monday as Tesla, Nvidia, Anthropic and CrowdStrike led big losers.",
-   "url": "https://finnhub.io/api/news?id=1ade0d1ff5a4dcb00b2d3114179c3cdcaddd658197cd66b313721c69f9e3a7b0",
-   "source": "Yahoo",
-   "published": "2026-12-07T22:02:38+00:00",
-   "tickers": [
-    "NBIX"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
    ]
   }
  ]
