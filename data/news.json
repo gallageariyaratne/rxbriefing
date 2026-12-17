@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-17T12:47:50.010363+00:00",
+ "updated": "2026-12-17T13:03:16.582570+00:00",
  "quotes": {
   "A": {
    "price": 183.41,
@@ -17,10 +17,6 @@
   "ABT": {
    "price": 104.79,
    "change_pct": 1.3
-  },
-  "ALHC": {
-   "price": 6.54,
-   "change_pct": 0.93
   },
   "AMGN": {
    "price": 466.91,
@@ -66,17 +62,9 @@
    "price": 45.71,
    "change_pct": 0.13
   },
-  "CAH": {
-   "price": 264.09,
-   "change_pct": 0.08
-  },
   "CLOV": {
    "price": 3.9,
    "change_pct": 4.28
-  },
-  "CRSP": {
-   "price": 39.05,
-   "change_pct": -0.89
   },
   "CVS": {
    "price": 76.74,
@@ -133,6 +121,10 @@
   "HIMS": {
    "price": 12.45,
    "change_pct": 3.41
+  },
+  "HSIC": {
+   "price": 84.08,
+   "change_pct": 0.56
   },
   "HUM": {
    "price": 425.89,
@@ -214,10 +206,6 @@
    "price": 160.06,
    "change_pct": -2.32
   },
-  "NTLA": {
-   "price": 9.18,
-   "change_pct": 0.99
-  },
   "NTRA": {
    "price": 326.09,
    "change_pct": 9.63
@@ -230,10 +218,6 @@
    "price": 148.38,
    "change_pct": -0.72
   },
-  "OSCR": {
-   "price": 24.06,
-   "change_pct": 5.62
-  },
   "PFE": {
    "price": 25.5,
    "change_pct": -4.1
@@ -245,6 +229,10 @@
   "PRVA": {
    "price": 26.96,
    "change_pct": 1.13
+  },
+  "PTCT": {
+   "price": 61.36,
+   "change_pct": 1.22
   },
   "QGEN": {
    "price": 48.37,
@@ -934,6 +922,21 @@
  },
  "stories": [
   {
+   "id": "3c5114526c10",
+   "headline": "PTC Therapeutics to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+   "summary": "WARREN, N.J., Dec. 17, 2026 /PRNewswire/ -- PTC Therapeutics, Inc. (NASDAQ: PTCT) today announced that CEO Matthew B. Klein, M.D., will present at the 45th Annual J.P. Morgan Healthcare Conference on Monday, Jan. 11, 2027, at 9 a.m. PST /\u2026",
+   "url": "https://www.prnewswire.com/news-releases/ptc-therapeutics-to-present-at-the-45th-annual-jp-morgan-healthcare-conference-302970108.html",
+   "source": "PR Newswire",
+   "published": "2026-12-17T13:00:00+00:00",
+   "tickers": [
+    "PTCT"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "5982cdc6852c",
    "headline": "Bristol Myers Squibb to Report Results for Fourth Quarter 2026 on February 2, 2027",
    "summary": "PRINCETON, N.J., December 17, 2026--Bristol Myers Squibb to Report Results for Fourth Quarter 2026 on February 2, 2027",
@@ -1026,6 +1029,53 @@
    ]
   },
   {
+   "id": "ff022b047f64",
+   "headline": "Merck and Moderna Announce Phase 2 INTerpath-005 Trial Evaluating Intismeran Autogene Plus KEYTRUDA\u00ae (pembrolizumab) in Patients With Radically Resected High-Risk Muscle-Invasive Urothelial Cancer Met Criteria to Support Clinical Program Expansion",
+   "summary": "RAHWAY, N.J. & CAMBRIDGE, Mass., December 17, 2026--Merck (NYSE: MRK), known as MSD outside of the United States and Canada, and Moderna, Inc. (NASDAQ: MRNA) today announced that the Phase 2 INTerpath-005 trial met the criteria for\u2026",
+   "url": "https://finnhub.io/api/news?id=1a10f5c5a19087b9f9ff155668116071e7e3f535179a691a5b890fbf3189c77b",
+   "source": "Yahoo",
+   "published": "2026-12-17T11:45:00+00:00",
+   "tickers": [
+    "MRK",
+    "MRNA"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "5f21a3c2d15c",
+   "headline": "Merck, Moderna Unveil New Cancer Vaccine Results \u2014 But Not In Kidney Cancer",
+   "summary": "Merck and Moderna said Thursday promising results in bladder cancer give them confidence to move their cancer vaccine forward.",
+   "url": "https://finnhub.io/api/news?id=78820e1a815766a30046cb5079ff8e76dacf3eef1bf55347a7e0e7880495f03e",
+   "source": "Yahoo",
+   "published": "2026-12-17T11:45:00+00:00",
+   "tickers": [
+    "MRK",
+    "MRNA"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "f4608dbfe2de",
+   "headline": "Why Moderna (MRNA) Is Back In The Spotlight",
+   "summary": "Moderna (MRNA) just caught fresh attention after its mRNA flu shot mFlusiva secured FDA approval in August 2026, while early trial data for its cancer vaccine added another catalyst for the stock. Recent price action shows how quickly\u2026",
+   "url": "https://finnhub.io/api/news?id=ecff23de436ee52ad4673990d5fe5a62ea72717fff70dcacecb41f31d53cd0db",
+   "source": "Yahoo",
+   "published": "2026-12-17T11:12:13+00:00",
+   "tickers": [
+    "MRNA"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "0876beaf733e",
    "headline": "Ascendis Pharma (NASDAQ:ASND) Offers Strong Growth and a High-Quality Technical Setup",
    "summary": "Ascendis Pharma (ASND) shows strong growth and technical strength with a constructive pullback setup, though valuation and market risks warrant caution.",
@@ -1038,6 +1088,21 @@
    "tag": "News",
    "sectors": [
     "biotech"
+   ]
+  },
+  {
+   "id": "fbbb762bdcb8",
+   "headline": "Can Henry Schein (HSIC) Stay Undervalued on Current Earnings?",
+   "summary": "Henry Schein has delivered a 14.6% share price gain over the past three years, and that kind of steady climb naturally raises a basic question for investors who care about valuation. Is the current price around US$84 per share still\u2026",
+   "url": "https://finnhub.io/api/news?id=dc4290158228cf19eafab50e56d7b32f33cbaeb788f8f73e88e342fb1141c920",
+   "source": "Yahoo",
+   "published": "2026-12-17T10:10:29+00:00",
+   "tickers": [
+    "HSIC"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "pharmacy"
    ]
   },
   {
@@ -38106,208 +38171,6 @@
    "tickers": [],
    "tag": "News",
    "sectors": []
-  },
-  {
-   "id": "79b405f8f336",
-   "headline": "Novo Nordisk A/S (NVO) is Attracting Investor Attention: Here is What You Should Know",
-   "summary": "Novo Nordisk (NVO) has received quite a bit of attention from Zacks.com users lately. Therefore, it is wise to be aware of the facts that can impact the stock's prospects.",
-   "url": "https://finnhub.io/api/news?id=45c1a5f219f7a942d8e333015da13e4a42776a83cc37acb9c042d6d3574ad247",
-   "source": "Yahoo",
-   "published": "2026-12-07T13:00:03+00:00",
-   "tickers": [
-    "NVO"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "b4fb273b49bb",
-   "headline": "Hims & Hers Health, Inc. (HIMS) Is a Trending Stock: Facts to Know Before Betting on It",
-   "summary": "Hims & Hers Health (HIMS) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
-   "url": "https://finnhub.io/api/news?id=77a508b793fa79ea0432ad443ba63393c93aae0ddd6d342f682d7110f09a6e78",
-   "source": "Yahoo",
-   "published": "2026-12-07T13:00:02+00:00",
-   "tickers": [
-    "HIMS"
-   ],
-   "tag": "News",
-   "sectors": [
-    "healthit"
-   ]
-  },
-  {
-   "id": "442202f0b81f",
-   "headline": "AbbVie Showcases Leadership in Hematology at ASH 2026 With New Data Across Its Next-Generation Blood Cancer Portfolio",
-   "summary": "New data across AbbVie's growing portfolio of multispecific T-cell engagers, including epcoritamab, etentamig and ABBV-2001 (ISB 2001), highlight the company's approach to advancing potential treatments across blood cancers NORTH CHICAGO,\u2026",
-   "url": "https://www.prnewswire.com/news-releases/abbvie-showcases-leadership-in-hematology-at-ash-2026-with-new-data-across-its-next-generation-blood-cancer-portfolio-302959116.html",
-   "source": "PR Newswire",
-   "published": "2026-12-07T13:00:00+00:00",
-   "tickers": [
-    "ABBV"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "f254d502865b",
-   "headline": "Halozyme Announces Global Collaboration and License Agreement with AbbVie to Develop Subcutaneous Formulations for Multiple Immunology Targets Using its ENHANZE\u00ae Technology",
-   "summary": "Agreement provides AbbVie the rights to develop and commercialize ENHANZE\u00ae-enabled therapies for multiple immunology targets as monotherapy or combination regimens SAN DIEGO, Dec. 7, 2026 /PRNewswire/ -- Halozyme Therapeutics, Inc.\u2026",
-   "url": "https://www.prnewswire.com/news-releases/halozyme-announces-global-collaboration-and-license-agreement-with-abbvie-to-develop-subcutaneous-formulations-for-multiple-immunology-targets-using-its-enhanze-technology-302958429.html",
-   "source": "PR Newswire",
-   "published": "2026-12-07T13:00:00+00:00",
-   "tickers": [
-    "ABBV",
-    "HALO"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech",
-    "pharma"
-   ]
-  },
-  {
-   "id": "b4dbd86970b8",
-   "headline": "AbbVie Showcases Leadership in Hematology at ASH 2026 With New Data Across Its Next-Generation Blood Cancer Portfolio",
-   "summary": "AbbVie (NYSE: ABBV) today announced new and updated research across its hematology portfolio to be presented at the 2026 American Society of Hematology (ASH) Congress, December 12-15, in New Orleans. The breadth of data reflects AbbVie's\u2026",
-   "url": "https://finnhub.io/api/news?id=f87f410d75a3ca60e0a5ad2ba06556598ef5df5485c7ce65e7ed4af1a9098a4c",
-   "source": "Yahoo",
-   "published": "2026-12-07T13:00:00+00:00",
-   "tickers": [
-    "ABBV"
-   ],
-   "tag": "Policy",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "e2641482a806",
-   "headline": "Halozyme Announces Global Collaboration and License Agreement with AbbVie to Develop Subcutaneous Formulations for Multiple Immunology Targets Using its ENHANZE\u00ae Technology",
-   "summary": "Halozyme Therapeutics, Inc. (Nasdaq: HALO) (\"Halozyme\" or the \"Company\") today announced that it has signed a global collaboration and license agreement with AbbVie. Under the agreement, AbbVie has licensed Halozyme's ENHANZE\u00ae drug\u2026",
-   "url": "https://finnhub.io/api/news?id=d3776de2fa751cf0580900d06ce46a65d869d930c743da1e3bd5397f52a8a34d",
-   "source": "Yahoo",
-   "published": "2026-12-07T13:00:00+00:00",
-   "tickers": [
-    "ABBV",
-    "HALO"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "926cfc56f412",
-   "headline": "Altimmune Appoints Jay Edelberg, M.D., Ph.D. to Board of Directors",
-   "summary": "Accomplished clinical and biopharmaceutical industry executive joins Board as Altimmune advances its strategy as a late-stage clinical companyMORRISTOWN, N.J., Dec. 07, 2026 (GLOBE NEWSWIRE) -- Altimmune, Inc. (Nasdaq: ALT), a\u2026",
-   "url": "https://finnhub.io/api/news?id=fab4bae02d45e5f0ee4f1d721b8cb3481a91bb131d54e8ef8e779fdeba3a3116",
-   "source": "Yahoo",
-   "published": "2026-12-07T13:00:00+00:00",
-   "tickers": [
-    "ALT"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "c8d4daaa3143",
-   "headline": "Top surgical robotics news in the second half of 2026",
-   "summary": "Medtronic and Johnson & Johnson began to roll out soft tissue systems, while Stryker entered the space with an investment in CMR Surgical. Catch up on all the developments in MedTech Dive\u2019s coverage roundup.",
-   "url": "https://www.medtechdive.com/news/top-surgical-robotics-news-in-the-second-half-of-2026/876506/",
-   "source": "MedTech Dive",
-   "published": "2026-12-07T13:00:00+00:00",
-   "tickers": [
-    "JNJ",
-    "MDT",
-    "SYK"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech",
-    "pharma"
-   ]
-  },
-  {
-   "id": "2a133d25cc64",
-   "headline": "Guardant Health Highlights Depth of Breast Cancer Research with 29 Abstracts at the 2026 San Antonio Breast Cancer Symposium",
-   "summary": "PALO ALTO, Calif., December 07, 2026--Guardant Health, Inc. (Nasdaq: GH), a leading precision oncology company, today announced that the company and its research collaborators will present 29 abstracts at the 2026 San Antonio Breast\u2026",
-   "url": "https://finnhub.io/api/news?id=8835f2d3d4d0d8143d279baff5c599d38ca6f589f682194bde2e45a79d21cc3b",
-   "source": "Yahoo",
-   "published": "2026-12-07T13:00:00+00:00",
-   "tickers": [
-    "GH"
-   ],
-   "tag": "News",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "b8db43b8e007",
-   "headline": "Omnicell Showcases Autonomous Medication Management Solutions at 2026 ASHP Midyear Clinical Meeting and Exhibition",
-   "summary": "FORT WORTH, Texas, December 07, 2026--Omnicell Showcases Autonomous Medication Management Solutions at 2026 ASHP Midyear Clinical Meeting and Exhibition",
-   "url": "https://finnhub.io/api/news?id=18855de7c15b67445ea7b874cf70829944554be72c2caa2142997cc22ad5061a",
-   "source": "Yahoo",
-   "published": "2026-12-07T13:00:00+00:00",
-   "tickers": [
-    "OMCL"
-   ],
-   "tag": "News",
-   "sectors": [
-    "healthit"
-   ]
-  },
-  {
-   "id": "f50afa4923e6",
-   "headline": "Denali Therapeutics Announces Positive Topline Results from Pivotal Phase 1/2 Study of Zafinofusp Alfa (DNL126) in Sanfilippo Syndrome Type A (MPS IIIA)",
-   "summary": "Study met its primary endpoint, with a greater than 90% mean reduction from baseline in cerebrospinal fluid heparan sulfate, a key central nervous system disease biomarker in individuals with MPS IIIASubstantial reductions were also\u2026",
-   "url": "https://finnhub.io/api/news?id=136d2db1c2eae2af4c7eeeb87df45da3f365002706f8a2eeb1c885137d155d9c",
-   "source": "Yahoo",
-   "published": "2026-12-07T13:00:00+00:00",
-   "tickers": [
-    "DNLI"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "553b4e1feec7",
-   "headline": "FDA revamps mRNA policies ahead of Moderna\u2019s cancer vaccine filing",
-   "summary": "The FDA\u2019s CBER is reviewing its safety frameworks and quality control standards to ensure it keeps pace with emerging technologies.",
-   "url": "https://finnhub.io/api/news?id=0592d0176456124cfb496a1f718ed2d7d234787b88ba0df5b220334f43567cbe",
-   "source": "Yahoo",
-   "published": "2026-12-07T12:53:54+00:00",
-   "tickers": [
-    "MRNA"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "9949866692a3",
-   "headline": "Here's How AGL's Stronger Cash Position Faces Medical Cost Headwinds",
-   "summary": "agilon health's stronger cash position and improved EBITDA face continued medical cost uncertainty.",
-   "url": "https://finnhub.io/api/news?id=5d52e4bb585536bdf7d7890259beb6bf2eb430e4e507a54f0fb6300b05f82c99",
-   "source": "Yahoo",
-   "published": "2026-12-07T12:50:00+00:00",
-   "tickers": [
-    "ALHC",
-    "CLOV"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
-   ]
   }
  ]
 }
