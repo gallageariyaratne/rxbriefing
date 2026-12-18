@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-18T22:47:39.386408+00:00",
+ "updated": "2026-12-18T23:17:28.820339+00:00",
  "quotes": {
   "A": {
    "price": 184.58,
@@ -69,6 +69,10 @@
   "CVS": {
    "price": 79.01,
    "change_pct": 0.95
+  },
+  "CYTK": {
+   "price": 50.38,
+   "change_pct": -1.49
   },
   "DGX": {
    "price": 271.81,
@@ -898,6 +902,32 @@
  },
  "stories": [
   {
+   "id": "fde2f3576aca",
+   "headline": "HHS says it saved Medicare $42B in FY2025 through program integrity efforts",
+   "summary": "The Trump administration has released new data looking at savings from its efforts to address fraud, waste and abuse.",
+   "url": "https://www.fiercehealthcare.com/regulatory/hhs-says-it-saved-medicare-42b-fy2025-through-program-integrity-efforts",
+   "source": "Fierce Healthcare",
+   "published": "2026-12-18T23:15:25.114662+00:00",
+   "tickers": [],
+   "tag": "Policy",
+   "sectors": []
+  },
+  {
+   "id": "c40d07bafd39",
+   "headline": "Weekly Rundown: Tufts Medicine, GE HealthCare announce 10-year partnership; Apple debuts AI-driven Health app",
+   "summary": "The latest news from GE Healthcare, Apple, WellTheory, Calm Health and more.",
+   "url": "https://www.fiercehealthcare.com/health-tech/weekly-rundown-tufts-medicine-ge-healthcare-announce-10-year-care-alliance-partnership",
+   "source": "Fierce Healthcare",
+   "published": "2026-12-18T23:15:25.112276+00:00",
+   "tickers": [
+    "GEHC"
+   ],
+   "tag": "Health AI",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
    "id": "f1e45a17fbea",
    "headline": "STAT+: Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare\u2019s Brian Thompson",
    "summary": "Luigi Mangione was sentenced to more than 35 years in prison for killing UnitedHealthcare CEO Brian Thompson.",
@@ -1008,6 +1038,21 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "2f5b4db85a46",
+   "headline": "Cytokinetics Announces Inducement Grants Under Nasdaq Listing Rule 5635(c)(4)",
+   "summary": "SOUTH SAN FRANCISCO, Calif., Dec. 18, 2026 (GLOBE NEWSWIRE) -- Cytokinetics, Incorporated (Nasdaq: CYTK) today announced that on December 15, 2026 it granted stock options to purchase an aggregate of 74,448 shares of common stock and\u2026",
+   "url": "https://finnhub.io/api/news?id=80eabe304fee114f2e6b7d82a1f1f2938b3b833c6adbf5b157995d2b1f3c0143",
+   "source": "Yahoo",
+   "published": "2026-12-18T21:00:00+00:00",
+   "tickers": [
+    "CYTK"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -38466,66 +38511,6 @@
    "tag": "News",
    "sectors": [
     "payers"
-   ]
-  },
-  {
-   "id": "1a0a8a791ec1",
-   "headline": "Gold Gets a Second Look Amid Crypto Jitters",
-   "summary": "In this weekly newsletter for financial advisors, we examine the diverging fortunes of gold and Bitcoin and review stories of interest for advisors.",
-   "url": "https://finnhub.io/api/news?id=d8b3348356bace6c153b486d6cebb44e79991c7833de791e4d18935fc6512a6e",
-   "source": "Yahoo",
-   "published": "2026-12-08T23:06:00+00:00",
-   "tickers": [
-    "BNTX"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "b288e73852f7",
-   "headline": "AMGEN ANNOUNCES 2027 FIRST QUARTER DIVIDEND",
-   "summary": "THOUSAND OAKS, Calif., Dec. 8, 2026 /PRNewswire/ -- Amgen (NASDAQ: AMGN) today announced that its Board of Directors declared a $2.64 per share dividend for the first quarter of 2027. The dividend will be paid on March 5, 2027, to all\u2026",
-   "url": "https://www.prnewswire.com/news-releases/amgen-announces-2027-first-quarter-dividend-302961155.html",
-   "source": "PR Newswire",
-   "published": "2026-12-08T23:00:00+00:00",
-   "tickers": [
-    "AMGN"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "262d8705479a",
-   "headline": "Dexcom Announces Expanded Access to Glucose Biosensing Across Asia Pacific at ATTD-Asia 2026",
-   "summary": "KYOTO, Japan, December 08, 2026--DexCom, Inc. (NASDAQ:DXCM), the global leader in glucose biosensing, today announced a series of product launches that will expand access to continuous glucose monitoring (CGM) across the Asia Pacific\u2026",
-   "url": "https://finnhub.io/api/news?id=4defc464484425ffc887f7ab6d8851fb5c331ca156b89210c04452febbaa7d36",
-   "source": "Yahoo",
-   "published": "2026-12-08T23:00:00+00:00",
-   "tickers": [
-    "DXCM"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "7b1caf112185",
-   "headline": "AMGEN ANNOUNCES 2027 FIRST QUARTER DIVIDEND",
-   "summary": "Amgen (NASDAQ: AMGN) today announced that its Board of Directors declared a $2.64 per share dividend for the first quarter of 2027. The dividend will be paid on March 5, 2027, to all stockholders of record as of the close of business on\u2026",
-   "url": "https://finnhub.io/api/news?id=2eee5329b28c02a81a6bd5896768d99c3ea4b79e01949f05fda5ecc35162e272",
-   "source": "Yahoo",
-   "published": "2026-12-08T23:00:00+00:00",
-   "tickers": [
-    "AMGN"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
