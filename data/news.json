@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-18T12:47:36.651844+00:00",
+ "updated": "2026-12-18T13:03:04.721491+00:00",
  "quotes": {
   "A": {
    "price": 185.19,
@@ -25,10 +25,6 @@
   "ALGN": {
    "price": 142.1,
    "change_pct": -0.22
-  },
-  "ALHC": {
-   "price": 7.04,
-   "change_pct": 7.65
   },
   "ALNY": {
    "price": 171.22,
@@ -81,6 +77,10 @@
   "DOCS": {
    "price": 28.7,
    "change_pct": 0.56
+  },
+  "DVA": {
+   "price": 162.87,
+   "change_pct": 4.77
   },
   "DXCM": {
    "price": 79.5,
@@ -217,10 +217,6 @@
   "PODD": {
    "price": 143.25,
    "change_pct": 3.12
-  },
-  "PTCT": {
-   "price": 61.49,
-   "change_pct": 0.21
   },
   "REGN": {
    "price": 1023.72,
@@ -933,6 +929,36 @@
    ]
   },
   {
+   "id": "055259b8e400",
+   "headline": "Market Chatter: Eli Lilly to Begin Foundayo Launch in Europe This Month",
+   "summary": "Eli Lilly (LLY) plans to begin launching its Foundayo obesity and diabetes pill across Europe this m",
+   "url": "https://finnhub.io/api/news?id=0d3375d8c2dc4b770472fb0397c277295536f34e4f7051807fa0cc5a4755499e",
+   "source": "Yahoo",
+   "published": "2026-12-18T11:47:34+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "tag": "GLP-1",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "29a819fd34e5",
+   "headline": "Social Buzz: Wallstreetbets Stocks Mostly Declining Premarket Friday; Micron Technology, Sandisk to Open Lower",
+   "summary": "The most-talked-about stocks in the Reddit subforum Wallstreetbets were mostly lower hours before Fr",
+   "url": "https://finnhub.io/api/news?id=45f036561e733abda9a37de19a004599996e2faae6b9e0033c7c8f58633cb012",
+   "source": "Yahoo",
+   "published": "2026-12-18T11:44:38+00:00",
+   "tickers": [
+    "MRNA"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "54e9cd82fa67",
    "headline": "31% Upside for Pfizer? Argus Thinks So, and Here\u2019s How",
    "summary": "Key TakeawaysArgus Research kept its Buy rating on Pfizer on Dec. 17 and cut its price target to $34 from $40, still 31% above that day\u2019s close.",
@@ -940,6 +966,7 @@
    "source": "Yahoo",
    "published": "2026-12-18T11:28:49+00:00",
    "tickers": [
+    "LLY",
     "PFE"
    ],
    "tag": "Analyst",
@@ -955,11 +982,27 @@
    "source": "Yahoo",
    "published": "2026-12-18T11:17:54+00:00",
    "tickers": [
-    "ABBV"
+    "ABBV",
+    "GILD"
    ],
    "tag": "Policy",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "a40948eee653",
+   "headline": "Can DaVita Stock Rise 30% From Here?",
+   "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+   "url": "https://finnhub.io/api/news?id=4ed1bea2831bb6453b54f3ac87f92fc72817dd60c09d40534652a8b37798438d",
+   "source": "Yahoo",
+   "published": "2026-12-18T11:13:38+00:00",
+   "tickers": [
+    "DVA"
+   ],
+   "tag": "Policy",
+   "sectors": [
+    "payers"
    ]
   },
   {
@@ -1005,6 +1048,21 @@
    "tag": "FDA",
    "sectors": [
     "tools"
+   ]
+  },
+  {
+   "id": "9c68722fa1a5",
+   "headline": "Stryker (SYK) Stock Could Trade At A Discount To Fair Value",
+   "summary": "Stryker has seen its share price drift lower over the past year, and the stock now trades around US$290.88, which naturally raises a question for investors about whether that level is still aligned with the cash the business is expected\u2026",
+   "url": "https://finnhub.io/api/news?id=8ad9ff1908f2b642e2e5c7c1f68f63fdf1a3cf6ae5df6aed7d4b9b0ee298da57",
+   "source": "Yahoo",
+   "published": "2026-12-18T11:08:20+00:00",
+   "tickers": [
+    "SYK"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
    ]
   },
   {
@@ -1323,6 +1381,22 @@
     "MRNA"
    ],
    "tag": "Clinical",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "4e9644ff236c",
+   "headline": "ImmunityBio Revenue Slip May Be Just A Bump In The Road Higher",
+   "summary": "The bull case for ImmunityBio: bladder cancer label could expand its patient pool two to four times; Q4 revenue tests its 28.9x trailing-sales multiple.",
+   "url": "https://finnhub.io/api/news?id=6333bc11188e4140d34b99a2eb905fb06f7d2f934e62fd591cac813b6b97cc33",
+   "source": "SeekingAlpha",
+   "published": "2026-12-18T06:48:55+00:00",
+   "tickers": [
+    "MRK",
+    "TGTX"
+   ],
+   "tag": "Earnings",
    "sectors": [
     "pharma"
    ]
@@ -38857,155 +38931,6 @@
    "sectors": [
     "pharma"
    ]
-  },
-  {
-   "id": "a06b44ea112f",
-   "headline": "Is Trending Stock Eli Lilly and Company (LLY) a Buy Now?",
-   "summary": "Recently, Zacks.com users have been paying close attention to Lilly (LLY). This makes it worthwhile to examine what the stock has in store.",
-   "url": "https://finnhub.io/api/news?id=35b51786241fcb2e6748d874a79573cbe03f6eab997cfdfeffa59dbb3b38db4d",
-   "source": "Yahoo",
-   "published": "2026-12-08T13:00:05+00:00",
-   "tickers": [
-    "LLY"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "6576d861cfa5",
-   "headline": "Vertex Pharmaceuticals Incorporated (VRTX) is Attracting Investor Attention: Here is What You Should Know",
-   "summary": "Vertex (VRTX) has received quite a bit of attention from Zacks.com users lately. Therefore, it is wise to be aware of the facts that can impact the stock's prospects.",
-   "url": "https://finnhub.io/api/news?id=21e2957f768938ba5856e24c90a78590d132c1ec73e7bffb0b2a0d5a24e496bb",
-   "source": "Yahoo",
-   "published": "2026-12-08T13:00:03+00:00",
-   "tickers": [
-    "VRTX"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "cbb86291f0db",
-   "headline": "Stryker declares a $0.92 per share quarterly dividend",
-   "summary": "Portage, Michigan, Dec. 08, 2026 (GLOBE NEWSWIRE) -- Stryker (NYSE:SYK) announced that its Board of Directors has declared a quarterly dividend of $0.92 per share, payable January 29, 2027, to shareholders of record at the close of\u2026",
-   "url": "https://finnhub.io/api/news?id=263d3eb669d74c961565ed1a6e125a10cd47de8c9c54ddfc92b655d892e0c294",
-   "source": "Yahoo",
-   "published": "2026-12-08T13:00:00+00:00",
-   "tickers": [
-    "SYK"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "df971b47f8d9",
-   "headline": "Chai Discovery Announces Partnership with Gilead to Bring AI-Enabled Drug Design Across its Research Portfolio",
-   "summary": "SAN FRANCISCO, December 08, 2026--Chai Discovery, the AI company building a computer-aided design suite for molecules, today announced a partnership with Gilead Sciences following a successful wet-lab evaluation of Chai's technology.",
-   "url": "https://finnhub.io/api/news?id=cfebfee2345fcea09ec2cad960671b5ded8a5c36325162a0786dc3eeafa4ecea",
-   "source": "Yahoo",
-   "published": "2026-12-08T13:00:00+00:00",
-   "tickers": [
-    "GILD"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "b073fd138136",
-   "headline": "Waters Announces FDA 510(k) Clearance for BD BACTEC Peds Plus/F Culture Vials on the BD BACTEC FXI Culture System",
-   "summary": "Waters Corporation (NYSE: WAT) today announced that the U.S. Food and Drug Administration (FDA) has granted 510(k) clearance for use of BD BACTEC Peds Plus/F Culture Vials on the BD BACTEC\u2122 FXI Culture System, expanding the system's\u2026",
-   "url": "https://finnhub.io/api/news?id=872a2a28035cf12905b1c7a82e0bcba532071a020a7ff728531e40ca401d28d8",
-   "source": "Yahoo",
-   "published": "2026-12-08T13:00:00+00:00",
-   "tickers": [
-    "WAT"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "8ae5673ca1bc",
-   "headline": "Quest Diagnostics Launches FDA-Authorized Automated Quantitative HBsAg Companion Diagnostic for Chronic Hepatitis B",
-   "summary": "The company is one of the first national laboratories to make the companion diagnostic available, with testing at its 2,000 patient service centers SECAUCUS, N.J., Dec. 8, 2026 /PRNewswire/ -- Quest Diagnostics (NYSE: DGX), a leading\u2026",
-   "url": "https://www.prnewswire.com/news-releases/quest-diagnostics-launches-fda-authorized-automated-quantitative-hbsag-companion-diagnostic-for-chronic-hepatitis-b-302959684.html",
-   "source": "PR Newswire",
-   "published": "2026-12-08T12:57:00+00:00",
-   "tickers": [
-    "DGX"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "70511f610b46",
-   "headline": "Quest Diagnostics Launches FDA-Authorized Automated Quantitative HBsAg Companion Diagnostic for Chronic Hepatitis B",
-   "summary": "Quest Diagnostics (NYSE: DGX), a leading provider of diagnostic information services, today announced the nationwide availability of the FDA-authorized Elecsys\u00ae HBsAg II quant II RxDx immunoassay from Roche. Quest is one of the first\u2026",
-   "url": "https://finnhub.io/api/news?id=874730345d175df9a60b526cc46b403c6c2bcfbb4b600cabbf6d2c83760fe73c",
-   "source": "Yahoo",
-   "published": "2026-12-08T12:57:00+00:00",
-   "tickers": [
-    "DGX"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "c80ca36e3af1",
-   "headline": "How Humana's Increased Reinsurance Use Is Improving Capital Efficiency",
-   "summary": "HUM is increasing reinsurance use to reduce capital requirements, lower funding costs and preserve borrowing capacity while managing medical cost pressures.",
-   "url": "https://finnhub.io/api/news?id=b92b7caedbede595784b90036aa28802a6373eba511881bb2ec0e41d5e44bd33",
-   "source": "Yahoo",
-   "published": "2026-12-08T12:55:00+00:00",
-   "tickers": [
-    "CVS",
-    "HUM",
-    "UNH"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "27cd1db88147",
-   "headline": "Merit Medical outlays $750m to acquire Boston\u2019s embolisation coils portfolio",
-   "summary": "The transaction is positioned to fill gaps in Merit\u2019s peripheral embolisation portfolio with the addition of Boston\u2019s detachable and pushable coil technologies.",
-   "url": "https://finnhub.io/api/news?id=19c8a2558f2b2e65e374e022a21dd9de7caa7fd6ed7671f9770e265e887e6f9b",
-   "source": "Yahoo",
-   "published": "2026-12-08T12:52:19+00:00",
-   "tickers": [
-    "BSX",
-    "PEN"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "445c7a4bb73e",
-   "headline": "How age can shape your reaction to the measles",
-   "summary": "Since the start of the year, there have been nearly 7,000 cases of measles \u2014 triple the number in 2025 \u2014 and at least 12 deaths. Learn more:",
-   "url": "https://www.statnews.com/2026/12/08/health-news-how-age-can-shape-your-reaction-to-measles/?utm_campaign=rss",
-   "source": "STAT",
-   "published": "2026-12-08T12:51:41+00:00",
-   "tickers": [],
-   "tag": "News",
-   "sectors": []
   }
  ]
 }
