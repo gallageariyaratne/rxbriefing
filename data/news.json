@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-18T02:17:35.471928+00:00",
+ "updated": "2026-12-18T02:32:32.688311+00:00",
  "quotes": {
   "A": {
    "price": 185.19,
@@ -41,6 +41,10 @@
   "ASND": {
    "price": 268.72,
    "change_pct": 1.0
+  },
+  "AXSM": {
+   "price": 141.06,
+   "change_pct": 4.02
   },
   "AZN": {
    "price": 175.7,
@@ -285,6 +289,10 @@
   "VEEV": {
    "price": 265.42,
    "change_pct": -0.35
+  },
+  "VKTX": {
+   "price": 39.84,
+   "change_pct": 1.76
   },
   "VRTX": {
    "price": 528.35,
@@ -1111,7 +1119,8 @@
    "tickers": [
     "AMGN",
     "LLY",
-    "NVO"
+    "NVO",
+    "VKTX"
    ],
    "tag": "M&A",
    "sectors": [
@@ -1202,6 +1211,21 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "54668e26cd00",
+   "headline": "Here's Why Viking Therapeutics, Inc. (VKTX) Gained But Lagged the Market Today",
+   "summary": "In the most recent trading session, Viking Therapeutics, Inc. (VKTX) closed at $39.84, indicating a +1.76% shift from the previous trading day.",
+   "url": "https://finnhub.io/api/news?id=4d35ce51012884bb1f505baf77ec3f1673714d25856207a82ed6690d7d201760",
+   "source": "Yahoo",
+   "published": "2026-12-17T21:45:05+00:00",
+   "tickers": [
+    "VKTX"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -1488,7 +1512,8 @@
    "published": "2026-12-17T20:14:07+00:00",
    "tickers": [
     "LLY",
-    "PFE"
+    "PFE",
+    "TAK"
    ],
    "tag": "Health AI",
    "sectors": [
@@ -1945,6 +1970,21 @@
    ]
   },
   {
+   "id": "bfdae848eb1d",
+   "headline": "Axsome Therapeutics' Recent Stock Slump Offers an Attractive Entry Point, RBC Says",
+   "summary": "Axsome Therapeutics' (AXSM) recent stock slump offers a lucrative entry point to participate in a fr",
+   "url": "https://finnhub.io/api/news?id=141cfea3cb74b8be7802eb07b063188ebdf4d8eeeee68d49ecbe5dc465bbe742",
+   "source": "Yahoo",
+   "published": "2026-12-17T17:19:45+00:00",
+   "tickers": [
+    "AXSM"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "252a8a374356",
    "headline": "Carolina Complete Health Partners with the Diaper Bank of North Carolina to Open New Distribution Hub in Raleigh",
    "summary": "RALEIGH, N.C., Dec. 17, 2026 /PRNewswire/ -- On Wednesday, Dec. 9, Carolina Complete Health, a subsidiary of Centene Corporation (NYSE: CNC) and the largest Medicaid plan in North Carolina, celebrated the opening of its Raleigh regional\u2026",
@@ -2189,6 +2229,21 @@
    "tickers": [],
    "tag": "News",
    "sectors": []
+  },
+  {
+   "id": "c8c95ba2f012",
+   "headline": "Iambic stock jumps after IND filing and Takeda milestone payment",
+   "summary": "Investing.com -- Iambic Therapeutics Inc. (NASDAQ:IAM) stock rose 24.2% on Thursday after the company filed an Investigational New Drug (IND) application with the U.S. Food and Drug Administration for IAM-C1, a selective dual inhibitor of\u2026",
+   "url": "https://finnhub.io/api/news?id=1188a9ff9dcffb3f79f453ef86d5312f5faa2d172a8d1ad80ca828a14ee0524c",
+   "source": "Yahoo",
+   "published": "2026-12-17T16:33:54+00:00",
+   "tickers": [
+    "TAK"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
   },
   {
    "id": "21c7b6a76d10",
@@ -2862,6 +2917,7 @@
    "source": "Yahoo",
    "published": "2026-12-17T14:57:00+00:00",
    "tickers": [
+    "AXSM",
     "JAZZ"
    ],
    "tag": "Clinical",
@@ -2908,6 +2964,7 @@
    "published": "2026-12-17T14:51:00+00:00",
    "tickers": [
     "ACAD",
+    "AXSM",
     "JAZZ"
    ],
    "tag": "News",
@@ -3810,6 +3867,21 @@
    "tag": "News",
    "sectors": [
     "tools"
+   ]
+  },
+  {
+   "id": "f203f0a64290",
+   "headline": "Iambic Achieves Second Preclinical Milestone in AI-driven Collaboration with Takeda, Triggering $4 Million Payment",
+   "summary": "Second preclinical milestone achieved in just 10 months since announcing multi-year partnership in February 2026Collaboration utilizes Iambic\u2019s AI-driven molecular superintelligence platform and automated biology and chemistry\u2026",
+   "url": "https://finnhub.io/api/news?id=4466c65f833795b65c3d1d4090f8a0efc91ae40a70fc34e1533ac84fbebebb87",
+   "source": "Yahoo",
+   "published": "2026-12-17T13:00:00+00:00",
+   "tickers": [
+    "TAK"
+   ],
+   "tag": "Health AI",
+   "sectors": [
+    "pharma"
    ]
   },
   {
