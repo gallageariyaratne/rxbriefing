@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-18T12:02:51.112713+00:00",
+ "updated": "2026-12-18T12:17:29.977892+00:00",
  "quotes": {
   "A": {
    "price": 185.19,
@@ -89,14 +89,6 @@
   "ELV": {
    "price": 366.95,
    "change_pct": 2.62
-  },
-  "ENSG": {
-   "price": 194.11,
-   "change_pct": 2.69
-  },
-  "EW": {
-   "price": 106.3,
-   "change_pct": -0.37
   },
   "GEHC": {
    "price": 76.73,
@@ -197,6 +189,10 @@
   "NBIX": {
    "price": 162,
    "change_pct": 1.21
+  },
+  "NTLA": {
+   "price": 10.02,
+   "change_pct": 9.15
   },
   "NTRA": {
    "price": 324.29,
@@ -918,6 +914,36 @@
  },
  "stories": [
   {
+   "id": "24db80f40c4e",
+   "headline": "Should You Buy Gilead Stock For Its Cash Yield?",
+   "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+   "url": "https://finnhub.io/api/news?id=1cf13094d110a73f0d9e015ce5319774a4445626b8346a64dfa0a854ea4b955b",
+   "source": "Yahoo",
+   "published": "2026-12-18T11:17:54+00:00",
+   "tickers": [
+    "ABBV"
+   ],
+   "tag": "Policy",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "4fb03b71aa12",
+   "headline": "Novo Nordisk (NYSE:NVO): A Quality-Investing Case Built on High Returns on Capital",
+   "summary": "Novo Nordisk (NVO) quality-investing analysis: strong ROIC and EBIT growth, manageable debt, but revenue growth and liquidity warrant caution.",
+   "url": "https://finnhub.io/api/news?id=6ab635743c350e7eb83f9258810b15ee8a2b3773064860ecb75a731301d3c2b4",
+   "source": "ChartMill",
+   "published": "2026-12-18T11:10:36+00:00",
+   "tickers": [
+    "NVO"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "aa6a9a7a5f6f",
    "headline": "From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab\u2019s future",
    "summary": "Genmab\u2019s revenue is mostly based on royalties. Now, three \u201clandmark\u201d studies have triggered a potential blockbuster turnaround.",
@@ -1222,6 +1248,21 @@
    "tag": "Clinical",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "44c065f6b827",
+   "headline": "Commercial Risks Raise Questions for Intellia Therapeutics Stock Adoption",
+   "summary": "Analysts recently highlighted commercial and execution risks for Intellia Therapeutics' one time gene editing therapies in hereditary angioedema and transthyretin amyloidosis, pointing to slow adoption of high cost treatments and\u2026",
+   "url": "https://finnhub.io/api/news?id=475ec43a5bc589522c80307df8e0894c3f49714bb0df6032c22cc3d80f18976c",
+   "source": "Yahoo",
+   "published": "2026-12-18T05:19:33+00:00",
+   "tickers": [
+    "NTLA"
+   ],
+   "tag": "Analyst",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -38974,129 +39015,6 @@
     "BMY",
     "GILD",
     "PFE"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "55d057c36b91",
-   "headline": "Illumina (ILMN) Stock May Look Reasonable After Expanded FDA Approval",
-   "summary": "Illumina has staged a sharp rebound over the past few years, and with fresh regulatory progress in its oncology testing, investors are starting to ask whether the current share price lines up with the cash the business can realistically\u2026",
-   "url": "https://finnhub.io/api/news?id=e3f2857a4761d2b7f2002b1c09e4abfca1e73b4341e51fc2070da4c32b093491",
-   "source": "Yahoo",
-   "published": "2026-12-08T12:12:04+00:00",
-   "tickers": [
-    "ILMN"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "01ad9f3e1d78",
-   "headline": "Oscar Health (NYSE:OSCR) Shows High-Growth Momentum and Improving Fundamentals",
-   "summary": "Oscar Health clears Louis Navellier\u2019s Little Book growth screen with strong sales, EPS, and cash flow, but valuation and liquidity risks remain.",
-   "url": "https://finnhub.io/api/news?id=33e1675bd9f691dca003c23efa8d41eb80f571218892e2484ad946f8aba0c9db",
-   "source": "ChartMill",
-   "published": "2026-12-08T12:11:28+00:00",
-   "tickers": [
-    "OSCR"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "33588107de0e",
-   "headline": "4 Drugmakers Building Commercial Momentum Heading Into 2027",
-   "summary": "NBIX, AXSM, TGTX and MDGL are building momentum for 2027 as prescribing grows, access improves and potential label expansions offer room to grow.",
-   "url": "https://finnhub.io/api/news?id=bcf7aeb083113b5cedacaa87f4d7c085569e765abcccdc7efdd28f35a7f3fbcf",
-   "source": "Yahoo",
-   "published": "2026-12-08T12:11:00+00:00",
-   "tickers": [
-    "AXSM",
-    "MDGL",
-    "NBIX",
-    "TGTX"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "7a47e8b1ba92",
-   "headline": "Evercore ISI Group Maintains Outperform on AbbVie, Raises Price Target to $300",
-   "summary": "Evercore ISI Group analyst Gavin Clark-Gartner maintains AbbVie (NYSE:ABBV) with a Outperform and raises the price target from $260 to $300.",
-   "url": "https://finnhub.io/api/news?id=ca9298ceb7735df92c35313afb13543df1a5a57cd014d0a1c377c8606d327c0d",
-   "source": "Benzinga",
-   "published": "2026-12-08T12:10:53+00:00",
-   "tickers": [
-    "ABBV"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "71b197bf8678",
-   "headline": "Evercore ISI Group Downgrades Insmed to In-Line, Raises Price Target to $175",
-   "summary": "Evercore ISI Group analyst Josh Schimmer downgrades Insmed (NASDAQ:INSM) from Outperform to In-Line and raises the price target from $170 to $175.",
-   "url": "https://finnhub.io/api/news?id=67097f5fd198f3eebb8ab51151fea80da10b7fd8b9037601421a6315a35a9a49",
-   "source": "Benzinga",
-   "published": "2026-12-08T12:09:37+00:00",
-   "tickers": [
-    "INSM"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "ba99c1ec0ed2",
-   "headline": "TD Cowen Maintains Buy on Eli Lilly, Raises Price Target to $1700",
-   "summary": "TD Cowen analyst Steve Scala maintains Eli Lilly (NYSE:LLY) with a Buy and raises the price target from $1250 to $1700.",
-   "url": "https://finnhub.io/api/news?id=43a393db32859c4f6668500076aa80db0bfb6da85074baa439e1a4be07bdc3b8",
-   "source": "Benzinga",
-   "published": "2026-12-08T12:05:50+00:00",
-   "tickers": [
-    "LLY"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "c4fdb8ea83b9",
-   "headline": "Dow Jones Futures Rise After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
-   "summary": "The Nasdaq nearly triggered a highly bearish market signal Monday as Tesla, Nvidia, Anthropic and CrowdStrike led big losers.",
-   "url": "https://finnhub.io/api/news?id=a08f0cd91d945f55c8a2a2034b75fe800e68479be0f9982c3d84a9f13b4302ba",
-   "source": "Yahoo",
-   "published": "2026-12-08T12:05:42+00:00",
-   "tickers": [
-    "NBIX"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "63b4d889c13b",
-   "headline": "CRB Appoints Life Sciences Executive Kimball Hall to Board of Directors",
-   "summary": "Hall brings more than 30 years of pharmaceutical and biotechnology leadership experience to support CRB's long-term growth strategy Kimball Hall Hall is CRB's newest member of its Board of Directors Kansas City, Mo., Dec. 08, 2026 (GLOBE\u2026",
-   "url": "https://finnhub.io/api/news?id=75e0442a4d66dff60d56e84bf9892854e932125ad06d817817095c3317fbdd87",
-   "source": "Yahoo",
-   "published": "2026-12-08T12:05:00+00:00",
-   "tickers": [
-    "AMGN"
    ],
    "tag": "News",
    "sectors": [
