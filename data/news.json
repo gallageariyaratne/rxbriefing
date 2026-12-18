@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-18T13:17:39.793431+00:00",
+ "updated": "2026-12-18T13:32:51.513252+00:00",
  "quotes": {
   "A": {
    "price": 185.19,
@@ -33,6 +33,10 @@
   "AMGN": {
    "price": 471.95,
    "change_pct": 1.08
+  },
+  "ARWR": {
+   "price": 46.45,
+   "change_pct": 0.26
   },
   "AXSM": {
    "price": 141.06,
@@ -198,10 +202,6 @@
    "price": 10.02,
    "change_pct": 9.15
   },
-  "NTRA": {
-   "price": 324.29,
-   "change_pct": -0.55
-  },
   "NVO": {
    "price": 40.21,
    "change_pct": 1.51
@@ -217,6 +217,10 @@
   "PODD": {
    "price": 143.25,
    "change_pct": 3.12
+  },
+  "QGEN": {
+   "price": 48.74,
+   "change_pct": 0.76
   },
   "REGN": {
    "price": 1023.72,
@@ -933,6 +937,51 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "d158122f0654",
+   "headline": "Jazz Pharmaceuticals Appoints Ted W. Love, M.D., as Chair of Board of Directors",
+   "summary": "Jazz Pharmaceuticals plc (Nasdaq: JAZZ) today announced the appointment of Ted W. Love, M.D., as Chair of its Board of Directors, effective February 1, 2027. Dr. Love joined the Board in December 2025 and succeeds co-founder Bruce C.\u2026",
+   "url": "https://finnhub.io/api/news?id=60160be726af9eed4cac9e9369bb850ca52346ca2a26a322528c8b65ec72bbb4",
+   "source": "Yahoo",
+   "published": "2026-12-18T12:45:00+00:00",
+   "tickers": [
+    "JAZZ"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
+   "id": "94de3d3901a1",
+   "headline": "Arrowhead Pharmaceuticals Announces U.S. FDA Acceptance of Plozasiran Supplemental New Drug Application with Priority Review and PDUFA Goal Date of May 2, 2027",
+   "summary": "PASADENA, Calif., December 18, 2026--Arrowhead Pharmaceuticals, Inc. (NASDAQ: ARWR) today announced that the U.S. Food and Drug Administration (FDA) has accepted its supplemental New Drug Application (sNDA) for plozasiran in the treatment\u2026",
+   "url": "https://finnhub.io/api/news?id=35c0a0441c96cf5054f2e751d426e51f7602dfa5df5756ad6d5a146018c82877",
+   "source": "Yahoo",
+   "published": "2026-12-18T12:30:00+00:00",
+   "tickers": [
+    "ARWR"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
+   "id": "884ff953283c",
+   "headline": "Qiagen (QGEN) Stock May Be Undervalued As Gene Expression Demand Grows",
+   "summary": "Qiagen has delivered a 14.4% return over the past 3 years, which naturally raises a question for anyone looking at the stock today. Is the current share price of US$48.74 adequately backed by the cash the business is expected to generate,\u2026",
+   "url": "https://finnhub.io/api/news?id=7225f4cd1e387f6bfb6222178c88d5db6e3cfb1cbf82a104be7a93515723b893",
+   "source": "Yahoo",
+   "published": "2026-12-18T12:13:12+00:00",
+   "tickers": [
+    "QGEN"
+   ],
+   "tag": "News",
+   "sectors": [
+    "tools"
    ]
   },
   {
@@ -38813,62 +38862,6 @@
     "SNY"
    ],
    "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "50cf4adde06a",
-   "headline": "Immunic\u2019s Aubagio rival flunks phase 3 trials, sparking rethink and cash preservation",
-   "summary": "Two phase 3 trials of Immunic\u2019s vidofludimus calcium have missed their primary endpoints, prompting the biotech to stop development in relapsing multiple sclerosis, review its plans in other indications and assess its strategic direction.\u2026",
-   "url": "https://www.fiercebiotech.com/biotech/immunics-aubagio-rival-flunks-phase-3-trials-sparking-rethink-and-cash-preservation",
-   "source": "Fierce Biotech",
-   "published": "2026-12-08T13:30:24.307928+00:00",
-   "tickers": [],
-   "tag": "Clinical",
-   "sectors": []
-  },
-  {
-   "id": "977af198ed88",
-   "headline": "Star51 Capital Announces First Two Investments, Advancing Its Medtech and AI Investment Strategy",
-   "summary": "Star51 Capital, an operator-led venture investment firm focused on Medtech and AI, today announced its first two portfolio investments: UltraSight, an AI-guided cardiac ultrasound technology company, and Archimedes, a Medtech company\u2026",
-   "url": "https://finnhub.io/api/news?id=369e1b6b0625d92623627aaea11c99461890e9572f6fa4b707080c66e63e7d9f",
-   "source": "Yahoo",
-   "published": "2026-12-08T13:30:00+00:00",
-   "tickers": [
-    "ABT"
-   ],
-   "tag": "Financing",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "706487183cae",
-   "headline": "Tempus Launches Comprehensive Oncology Data Offering with AI Predictions to Enhance Drug Development Decisions",
-   "summary": "CHICAGO, December 08, 2026--Tempus AI, Inc. (NASDAQ: TEM) today announced the launch of Arc, a new oncology data offering built around comprehensive clinical data that follows the longitudinal treatment journey of cancer patients. Tempus\u2019\u2026",
-   "url": "https://finnhub.io/api/news?id=709006ae35ef242536d2d0214d0abe47f3ffcbc62f67a95930f86a0ab7798e80",
-   "source": "Yahoo",
-   "published": "2026-12-08T13:30:00+00:00",
-   "tickers": [
-    "TEM"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "healthai"
-   ]
-  },
-  {
-   "id": "c0dc105526e8",
-   "headline": "JP Morgan Maintains Overweight on Eli Lilly, Raises Price Target to $1750",
-   "summary": "JP Morgan analyst Chris Schott maintains Eli Lilly (NYSE:LLY) with a Overweight and raises the price target from $1650 to $1750.",
-   "url": "https://finnhub.io/api/news?id=9897ad87c9ac40252cd3c9b4a210d2f2143f4632ee2a1c9cb8ac234a26f9cd3a",
-   "source": "Benzinga",
-   "published": "2026-12-08T13:16:17+00:00",
-   "tickers": [
-    "LLY"
-   ],
-   "tag": "Analyst",
    "sectors": [
     "pharma"
    ]
