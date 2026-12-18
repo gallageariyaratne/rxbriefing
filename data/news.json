@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-18T01:32:32.951605+00:00",
+ "updated": "2026-12-18T01:47:45.273973+00:00",
  "quotes": {
   "A": {
    "price": 185.19,
@@ -234,6 +234,10 @@
    "price": 42.3,
    "change_pct": -0.42
   },
+  "SMMT": {
+   "price": 23.44,
+   "change_pct": 3.67
+  },
   "SNY": {
    "price": 51.72,
    "change_pct": -0.23
@@ -265,6 +269,10 @@
   "TMO": {
    "price": 712.05,
    "change_pct": 1.95
+  },
+  "TWST": {
+   "price": 122.3,
+   "change_pct": 5.51
   },
   "TXG": {
    "price": 70.14,
@@ -942,6 +950,21 @@
     "NVO"
    ],
    "tag": "FDA",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "eb4e9f3e2791",
+   "headline": "Pfizer Stock Dropped Nearly 5% as 2027 Outlook Exposed a $5 Billion Patent Problem. Here's What ChatGPT Thinks",
+   "summary": "Quick Read Pfizer Inc. (NYSE:PFE) shares fell nearly 5% Tuesday after the drugmaker forecast lower revenue and adjusted earnings in 2027. The company expects patent expirations and increased generic and biosimilar competition to create an\u2026",
+   "url": "https://finnhub.io/api/news?id=c68a8d9291182dc9a7ed0ba43904cc1a3b7c4e949922aa50e87a2a5d80c0f975",
+   "source": "Yahoo",
+   "published": "2026-12-18T00:00:05+00:00",
+   "tickers": [
+    "PFE"
+   ],
+   "tag": "Earnings",
    "sectors": [
     "pharma"
    ]
@@ -2950,7 +2973,8 @@
    "published": "2026-12-17T14:44:00+00:00",
    "tickers": [
     "AZN",
-    "MRK"
+    "MRK",
+    "SMMT"
    ],
    "tag": "News",
    "sectors": [
@@ -3739,6 +3763,21 @@
    "tag": "Health AI",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "1d3334a45352",
+   "headline": "Twist Bioscience to Present at J.P. Morgan 2027 Healthcare Conference",
+   "summary": "SOUTH SAN FRANCISCO, Calif., December 17, 2026--Twist Bioscience Corporation (NASDAQ: TWST), a mid-cap growth and value healthcare company, today announced that Emily M. Leproust, Ph.D., CEO and co-founder of Twist Bioscience, will\u2026",
+   "url": "https://finnhub.io/api/news?id=34466c780e040f6ac271cf935fff88d08896fc75c6729e344f119cfa4475d208",
+   "source": "Yahoo",
+   "published": "2026-12-17T13:00:00+00:00",
+   "tickers": [
+    "TWST"
+   ],
+   "tag": "News",
+   "sectors": [
+    "tools"
    ]
   },
   {
@@ -39485,32 +39524,6 @@
     "LLY",
     "NVO",
     "SNY"
-   ],
-   "tag": "GLP-1",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "916c35aab0b2",
-   "headline": "3.2M beneficiaries will be forced to switch Medicare Advantage plans for 2027: survey",
-   "summary": "BMA pointed to \"years of underfunding and policy changes\" in Medicare Advantage as driving the trends in an announcement.",
-   "url": "https://www.fiercehealthcare.com/payers/32m-beneficiaries-will-be-forced-switch-medicare-advantage-plans-2027-survey",
-   "source": "Fierce Healthcare",
-   "published": "2026-12-08T01:45:23.900339+00:00",
-   "tickers": [],
-   "tag": "Policy",
-   "sectors": []
-  },
-  {
-   "id": "e3e81df5b179",
-   "headline": "Mounjaro tops India drug sales as market grows 10.5%",
-   "summary": "Eli Lilly\u2019s (NYSE: LLY) diabetes and weight-loss treatment Mounjaro became India\u2019s top-selling pharmaceutical brand in November, with sales up 163% year-on-year to INR15. 67bn ($169mn), The Hindu BusinessLine reported on December 7.",
-   "url": "https://finnhub.io/api/news?id=d81411a9a6d2cbbaa61a2c45919e2407d5bee9ab653446bce3b324c1de4061cb",
-   "source": "Yahoo",
-   "published": "2026-12-08T01:36:20+00:00",
-   "tickers": [
-    "LLY"
    ],
    "tag": "GLP-1",
    "sectors": [
