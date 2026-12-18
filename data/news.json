@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-18T22:32:34.753935+00:00",
+ "updated": "2026-12-18T22:47:39.386408+00:00",
  "quotes": {
   "A": {
    "price": 184.58,
@@ -38,10 +38,6 @@
    "price": 141.19,
    "change_pct": 0.09
   },
-  "BEAM": {
-   "price": 27.36,
-   "change_pct": -4.38
-  },
   "BIIB": {
    "price": 298.74,
    "change_pct": 0.75
@@ -69,10 +65,6 @@
   "CNC": {
    "price": 62.35,
    "change_pct": 0.19
-  },
-  "CRSP": {
-   "price": 41.2,
-   "change_pct": -1.97
   },
   "CVS": {
    "price": 79.01,
@@ -221,6 +213,10 @@
   "RMD": {
    "price": 240.82,
    "change_pct": 1.57
+  },
+  "ROIV": {
+   "price": 41.68,
+   "change_pct": -1.47
   },
   "SNY": {
    "price": 51.56,
@@ -931,7 +927,8 @@
    "source": "Yahoo",
    "published": "2026-12-18T21:56:20+00:00",
    "tickers": [
-    "DXCM"
+    "DXCM",
+    "ROIV"
    ],
    "tag": "News",
    "sectors": [
@@ -999,6 +996,36 @@
    ]
   },
   {
+   "id": "a9d14550440a",
+   "headline": "Asia Pacific Aquatic Veterinary Market Forecast to Grow from $312.2 Million (2024) to $424.3 Million by 2031, Profiling Thermo Fisher Scientific, Zoetis, Virbac & 7 Other Key Players",
+   "summary": "Expanding aquaculture, stronger biosecurity and animal health rules and sustainable seafood certification are lifting demand for aquatic diagnostics and treatments, with China the largest market.Dublin, Dec. 18, 2026 (GLOBE NEWSWIRE) --\u2026",
+   "url": "https://finnhub.io/api/news?id=31f3267497299279448c2ddd324d094416a7aea51fe3266f3563782042959a37",
+   "source": "Yahoo",
+   "published": "2026-12-18T21:00:00+00:00",
+   "tickers": [
+    "ZTS"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "7f5790dbe229",
+   "headline": "Sector Update: Healthcare Stocks Rise Late Afternoon",
+   "summary": "Healthcare stocks rose late Friday afternoon with the NYSE Healthcare Index edging up 0.1% and the S",
+   "url": "https://finnhub.io/api/news?id=6c2f76e013afd222fc53bb7af1181ac14591fb4c7cb8ae341d7f6dda900e1a31",
+   "source": "Yahoo",
+   "published": "2026-12-18T20:55:44+00:00",
+   "tickers": [
+    "PFE"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "93cbd34873b2",
    "headline": "Cummins or Johnson & Johnson: I Can Only Pick One Dividend Stock for the Next 10 Years. Here\u2019s Mine",
    "summary": "Key TakeawaysCummins and Johnson & Johnson both yield about 2%, so $10,000 in either pays about $200 a year in dividends today. Cummins\u2019 dividend took 33% of its free cash flow over the last 12 months, against 62% at Johnson & Johnson.",
@@ -1011,6 +1038,36 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "869f0f65b232",
+   "headline": "Moderna\u2019s Cancer Vaccine Must Be Built Patient by Patient. That\u2019s the Catch Behind Its Rally",
+   "summary": "Key TakeawaysModerna stock jumped 10% after its personalized cancer vaccine with Merck, intismeran, met an interim goal in a Phase 2 bladder-cancer trial. Each dose is made from one patient\u2019s own tumor, so making and delivering it, more\u2026",
+   "url": "https://finnhub.io/api/news?id=cb7b12d823773a7cf4ab327deefded671a0c92460029ce1043bd637d6c248437",
+   "source": "Yahoo",
+   "published": "2026-12-18T20:20:24+00:00",
+   "tickers": [
+    "PFE"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "ab85b0c64ba2",
+   "headline": "What Does UnitedHealth Group (UNH) Pharmacy Reshuffle Say About Its Growth Plans?",
+   "summary": "UnitedHealth Group (NYSE:UNH) is restructuring its pharmacy operations, folding its specialty pharmacy unit into Optum Health. The business will keep Optum Rx as a standalone pharmacy benefit manager while integrating specialty drug\u2026",
+   "url": "https://finnhub.io/api/news?id=6fbab5da9f7f48e0cb1d7478dbfd78029690107036ff37c78b358c8f7fed06d9",
+   "source": "Yahoo",
+   "published": "2026-12-18T20:07:58+00:00",
+   "tickers": [
+    "UNH"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
    ]
   },
   {
@@ -1693,6 +1750,21 @@
    "tickers": [],
    "tag": "Legal",
    "sectors": []
+  },
+  {
+   "id": "27515532b335",
+   "headline": "BC-Most Active Stocks",
+   "summary": "NEW YORK (AP) \u2014 prices for the Nasdaq composite, NYSE and NYSE American listed most active stocks. Nasdaq most active stocks:Stock Name Volume High Low Last Change NewGenIvf Group Ltd.",
+   "url": "https://finnhub.io/api/news?id=f0feef9612feaae7da7765db8a5922d0927ba31138798248f553e7ab9259351a",
+   "source": "Yahoo",
+   "published": "2026-12-18T15:30:18+00:00",
+   "tickers": [
+    "ROIV"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
   },
   {
    "id": "183657667962",
@@ -38450,32 +38522,6 @@
    "published": "2026-12-08T23:00:00+00:00",
    "tickers": [
     "AMGN"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "7838954649f5",
-   "headline": "STAT+: House\u2019s government funding bill would curb White House effort to control research grants",
-   "summary": "Science advocates have become concerned that an extension of the ban would fall by the wayside.",
-   "url": "https://www.statnews.com/2026/12/08/house-funding-bill-extends-block-on-omb-science-grant-control/?utm_campaign=rss",
-   "source": "STAT",
-   "published": "2026-12-08T22:43:44+00:00",
-   "tickers": [],
-   "tag": "News",
-   "sectors": []
-  },
-  {
-   "id": "81eb361ad2d9",
-   "headline": "Johnson & Johnson Just Promised Double-Digit Growth. Is the Dividend King a Buy?",
-   "summary": "The healthcare giant laid out its plan through 2032, including a drug business on track to top $100 billion in annual sales. Here's what it means for investors.",
-   "url": "https://finnhub.io/api/news?id=c37510078890727e57cb2e15cb9eb61a43917945af6992b41d46af2779867a78",
-   "source": "Yahoo",
-   "published": "2026-12-08T22:37:20+00:00",
-   "tickers": [
-    "JNJ"
    ],
    "tag": "News",
    "sectors": [
