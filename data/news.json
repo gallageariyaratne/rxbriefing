@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-18T10:02:47.738551+00:00",
+ "updated": "2026-12-18T10:18:03.809446+00:00",
  "quotes": {
   "A": {
    "price": 185.19,
@@ -134,10 +134,6 @@
    "price": 98.29,
    "change_pct": 0.36
   },
-  "HSIC": {
-   "price": 84.25,
-   "change_pct": 0.2
-  },
   "HUM": {
    "price": 429.11,
    "change_pct": 0.76
@@ -209,6 +205,10 @@
   "MRNA": {
    "price": 242.05,
    "change_pct": 9.61
+  },
+  "NBIX": {
+   "price": 162,
+   "change_pct": 1.21
   },
   "NTRA": {
    "price": 324.29,
@@ -994,6 +994,36 @@
    "tickers": [],
    "tag": "News",
    "sectors": []
+  },
+  {
+   "id": "563b16ec0675",
+   "headline": "Neurocrine Biosciences (NASDAQ:NBIX) Fits a GARP Framework With Durable Growth and Reasonable Valuation",
+   "summary": "Neurocrine Biosciences (NBIX) clears Peter Lynch's GARP screen with 29% EPS growth, PEG 0.83, no debt, 18% ROE, and strong free cash flow.",
+   "url": "https://finnhub.io/api/news?id=993563bf22935812450fd7d11a2530f7c8ecb6c66293267699082d086563b7df",
+   "source": "ChartMill",
+   "published": "2026-12-18T09:10:58+00:00",
+   "tickers": [
+    "NBIX"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
+   "id": "081afd4d8b86",
+   "headline": "Genmab Targets Global EPKINLY Filings After Trial Win, but First-Line U.S. Application Faces Delay",
+   "summary": "Genmab A/S (NASDAQ:GMAB) said it plans to seek global approvals for an EPKINLY combination in relapsed or refractory diffuse large B-cell lymphoma after a late-stage trial showed a reduction in the risk of disease progression or death,\u2026",
+   "url": "https://finnhub.io/api/news?id=1922e40814f3fbfca77219e5b5ed3ab91fe72c8baacc972f15024793f58b5ef5",
+   "source": "Yahoo",
+   "published": "2026-12-18T08:12:07+00:00",
+   "tickers": [
+    "ABBV"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
   },
   {
    "id": "884dfdc4a856",
@@ -39332,52 +39362,6 @@
    "tag": "M&A",
    "sectors": [
     "biotech"
-   ]
-  },
-  {
-   "id": "3a71a07207f3",
-   "headline": "What Could Illumina (ILMN) FDA Cancer Test Approval Change For Its Oncology Reach?",
-   "summary": "Illumina (NasdaqGS:ILMN) received FDA approval for its TruSight Oncology Comprehensive assay as a companion diagnostic for Eli Lilly's Retevmo in thyroid cancers. The test is now the only diagnostic named in Retevmo's label to identify\u2026",
-   "url": "https://finnhub.io/api/news?id=675a5cb7b87ce0867019146e3026aa61b240977912b0424b2a30a8d7fa62b271",
-   "source": "Yahoo",
-   "published": "2026-12-08T10:11:32+00:00",
-   "tickers": [
-    "ILMN",
-    "LLY"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "550f5446d56c",
-   "headline": "UBS Maintains Neutral on GE HealthCare Techs, Raises Price Target to $89",
-   "summary": "UBS analyst Graham Doyle maintains GE HealthCare Techs (NASDAQ:GEHC) with a Neutral and raises the price target from $80 to $89.",
-   "url": "https://finnhub.io/api/news?id=c70a8d990d94cbd22301c7adb2cea1659af16616116e768faccde664ee1d6d6a",
-   "source": "Benzinga",
-   "published": "2026-12-08T10:06:07+00:00",
-   "tickers": [
-    "GEHC"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "39b5911b778e",
-   "headline": "Leerink Partners Maintains Outperform on Humana, Lowers Price Target to $562",
-   "summary": "Leerink Partners analyst Whit Mayo maintains Humana (NYSE:HUM) with a Outperform and lowers the price target from $583 to $562.",
-   "url": "https://finnhub.io/api/news?id=b5b2c5d3a79795876977ad4705466d5085923c4b6d7d26b4c3ff0a71eae61b11",
-   "source": "Benzinga",
-   "published": "2026-12-08T10:01:32+00:00",
-   "tickers": [
-    "HUM"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "payers"
    ]
   }
  ]
