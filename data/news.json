@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-18T00:33:00.441393+00:00",
+ "updated": "2026-12-18T00:47:50.576875+00:00",
  "quotes": {
   "A": {
    "price": 185.19,
@@ -45,6 +45,10 @@
   "BDX": {
    "price": 207.3,
    "change_pct": -0.14
+  },
+  "BEAM": {
+   "price": 28.62,
+   "change_pct": 6.28
   },
   "BMY": {
    "price": 53.93,
@@ -905,6 +909,21 @@
    ]
   },
   {
+   "id": "cca591d8fba2",
+   "headline": "Cathie Wood Spent Nearly $7 Million on 2 Gene-Editing Stocks in a Single Day. Here's the One I'd Buy",
+   "summary": "One of these stocks looks a lot less risky than the other.",
+   "url": "https://finnhub.io/api/news?id=43724aab1cf9053d2a44ca16964c10a54c655aed4b31e8ce65608be9d6a358dc",
+   "source": "Yahoo",
+   "published": "2026-12-17T22:35:02+00:00",
+   "tickers": [
+    "BEAM"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "27b7aa670d95",
    "headline": "Coalition for Health AI shares AI cybersecurity playbooks for healthcare orgs",
    "summary": "The playbooks aim to provide organizations with offensive and defensive guidance against AI cyberattacks.",
@@ -926,6 +945,36 @@
     "NVO"
    ],
    "tag": "FDA",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "98d81bb61f0b",
+   "headline": "Is GE HealthCare Technologies (GEHC) Undervalued On Its New 10 Year Tufts Alliance?",
+   "summary": "GE HealthCare Technologies (GEHC) just signed a 10 year Care Alliance with Tufts Medicine, a long term equipment and software rollout that highlights its clinical technology and AI imaging tools for investors. For context, GE HealthCare\u2026",
+   "url": "https://finnhub.io/api/news?id=4011369a93665b3544be7b264e2ed17fd5801db04eb1e1b9dcd7b488ffc8c6b0",
+   "source": "Yahoo",
+   "published": "2026-12-17T22:11:16+00:00",
+   "tickers": [
+    "GEHC"
+   ],
+   "tag": "Health AI",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
+   "id": "472d6bf454b2",
+   "headline": "2 Weight-Loss Drug Stocks to Buy That Aren't Eli Lilly or Novo Nordisk",
+   "summary": "Amgen and Viking Therapeutics might break the Eli Lilly and Novo Nordisk duopoly.",
+   "url": "https://finnhub.io/api/news?id=effcf01134ee8e9bbc749c280700f627e5b79851de56eb238d146ed6399d5990",
+   "source": "Yahoo",
+   "published": "2026-12-17T22:03:02+00:00",
+   "tickers": [
+    "AMGN"
+   ],
+   "tag": "M&A",
    "sectors": [
     "pharma"
    ]
@@ -954,6 +1003,21 @@
    "tag": "Earnings",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "422666623dae",
+   "headline": "Amgen (AMGN) Advances But Underperforms Market: Key Facts",
+   "summary": "In the closing of the recent trading day, Amgen (AMGN) stood at $471.95, denoting a +1.08% move from the preceding trading day.",
+   "url": "https://finnhub.io/api/news?id=a8fc956141e422ec5af3cbd08fd752f98a2c13b2cca61a0b62abe38c72e7d2f6",
+   "source": "Yahoo",
+   "published": "2026-12-17T21:50:02+00:00",
+   "tickers": [
+    "AMGN"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -1165,6 +1229,7 @@
    "source": "Yahoo",
    "published": "2026-12-17T20:37:00+00:00",
    "tickers": [
+    "GSK",
     "TMO"
    ],
    "tag": "Analyst",
@@ -2609,6 +2674,7 @@
    "source": "Yahoo",
    "published": "2026-12-17T14:48:00+00:00",
    "tickers": [
+    "BEAM",
     "BMY",
     "VRTX"
    ],
@@ -3591,6 +3657,21 @@
    "tag": "Financing",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "351057cfe6b1",
+   "headline": "Beam Therapeutics to Present at 45th Annual J.P. Morgan Healthcare Conference",
+   "summary": "CAMBRIDGE, Mass., Dec. 17, 2026 (GLOBE NEWSWIRE) -- Beam Therapeutics Inc. (Nasdaq: BEAM), a biotechnology company developing precision genetic medicines through base editing, today announced that John Evans, chief executive officer of\u2026",
+   "url": "https://finnhub.io/api/news?id=5d521074cfb95592d3bf2e3da4aebf1713869bd9d370e10d58be8c1d557ccc8c",
+   "source": "Yahoo",
+   "published": "2026-12-17T12:00:00+00:00",
+   "tickers": [
+    "BEAM"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -39095,22 +39176,6 @@
     "GSK"
    ],
    "tag": "Earnings",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "8f962e74f958",
-   "headline": "Eli Lilly\u2019s CEO says it can roll out a new obesity drug every year for 4-5 years \u2014 and an experimental one beat Zepbound",
-   "summary": "In new data, patients on retatrutide lost significantly more weight than those on Zepbound.",
-   "url": "https://finnhub.io/api/news?id=f404a1e36c52714bcdea3409bd0ac9ff5150e7bbb18936d32622306d004e4073",
-   "source": "Yahoo",
-   "published": "2026-12-08T00:35:00+00:00",
-   "tickers": [
-    "LLY",
-    "NVO"
-   ],
-   "tag": "GLP-1",
    "sectors": [
     "pharma"
    ]
