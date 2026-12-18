@@ -1,7 +1,11 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-18T22:17:32.128284+00:00",
+ "updated": "2026-12-18T22:32:34.753935+00:00",
  "quotes": {
+  "A": {
+   "price": 184.58,
+   "change_pct": -0.33
+  },
   "ABBV": {
    "price": 285.17,
    "change_pct": 0.1
@@ -265,6 +269,10 @@
   "VKTX": {
    "price": 38.78,
    "change_pct": -2.66
+  },
+  "VRTX": {
+   "price": 524.96,
+   "change_pct": -0.64
   },
   "WAT": {
    "price": 483.29,
@@ -894,6 +902,17 @@
  },
  "stories": [
   {
+   "id": "f1e45a17fbea",
+   "headline": "STAT+: Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare\u2019s Brian Thompson",
+   "summary": "Luigi Mangione was sentenced to more than 35 years in prison for killing UnitedHealthcare CEO Brian Thompson.",
+   "url": "https://www.statnews.com/2026/12/18/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-brian-thompson/?utm_campaign=rss",
+   "source": "STAT",
+   "published": "2026-12-18T22:16:48+00:00",
+   "tickers": [],
+   "tag": "News",
+   "sectors": []
+  },
+  {
    "id": "94dd119e4346",
    "headline": "Hospitals spend estimated $581M in 2026 on pro, college sports sponsorships: analysis",
    "summary": "A first-of-its-kind analysis found and verified 822 active sports sponsorship contracts with hospitals and health systems in 822, with nonprofits responsible for an outsized share of the dealmaking.",
@@ -935,6 +954,21 @@
    ]
   },
   {
+   "id": "2307d8cbc51b",
+   "headline": "Prediction: Vertex Pharmaceuticals Stock Will Be Worth This Much in 1 Year (Hint: The FDA Delay Doesn't Change Much)",
+   "summary": "A three-month regulatory delay on povetacicept barely moves Vertex's timeline. It changes nothing about the company\u2019s investment thesis.",
+   "url": "https://finnhub.io/api/news?id=58a12b7e89d78a0b62acaa38d20307263100c6b0b397b712fa0589f086d6f22a",
+   "source": "Yahoo",
+   "published": "2026-12-18T21:17:02+00:00",
+   "tickers": [
+    "VRTX"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "e4c84aa5c6c2",
    "headline": "North America Electronic Health Record Market Forecast to Grow from $22.25 Billion (2024) to $44.2 Billion by 2031, Profiling Oracle, eClinicalWorks, McKesson & 7 Other Key Players",
    "summary": "Federal interoperability policy, Canada's connected care legislation and growing use of cloud-based and AI-enabled EHR platforms are supporting growth, with the United States the largest market.Dublin, Dec. 18, 2026 (GLOBE NEWSWIRE) --\u2026",
@@ -947,6 +981,51 @@
    "tag": "Health AI",
    "sectors": [
     "pharmacy"
+   ]
+  },
+  {
+   "id": "6ba3baed639b",
+   "headline": "Air Quality Monitoring Market Forecast to Grow from $7.23 Billion (2025) to $14.37 Billion by 2034, Profiling Agilent Technologies, Thermo Fisher Scientific, Siemens & 7 Other Key Players",
+   "summary": "Stricter air quality rules, public health concerns and AI-based forecasting that combines sensor, satellite and weather data are driving investment, with Europe the largest regional market.Dublin, Dec. 18, 2026 (GLOBE NEWSWIRE) -- \"Air\u2026",
+   "url": "https://finnhub.io/api/news?id=2a02697def51fd1443e3cfdcc4905ced79ac9a769f0ea60dec48695f2b129e6b",
+   "source": "Yahoo",
+   "published": "2026-12-18T21:02:00+00:00",
+   "tickers": [
+    "A"
+   ],
+   "tag": "Health AI",
+   "sectors": [
+    "tools"
+   ]
+  },
+  {
+   "id": "93cbd34873b2",
+   "headline": "Cummins or Johnson & Johnson: I Can Only Pick One Dividend Stock for the Next 10 Years. Here\u2019s Mine",
+   "summary": "Key TakeawaysCummins and Johnson & Johnson both yield about 2%, so $10,000 in either pays about $200 a year in dividends today. Cummins\u2019 dividend took 33% of its free cash flow over the last 12 months, against 62% at Johnson & Johnson.",
+   "url": "https://finnhub.io/api/news?id=195c80b922339a2d19ae8b08fa4c57536ddd2997c3b2a44a2043ec46ac058774",
+   "source": "Yahoo",
+   "published": "2026-12-18T20:36:32+00:00",
+   "tickers": [
+    "JNJ"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "ab19c815391f",
+   "headline": "Praxis Sinks 11% as FDA Publishes Epilepsy Drug Rejection Letter: Needham Sees \u201cA Buying Opportunity\u201d",
+   "summary": "Key TakeawaysPraxis shares fell 11% after the FDA published its rejection letter for the epilepsy drug relutrigine. Needham and Raymond James both see the drop as a chance to buy, since the letter names the EMERALD study as a path to\u2026",
+   "url": "https://finnhub.io/api/news?id=a01cc577aeace772735bb374bd533abad9abc877ab9dc38249196a587390b8f3",
+   "source": "Yahoo",
+   "published": "2026-12-18T19:56:55+00:00",
+   "tickers": [
+    "JAZZ"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "biotech"
    ]
   },
   {
