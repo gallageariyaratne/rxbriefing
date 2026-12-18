@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-18T01:47:45.273973+00:00",
+ "updated": "2026-12-18T02:02:45.024590+00:00",
  "quotes": {
   "A": {
    "price": 185.19,
@@ -74,6 +74,10 @@
    "price": 62.23,
    "change_pct": 4.66
   },
+  "CRSP": {
+   "price": 42.03,
+   "change_pct": 7.63
+  },
   "CVS": {
    "price": 78.27,
    "change_pct": 1.99
@@ -98,17 +102,9 @@
    "price": 106.3,
    "change_pct": -0.37
   },
-  "EXEL": {
-   "price": 68,
-   "change_pct": 0.49
-  },
   "GEHC": {
    "price": 76.73,
    "change_pct": -0.58
-  },
-  "GH": {
-   "price": 178.01,
-   "change_pct": 1.56
   },
   "GILD": {
    "price": 154.56,
@@ -153,6 +149,10 @@
   "INSM": {
    "price": 170.3,
    "change_pct": 0.24
+  },
+  "IRTC": {
+   "price": 114.44,
+   "change_pct": -1.35
   },
   "ISRG": {
    "price": 410.22,
@@ -1007,7 +1007,8 @@
    "source": "Yahoo",
    "published": "2026-12-17T22:35:02+00:00",
    "tickers": [
-    "BEAM"
+    "BEAM",
+    "CRSP"
    ],
    "tag": "News",
    "sectors": [
@@ -2482,6 +2483,21 @@
    ]
   },
   {
+   "id": "28b60f8b497b",
+   "headline": "Accelerated Share Repurchases and Massive Buybacks Explained: 5 Stocks to Watch",
+   "summary": "A Buyback Announcement Is Only the Starting Point A $5 billion share-buyback announcement can attract attention without a single share changing hands. A routine authorization gives management permission to repurchase stock, but generally\u2026",
+   "url": "https://finnhub.io/api/news?id=3976e4ffbf635d608f068007387cb97aa457fbc04dbffdf589849a068848b84d",
+   "source": "Yahoo",
+   "published": "2026-12-17T15:45:27+00:00",
+   "tickers": [
+    "IRTC"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
    "id": "9051ddf68bff",
    "headline": "Intelligent Medical Software Market Forecast to Grow from $5.21 Billion (2026) to $11.26 Billion by 2031, Profiling Oracle, GE HealthCare, Siemens Healthineers & 27 Other Key Players",
    "summary": "Diagnostic and screening software held 33.22% of revenue in 2025 as ambient documentation and multimodal AI scale, with treatment-planning software and generative AI growing fastest.Dublin, Dec. 17, 2026 (GLOBE NEWSWIRE) -- \"Intelligent\u2026",
@@ -3451,6 +3467,21 @@
    ]
   },
   {
+   "id": "58314b0bd4ac",
+   "headline": "Sarepta Therapeutics to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+   "summary": "CAMBRIDGE, Mass., December 17, 2026--Sarepta Therapeutics, Inc. (NASDAQ:SRPT), the leader in precision genetic medicine for rare diseases, today announced that senior management will present at the 45th Annual J.P. Morgan Healthcare\u2026",
+   "url": "https://finnhub.io/api/news?id=e68f41e2c816bef4cec4367666ca0012684df583c4d258b21fbfb50016208157",
+   "source": "Yahoo",
+   "published": "2026-12-17T13:30:00+00:00",
+   "tickers": [
+    "SRPT"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "cbfe91583ad1",
    "headline": "Cathie Wood Just Sold $6 Million of CareDx",
    "summary": "Key TakeawaysCathie Wood\u2019s ARK Invest sold 63,995 shares of CareDx from its ARKG fund on Wednesday, worth about $5. 6 million at the day\u2019s close.",
@@ -3611,6 +3642,7 @@
    "published": "2026-12-17T13:10:00+00:00",
    "tickers": [
     "GEHC",
+    "IRTC",
     "ISRG"
    ],
    "tag": "Earnings",
