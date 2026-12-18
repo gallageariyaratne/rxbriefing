@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-18T02:47:38.121043+00:00",
+ "updated": "2026-12-18T03:02:45.680582+00:00",
  "quotes": {
   "A": {
    "price": 185.19,
@@ -189,6 +189,10 @@
   "MCK": {
    "price": 1030.89,
    "change_pct": -0.55
+  },
+  "MDGL": {
+   "price": 464.88,
+   "change_pct": 0.01
   },
   "MDT": {
    "price": 93.39,
@@ -952,6 +956,21 @@
    "sectors": []
   },
   {
+   "id": "d6f0a4b5b7b9",
+   "headline": "Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce \u2014 NVDA, MU, MRNA, GOOG In Focus",
+   "summary": "Micron Technologies\u2019 revenue forecasts for the upcoming second quarter failed to meet the higher end of Wall Street expectations.",
+   "url": "https://finnhub.io/api/news?id=85e3553a05b88b9c32d41c2cef25cfdc1de55e817b2191ae1a433da355ce8116",
+   "source": "Yahoo",
+   "published": "2026-12-18T00:29:22+00:00",
+   "tickers": [
+    "MRNA"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "a7293a4b49d1",
    "headline": "Bristol Myers Squibb (BMY) Stock Still Trades Below Fair Value After 21% Gain",
    "summary": "Bristol-Myers Squibb has seen its share price move around sharply in recent weeks as fresh trial results, acquisitions and research investments reshaped the story, which puts a spotlight on whether the current US$53.93 price tag is\u2026",
@@ -974,6 +993,7 @@
    "source": "Yahoo",
    "published": "2026-12-18T00:13:16+00:00",
    "tickers": [
+    "LLY",
     "NVO"
    ],
    "tag": "FDA",
@@ -1278,6 +1298,37 @@
    ]
   },
   {
+   "id": "5f8b543d6425",
+   "headline": "There's Moderna... And Then There's Everybody Else",
+   "summary": "Through yesterday\u00e2\u0080\u0099s close, Moderna was up 648.8% YTD, making it far and away the best-performing stock in the Russell 1000 this year.",
+   "url": "https://finnhub.io/api/news?id=079649791c4320c450e9812633766632dd824b7aad2146dba6c111139fdc4a67",
+   "source": "SeekingAlpha",
+   "published": "2026-12-17T21:30:00+00:00",
+   "tickers": [
+    "MRNA"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "f44edf1dbbfb",
+   "headline": "Moderna\u2019s Bladder Cancer Win Is Real. At $89 Billion, So Is the Risk.",
+   "summary": "Moderna and Merck\u2019s personalized cancer vaccine, intismeran autogene, shows promising results in a mid-stage bladder cancer trial alongside Keytruda.",
+   "url": "https://finnhub.io/api/news?id=1eeba038146d7feccc91af19a2c02de0733f4be5547735b2c7b57a7899dfb947",
+   "source": "Yahoo",
+   "published": "2026-12-17T21:20:00+00:00",
+   "tickers": [
+    "MRK",
+    "MRNA"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "99f0b863ea74",
    "headline": "For Friday: Triple Witching Volume, Anthropic Joins Nasdaq-100",
    "summary": "The S&P 500 and the Nasdaq 100 will rebalance after the close on Friday.",
@@ -1431,6 +1482,36 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "84b440ffceff",
+   "headline": "Madrigal Pharmaceuticals Announces Grants of Inducement Awards under Nasdaq Listing Rule 5635(c)(4)",
+   "summary": "CONSHOHOCKEN, Pa., Dec. 17, 2026 (GLOBE NEWSWIRE) -- Madrigal Pharmaceuticals, Inc. (NASDAQ:MDGL), a biopharmaceutical company focused on delivering novel therapeutics for metabolic dysfunction-associated steatohepatitis (MASH), today\u2026",
+   "url": "https://finnhub.io/api/news?id=6b5fdf55d729dc0f7fbc872a510c26ed35568d52481767d803269cefaa47cd3e",
+   "source": "Yahoo",
+   "published": "2026-12-17T21:05:00+00:00",
+   "tickers": [
+    "MDGL"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
+   "id": "f7e81be79460",
+   "headline": "Tracking David Einhorn's Greenlight Capital Portfolio - Q3 2026 Update",
+   "summary": "Greenlight Capital's 13F portfolio fell from $3.91B to $3.55B in Q3 2026, with a year-to-date return of -1.5% versus 11.56% for the S&P 500.",
+   "url": "https://finnhub.io/api/news?id=a3d19f6fbcf98f18845061ccae1df19e98e1e7e85ce45f120adaa8ff85c90734",
+   "source": "SeekingAlpha",
+   "published": "2026-12-17T20:56:38+00:00",
+   "tickers": [
+    "CNC"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "payers"
    ]
   },
   {
@@ -2111,6 +2192,21 @@
    ]
   },
   {
+   "id": "c0f0717d2206",
+   "headline": "Press Release: Sanofi and Cheplapharm announce the signing of their strategic partnership agreement for mature medicines",
+   "summary": "Sanofi and Cheplapharm announce the signing of their strategic partnership agreement for mature medicines Paris, December 17, 2026. Following the completion of the information and consultation process with the relevant employee\u2026",
+   "url": "https://finnhub.io/api/news?id=e5a11e367bf220da9f6d39dbcdc41303cb01e5dad24883a0cca160d90f61e304",
+   "source": "Yahoo",
+   "published": "2026-12-17T17:00:00+00:00",
+   "tickers": [
+    "SNY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "d03e5f1e4ec9",
    "headline": "Lilly\u2019s Foundayo secures EC approval in weight management, T2D",
    "summary": "This regulatory blessing comes as Lilly and cardiometabolic rival Novo battle it out in the oral GLP-1RA arena.",
@@ -2165,6 +2261,21 @@
    "tag": "Earnings",
    "sectors": [
     "payers"
+   ]
+  },
+  {
+   "id": "17acae359909",
+   "headline": "EUROAPI signs a six-year agreement with Sanofi for the supply of APIs - Sanofi and EPIC Bpifrance extend their shareholding lock-up commitments",
+   "summary": "Paris, 17 December 2026 - EUROAPI announces today the signing of a six-year Master Supply Agreement1 (\u201cMSA\u201d) with Sanofi for the supply of Active Pharmaceutical Ingredients (APIs). This agreement covers 18 products (APIs and\u2026",
+   "url": "https://finnhub.io/api/news?id=498bf62df1714b872eae1a50428d63199741e9b337a6c7c596fe3dd4bd4191cc",
+   "source": "Yahoo",
+   "published": "2026-12-17T16:53:00+00:00",
+   "tickers": [
+    "SNY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -2362,7 +2473,8 @@
    "source": "Yahoo",
    "published": "2026-12-17T16:25:00+00:00",
    "tickers": [
-    "NVS"
+    "NVS",
+    "SNY"
    ],
    "tag": "News",
    "sectors": [
@@ -3931,6 +4043,21 @@
    "tag": "News",
    "sectors": [
     "payers"
+   ]
+  },
+  {
+   "id": "fcc621686800",
+   "headline": "Madrigal Pharmaceuticals to Present at the J.P. Morgan 2027 Healthcare Conference",
+   "summary": "CONSHOHOCKEN, Pa., Dec. 17, 2026 (GLOBE NEWSWIRE) -- Madrigal Pharmaceuticals, Inc. (NASDAQ: MDGL) today announced that the company will participate in the J.P. Morgan 2027 Healthcare Conference on Monday, January 11, 2027, at 2:15 P.M.\u2026",
+   "url": "https://finnhub.io/api/news?id=f5a58e7218c33e72c97e84454ce71557b1ab8086b4bb6a380e666416fe126b46",
+   "source": "Yahoo",
+   "published": "2026-12-17T13:00:00+00:00",
+   "tickers": [
+    "MDGL"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
    ]
   },
   {
