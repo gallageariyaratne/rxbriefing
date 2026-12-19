@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-19T14:17:22.325704+00:00",
+ "updated": "2026-12-19T14:32:42.550740+00:00",
  "quotes": {
   "A": {
    "price": 184.58,
@@ -37,10 +37,6 @@
   "BDX": {
    "price": 207.93,
    "change_pct": 0.3
-  },
-  "BEAM": {
-   "price": 27.36,
-   "change_pct": -4.38
   },
   "BIIB": {
    "price": 298.74,
@@ -165,10 +161,6 @@
   "MDT": {
    "price": 93.21,
    "change_pct": -0.19
-  },
-  "MEDP": {
-   "price": 626.19,
-   "change_pct": -0.77
   },
   "MRK": {
    "price": 136.02,
@@ -890,6 +882,21 @@
  },
  "stories": [
   {
+   "id": "5067a6e30928",
+   "headline": "Palantir, Fortinet Lead Five Stocks Triggering Buy Points With These Bullish Traits",
+   "summary": "Palantir and Fortinet lead five growth stocks that triggered buy points this past week, with strong relative strength.",
+   "url": "https://finnhub.io/api/news?id=758a0a3b9c32e43ce7c718dd2258055ccb1054dc069b1fe6082ab7e9b0ecb718",
+   "source": "Yahoo",
+   "published": "2026-12-19T13:00:09+00:00",
+   "tickers": [
+    "BMY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "9be5b3c08f04",
    "headline": "Eli Lilly Is Up 24% in a Year. Wells Fargo Sees Another 29%",
    "summary": "Key TakeawaysWells Fargo raised its Eli Lilly price target to $1,700 from $1,500 on Dec. 14.",
@@ -1031,6 +1038,21 @@
     "PFE"
    ],
    "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "4281b0abd0b5",
+   "headline": "Nanobiotix: Initiating At 'Hold' - JNJ-1900 Data Delay But Converge Results H1 2027",
+   "summary": "Nanobiotix's (NBTX) positive JNJ-1900 data and CONVERGE's H1 2027 outlook contrast with NANORAY-312 completion projected for Q4 2028.",
+   "url": "https://finnhub.io/api/news?id=ec741a3cc94d80519b674f5b3f27301d75d668d3ce6bba638aea5298c991ee0e",
+   "source": "SeekingAlpha",
+   "published": "2026-12-19T08:40:02+00:00",
+   "tickers": [
+    "JNJ"
+   ],
+   "tag": "Earnings",
    "sectors": [
     "pharma"
    ]
@@ -3517,7 +3539,8 @@
    "source": "Benzinga",
    "published": "2026-12-18T12:01:20+00:00",
    "tickers": [
-    "ABBV"
+    "ABBV",
+    "JNJ"
    ],
    "tag": "News",
    "sectors": [
@@ -3548,7 +3571,8 @@
    "source": "Benzinga",
    "published": "2026-12-18T12:00:39+00:00",
    "tickers": [
-    "ABBV"
+    "ABBV",
+    "JNJ"
    ],
    "tag": "News",
    "sectors": [
@@ -36976,213 +37000,6 @@
    "tickers": [],
    "tag": "News",
    "sectors": []
-  },
-  {
-   "id": "9db8063302fd",
-   "headline": "Waters Corporation Signs Second Renewable Energy Agreement With X-ELIO for Texas Solar Project",
-   "summary": "Waters Corporation (NYSE:WAT) announced on December 9, 2026, that it has signed a Virtual Power Purchase Agreement (VPPA) with X-ELIO for the Jackson Ranch solar-plus-battery project in Limestone County, Texas. Facilitated through\u2026",
-   "url": "https://finnhub.io/api/news?id=54dadbd588938bb2af9e0e68c6ce79b7dcdfbdec32d83279f29bf6e28522739d",
-   "source": "Yahoo",
-   "published": "2026-12-09T14:31:01+00:00",
-   "tickers": [
-    "WAT"
-   ],
-   "tag": "News",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "5c9a815b9f0d",
-   "headline": "Bioinductive Implant Market Forecast to Grow from $2.14 Billion (2026) to $3.2 Billion by 2030, Profiling Smith & Nephew, Arthrex, Zimmer Biomet, CONMED & 7 Other Key Players",
-   "summary": "Rising musculoskeletal disorders and sports injuries drive demand for collagen-based and resorbable implants that support tendon and ligament regeneration.Dublin, Dec. 09, 2026 (GLOBE NEWSWIRE) -- \"Bioinductive Implant Global Market\u2026",
-   "url": "https://finnhub.io/api/news?id=73f0fb19aa7b8d092a0433a3ea57d6f8c0b83e4e85c4c092f92b412c4e0f7fd7",
-   "source": "Yahoo",
-   "published": "2026-12-09T14:31:00+00:00",
-   "tickers": [
-    "ZBH"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "13485acb8011",
-   "headline": "Knowtex launches AI-powered clinical trials agent to auto-screen and match patients",
-   "summary": "Executives say it is the first AI solution for auto-screening and matching patients in clinical trials.",
-   "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/knowtex-launches-ai-powered-clinical-trials-agent-auto-screen-and-match",
-   "source": "Fierce Healthcare",
-   "published": "2026-12-09T14:30:29.478628+00:00",
-   "tickers": [],
-   "tag": "Clinical",
-   "sectors": []
-  },
-  {
-   "id": "0b61f4225797",
-   "headline": "Alloy Health lands $13M to broaden midlife women's health services",
-   "summary": "Alloy Health, a virtual platform serving women in midlife, picked up $13 million in fresh funding as looks to capitalize on growing demand for menopause treatments and expand into other areas of women's health, particularly sexual wellness.",
-   "url": "https://www.fiercehealthcare.com/finance/alloy-health-secures-13m-series-b",
-   "source": "Fierce Healthcare",
-   "published": "2026-12-09T14:30:29.477417+00:00",
-   "tickers": [],
-   "tag": "News",
-   "sectors": []
-  },
-  {
-   "id": "17a2d10e1ced",
-   "headline": "Doximity launches new tool to streamline prior authorization process for physicians, patients",
-   "summary": "PayerProof cross checks patient notes against insurer policies to reduce errors when composing prior authorization letters, the company says.",
-   "url": "https://www.fiercehealthcare.com/health-tech/doximity-launches-new-tool-streamline-prior-authorization-process-physicians-patients",
-   "source": "Fierce Healthcare",
-   "published": "2026-12-09T14:30:29.476340+00:00",
-   "tickers": [
-    "DOCS"
-   ],
-   "tag": "News",
-   "sectors": [
-    "healthit"
-   ]
-  },
-  {
-   "id": "310b4a60870b",
-   "headline": "Synthetic DNA Market Forecast to Grow from $1.5 Billion (2025) to $5.3 Billion by 2032, Profiling Twist Bioscience, Integrated DNA Technologies, Codexis, Eurofins Scientific & 6 Other Key Players",
-   "summary": "Gene synthesis, precision medicine and synthetic biology drive demand, with pharmaceuticals and diagnostics forecast to reach $2.2 billion by 2032 and China set to grow at a 24.9% CAGR.Dublin, Dec. 09, 2026 (GLOBE NEWSWIRE) -- \"Synthetic\u2026",
-   "url": "https://finnhub.io/api/news?id=677ac7d37745843b02bfcd304fc5360f472a1906512b77f77350f47e03d9827f",
-   "source": "Yahoo",
-   "published": "2026-12-09T14:29:00+00:00",
-   "tickers": [
-    "TWST"
-   ],
-   "tag": "News",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "7c89b441299a",
-   "headline": "Teladoc Health (TDOC) Is Trading at Just 1x Gross Profit: Could Its Two-Part Turnaround Unlock New Growth?",
-   "summary": "Voss Capital, LLC, an investment management company, released its third-quarter 2026 investor letter. A copy of the letter can be downloaded here. Voss Capital\u2019s Voss Value Fund and Voss Value Offshore Fund each returned -4.9% net of fees\u2026",
-   "url": "https://finnhub.io/api/news?id=380518a8a649b17c9dfba995c753a8ea76a611030d6356e49647e3baf72adb7e",
-   "source": "Yahoo",
-   "published": "2026-12-09T14:28:11+00:00",
-   "tickers": [
-    "TDOC"
-   ],
-   "tag": "News",
-   "sectors": [
-    "healthit"
-   ]
-  },
-  {
-   "id": "f25d548b184f",
-   "headline": "Beta Bionics Initiates Pivotal Study of Fully Closed-Loop iLet System",
-   "summary": "BBNX launches a pivotal study of its fully closed-loop iLet system, aiming to simplify diabetes management and expand commercial opportunities.",
-   "url": "https://finnhub.io/api/news?id=94732245db8e947bb5b0d70b650e598f533c08c5f6ce67101b377d850302390d",
-   "source": "Yahoo",
-   "published": "2026-12-09T14:28:00+00:00",
-   "tickers": [
-    "GKOS",
-    "ISRG"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "48280dc9256e",
-   "headline": "STAT+: Pharmalittle: We\u2019re reading about a Tennessee PBM law, Swedish pushback against Trump, and more",
-   "summary": "A legal challenge to a Tennessee law that prohibits companies that \u200cown PBMs and issue health insurance from operating pharmacies can continue, a judge ruled",
-   "url": "https://www.statnews.com/pharmalot/2026/12/09/pbm-law-in-tennessee-swedish-pushback-against-trump-policy/?utm_campaign=rss",
-   "source": "STAT",
-   "published": "2026-12-09T14:24:27+00:00",
-   "tickers": [],
-   "tag": "News",
-   "sectors": []
-  },
-  {
-   "id": "96a550808f49",
-   "headline": "ABBV vs. JNJ: Which Drugmaker Has the Edge Heading Into 2027?",
-   "summary": "AbbVie and J&J are gearing up for growth in 2027, backed by blockbuster drugs and new launches. How do they compare on valuation and earnings prospects?",
-   "url": "https://finnhub.io/api/news?id=fc8c24e9d63abddc7338338c159085144bb382f9162177ed97bad8a5c602df17",
-   "source": "Yahoo",
-   "published": "2026-12-09T14:24:00+00:00",
-   "tickers": [
-    "ABBV",
-    "JNJ",
-    "LLY"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "8bf58e565036",
-   "headline": "Aging America: Healthcare Stocks With Strong Growth Potential",
-   "summary": "Abbott, Roche and CVS Health are expanding their presence in diabetes management, diagnostics and healthcare services as aging demographics drive long-term demand.",
-   "url": "https://finnhub.io/api/news?id=42a3215e5447391f40ff3917b5c2eb93464280cc0fe9654a2ec6ee4439356bd3",
-   "source": "Yahoo",
-   "published": "2026-12-09T14:24:00+00:00",
-   "tickers": [
-    "ABT",
-    "CVS",
-    "MDT",
-    "ZBH"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "1b0f16e30367",
-   "headline": "Is UnitedHealth Safer Or Riskier Than A Year Ago?",
-   "summary": "If you own UnitedHealth Group stock, you most likely bought it for steady profits and a dividend that has grown every year since 2014. On October 13, the company raised its profit outlook for 2026, yet the shares have fallen about 8% over\u2026",
-   "url": "https://finnhub.io/api/news?id=3793ff6f6c2b149e403d24cebe3a43a42c4a2615b928993ee13fde57f57e3c8f",
-   "source": "Yahoo",
-   "published": "2026-12-09T14:23:07+00:00",
-   "tickers": [
-    "UNH"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "df298bd9835a",
-   "headline": "IDEXX Laboratories Stock: Is IDXX Underperforming the Healthcare Sector?",
-   "summary": "IDXX has lagged the broader market over the past year, while analysts remain cautiously bullish on its prospects.",
-   "url": "https://finnhub.io/api/news?id=490fc6af0008f961729b8f884a7d08be10939e6c28123b5a4d1b8bc3c5411b66",
-   "source": "Yahoo",
-   "published": "2026-12-09T14:21:43+00:00",
-   "tickers": [
-    "IDXX"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "e819830d9cc5",
-   "headline": "Merck's Keytruda Drives its 2026 Revenue Surge: What's Ahead?",
-   "summary": "MRK expects Keytruda to reach $35 billion in peak sales by 2028, while its expected patent loss puts the next phase of growth in focus.",
-   "url": "https://finnhub.io/api/news?id=e7f013731b07e4558e22d852da6f12abe481eda846897ae9a83e3614f49e04c7",
-   "source": "Yahoo",
-   "published": "2026-12-09T14:18:00+00:00",
-   "tickers": [
-    "AZN",
-    "BMY",
-    "MRK",
-    "MRNA"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "pharma"
-   ]
   }
  ]
 }
