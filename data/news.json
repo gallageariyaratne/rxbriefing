@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-19T01:47:33.796808+00:00",
+ "updated": "2026-12-19T02:02:42.464897+00:00",
  "quotes": {
   "A": {
    "price": 184.58,
@@ -158,6 +158,10 @@
    "price": 233.47,
    "change_pct": 0.93
   },
+  "IRTC": {
+   "price": 117.74,
+   "change_pct": 2.89
+  },
   "ISRG": {
    "price": 417.49,
    "change_pct": 1.77
@@ -169,6 +173,10 @@
   "JNJ": {
    "price": 254.11,
    "change_pct": 0.47
+  },
+  "LEGN": {
+   "price": 19.48,
+   "change_pct": 7.78
   },
   "LFST": {
    "price": 15.15,
@@ -962,6 +970,36 @@
     "GEHC"
    ],
    "tag": "Health AI",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
+   "id": "4a576584a2bc",
+   "headline": "Legend Biotech (LEGN) Stock May Trade Below Fair Value Despite Fresh LB2501 Trial Data",
+   "summary": "Legend Biotech has seen sharp swings in recent years, and with momentum turning positive again, the real issue is whether the current share price lines up with what its sales can justify. With fresh trial updates in blood cancer therapies\u2026",
+   "url": "https://finnhub.io/api/news?id=86b52b213bb823e9f94053548840e7c4300370d22533912d8154217a3e4220e3",
+   "source": "Yahoo",
+   "published": "2026-12-18T23:14:31+00:00",
+   "tickers": [
+    "LEGN"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
+   "id": "157fb946a918",
+   "headline": "What iRhythm Holdings Stock Earnings Upgrades Mean For Shareholders",
+   "summary": "iRhythm Holdings recently drew a more constructive analyst view after earnings estimates were revised higher, reflecting an upgraded Zacks Rank #2 rating that points to a stronger near term earnings outlook. The fresh sentiment focuses\u2026",
+   "url": "https://finnhub.io/api/news?id=44dcd30a07fb5c2b0c7a5af40391e197f255c41ae83d7a979b64e0c4eb72e4a9",
+   "source": "Yahoo",
+   "published": "2026-12-18T23:13:04+00:00",
+   "tickers": [
+    "IRTC"
+   ],
+   "tag": "Earnings",
    "sectors": [
     "medtech"
    ]
@@ -1870,7 +1908,8 @@
    "published": "2026-12-18T15:58:56+00:00",
    "tickers": [
     "AMGN",
-    "REGN"
+    "REGN",
+    "SNY"
    ],
    "tag": "Policy",
    "sectors": [
@@ -38571,22 +38610,6 @@
    "tag": "News",
    "sectors": [
     "medtech"
-   ]
-  },
-  {
-   "id": "b3de58c28399",
-   "headline": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
-   "summary": "The major indexes face key support and resistance. A Fed rate hike and, probably, Nvidia's 10-Q filing are on tap.",
-   "url": "https://finnhub.io/api/news?id=5c49571a475b51d8492c60c0fd80466948f40acac0ff0705cf9a1624685a7346",
-   "source": "Yahoo",
-   "published": "2026-12-09T01:55:08+00:00",
-   "tickers": [
-    "DHR",
-    "EXEL"
-   ],
-   "tag": "News",
-   "sectors": [
-    "tools"
    ]
   }
  ]
