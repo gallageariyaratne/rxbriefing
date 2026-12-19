@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-19T10:03:14.527357+00:00",
+ "updated": "2026-12-19T10:17:42.150811+00:00",
  "quotes": {
   "A": {
    "price": 184.58,
@@ -50,6 +50,10 @@
    "price": 173.3,
    "change_pct": -1.37
   },
+  "BDX": {
+   "price": 207.93,
+   "change_pct": 0.3
+  },
   "BEAM": {
    "price": 27.36,
    "change_pct": -4.38
@@ -65,10 +69,6 @@
   "BRKR": {
    "price": 59.67,
    "change_pct": 1.41
-  },
-  "BSX": {
-   "price": 45.01,
-   "change_pct": -0.73
   },
   "CAH": {
    "price": 268.2,
@@ -937,6 +937,21 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "13bfdd2f9f25",
+   "headline": "Becton Dickinson and WuXi Biologics Deepen Strategic Partnership to Accelerate Innovative Product Development and Expand Global Collaboration",
+   "summary": "December 16, 2026, Becton Dickinson (BD) and WuXi Biologics (HKEX: 2269.HK) signed a strategic collaboration agreement in Suzhou, to establish a long-term strategic partnership building on existing commercial and technical collaboration.\u2026",
+   "url": "https://finnhub.io/api/news?id=ed031e16c2170524cbc2da0330eafe95456f305c96e159336b7ebc3876b298d6",
+   "source": "Yahoo",
+   "published": "2026-12-19T09:56:00+00:00",
+   "tickers": [
+    "BDX"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
+   ]
+  },
   {
    "id": "36fae351c327",
    "headline": "United Therapeutics (UTHR) Stock Still Looks Like A Bargain On Its 162% Run",
@@ -38274,52 +38289,6 @@
    "tag": "Analyst",
    "sectors": [
     "tools"
-   ]
-  },
-  {
-   "id": "1b7a357a6c9b",
-   "headline": "Eli Lilly Is Up 43% in a Year. JPMorgan Sees Another 23%",
-   "summary": "Key TakeawaysJPMorgan raised its Eli Lilly price target to $1,750 from $1,650, 23% above the current price, a day after Lilly\u2019s Innovation Day. Retatrutide, Lilly\u2019s next obesity shot, beat Zepbound in a head-to-head Phase 3 trial, setting\u2026",
-   "url": "https://finnhub.io/api/news?id=ddfce98380d5afc2a77d4d4fe458590047d303a88ff51b8cbf8404adf6c4b39d",
-   "source": "Yahoo",
-   "published": "2026-12-09T10:09:57+00:00",
-   "tickers": [
-    "LLY",
-    "NVO"
-   ],
-   "tag": "GLP-1",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "56bfd8b7a434",
-   "headline": "Pfizer (PFE) Uses AI Gateway Backed By $24.7 Million Funding Round",
-   "summary": "Pfizer (NYSE:PFE) is using LiteLLM's open-source AI gateway as part of its enterprise-wide artificial intelligence program. LiteLLM disclosed a US$24.7m funding round to expand its infrastructure and team to serve large customers such as\u2026",
-   "url": "https://finnhub.io/api/news?id=4efbaf42952e3a96bb316fe70493c3ce11baef086e8b57b786402e18984505b3",
-   "source": "Yahoo",
-   "published": "2026-12-09T10:05:44+00:00",
-   "tickers": [
-    "PFE"
-   ],
-   "tag": "Financing",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "f7f9732d6ae1",
-   "headline": "The Ensign Group To Acquire 38 Texas Skilled Nursing Facilities With 4,538 Beds, Expected To Close March 1, 2027",
-   "summary": "SAN JUAN CAPISTRANO, Calif., Dec. 09, 2026 (GLOBE NEWSWIRE) -- The Ensign Group, Inc. (NASDAQ:ENSG), the parent company of the Ensign\u2122 group of companies, which invest in and provide skilled nursing and senior living",
-   "url": "https://finnhub.io/api/news?id=bd138d2f8ecae2846892c8ec9d608109b68ffa8f980d9f5ceb6664893cf0dfb6",
-   "source": "Benzinga",
-   "published": "2026-12-09T10:03:09+00:00",
-   "tickers": [
-    "ENSG"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "payers"
    ]
   }
  ]
