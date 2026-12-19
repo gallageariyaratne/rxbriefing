@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-19T04:17:47.499723+00:00",
+ "updated": "2026-12-19T04:32:59.840542+00:00",
  "quotes": {
   "A": {
    "price": 184.58,
@@ -41,6 +41,10 @@
   "ARWR": {
    "price": 44.77,
    "change_pct": -3.62
+  },
+  "ASND": {
+   "price": 270.75,
+   "change_pct": 0.76
   },
   "AXSM": {
    "price": 141.19,
@@ -141,6 +145,10 @@
   "GSK": {
    "price": 47.87,
    "change_pct": -0.75
+  },
+  "HALO": {
+   "price": 101.92,
+   "change_pct": -0.04
   },
   "HCA": {
    "price": 490.26,
@@ -313,14 +321,6 @@
   "UNH": {
    "price": 347.28,
    "change_pct": -0.54
-  },
-  "VEEV": {
-   "price": 270.53,
-   "change_pct": 1.93
-  },
-  "VKTX": {
-   "price": 38.78,
-   "change_pct": -2.66
   }
  },
  "tickers": {
@@ -1047,6 +1047,22 @@
    "tag": "Earnings",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "454dbade35fc",
+   "headline": "ASG: Good For Diversification, But Tech Could Weigh On Performance In 2027",
+   "summary": "",
+   "url": "https://finnhub.io/api/news?id=e97fb41ef9ad2d6ada6502e904bff934286ecad68f9694287843d2bd0ad9721e",
+   "source": "SeekingAlpha",
+   "published": "2026-12-18T23:06:46+00:00",
+   "tickers": [
+    "ASND",
+    "HALO"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -38714,53 +38730,6 @@
     "GEHC"
    ],
    "tag": "Health AI",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "d8b316c618ed",
-   "headline": "A Banner Year For The Dogs Of The Dow",
-   "summary": "Nine of this year's ten Dow Dogs are solidly green, with six up more than 20%: Verizon, Chevron, Merck, Amgen, PG, and Coca-Cola. On an equal-weighted basis, the Dogs are up 21.7% this year.",
-   "url": "https://finnhub.io/api/news?id=2570f766bffd094cf21f2f3cf67e2156a87037f2ea793a646745ef4795fa18ff",
-   "source": "SeekingAlpha",
-   "published": "2026-12-09T04:30:00+00:00",
-   "tickers": [
-    "AMGN",
-    "MRK",
-    "UNH"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "12fac2be3e9b",
-   "headline": "Repligen (RGEN) Stock Looks Fairly Valued On Future Cash Flow",
-   "summary": "Repligen has delivered positive returns over multiple time frames, yet the share price still leaves a basic question open for investors. Are the cash flows that this business can realistically generate enough to support where the stock\u2026",
-   "url": "https://finnhub.io/api/news?id=1a564e1fb45787cca3f570fa34a83a8b7658f69713e253598199a91ae2d93169",
-   "source": "Yahoo",
-   "published": "2026-12-09T04:28:03+00:00",
-   "tickers": [
-    "RGEN"
-   ],
-   "tag": "News",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "18348627007e",
-   "headline": "What Medtronic Stock's Infuse Label Expansion Means For Shareholders",
-   "summary": "Medtronic recalled specific lots of its Abre venous self expanding stent system after higher rates of partial deployments were observed, while the firm also secured FDA approval for its Symplicity Spyral+ radial access renal denervation\u2026",
-   "url": "https://finnhub.io/api/news?id=ef7613ae2e2be191b006313bcf674077199aef6e1095698956c9625538bed5ba",
-   "source": "Yahoo",
-   "published": "2026-12-09T04:27:19+00:00",
-   "tickers": [
-    "MDT"
-   ],
-   "tag": "FDA",
    "sectors": [
     "medtech"
    ]
