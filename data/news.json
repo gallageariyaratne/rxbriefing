@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-19T02:47:43.462666+00:00",
+ "updated": "2026-12-19T03:02:51.135260+00:00",
  "quotes": {
   "A": {
    "price": 184.58,
@@ -266,6 +266,10 @@
    "price": 41.68,
    "change_pct": -1.47
   },
+  "RXRX": {
+   "price": 3.25,
+   "change_pct": 7.26
+  },
   "SMMT": {
    "price": 23.44,
    "change_pct": 0
@@ -317,10 +321,6 @@
   "VRTX": {
    "price": 524.96,
    "change_pct": -0.64
-  },
-  "WAT": {
-   "price": 483.29,
-   "change_pct": -0.23
   }
  },
  "tickers": {
@@ -977,6 +977,21 @@
    "tickers": [],
    "tag": "News",
    "sectors": []
+  },
+  {
+   "id": "1c8490593059",
+   "headline": "Recursion Pharmaceuticals Stock Faces Questions Over Clinical Progress and Pipeline Prospects",
+   "summary": "Recursion Pharmaceuticals reported that shareholders experienced a 36% loss in 2026 despite fresh clinical data and continued FDA engagement around REC-4881, highlighting the pressure to translate its AI-driven discovery work into\u2026",
+   "url": "https://finnhub.io/api/news?id=7e23315820dc880df353ca622c7e74d1bee60ce2bc982de733f5cadf0997590f",
+   "source": "Yahoo",
+   "published": "2026-12-18T23:16:31+00:00",
+   "tickers": [
+    "RXRX"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "healthai"
+   ]
   },
   {
    "id": "fde2f3576aca",
@@ -2561,7 +2576,8 @@
    "published": "2026-12-18T14:19:00+00:00",
    "tickers": [
     "BEAM",
-    "CRSP"
+    "CRSP",
+    "RXRX"
    ],
    "tag": "Health AI",
    "sectors": [
@@ -38721,21 +38737,6 @@
    "tag": "Analyst",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "88d513bacf97",
-   "headline": "American Well Retains Optionality But Improvements Ahead Will Be Harder",
-   "summary": "American Well's (AMWL) expense cuts narrow losses, but FY26 revenue guidance implies an 18% decline; $180 million cash offers speculative optionality.",
-   "url": "https://finnhub.io/api/news?id=9e2ebd801cab2e0c4701c8ea791880b177a8ae0df2d26047592261cb9eff6885",
-   "source": "SeekingAlpha",
-   "published": "2026-12-09T03:00:05+00:00",
-   "tickers": [
-    "AMWL"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "healthit"
    ]
   }
  ]
