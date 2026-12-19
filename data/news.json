@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-19T10:17:42.150811+00:00",
+ "updated": "2026-12-19T10:32:37.965252+00:00",
  "quotes": {
   "A": {
    "price": 184.58,
@@ -17,10 +17,6 @@
   "ABT": {
    "price": 104.93,
    "change_pct": 1.2
-  },
-  "ACAD": {
-   "price": 18.47,
-   "change_pct": -4.05
   },
   "ALHC": {
    "price": 6.93,
@@ -41,10 +37,6 @@
   "ASND": {
    "price": 270.75,
    "change_pct": 0.76
-  },
-  "AXSM": {
-   "price": 141.19,
-   "change_pct": 0.09
   },
   "AZN": {
    "price": 173.3,
@@ -69,10 +61,6 @@
   "BRKR": {
    "price": 59.67,
    "change_pct": 1.41
-  },
-  "CAH": {
-   "price": 268.2,
-   "change_pct": 1.46
   },
   "CNC": {
    "price": 62.35,
@@ -234,9 +222,9 @@
    "price": 25.79,
    "change_pct": -0.85
   },
-  "PTCT": {
-   "price": 61.26,
-   "change_pct": -0.37
+  "PODD": {
+   "price": 137.76,
+   "change_pct": -3.83
   },
   "QGEN": {
    "price": 48.43,
@@ -321,6 +309,10 @@
   "ZBH": {
    "price": 103.7,
    "change_pct": -0.42
+  },
+  "ZTS": {
+   "price": 80.33,
+   "change_pct": 2.07
   }
  },
  "tickers": {
@@ -1520,6 +1512,21 @@
    "tag": "News",
    "sectors": [
     "payers"
+   ]
+  },
+  {
+   "id": "a9620e871523",
+   "headline": "S&P 500 Top Movers in Today's US Session: Gainers and Losers",
+   "summary": "The biggest S&P 500 gainers and losers in today's US session, with AppLovin, Reddit and Carnival leading the upside and SanDisk, Micron and Nike leading the downside.",
+   "url": "https://finnhub.io/api/news?id=11bc45e4fd5a918ffacecd9ecb83d3021a726d086e278f936a6e45f76e2dfbe5",
+   "source": "ChartMill",
+   "published": "2026-12-18T20:05:44+00:00",
+   "tickers": [
+    "PODD"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
    ]
   },
   {
@@ -38258,37 +38265,6 @@
    "tag": "M&A",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "911d596904e8",
-   "headline": "Sanofi Shrinks Drug Pipeline, Bets on AI and Insmed to Power Next Growth Era",
-   "summary": "Sanofi unveils long-term growth strategy in immunology, rare diseases and vaccines as Nurix regains full STAT6 program rights.",
-   "url": "https://finnhub.io/api/news?id=85b41132648f4f02ef9d4fcbf41f3dd94ee04faa7d6981d5f6672c6611f3022c",
-   "source": "Benzinga",
-   "published": "2026-12-09T10:30:25+00:00",
-   "tickers": [
-    "INSM",
-    "SNY"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "16cf477c901f",
-   "headline": "Wells Fargo Initiates Coverage On Waters with Overweight Rating, Announces Price Target of $550",
-   "summary": "Wells Fargo analyst Patrick Donnelly initiates coverage on Waters (NYSE:WAT) with a Overweight rating and announces Price Target of $550.",
-   "url": "https://finnhub.io/api/news?id=544c2b475cc4d4429c0a0970ccb6c33fc96b701fc1397640294bc5403694bb0e",
-   "source": "Benzinga",
-   "published": "2026-12-09T10:27:07+00:00",
-   "tickers": [
-    "WAT"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "tools"
    ]
   }
  ]
