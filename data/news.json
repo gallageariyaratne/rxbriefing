@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-19T02:02:42.464897+00:00",
+ "updated": "2026-12-19T02:17:55.419305+00:00",
  "quotes": {
   "A": {
    "price": 184.58,
@@ -45,6 +45,10 @@
   "AXSM": {
    "price": 141.19,
    "change_pct": 0.09
+  },
+  "AZN": {
+   "price": 173.3,
+   "change_pct": -1.37
   },
   "BEAM": {
    "price": 27.36,
@@ -317,10 +321,6 @@
   "ZBH": {
    "price": 103.7,
    "change_pct": -0.42
-  },
-  "ZTS": {
-   "price": 80.33,
-   "change_pct": 2.07
   }
  },
  "tickers": {
@@ -938,6 +938,21 @@
  },
  "stories": [
   {
+   "id": "9dab63843d40",
+   "headline": "FDA Approves Novo Nordisk A/S Glemway Which Demonstrated 22.7% Mean Weight Loss in REDEFINE 1",
+   "summary": "",
+   "url": "https://finnhub.io/api/news?id=eff98aae0639ad7a980d7e2a1cf84fdeceb1a658244f223dbf3e66cf22b362a7",
+   "source": "Fintel",
+   "published": "2026-12-19T01:29:45+00:00",
+   "tickers": [
+    "NVO"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "938ce69772ff",
    "headline": "Americans' support for a government-run health system grows: Gallup poll",
    "summary": "A new poll finds that the majority of Americans support a shift toward a government-run healthcare system.",
@@ -1020,6 +1035,21 @@
    ]
   },
   {
+   "id": "edf496a39885",
+   "headline": "MLYS Stock Hits Fresh 52-Week Lows Ahead Of FDA Decision On Hypertension Drug: Retail Pins Selloff To Rival AstraZeneca Drug\u2019s Soft Launch",
+   "summary": "The FDA is slated to decide on the company\u2019s application for lorundrostat in the treatment of hypertension by December 22.",
+   "url": "https://finnhub.io/api/news?id=77103dc04eef2086a2e46e680d4ecb1091fc8c6b6c570f286c4544bb5fce51c8",
+   "source": "Yahoo",
+   "published": "2026-12-18T22:48:58+00:00",
+   "tickers": [
+    "AZN"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "8122341a9ad8",
    "headline": "FDA Grants First Authorizations for Xylazine Detection Tests for Human Use",
    "summary": "FDA granted the first FDA marketing authorizations for drugs of abuse tests intended for the preliminary detection of xylazine.",
@@ -1038,6 +1068,7 @@
    "source": "Yahoo",
    "published": "2026-12-18T22:26:00+00:00",
    "tickers": [
+    "AZN",
     "JNJ",
     "LLY"
    ],
@@ -1301,6 +1332,21 @@
    ]
   },
   {
+   "id": "d409090022ca",
+   "headline": "Top Research Reports for TSMC, Berkshire Hathaway & AstraZeneca",
+   "summary": "Today's Research Daily features new research reports on 16 major stocks, including Taiwan Semiconductor Manufacturing Company Limited (TSM), Berkshire Hathaway Inc. (BRK.B) and AstraZeneca PLC (AZN) as well as two micro-cap stocks, CSB\u2026",
+   "url": "https://finnhub.io/api/news?id=6102414c60b5442cb82a32944638e6af33dcdc735f7079a4219ce13d24cac4f5",
+   "source": "Yahoo",
+   "published": "2026-12-18T20:15:00+00:00",
+   "tickers": [
+    "AZN"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "ab85b0c64ba2",
    "headline": "What Does UnitedHealth Group (UNH) Pharmacy Reshuffle Say About Its Growth Plans?",
    "summary": "UnitedHealth Group (NYSE:UNH) is restructuring its pharmacy operations, folding its specialty pharmacy unit into Optum Health. The business will keep Optum Rx as a standalone pharmacy benefit manager while integrating specialty drug\u2026",
@@ -1379,6 +1425,7 @@
    "source": "Yahoo",
    "published": "2026-12-18T19:13:32+00:00",
    "tickers": [
+    "AZN",
     "PFE"
    ],
    "tag": "Financing",
@@ -1586,6 +1633,7 @@
    "source": "Yahoo",
    "published": "2026-12-18T17:44:00+00:00",
    "tickers": [
+    "AZN",
     "LLY",
     "PFE"
    ],
@@ -2076,6 +2124,7 @@
    "source": "Yahoo",
    "published": "2026-12-18T15:17:43+00:00",
    "tickers": [
+    "AZN",
     "MRK",
     "SMMT"
    ],
@@ -2611,6 +2660,21 @@
    ]
   },
   {
+   "id": "fc19bed195b0",
+   "headline": "Databricks Achieves Valuation of $236 Billion: NYSE Content Update",
+   "summary": "The New York Stock Exchange (NYSE) provides a daily pre-market update directly from the NYSE Trading Floor. Access today's NYSE Pre-market update for market insights before trading begins.",
+   "url": "https://finnhub.io/api/news?id=8a79739a855da4a1e102f1040336a0de75d00e9a9eee6ad2796e7e256eb3fa6e",
+   "source": "Yahoo",
+   "published": "2026-12-18T13:55:00+00:00",
+   "tickers": [
+    "AZN"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "6a79dba7e1fb",
    "headline": "Novo Nordisk: Christmas Comes Early With Glemway Approval - What You Should Know",
    "summary": "The bull case for Novo Nordisk A/S: Glemway's FDA approval and 22.7% mean weight loss could support semaglutide amid intensifying competition.",
@@ -2627,6 +2691,21 @@
    "tag": "FDA",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "8a5f595e9a96",
+   "headline": "Cathie Wood sends wake-up call to Nvidia stock investors",
+   "summary": "Three straight days of selling look scarier than the actual numbers and one rival bet just flipped the script.",
+   "url": "https://finnhub.io/api/news?id=2fa4dff6cc2d22c7c52a2ec64d585ac0f22eb8a333a5abeb7a1ebc59deb67615",
+   "source": "Yahoo",
+   "published": "2026-12-18T13:49:25+00:00",
+   "tickers": [
+    "ABSI"
+   ],
+   "tag": "News",
+   "sectors": [
+    "healthai"
    ]
   },
   {
@@ -38595,21 +38674,6 @@
    "tag": "Earnings",
    "sectors": [
     "healthit"
-   ]
-  },
-  {
-   "id": "eeab9d231be6",
-   "headline": "Medtronic (MDT), What Is Behind The Fresh Attention?",
-   "summary": "How the Abre stent recall frames the latest Medtronic story Medtronic (MDT) has moved to voluntarily recall its Abre Venous Self-Expanding Stent System, an event that naturally pushes product quality, risk management, and potential\u2026",
-   "url": "https://finnhub.io/api/news?id=4f04b277cc77e6c70546c5e57c20e4cd59c4dc236faeb6db2adf682bc0b98386",
-   "source": "Yahoo",
-   "published": "2026-12-09T02:10:40+00:00",
-   "tickers": [
-    "MDT"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
    ]
   }
  ]
