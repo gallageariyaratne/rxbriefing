@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-19T03:47:40.492139+00:00",
+ "updated": "2026-12-19T04:02:46.140661+00:00",
  "quotes": {
   "A": {
    "price": 184.58,
@@ -198,6 +198,10 @@
    "price": 1058.97,
    "change_pct": 2.72
   },
+  "MDGL": {
+   "price": 454.33,
+   "change_pct": -2.27
+  },
   "MDT": {
    "price": 93.21,
    "change_pct": -0.19
@@ -317,10 +321,6 @@
   "VKTX": {
    "price": 38.78,
    "change_pct": -2.66
-  },
-  "VRTX": {
-   "price": 524.96,
-   "change_pct": -0.64
   }
  },
  "tickers": {
@@ -1077,6 +1077,21 @@
    "tag": "FDA",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "ad8ecfb27e3f",
+   "headline": "Tracking John Paulson's Paulson & Company Portfolio - Q3 2026 Update",
+   "summary": "Paulson & Company\u00e2\u0080\u0099s 13F portfolio rose to ~$2.92B in Q3 2026, with Madrigal Pharma at ~26% and a newly established 1.58% PVH stake.",
+   "url": "https://finnhub.io/api/news?id=50b7a9f69483da897ba2391f6d0d2ea1382a4ae0f0520f13e1861e1d3fec708b",
+   "source": "SeekingAlpha",
+   "published": "2026-12-18T22:37:20+00:00",
+   "tickers": [
+    "MDGL"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "biotech"
    ]
   },
   {
