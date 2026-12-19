@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-19T09:47:42.564159+00:00",
+ "updated": "2026-12-19T10:03:14.527357+00:00",
  "quotes": {
   "A": {
    "price": 184.58,
@@ -117,10 +117,6 @@
   "ENSG": {
    "price": 196.92,
    "change_pct": 1.45
-  },
-  "EW": {
-   "price": 105.9,
-   "change_pct": -0.38
   },
   "GEHC": {
    "price": 77.92,
@@ -321,6 +317,10 @@
   "WAT": {
    "price": 483.29,
    "change_pct": -0.23
+  },
+  "ZBH": {
+   "price": 103.7,
+   "change_pct": -0.42
   }
  },
  "tickers": {
@@ -2194,6 +2194,21 @@
    "sectors": []
   },
   {
+   "id": "dd29f5189618",
+   "headline": "S&P 500 Stocks Gapping Down and Falling in Today's Session",
+   "summary": "S&P 500 stocks that gapped down and also fell in today's session include Micron, Sandisk, Western Digital, Seagate and Lam Research, with declines led by Micron at 10.52%.",
+   "url": "https://finnhub.io/api/news?id=d4899b716c81fbd5ba24b455ec820215a66c8d2c6945bb92fc7e90bf6ce74c1e",
+   "source": "ChartMill",
+   "published": "2026-12-18T15:35:46+00:00",
+   "tickers": [
+    "MRNA"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "11b07bc18753",
    "headline": "Moderna Skyrocketed in 2026. Here\u2019s My Prediction for 2027.",
    "summary": "The stock soared more than 700% this year.",
@@ -3426,6 +3441,22 @@
     "PFE"
    ],
    "tag": "Analyst",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "46ad315604da",
+   "headline": "Nvidia Roars Back (NVDA) 12% as Wall Street Rediscovers Its Appetite for AI",
+   "summary": "Nvidia jumped nearly 12% and the Nasdaq added 4.1% as AI stocks staged a sharp comeback. Micron posted record results but slipped after hours, while oil and yields climbed again.",
+   "url": "https://finnhub.io/api/news?id=fcd4536b18b2d01a174821e88bcc7bd488e510badb9965113a614421e0ce30fe",
+   "source": "ChartMill",
+   "published": "2026-12-18T11:24:17+00:00",
+   "tickers": [
+    "MRK",
+    "MRNA"
+   ],
+   "tag": "Health AI",
    "sectors": [
     "pharma"
    ]
@@ -38289,36 +38320,6 @@
    "tag": "M&A",
    "sectors": [
     "payers"
-   ]
-  },
-  {
-   "id": "fb7fda2883ad",
-   "headline": "Wells Fargo Initiates Coverage On Thermo Fisher Scientific with Overweight Rating, Announces Price Target of $850",
-   "summary": "Wells Fargo analyst Patrick Donnelly initiates coverage on Thermo Fisher Scientific (NYSE:TMO) with a Overweight rating and announces Price Target of $850.",
-   "url": "https://finnhub.io/api/news?id=cd9a85d52157d9b2c8e74d4d78b29accac027021c8d9ffdf0db711e23b768855",
-   "source": "Benzinga",
-   "published": "2026-12-09T09:58:37+00:00",
-   "tickers": [
-    "TMO"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "c13b1ad441c2",
-   "headline": "Wells Fargo Initiates Coverage On Agilent Technologies with Overweight Rating, Announces Price Target of $220",
-   "summary": "Wells Fargo analyst Patrick Donnelly initiates coverage on Agilent Technologies (NYSE:A) with a Overweight rating and announces Price Target of $220.",
-   "url": "https://finnhub.io/api/news?id=4ecd32b8dd9b4612191b099c77bb228a866a91249447df04997dbbb5b1a8dd74",
-   "source": "Benzinga",
-   "published": "2026-12-09T09:46:32+00:00",
-   "tickers": [
-    "A"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "tools"
    ]
   }
  ]
