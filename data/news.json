@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-19T14:02:41.916348+00:00",
+ "updated": "2026-12-19T14:17:22.325704+00:00",
  "quotes": {
   "A": {
    "price": 184.58,
@@ -177,6 +177,10 @@
   "MRNA": {
    "price": 240.76,
    "change_pct": -0.53
+  },
+  "NTLA": {
+   "price": 9.7,
+   "change_pct": -3.19
   },
   "NVO": {
    "price": 38.49,
@@ -886,6 +890,21 @@
  },
  "stories": [
   {
+   "id": "9be5b3c08f04",
+   "headline": "Eli Lilly Is Up 24% in a Year. Wells Fargo Sees Another 29%",
+   "summary": "Key TakeawaysWells Fargo raised its Eli Lilly price target to $1,700 from $1,500 on Dec. 14.",
+   "url": "https://finnhub.io/api/news?id=936203bc0a78cc319d17ca7f677cce772058682211750644fe487514177162a1",
+   "source": "Yahoo",
+   "published": "2026-12-19T12:20:26+00:00",
+   "tickers": [
+    "NVO"
+   ],
+   "tag": "Analyst",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "1a8a499b1d58",
    "headline": "Opinion: What do students gain from the first two years of medical school?",
    "summary": "\u201cMedical schools need to make a more convincing argument that two years of rote memorization is worth $80,000 per year,\u201d writes a reader.",
@@ -1045,6 +1064,21 @@
    "tag": "News",
    "sectors": [
     "payers"
+   ]
+  },
+  {
+   "id": "ac2402aee44f",
+   "headline": "Intellia Therapeutics (NTLA) Gains Ahead Of FDA Decision, Is 55% Undervalued Enough?",
+   "summary": "Intellia Therapeutics (NTLA) is back in focus after its shares rose 8.5% on December 17, 2026, as traders positioned ahead of an FDA decision on gene editing therapy lonvo-z in March 2027. For context, Intellia Therapeutics trades at\u2026",
+   "url": "https://finnhub.io/api/news?id=0c03fbba3d00b50471e2adc5291b07f6e7dae99fe2015acb4912070bc5721cf8",
+   "source": "Yahoo",
+   "published": "2026-12-19T06:13:22+00:00",
+   "tickers": [
+    "NTLA"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -2820,6 +2854,21 @@
    ]
   },
   {
+   "id": "d971aa38b459",
+   "headline": "Deal Dispatch: AstraZeneca Acquires Rhythm for $10.1B, Cellebrite Buys Vetric for $60M, Optimum Bankruptcy",
+   "summary": "Major M&A deals this week include: Harmony Biosciences acquires Neurelis for $585m, Great Outdoors Group acquires Sportsman's Warehouse.",
+   "url": "https://finnhub.io/api/news?id=82532a99c3aa3feb38437cd05c3574fc30a50bc07b3bb93740d3dbe94ad70873",
+   "source": "Benzinga",
+   "published": "2026-12-18T14:26:17+00:00",
+   "tickers": [
+    "AZN"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "9dd49ce6d140",
    "headline": "FDA Finalizes Guidances Aimed at Reducing Risk of Tuberculosis Transmission and Sepsis Risk Through Donated Human Cells and Tissues",
    "summary": "The U.S. Food and Drug Administration today announced it has has finalized two guidance documents to help tissue banks and other organizations better screen donors and protect patients from serious infections.",
@@ -3461,6 +3510,21 @@
    ]
   },
   {
+   "id": "a42d084d1c87",
+   "headline": "11 Of 11 Sectors Rise In Friday Trading As Communication Services Leads With A 2.33% Gain",
+   "summary": "All 11 sectors are advancing, with growth sectors providing the leadership. The leaders are separated rather than clustered.",
+   "url": "https://finnhub.io/api/news?id=f3d12402b396c22d98d1a780ca2cabdd258b2d027df7a363d91de99cfae29471",
+   "source": "Benzinga",
+   "published": "2026-12-18T12:01:20+00:00",
+   "tickers": [
+    "ABBV"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "3d0ab70fe1eb",
    "headline": "THQ: Monthly Pay And Back To An Attractive Valuation (Rating Upgrade)",
    "summary": "The abrdn Healthcare Opportunities Fund has become more attractive as its discount widens to 8.15% from the narrow discount earlier this year.",
@@ -3474,6 +3538,21 @@
    "tag": "Analyst",
    "sectors": [
     "tools"
+   ]
+  },
+  {
+   "id": "bec1a32e21a9",
+   "headline": "11 Of 11 Sectors Rise In Friday Trading As Growth Sectors Provide Leadership",
+   "summary": "All 11 sectors are advancing, with growth sectors providing the leadership. The leaders are separated rather than clustered.",
+   "url": "https://finnhub.io/api/news?id=8c395d174ec0d8f4cdeaf5b8c6b1ce02726c221a3838939447e5c9cb73160dbe",
+   "source": "Benzinga",
+   "published": "2026-12-18T12:00:39+00:00",
+   "tickers": [
+    "ABBV"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -37103,114 +37182,6 @@
    "tag": "Earnings",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "f55fe8b543a7",
-   "headline": "AI Sleep Tech and Predictive Health Wearables Market Forecast to Grow from $3.92 Billion (2026) to $7.73 Billion by 2030, Profiling Apple, Samsung, Oura, ResMed & 22 Other Key Players",
-   "summary": "Rising sleep disorders and demand for preventive, personalized care drive adoption of AI wearables and home sleep testing, with North America leading in 2025 and Asia-Pacific set to grow fastest.Dublin, Dec. 09, 2026 (GLOBE NEWSWIRE) --\u2026",
-   "url": "https://finnhub.io/api/news?id=db55c2a2c42721f2c64fc87cb356d5f26a0240b63a1ad2e086fc1734bc174d04",
-   "source": "Yahoo",
-   "published": "2026-12-09T14:16:00+00:00",
-   "tickers": [
-    "RMD"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "8bc527aabaf4",
-   "headline": "Growing Volumes Across Product Portfolio Lifted Agilent Technologies (A) in Q3",
-   "summary": "Gamco Investors, a leading American asset management firm, released its third-quarter 2026 investor letter. The letter can be downloaded here. The Keeley Gabelli Mid Cap Dividend Fund experienced a challenging quarter as dividend-paying\u2026",
-   "url": "https://finnhub.io/api/news?id=fb01ee01db6cd9dc1ae4fe7de3ad6b4d22f3b605cb48e155c08c12007f56ffe9",
-   "source": "Yahoo",
-   "published": "2026-12-09T14:15:07+00:00",
-   "tickers": [
-    "A"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "dd697af37b6b",
-   "headline": "Eli Lilly Stock Gets a New Billion-Dollar Market Opportunity in China",
-   "summary": "Eli Lilly\u2019s first-mover advantage in China could open a major new market for its weight-loss pill, adding another long-term growth opportunity beyond the U.S.",
-   "url": "https://finnhub.io/api/news?id=5bccb54d61f57d1632d25dc7bb686f6969541751170ebcc94c273038b35a8f55",
-   "source": "Yahoo",
-   "published": "2026-12-09T14:15:01+00:00",
-   "tickers": [
-    "LLY",
-    "NVO"
-   ],
-   "tag": "GLP-1",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "c6e6eb843e90",
-   "headline": "AI-Enabled X-Ray Imaging Solutions Market Forecast to Grow from $2.43 Billion (2025) to $8.44 Billion by 2035, Profiling Siemens Healthineers, GE HealthCare, Philips, Canon & Other Key Players",
-   "summary": "Software held 72.3% and cloud-based platforms 67.3% of the market in 2025, while predictive analysis, general radiology and Asia-Pacific are set to grow fastest through 2030.Dublin, Dec. 09, 2026 (GLOBE NEWSWIRE) -- \"AI-Enabled X-Ray\u2026",
-   "url": "https://finnhub.io/api/news?id=beff11470b8517e03726b192b6deb175c3d82bfcbaf960aad8eeb3f5bfefc5b5",
-   "source": "Yahoo",
-   "published": "2026-12-09T14:14:00+00:00",
-   "tickers": [
-    "GEHC"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "84717418cc3f",
-   "headline": "Cell and Gene Therapy (CGT) Scheduling Software Market Forecast to Grow from $390 Million (2026) to $800 Million by 2030, Profiling Siemens, SAP, Thermo Fisher Scientific, TrakCel & 16 Other Key Players",
-   "summary": "Personalized medicine, AI-enabled scheduling and cloud orchestration platforms are driving adoption across treatment centers, manufacturers and logistics partners, with North America the largest market in 2025 and Asia-Pacific forecast to\u2026",
-   "url": "https://finnhub.io/api/news?id=5824d74afa7831abe0a3ff28f03beff0c4cd7ce54a57fb9aca12ab46feab65c1",
-   "source": "Yahoo",
-   "published": "2026-12-09T14:11:00+00:00",
-   "tickers": [
-    "TMO"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "973e93248727",
-   "headline": "Synthetic Biology Platforms Market Forecast to Grow from $6.18 Billion (2026) to $22.08 Billion by 2032, Profiling Agilent, Ginkgo Bioworks, Twist Bioscience, Illumina, Codexis & Other Key Players",
-   "summary": "Integrated design-build-test-learn platforms, advances in DNA synthesis and AI-driven laboratory automation are expanding synthetic biology applications across healthcare, agriculture, chemicals and materials.Dublin, Dec. 09, 2026 (GLOBE\u2026",
-   "url": "https://finnhub.io/api/news?id=4b8d8e449fa79c5b75ff2c1a4eb336b8f9750ff54309c7dc957cd1a67d59ebab",
-   "source": "Yahoo",
-   "published": "2026-12-09T14:04:00+00:00",
-   "tickers": [
-    "A",
-    "ILMN",
-    "TWST"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "0d5619cb8e07",
-   "headline": "Biochemistry Analyzers Market Forecast to Grow from $18.56 Billion (2026) to $25.45 Billion by 2032, Profiling Roche, Siemens Healthineers, Abbott, Beckman Coulter & 25 Other Key Players",
-   "summary": "Laboratory automation, connectivity and decentralized testing are reshaping demand, with AI supporting result validation, predictive maintenance and workload balancing across clinical laboratories.Dublin, Dec. 09, 2026 (GLOBE NEWSWIRE) --\u2026",
-   "url": "https://finnhub.io/api/news?id=c9d4bb1e6f62c1b3c5470dbe3144c25af9df276ab7b359815b3c0650a1b80e94",
-   "source": "Yahoo",
-   "published": "2026-12-09T14:03:00+00:00",
-   "tickers": [
-    "ABT"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "medtech"
    ]
   }
  ]
