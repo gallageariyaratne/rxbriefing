@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-19T14:32:42.550740+00:00",
+ "updated": "2026-12-19T14:47:30.954081+00:00",
  "quotes": {
   "A": {
    "price": 184.58,
@@ -90,6 +90,10 @@
    "price": 196.92,
    "change_pct": 1.45
   },
+  "EXEL": {
+   "price": 68.42,
+   "change_pct": 0.62
+  },
   "GEHC": {
    "price": 77.92,
    "change_pct": 1.55
@@ -101,10 +105,6 @@
   "HALO": {
    "price": 101.92,
    "change_pct": -0.04
-  },
-  "HCA": {
-   "price": 490.26,
-   "change_pct": 1.36
   },
   "HIMS": {
    "price": 13.31,
@@ -137,10 +137,6 @@
   "LEGN": {
    "price": 19.48,
    "change_pct": 7.78
-  },
-  "LFST": {
-   "price": 15.15,
-   "change_pct": 3.13
   },
   "LH": {
    "price": 380.37,
@@ -882,6 +878,21 @@
  },
  "stories": [
   {
+   "id": "27c744a7069b",
+   "headline": "Exelixis (NASDAQ:EXEL) Sets Up for Breakout With Top Technical Strength",
+   "summary": "EXELIXIS (EXEL) earns a 10/10 technical rating and 9/10 setup score, offering a defined breakout trigger at 70.32 with clear risk levels.",
+   "url": "https://finnhub.io/api/news?id=501a9b10f7e9f54bb86c76d10d3d67755269e4176bb3a50eff5088deb25ccedd",
+   "source": "ChartMill",
+   "published": "2026-12-19T13:30:55+00:00",
+   "tickers": [
+    "EXEL"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "5067a6e30928",
    "headline": "Palantir, Fortinet Lead Five Stocks Triggering Buy Points With These Bullish Traits",
    "summary": "Palantir and Fortinet lead five growth stocks that triggered buy points this past week, with strong relative strength.",
@@ -1010,6 +1021,21 @@
    "tag": "News",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "00a276a8c783",
+   "headline": "The Boring 7%+ Yields That Could Fund Your Retirement",
+   "summary": "The bull case for preferred shares: high-quality issues yield 7.5% to 9% and trade below par, with upside if priced-in 2027 Fed hikes do not happen.",
+   "url": "https://finnhub.io/api/news?id=407cd8701c22058c45fb466082a197ae1247319d5d4bdeca372ebc414bf2d6a0",
+   "source": "SeekingAlpha",
+   "published": "2026-12-19T09:15:00+00:00",
+   "tickers": [
+    "PFE"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -3472,6 +3498,21 @@
    ]
   },
   {
+   "id": "e9350281b8d5",
+   "headline": "UBS Maintains Buy on Amgen, Raises Price Target to $550",
+   "summary": "UBS analyst Michael Yee maintains Amgen (NASDAQ:AMGN) with a Buy and raises the price target from $530 to $550.",
+   "url": "https://finnhub.io/api/news?id=76bb79f2d972ec40162886d71b1b57d9cc552ec1e1ce7b98554091d0121dec10",
+   "source": "Benzinga",
+   "published": "2026-12-18T12:18:17+00:00",
+   "tickers": [
+    "AMGN"
+   ],
+   "tag": "Analyst",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "bfa1a4a820d4",
    "headline": "Micron, Nike, Sandisk and More Stocks That Explain Today\u2019s Markets",
    "summary": "Tech sent stocks lower after stunning two-day rally.",
@@ -3540,7 +3581,8 @@
    "published": "2026-12-18T12:01:20+00:00",
    "tickers": [
     "ABBV",
-    "JNJ"
+    "JNJ",
+    "UNH"
    ],
    "tag": "News",
    "sectors": [
@@ -3572,7 +3614,8 @@
    "published": "2026-12-18T12:00:39+00:00",
    "tickers": [
     "ABBV",
-    "JNJ"
+    "JNJ",
+    "UNH"
    ],
    "tag": "News",
    "sectors": [
@@ -36896,110 +36939,6 @@
    "sectors": [
     "medtech"
    ]
-  },
-  {
-   "id": "a2f4ce7cb432",
-   "headline": "House short-term funding bill light on healthcare",
-   "summary": "Congress is scrambling to avoid a shutdown Friday night. House GOP leaders are hoping a slimmer package will help them beat the clock, though it leaves many healthcare policies on the cutting room floor.",
-   "url": "https://www.healthcaredive.com/news/house-short-term-funding-bill-healthcare-provisions/876723/",
-   "source": "Healthcare Dive",
-   "published": "2026-12-09T14:44:54+00:00",
-   "tickers": [],
-   "tag": "Policy",
-   "sectors": []
-  },
-  {
-   "id": "0d0973721184",
-   "headline": "Sanofi Slashes A Fifth Of Its Pipeline In Surprise Overhaul Post Insmed Tie-Up",
-   "summary": "Sanofi slashed a fifth of its R&D pipeline on Wednesday as new CEO Belen Garijo continues making her mark on the French pharma giant.",
-   "url": "https://finnhub.io/api/news?id=e3c4218f3001a15932d473f10c042fee281747b34ae9a10eee532f93a91cd60d",
-   "source": "Yahoo",
-   "published": "2026-12-09T14:39:29+00:00",
-   "tickers": [
-    "INSM",
-    "REGN",
-    "SNY"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "ac38af004659",
-   "headline": "Billionaire Seth Klarman\u2019s Baupost Has Nearly 38% of Its $5 Billion Portfolio Invested in Just 3 Stocks",
-   "summary": "Seth Klarman's Baupost didn't touch a single share of its three biggest holdings last quarter, even as one of them trades at 36 times earnings. What does a famously disciplined value investor see that the market might be missing?",
-   "url": "https://finnhub.io/api/news?id=c681900dbf985283336041a3564ef13dac65ee3d9b16da683ae50ceed3a5d651",
-   "source": "Yahoo",
-   "published": "2026-12-09T14:36:47+00:00",
-   "tickers": [
-    "ELV"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "6ef137633d40",
-   "headline": "Will the Strong Momentum in CAH's Specialty Sales Continue in 2027?",
-   "summary": "CAH's specialty sales surge 18% in fiscal Q1 2027. Can its expanding physician-services platform sustain growth as earnings momentum moderates?",
-   "url": "https://finnhub.io/api/news?id=9c6f2f53fb3530e1b1681608f086967c37e2d6226f920604a0f0ea0a6956ab00",
-   "source": "Yahoo",
-   "published": "2026-12-09T14:35:00+00:00",
-   "tickers": [
-    "CAH",
-    "COR",
-    "LLY",
-    "MCK"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "pharmacy"
-   ]
-  },
-  {
-   "id": "326dc59499a1",
-   "headline": "ISRG's Instrument Price Cuts: Margin Risk or Growth Catalyst?",
-   "summary": "ISRG's planned instrument price cuts could lower revenue per procedure but expand robotic-surgery adoption. Can procedure growth offset the pricing pressure?",
-   "url": "https://finnhub.io/api/news?id=4b02272fb0bc5aba51ae110875b5a56810d9c4bd550852c24a595eac6c4fee4a",
-   "source": "Yahoo",
-   "published": "2026-12-09T14:34:00+00:00",
-   "tickers": [
-    "ISRG",
-    "MDT",
-    "SYK"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "91b379204794",
-   "headline": "Billionaires Julian and Felix Baker\u2019s Baker Bros. Has 77% of Its $21 Billion Portfolio in Its 10 Largest Holdings, Led by Incyte at 17.7%",
-   "summary": "When three-quarters of a $21 billion fund rides on ten biotech bets, a single trial readout can reshape everything. Baker Bros. has a favorite, and the next few months of FDA decisions will test how much that conviction is worth.",
-   "url": "https://finnhub.io/api/news?id=fd80c0f54fb2cca8b50754b28b57c39ab8155d72b7770ec6e72889b1d2e00016",
-   "source": "Yahoo",
-   "published": "2026-12-09T14:32:08+00:00",
-   "tickers": [
-    "INCY"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "bca379a4e40d",
-   "headline": "A gene therapy biotech debuts with a MASH-targeting treatment",
-   "summary": "Source Bio is making a gene therapy that durably boosts levels of the hormone FGF21, a drug target that\u2019s the focus of at least three other recent pharma acquisitions of MASH therapies.",
-   "url": "https://www.biopharmadive.com/news/source-bio-gene-therapy-mash-fgf21/876771/",
-   "source": "BioPharma Dive",
-   "published": "2026-12-09T14:32:00+00:00",
-   "tickers": [],
-   "tag": "News",
-   "sectors": []
   }
  ]
 }
