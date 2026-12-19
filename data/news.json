@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-19T12:32:48.274877+00:00",
+ "updated": "2026-12-19T12:47:25.671193+00:00",
  "quotes": {
   "A": {
    "price": 184.58,
@@ -53,6 +53,10 @@
   "BMY": {
    "price": 54.98,
    "change_pct": 1.95
+  },
+  "BRKR": {
+   "price": 59.67,
+   "change_pct": 1.41
   },
   "CNC": {
    "price": 62.35,
@@ -201,10 +205,6 @@
   "OMCL": {
    "price": 32.66,
    "change_pct": 1.9
-  },
-  "OSCR": {
-   "price": 25.09,
-   "change_pct": -1.88
   },
   "PFE": {
    "price": 25.79,
@@ -933,6 +933,21 @@
    "tag": "News",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "b85af98d4b5e",
+   "headline": "Bruker (BRKR) Stock May Be 21% Undervalued Despite FDA Clearance",
+   "summary": "Bruker shares have climbed 28.8% over the past year, which puts fresh attention on whether the current US$59.67 price lines up with the cash flows the business can realistically generate. With the market reacting to both clinical tools\u2026",
+   "url": "https://finnhub.io/api/news?id=24cc61722a11ffd594bc5b624c2e5adc7fcf35b0bcd8674552d96cb7263c27b5",
+   "source": "Yahoo",
+   "published": "2026-12-19T10:09:19+00:00",
+   "tickers": [
+    "BRKR"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "tools"
    ]
   },
   {
@@ -37675,22 +37690,6 @@
    "tag": "News",
    "sectors": [
     "healthai"
-   ]
-  },
-  {
-   "id": "a250f93d2ce6",
-   "headline": "A $7.5 Billion Fund Bought These 3 Stocks Last Quarter",
-   "summary": "Key TakeawaysA fund managing $7. 52 billion took new stakes in Insulet (PODD:NASDAQ) and Boston Scientific (BSX:NYSE) in Q3 and bought 66% more PG&E (PCG:NYSE) shares.",
-   "url": "https://finnhub.io/api/news?id=4cca8eb984458ca868e2fb1c3e55207195f45c482b9cd5b340fa0d9ca9ba548c",
-   "source": "Yahoo",
-   "published": "2026-12-09T12:36:18+00:00",
-   "tickers": [
-    "BSX",
-    "PODD"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "medtech"
    ]
   }
  ]
