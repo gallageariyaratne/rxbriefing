@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-19T18:32:16.854011+00:00",
+ "updated": "2026-12-19T18:47:09.166731+00:00",
  "quotes": {
   "A": {
    "price": 184.58,
@@ -113,6 +113,10 @@
   "HUM": {
    "price": 431.75,
    "change_pct": 0.62
+  },
+  "INCY": {
+   "price": 117.35,
+   "change_pct": -0.85
   },
   "IRTC": {
    "price": 117.74,
@@ -1180,7 +1184,8 @@
    "source": "Yahoo",
    "published": "2026-12-19T06:50:34+00:00",
    "tickers": [
-    "ABBV"
+    "ABBV",
+    "INCY"
    ],
    "tag": "Clinical",
    "sectors": [
@@ -36059,66 +36064,6 @@
    "tickers": [],
    "tag": "Health AI",
    "sectors": []
-  },
-  {
-   "id": "426334d08bc6",
-   "headline": "Sector Update: Healthcare Stocks Lower in Afternoon Trading",
-   "summary": "Healthcare stocks declined Wednesday afternoon, with the NYSE Healthcare Index down 0.6% and the Sta",
-   "url": "https://finnhub.io/api/news?id=dbdcb9a9b00139f183ec2b55af57ee7487523b88404fcfe3494e891b885bc693",
-   "source": "Yahoo",
-   "published": "2026-12-09T18:44:58+00:00",
-   "tickers": [
-    "ENSG"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "1f193c349604",
-   "headline": "Tracking Ron Baron's BAMCO Portfolio - Q3 2026 Update",
-   "summary": "",
-   "url": "https://finnhub.io/api/news?id=c8ac7bc636f5e2c347c268c4d0819f75cfdd868887d01a9e0fd5f64a0f88a1bf",
-   "source": "SeekingAlpha",
-   "published": "2026-12-09T18:43:51+00:00",
-   "tickers": [
-    "IDXX"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "93bd75b753e1",
-   "headline": "Pharmaceutical Contract Manufacturing Market Forecast to Grow from $164.71 Billion (2026) to $297.88 Billion by 2032, Profiling Lonza, Thermo Fisher Scientific, Samsung Biologics & 31 Other Key Players",
-   "summary": "Growing product complexity, biologics and sterile fill-finish demand, stricter GMP expectations and supply-chain resilience priorities are driving pharmaceutical companies to expand outsourced manufacturing.Dublin, Dec. 09, 2026 (GLOBE\u2026",
-   "url": "https://finnhub.io/api/news?id=54c67f97b2658a490fa8719cdf22867ddb081ca0db976a7bc5a6f5b28a6ce1d4",
-   "source": "Yahoo",
-   "published": "2026-12-09T18:37:00+00:00",
-   "tickers": [
-    "TMO"
-   ],
-   "tag": "News",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "de6b2855e972",
-   "headline": "Wall Street veteran thinks Merck's best days are ahead",
-   "summary": "A former NYSE floor governor sees more room for the Keytruda maker\u2019s stock in 2027.",
-   "url": "https://finnhub.io/api/news?id=ce19101e675cee52cf791a4486f3f0a2d7e4504fcd30ab0ee37d3fb3ead5d66a",
-   "source": "Yahoo",
-   "published": "2026-12-09T18:33:00+00:00",
-   "tickers": [
-    "MRK"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
   }
  ]
 }
