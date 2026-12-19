@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-19T20:17:02.089214+00:00",
+ "updated": "2026-12-19T20:32:11.282995+00:00",
  "quotes": {
   "A": {
    "price": 184.58,
@@ -149,10 +149,6 @@
   "MRK": {
    "price": 136.02,
    "change_pct": -1.36
-  },
-  "MRNA": {
-   "price": 240.76,
-   "change_pct": -0.53
   },
   "NTLA": {
    "price": 9.7,
@@ -844,9 +840,25 @@
    "source": "Yahoo",
    "published": "2026-12-19T19:08:16+00:00",
    "tickers": [
-    "ABBV"
+    "ABBV",
+    "JNJ"
    ],
    "tag": "Policy",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "42710c939cc0",
+   "headline": "The Same $2,000 Monthly Dividend Check Can Take Very Different Nest Eggs. Four Portfolios, Four Price Tags",
+   "summary": "Two investors chase the same $2,000 monthly dividend check, yet one needs far less money to get there. The cheaper route hides a trade-off that could matter more than the price tag once rates, taxes, and inflation enter the picture.",
+   "url": "https://finnhub.io/api/news?id=6db220c8b4a3efd98aca3842df3e15741a819f9bfdca22df1db7470baad1bfc9",
+   "source": "Yahoo",
+   "published": "2026-12-19T18:07:46+00:00",
+   "tickers": [
+    "JNJ"
+   ],
+   "tag": "News",
    "sectors": [
     "pharma"
    ]
@@ -35925,17 +35937,6 @@
    "sectors": [
     "pharma"
    ]
-  },
-  {
-   "id": "aa87a08a0ee6",
-   "headline": "Sanders, Wyden pledge to 'move forward with lightning speed' on healthcare reform",
-   "summary": "As lawmakers debate what to include in a broad federal spending package, two senators set to lead the charge in the incoming Democrat-controlled Congress are laying the groundwork for a push around Medicare for All.",
-   "url": "https://www.fiercehealthcare.com/regulatory/sanders-wyden-pledge-move-forward-lightning-speed-healthcare-reform",
-   "source": "Fierce Healthcare",
-   "published": "2026-12-09T20:30:32.836953+00:00",
-   "tickers": [],
-   "tag": "Policy",
-   "sectors": []
   }
  ]
 }
