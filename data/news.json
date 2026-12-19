@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-19T23:16:47.847000+00:00",
+ "updated": "2026-12-19T23:31:46.306164+00:00",
  "quotes": {
   "ABBV": {
    "price": 285.17,
@@ -17,6 +17,10 @@
   "AMGN": {
    "price": 475.54,
    "change_pct": 0.76
+  },
+  "ARWR": {
+   "price": 44.77,
+   "change_pct": -3.62
   },
   "BDX": {
    "price": 207.93,
@@ -105,10 +109,6 @@
   "PFE": {
    "price": 25.79,
    "change_pct": -0.85
-  },
-  "RXRX": {
-   "price": 3.25,
-   "change_pct": 7.26
   },
   "SYK": {
    "price": 290.35,
@@ -836,6 +836,21 @@
    "tag": "FDA",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "6a1a9e9f5936",
+   "headline": "Arrowhead Pharmaceuticals, Inc. (ARWR) ARO-ALK7 Combination Study Data and ARO-INHBE Obesity Trial Design - Slideshow",
+   "summary": "2026-12-19. The following slide deck was published by Arrowhead Pharmaceuticals, Inc.",
+   "url": "https://finnhub.io/api/news?id=b1f0151e78fe53351148b28c643f3fce25e394581839bbaf2fb393218bca77ee",
+   "source": "SeekingAlpha",
+   "published": "2026-12-19T18:10:35+00:00",
+   "tickers": [
+    "ARWR"
+   ],
+   "tag": "GLP-1",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -35612,66 +35627,6 @@
    "tag": "M&A",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "94a57ff03fdc",
-   "headline": "Moderna (MRNA) Stock May Be Fully Priced After Its 7x Run",
-   "summary": "Moderna has turned heads in 2026, and the sharp move in the share price now puts a simple question in front of investors who care about valuation: whether the current US$256.68 level is supported by the cash the business can generate over\u2026",
-   "url": "https://finnhub.io/api/news?id=9512fdb39482f59ef763615d59e1ea0c9a8134d2237de35a6b65c535e4544cd7",
-   "source": "Yahoo",
-   "published": "2026-12-09T23:22:08+00:00",
-   "tickers": [
-    "MRNA"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "e01994d5ed89",
-   "headline": "Why Novo Nordisk (CPSE:NOVO B) Is Back In The Spotlight",
-   "summary": "Novo Nordisk (CPSE:NOVO B) has put fresh clinical detail behind its obesity franchise, with new Wegovy menopause data in The Lancet arriving as the stock trades well below its multiyear highs. The recent Wegovy data drop comes after a\u2026",
-   "url": "https://finnhub.io/api/news?id=e075d1577509f3ec8f24007cd7a7714720481a6034dfc326175dc0aba2a91af0",
-   "source": "Yahoo",
-   "published": "2026-12-09T23:21:25+00:00",
-   "tickers": [
-    "NVO"
-   ],
-   "tag": "GLP-1",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "9a5aa0f74e8e",
-   "headline": "Oxford Industries Inc (OXM) (Q3 2026) Earnings Call Highlights: Sales Miss, Guidance Cut, and ...",
-   "summary": "AI-generated: Oxford Industries Inc (OXM) posted a 10% comparable sales decline and slashed full-year adjusted EPS guidance to $0.80--$1.00, while launching a multi-year transformation initiative to restore growth",
-   "url": "https://finnhub.io/api/news?id=bd1067d73b5bbe715fd02b09fecdfae4cfadccfc0bc4b84e7945e78964135869",
-   "source": "Yahoo",
-   "published": "2026-12-09T23:20:24+00:00",
-   "tickers": [
-    "LLY"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "9bfef021f998",
-   "headline": "Absci (ABSI) Could Be 30% Undervalued As AI Drug Discovery Buzz Builds",
-   "summary": "Fresh research on AI drug screening has put Absci (ABSI) in the spotlight, highlighting the company as a key contributor in a market that is expected to expand as pharmaceutical groups pursue faster and cheaper discovery. At a share price\u2026",
-   "url": "https://finnhub.io/api/news?id=6d6ea2581d60448a93b5064272ee0cc1f7987caaad1d4fc320c84f739875bf3b",
-   "source": "Yahoo",
-   "published": "2026-12-09T23:18:37+00:00",
-   "tickers": [
-    "ABSI"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "healthai"
    ]
   }
  ]
