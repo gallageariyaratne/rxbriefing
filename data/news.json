@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-19T01:32:39.386813+00:00",
+ "updated": "2026-12-19T01:47:33.796808+00:00",
  "quotes": {
   "A": {
    "price": 184.58,
@@ -25,6 +25,10 @@
   "ALGN": {
    "price": 144.48,
    "change_pct": 1.67
+  },
+  "ALHC": {
+   "price": 6.93,
+   "change_pct": -1.56
   },
   "ALNY": {
    "price": 172.37,
@@ -214,6 +218,10 @@
    "price": 148.82,
    "change_pct": -0.59
   },
+  "OMCL": {
+   "price": 32.66,
+   "change_pct": 1.9
+  },
   "PFE": {
    "price": 25.79,
    "change_pct": -0.85
@@ -241,6 +249,10 @@
   "ROIV": {
    "price": 41.68,
    "change_pct": -1.47
+  },
+  "SMMT": {
+   "price": 23.44,
+   "change_pct": 0
   },
   "SNY": {
    "price": 51.56,
@@ -1123,6 +1135,21 @@
    "tag": "FDA",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "75fc5e1aeb2d",
+   "headline": "Alignment Healthcare (ALHC) Stock Still Looks Pricey Next To Its Earnings",
+   "summary": "Alignment Healthcare has seen its share price under pressure over the past year, which puts a spotlight on what investors are really paying for its earnings today. With the stock trading at US$7.04 at the last close, the immediate\u2026",
+   "url": "https://finnhub.io/api/news?id=81f657fee45152c612d2aba785f5ebd3ed1aa0b8d2c66f14cdabab810ffbbed2",
+   "source": "Yahoo",
+   "published": "2026-12-18T21:11:34+00:00",
+   "tickers": [
+    "ALHC"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "payers"
    ]
   },
   {
@@ -2010,7 +2037,8 @@
    "source": "Yahoo",
    "published": "2026-12-18T15:17:43+00:00",
    "tickers": [
-    "MRK"
+    "MRK",
+    "SMMT"
    ],
    "tag": "News",
    "sectors": [
@@ -2082,6 +2110,7 @@
    "source": "Yahoo",
    "published": "2026-12-18T15:11:30+00:00",
    "tickers": [
+    "OMCL",
     "RMD"
    ],
    "tag": "News",
@@ -38558,21 +38587,6 @@
    "tag": "News",
    "sectors": [
     "tools"
-   ]
-  },
-  {
-   "id": "19f49c4df6c8",
-   "headline": "Bristol Myers Squibb (BMY) Is Bringing AI Robotics Into Drug Discovery",
-   "summary": "Bristol-Myers Squibb (NYSE:BMY) has partnered with Medra to deploy AI-enabled robotics in its drug discovery workflows. The collaboration centers on Medra's Physical AI Scientist platform, which automates lab tasks and integrates\u2026",
-   "url": "https://finnhub.io/api/news?id=96a25fcc9f24fb23de89d678c220ffc8d3ae77ac58683c6ebaecfa3b0b066720",
-   "source": "Yahoo",
-   "published": "2026-12-09T01:34:34+00:00",
-   "tickers": [
-    "BMY"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
