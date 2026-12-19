@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-19T14:47:30.954081+00:00",
+ "updated": "2026-12-19T15:02:22.881779+00:00",
  "quotes": {
   "A": {
    "price": 184.58,
@@ -98,6 +98,10 @@
    "price": 77.92,
    "change_pct": 1.55
   },
+  "GILD": {
+   "price": 156.56,
+   "change_pct": 1.29
+  },
   "GKOS": {
    "price": 267.19,
    "change_pct": 1.9
@@ -194,10 +198,6 @@
    "price": 1029.9,
    "change_pct": 0.6
   },
-  "RGEN": {
-   "price": 177.62,
-   "change_pct": 0.85
-  },
   "RMD": {
    "price": 240.82,
    "change_pct": 1.57
@@ -245,10 +245,6 @@
   "UTHR": {
    "price": 561.23,
    "change_pct": 0.57
-  },
-  "VEEV": {
-   "price": 270.53,
-   "change_pct": 1.93
   },
   "VRTX": {
    "price": 524.96,
@@ -915,6 +911,7 @@
    "source": "Yahoo",
    "published": "2026-12-19T12:20:26+00:00",
    "tickers": [
+    "LLY",
     "NVO"
    ],
    "tag": "Analyst",
@@ -1006,6 +1003,21 @@
    "tag": "Earnings",
    "sectors": [
     "payers"
+   ]
+  },
+  {
+   "id": "388bec283f51",
+   "headline": "Benzinga's 'Stock Whisper' Index: Five Stocks Investors Secretly Monitor But Don't Talk About Yet",
+   "summary": "The Stock Whisper Index is a market indicator highlighting stocks that are attracting heightened interest from traders and investors. It is based on factors such as unusual trading volume, price movements, and shifts in market sentiment.",
+   "url": "https://finnhub.io/api/news?id=698bb5cb9a3c34a1fc47a63704ce32aa826fcb5126ce7fcd80fbe2146a5ebb7c",
+   "source": "Benzinga",
+   "published": "2026-12-19T10:02:14+00:00",
+   "tickers": [
+    "GILD"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -2197,6 +2209,21 @@
    ]
   },
   {
+   "id": "bcf817b1cc7a",
+   "headline": "Moderna Shares Rise Over 8% After Key Trading Signal",
+   "summary": "A key trading signal flashed for Moderna shares at a price of $228.25, after which MRNA rose over 8% to an intraday high.",
+   "url": "https://finnhub.io/api/news?id=c60a4670aebcf6f4a832afac4fd85d0745d03da9b9856e13264d615854917e00",
+   "source": "Benzinga",
+   "published": "2026-12-18T16:18:37+00:00",
+   "tickers": [
+    "MRNA"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "f2c53eb7740c",
    "headline": "The Unstoppable $50,000 Dividend Income Portfolio You Can Hold Forever",
    "summary": "Four companies, four sectors, and decades of unbroken payout growth. Each one carries a different risk to its dividend, from oil swings to patent cliffs to a utility that spends more than it earns. Which weak spot matters most?",
@@ -3097,6 +3124,21 @@
    ]
   },
   {
+   "id": "f457a2149fdc",
+   "headline": "Potentially High-Risk Defect Prompts Voluntary Recall of Edwards Lifesciences ECLIPTIS Heart Clips",
+   "summary": "FDA issues Early Alert on Edwards Lifesciences ECLIPTIS recall over clip detachment risks. No serious injuries or deaths reported.",
+   "url": "https://finnhub.io/api/news?id=57bfc57612e0f3ab8f099376e651ba9aa5392d34c5f0cc27fbea6a00c79617ea",
+   "source": "Benzinga",
+   "published": "2026-12-18T13:54:43+00:00",
+   "tickers": [
+    "EW"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
    "id": "6a79dba7e1fb",
    "headline": "Novo Nordisk: Christmas Comes Early With Glemway Approval - What You Should Know",
    "summary": "The bull case for Novo Nordisk A/S: Glemway's FDA approval and 22.7% mean weight loss could support semaglutide amid intensifying competition.",
@@ -3239,6 +3281,21 @@
    ]
   },
   {
+   "id": "65f26ce631bb",
+   "headline": "Truist Securities Maintains Buy on iRhythm Holdings, Raises Price Target to $155",
+   "summary": "Truist Securities analyst Richard Newitter maintains iRhythm Holdings (NASDAQ:IRTC) with a Buy and raises the price target from $140 to $155.",
+   "url": "https://finnhub.io/api/news?id=01c9b11da94707dac81817a320b3c838b5db6a87e6142e605184d5ab82bf49f6",
+   "source": "Benzinga",
+   "published": "2026-12-18T13:24:00+00:00",
+   "tickers": [
+    "IRTC"
+   ],
+   "tag": "Analyst",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
    "id": "48c55c79958c",
    "headline": "Is Viking Therapeutics A Buy Before It Needs Cash?",
    "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
@@ -3348,6 +3405,21 @@
    ]
   },
   {
+   "id": "6227df433c11",
+   "headline": "Truist Securities Maintains Hold on Stryker, Raises Price Target to $312",
+   "summary": "Truist Securities analyst Richard Newitter maintains Stryker (NYSE:SYK) with a Hold and raises the price target from $305 to $312.",
+   "url": "https://finnhub.io/api/news?id=88f1fb3cb611b668cf3d3bf2cdf6043ba45d6512956e522479fa8aff9b59d7ab",
+   "source": "Benzinga",
+   "published": "2026-12-18T13:04:49+00:00",
+   "tickers": [
+    "SYK"
+   ],
+   "tag": "Analyst",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
    "id": "2123f1adfdb6",
    "headline": "JAMA expresses concern over \u2018Havana syndrome\u2019 investigations",
    "summary": "Following NIH Director Jay Bhattacharya's comments that two agency papers investigating thousands of cases of brain injuries were not to be trusted, JAMA published an expression of concern.",
@@ -3433,6 +3505,21 @@
     "REGN"
    ],
    "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "d1f8f4230932",
+   "headline": "Eli Lilly's Zepbound to 'Reign Supreme' Over Novo Nordisk Despite New Weight Loss Drug Approval: Analyst",
+   "summary": "FDA approves Novo Nordisk's Glemway weight-loss shot at $299 a month. William Blair says side effects keep Eli Lilly's Zepbound in the lead.",
+   "url": "https://finnhub.io/api/news?id=4cfb8d5fc065ac735c45a8330d26a0b6f167d4e6e6afa24f3694b27eaaf047a0",
+   "source": "Benzinga",
+   "published": "2026-12-18T12:50:30+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "tag": "FDA",
    "sectors": [
     "pharma"
    ]
@@ -3665,6 +3752,22 @@
     "NVO"
    ],
    "tag": "GLP-1",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "73509ee4786f",
+   "headline": "Moderna Stock Slides As Cancer Trial Rally Fades: What's Going On?",
+   "summary": "Moderna is sliding Friday, extending a sharp pullback from Thursday's spike on early results from its bladder cancer trial with Merck.",
+   "url": "https://finnhub.io/api/news?id=10b03f0a332d826781cae067b42da37cbad6a929ead5bf6ca8bd767d6bb23459",
+   "source": "Benzinga",
+   "published": "2026-12-18T11:46:26+00:00",
+   "tickers": [
+    "MRK",
+    "MRNA"
+   ],
+   "tag": "News",
    "sectors": [
     "pharma"
    ]
@@ -36817,127 +36920,6 @@
    "tag": "M&A",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "d39f359b51d8",
-   "headline": "Children's Hospital Colorado and Illumina Launch Strategic Collaboration to Advance Pediatric Genomic Research",
-   "summary": "Agreement will support research, innovation and the application of genomic insights to help improve care for children and families AURORA, Colo., Dec. 9, 2026 /PRNewswire/ -- Children's Hospital Colorado (Children's Colorado) and\u2026",
-   "url": "https://www.prnewswire.com/news-releases/childrens-hospital-colorado-and-illumina-launch-strategic-collaboration-to-advance-pediatric-genomic-research-302961014.html",
-   "source": "PR Newswire",
-   "published": "2026-12-09T15:00:00+00:00",
-   "tickers": [
-    "ILMN"
-   ],
-   "tag": "News",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "99001056da86",
-   "headline": "States are writing their own playbook as federal health AI rules remain murky",
-   "summary": "Regulatory differences across states are on full display as they each set their own parameters around AI use for chatbot disclosures, ambient scribes and mental health.",
-   "url": "https://www.medtechdive.com/news/states-are-writing-their-own-playbook-as-federal-health-ai-rules-remain-mur/876731/",
-   "source": "MedTech Dive",
-   "published": "2026-12-09T15:00:00+00:00",
-   "tickers": [],
-   "tag": "Policy",
-   "sectors": []
-  },
-  {
-   "id": "c48bae1eed57",
-   "headline": "Valkai Raises $250M to Accelerate Development in Life Sciences With Agent Systems",
-   "summary": "NEW YORK, December 09, 2026--Valkai, which builds agent systems for life sciences, today announced it has raised more than $250 million in rounds led by Sequoia Capital, Index Ventures, and Andreessen Horowitz. Today, tens of thousands of\u2026",
-   "url": "https://finnhub.io/api/news?id=e474cab1b9a6fdbc881ed5e0e9f267e4604e2913fa3f84221517ae950cc407a9",
-   "source": "Yahoo",
-   "published": "2026-12-09T15:00:00+00:00",
-   "tickers": [
-    "ABBV"
-   ],
-   "tag": "Financing",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "9d42142651df",
-   "headline": "Children's Hospital Colorado and Illumina Launch Strategic Collaboration to Advance Pediatric Genomic Research",
-   "summary": "Children's Hospital Colorado (Children's Colorado) and sequencing company Illumina (NASDAQ: ILMN) today announced a long-term strategic collaboration that will help more children and families receive answers, diagnoses and potentially\u2026",
-   "url": "https://finnhub.io/api/news?id=00d103fc9e52a8dc1cccf70b16b259936a5d023f63e83e4379527bf86133f67e",
-   "source": "Yahoo",
-   "published": "2026-12-09T15:00:00+00:00",
-   "tickers": [
-    "ILMN"
-   ],
-   "tag": "News",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "4f4c7f6c0227",
-   "headline": "Humana Rallies 64.4% YTD: Is It Too Late to Buy the Stock Now?",
-   "summary": "HUM stock surges 64.4% this year as its Medicare Advantage outlook improves. But can an earnings rebound justify its steep valuation?",
-   "url": "https://finnhub.io/api/news?id=c4bfcaad8378f0f52f5dc9a7886ba14a7141b6daff93e98df25b7bb4a414cb68",
-   "source": "Yahoo",
-   "published": "2026-12-09T15:00:00+00:00",
-   "tickers": [
-    "ELV",
-    "HUM",
-    "UNH"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "7d6ca28db57f",
-   "headline": "'Novartis CEO says deaths in CAR-T trials unlikely due to drug manufacturing process' - STAT News Interview",
-   "summary": "https://www.statnews.com/2026/12/09/novartis-ceo-vas-narasimhan-interview-cart/",
-   "url": "https://finnhub.io/api/news?id=cac571080047b5756acef8c71dae7e1a869910108ce0e580437c56e1566a0af1",
-   "source": "Benzinga",
-   "published": "2026-12-09T14:58:41+00:00",
-   "tickers": [
-    "NVS"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "52a4e28d1130",
-   "headline": "CYTK Strikes $585M Commercialization Deal With Medison, Shares Down",
-   "summary": "Cytokinetics secures a Medison partnership worth up to $585 million to expand Myqorzo's global reach, but shares fall as investors were not impressed.",
-   "url": "https://finnhub.io/api/news?id=a4c6e2ca0674c6826f111e61c4fbd9821d9a7207a4a624c833ad2742def318ab",
-   "source": "Yahoo",
-   "published": "2026-12-09T14:58:00+00:00",
-   "tickers": [
-    "BMY",
-    "CYTK"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "5880cf711270",
-   "headline": "SpaceX initiation, Apple downgrade among today's top calls on Wall Street",
-   "summary": "SpaceX initiation, Apple downgrade among today's top calls on Wall Street",
-   "url": "https://finnhub.io/api/news?id=e93d39adac500f864dcddfcbf0ab8b2e460896114110468e7c9022761f1367b4",
-   "source": "Yahoo",
-   "published": "2026-12-09T14:52:00+00:00",
-   "tickers": [
-    "GEHC",
-    "UTHR",
-    "ZBH"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "medtech"
    ]
   }
  ]
