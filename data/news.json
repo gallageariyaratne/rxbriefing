@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-19T15:02:22.881779+00:00",
+ "updated": "2026-12-19T15:17:08.763048+00:00",
  "quotes": {
   "A": {
    "price": 184.58,
@@ -126,10 +126,6 @@
    "price": 117.74,
    "change_pct": 2.89
   },
-  "ISRG": {
-   "price": 417.49,
-   "change_pct": 1.77
-  },
   "JAZZ": {
    "price": 239.38,
    "change_pct": 0.47
@@ -178,14 +174,6 @@
    "price": 38.49,
    "change_pct": -4.28
   },
-  "NVS": {
-   "price": 148.82,
-   "change_pct": -0.59
-  },
-  "OMCL": {
-   "price": 32.66,
-   "change_pct": 1.9
-  },
   "PFE": {
    "price": 25.79,
    "change_pct": -0.85
@@ -197,10 +185,6 @@
   "REGN": {
    "price": 1029.9,
    "change_pct": 0.6
-  },
-  "RMD": {
-   "price": 240.82,
-   "change_pct": 1.57
   },
   "ROIV": {
    "price": 41.68,
@@ -221,10 +205,6 @@
   "SYK": {
    "price": 290.35,
    "change_pct": -0.18
-  },
-  "TDOC": {
-   "price": 8.4,
-   "change_pct": -1.29
   },
   "TGTX": {
    "price": 65.02,
@@ -3517,7 +3497,8 @@
    "source": "Benzinga",
    "published": "2026-12-18T12:50:30+00:00",
    "tickers": [
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "FDA",
    "sectors": [
@@ -3567,6 +3548,36 @@
    "tag": "M&A",
    "sectors": [
     "payers"
+   ]
+  },
+  {
+   "id": "1661a309e66b",
+   "headline": "Truist Securities Maintains Buy on DexCom, Lowers Price Target to $96",
+   "summary": "Truist Securities analyst Richard Newitter maintains DexCom (NASDAQ:DXCM) with a Buy and lowers the price target from $102 to $96.",
+   "url": "https://finnhub.io/api/news?id=c8b5aa532b083b290a46445bfb59ac9d887c1bf44414bd2b0d347de0c563a825",
+   "source": "Benzinga",
+   "published": "2026-12-18T12:33:26+00:00",
+   "tickers": [
+    "DXCM"
+   ],
+   "tag": "Analyst",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
+   "id": "ea0275b2e621",
+   "headline": "How AbbVie Stacks Up Against Amgen And Gilead Sciences",
+   "summary": "AbbVie Inc (NYSE:ABBV) is measured against biotechnology peers spanning pharmaceutical and biotechnology drug developers, diagnostics companies and commercial-stage biotech firms. AbbVie carries the group\u2019s highest",
+   "url": "https://finnhub.io/api/news?id=400295df8d0722aceb7fa1d721ce120bd467c2ed6b6cc77061afe70f53dbef3e",
+   "source": "Benzinga",
+   "published": "2026-12-18T12:30:32+00:00",
+   "tickers": [
+    "ABBV"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -36847,77 +36858,6 @@
     "JNJ"
    ],
    "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "7b40cebaf4f6",
-   "headline": "STAT+: The case for slowing down health AI, and other takeaways the Machine Learning for Health symposium",
-   "summary": "In this edition of AI Prognosis: Takeaways from the Machine Learning for Health symposium in Sydney, and other health AI news you need to know.",
-   "url": "https://www.statnews.com/2026/12/09/machine-learning-conferences-neurips-ml4h-ai-prognosis/?utm_campaign=rss",
-   "source": "STAT",
-   "published": "2026-12-09T15:15:58+00:00",
-   "tickers": [],
-   "tag": "Health AI",
-   "sectors": []
-  },
-  {
-   "id": "1379249cb68a",
-   "headline": "Missed Eli Lilly's Run? Here's What Holders Had To Believe",
-   "summary": "If you only skimmed headlines about Eli Lilly\u2019s oral GLP\u20111 launch Foundayo and blockbuster GLP\u20111 demand, it is easy to focus on the science and miss what quietly accrued to owners. Investors who held Eli Lilly over the past year are up\u2026",
-   "url": "https://finnhub.io/api/news?id=c0405cc55b3c1a47f0a34d0fc2a68d6ccb45a6f26dbdd4ab69faaef6aee715d5",
-   "source": "Yahoo",
-   "published": "2026-12-09T15:11:20+00:00",
-   "tickers": [
-    "LLY"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "392313ccd2e7",
-   "headline": "How Investors Are Reacting To Abbott Laboratories (ABT) Amulet 360 Approval",
-   "summary": "Abbott Laboratories recently received FDA approval for its Amulet 360 Left Atrial Appendage Occluder, a minimally invasive device intended to reduce stroke risk in patients with nonvalvular atrial fibrillation. The approval is supported\u2026",
-   "url": "https://finnhub.io/api/news?id=dc68d8f73469a41c079b6fbce85038a5eda92721a22df3a1ed24959c171d04ef",
-   "source": "Yahoo",
-   "published": "2026-12-09T15:10:15+00:00",
-   "tickers": [
-    "ABT"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "d39ded14cf10",
-   "headline": "Information regarding the total number of voting rights and shares",
-   "summary": "Post Market Issuerserviceproxy@cic.fr RAMSAY GENERALE DE SANTE closing date : 09/12/2026 Information regarding the total number of voting rights and shares comprising theshare capital.Article R. 22-10-23 of the French Commercial Code\u2026",
-   "url": "https://finnhub.io/api/news?id=a857db0c6a02bd1fc1020897718591c4232939350c205f76df849a192aa3a881",
-   "source": "Yahoo",
-   "published": "2026-12-09T15:06:00+00:00",
-   "tickers": [
-    "NVS"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "6ca050240fe3",
-   "headline": "Merck Completes Acquisition of Rapid Micro Biosystems, Advancing Automation in Pharmaceutical Quality Control",
-   "summary": "Merck Completes Acquisition of Rapid Micro Biosystems, Advancing Automation in Pharmaceutical Quality Control Darmstadt, Germany, Dec. 09, 2026 (GLOBE NEWSWIRE) -- Adds Growth Direct\u00ae automated microbial quality-control platform to\u2026",
-   "url": "https://finnhub.io/api/news?id=abed559acd5fac8487aec29345b57f13081ea5db273d729fdca2f469c1fa691c",
-   "source": "Yahoo",
-   "published": "2026-12-09T15:05:00+00:00",
-   "tickers": [
-    "MRK"
-   ],
-   "tag": "M&A",
    "sectors": [
     "pharma"
    ]
