@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-19T22:16:48.378008+00:00",
+ "updated": "2026-12-19T22:31:58.755315+00:00",
  "quotes": {
   "ABBV": {
    "price": 285.17,
@@ -50,10 +50,6 @@
    "price": 79.01,
    "change_pct": 0.95
   },
-  "DHR": {
-   "price": 233.17,
-   "change_pct": -0.42
-  },
   "DVA": {
    "price": 161.34,
    "change_pct": -0.94
@@ -61,10 +57,6 @@
   "ELV": {
    "price": 370.79,
    "change_pct": 1.05
-  },
-  "ENSG": {
-   "price": 196.92,
-   "change_pct": 1.45
   },
   "EXEL": {
    "price": 68.42,
@@ -782,6 +774,21 @@
  },
  "stories": [
   {
+   "id": "cf994c057e78",
+   "headline": "Why Is Johnson & Johnson (JNJ) Backing $285 Million In Biologics And Robotics?",
+   "summary": "Johnson & Johnson (NYSE: JNJ) backed Airfield Bio's US$285m launch focused on biologic therapies for COPD and asthma. The company reported positive clinical results for its OTTAVAT robotic surgical system in bariatric procedures,\u2026",
+   "url": "https://finnhub.io/api/news?id=99b6b0539b4e83374b93b3b2055e6fb61f064f48ac92ae4704d1266317622e83",
+   "source": "Yahoo",
+   "published": "2026-12-19T20:06:31+00:00",
+   "tickers": [
+    "JNJ"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "ddb536ce1f0f",
    "headline": "How Many Shares of CVS, Cigna or UnitedHealth Pay $1,000 a Month in Dividends?",
    "summary": "Key TakeawaysAt today\u2019s prices, $1,000 a month in dividends takes about 4,512 shares of CVS Health, 1,924 shares of Cigna Group or 1,294 shares of UnitedHealth Group. CVS Health is the cheapest at about $356,500, but its dividend hasn\u2019t\u2026",
@@ -789,7 +796,8 @@
    "source": "Yahoo",
    "published": "2026-12-19T19:50:51+00:00",
    "tickers": [
-    "CI"
+    "CI",
+    "CVS"
    ],
    "tag": "News",
    "sectors": [
@@ -35746,21 +35754,6 @@
     "LLY"
    ],
    "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "c553ec76b5d3",
-   "headline": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-   "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
-   "url": "https://finnhub.io/api/news?id=1c00f6a3ddf9cf840cbf8489a48fa6f87f11b90b1dd0c2b28cf0e58f8c1d8ca3",
-   "source": "Yahoo",
-   "published": "2026-12-09T22:19:32+00:00",
-   "tickers": [
-    "ABBV"
-   ],
-   "tag": "Financing",
    "sectors": [
     "pharma"
    ]
