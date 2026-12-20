@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-20T09:02:03.071071+00:00",
+ "updated": "2026-12-20T09:16:47.690099+00:00",
  "quotes": {
   "ABBV": {
    "price": 285.17,
@@ -9,6 +9,10 @@
   "ALNY": {
    "price": 172.37,
    "change_pct": 0.67
+  },
+  "ARGX": {
+   "price": 1124.52,
+   "change_pct": -1.45
   },
   "ARWR": {
    "price": 44.77,
@@ -70,10 +74,6 @@
    "price": 346.5,
    "change_pct": -3.01
   },
-  "LEGN": {
-   "price": 19.48,
-   "change_pct": 7.78
-  },
   "LLY": {
    "price": 1315,
    "change_pct": -0.75
@@ -85,6 +85,10 @@
   "MRK": {
    "price": 136.02,
    "change_pct": -1.36
+  },
+  "NBIX": {
+   "price": 161.34,
+   "change_pct": -0.41
   },
   "NVO": {
    "price": 38.49,
@@ -757,8 +761,12 @@
    "source": "SeekingAlpha",
    "published": "2026-12-20T03:29:35+00:00",
    "tickers": [
+    "ABBV",
+    "ARGX",
     "LLY",
     "MRK",
+    "NBIX",
+    "NVO",
     "SNY",
     "SRPT"
    ],
@@ -35294,51 +35302,6 @@
    "tag": "Policy",
    "sectors": [
     "payers"
-   ]
-  },
-  {
-   "id": "ebe2d3b20b0f",
-   "headline": "Becton, Dickinson and Company (BDX) Analyst/Investor Day - Slideshow",
-   "summary": "2026-12-10. The following slide deck was published by Becton, Dickinson and Company in conjunction with this event.",
-   "url": "https://finnhub.io/api/news?id=c0843e038bae20c52db6048f91f806226ba5cbcbae10140cd91701384db24afc",
-   "source": "SeekingAlpha",
-   "published": "2026-12-10T09:06:13+00:00",
-   "tickers": [
-    "BDX"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "a0c1c976e01d",
-   "headline": "Labcorp And First Genomic Insights Announce Exclusive Collaboration To Develop And Launch New Approach To Prenatal Testing",
-   "summary": "Next-generation prenatal screening platform designed to provide more comprehensive genetic insights from a maternal blood drawExclusive U.S. collaboration combines FGI's sequencing technology with Labcorp's",
-   "url": "https://finnhub.io/api/news?id=a2f6c53540519161736be49ed80591fd9c566eae9acacca27f842051663d6898",
-   "source": "Benzinga",
-   "published": "2026-12-10T09:03:11+00:00",
-   "tickers": [
-    "LH"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "39d59cda801a",
-   "headline": "Oxford Industries Posts Mixed Q3 Results, Joins Methode Electronics, Daktronics And Other Big Stocks Moving Lower In Thursday\u2019s Pre-Market Session",
-   "summary": "Stock futures fell as Oxford Industries plunged 20% after weak results and lowered guidance; Methode, Birkenstock, Adobe and others declined premarket.",
-   "url": "https://finnhub.io/api/news?id=48adfb01b64f2ddc0ad9468eafbea489febef82d74abe7acc47da534609009c6",
-   "source": "Benzinga",
-   "published": "2026-12-10T09:02:06+00:00",
-   "tickers": [
-    "CRL"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "tools"
    ]
   }
  ]
