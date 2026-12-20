@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-20T08:46:55.402088+00:00",
+ "updated": "2026-12-20T09:02:03.071071+00:00",
  "quotes": {
   "ABBV": {
    "price": 285.17,
@@ -117,6 +117,10 @@
   "SNY": {
    "price": 51.56,
    "change_pct": -0.31
+  },
+  "SRPT": {
+   "price": 13.79,
+   "change_pct": -1.81
   },
   "TAK": {
    "price": 20.92,
@@ -745,6 +749,24 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "b1c229d75258",
+   "headline": "Top Value Biotechs To Accumulate In 2027",
+   "summary": "I favor six ex-US, ex-China biotech platforms offering value through licensing milestones and royalties rather than relying on acquisition.",
+   "url": "https://finnhub.io/api/news?id=4a58f3e4ea68b4ad2fb1ce4a44b1a08218ab198ee003eb149f548db30090b926",
+   "source": "SeekingAlpha",
+   "published": "2026-12-20T03:29:35+00:00",
+   "tickers": [
+    "LLY",
+    "MRK",
+    "SNY",
+    "SRPT"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "pharma"
+   ]
+  },
   {
    "id": "977bb01dcf2d",
    "headline": "Schr\u00f6dinger (SDGR) Stock Dropped, So What Is Driving Attention Now?",
@@ -35317,52 +35339,6 @@
    "tag": "Earnings",
    "sectors": [
     "tools"
-   ]
-  },
-  {
-   "id": "45940e69456a",
-   "headline": "Celcuity: Fair Value Today And Free Upside Tomorrow",
-   "summary": "The bull case for Celcuity (CELC) stock: Revtorpyk triplet therapy delivered 9.3 months\u00e2\u0080\u0099 median PFS versus 2.0 months, with $2.44 billion in peak sales assumed.",
-   "url": "https://finnhub.io/api/news?id=027fde29b02b29381596f26aedb1cf10b92e93160472b7139e694fb2f2101809",
-   "source": "SeekingAlpha",
-   "published": "2026-12-10T09:00:12+00:00",
-   "tickers": [
-    "AZN",
-    "PFE"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "320950069a12",
-   "headline": "HSBC Upgrades Biogen to Hold, Raises Price Target to $250",
-   "summary": "HSBC analyst Rajesh Kumar upgrades Biogen (NASDAQ:BIIB) from Reduce to Hold and raises the price target from $175 to $250.",
-   "url": "https://finnhub.io/api/news?id=ad8222de54569ac8e53fb6c3b1fc333b4fcee30048dd188de800cf5832aa41ac",
-   "source": "Benzinga",
-   "published": "2026-12-10T08:49:15+00:00",
-   "tickers": [
-    "BIIB"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "4e25c09131fc",
-   "headline": "HSBC Upgrades Pfizer to Buy, Raises Price Target to $35",
-   "summary": "HSBC analyst Rajesh Kumar upgrades Pfizer (NYSE:PFE) from Hold to Buy and raises the price target from $30 to $35.",
-   "url": "https://finnhub.io/api/news?id=64b9d62d129c719e0fc4e460091abb9eac2ae1c72d321c366418fa581fc4e76c",
-   "source": "Benzinga",
-   "published": "2026-12-10T08:47:13+00:00",
-   "tickers": [
-    "PFE"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
