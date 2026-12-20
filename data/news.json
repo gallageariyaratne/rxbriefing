@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-20T12:02:03.276262+00:00",
+ "updated": "2026-12-20T12:16:51.334255+00:00",
  "quotes": {
   "ABBV": {
    "price": 285.17,
@@ -41,6 +41,10 @@
   "DNLI": {
    "price": 22.39,
    "change_pct": -3.57
+  },
+  "DXCM": {
+   "price": 79.15,
+   "change_pct": -0.44
   },
   "ELV": {
    "price": 370.79,
@@ -781,6 +785,21 @@
    "tag": "News",
    "sectors": [
     "payers"
+   ]
+  },
+  {
+   "id": "64cbbf1dac09",
+   "headline": "Wall Street Week Ahead",
+   "summary": "Investors face a holiday-shortened week with November core PCE data due Wednesday, a potentially historic SpaceX launch and Nasdaq 100 changes.",
+   "url": "https://finnhub.io/api/news?id=d0bcd4a61278df4eb999c68a9ca978d835443d1cac9cba352f562af37e1a1a32",
+   "source": "SeekingAlpha",
+   "published": "2026-12-20T06:32:20+00:00",
+   "tickers": [
+    "DXCM"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
    ]
   },
   {
@@ -34759,172 +34778,6 @@
    "tag": "Earnings",
    "sectors": [
     "medtech"
-   ]
-  },
-  {
-   "id": "d8a2a7c25295",
-   "headline": "How Much Should HIMS Stock's Fall Change Your View?",
-   "summary": "Shares of Hims & Hers Health lost about 64% in the year to Wednesday, December 9, while the S&P 500 gained about 7%. Over the same year, the online health company kept selling more, but it went from making a profit to losing money. If you\u2026",
-   "url": "https://finnhub.io/api/news?id=08f05bc5a412c1dc64b21409d8825938ca4d2f8b9a6a21e56b8d6c6979928973",
-   "source": "Yahoo",
-   "published": "2026-12-10T12:13:50+00:00",
-   "tickers": [
-    "CVS",
-    "HIMS"
-   ],
-   "tag": "News",
-   "sectors": [
-    "healthit"
-   ]
-  },
-  {
-   "id": "9574135c5f27",
-   "headline": "5 Dividend Stocks to Buy Amid Fed Rate Hikes & Market Volatility",
-   "summary": "Fed rate hikes, persistent inflation and market volatility put five dividend stocks, including LSTR, LLY and CNP, in focus for cautious investors.",
-   "url": "https://finnhub.io/api/news?id=5af3d7153d1599f779a4b2d95674a507e5e0c325d1d852343062d014db676c80",
-   "source": "Yahoo",
-   "published": "2026-12-10T12:11:00+00:00",
-   "tickers": [
-    "LLY"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "5f38cde90e2a",
-   "headline": "Celldex Announces Pricing of $250 Million Underwritten Offering of Common Stock",
-   "summary": "HAMPTON, N.J., Dec. 10, 2026 (GLOBE NEWSWIRE) -- Celldex Therapeutics, Inc. (\u201cCelldex\u201d or the \u201cCompany\u201d) (Nasdaq: CLDX) today announced the pricing of an underwritten offering of 8,950,000 shares of its common stock at an offering price\u2026",
-   "url": "https://finnhub.io/api/news?id=6e526a82f8bfcf008f2a98845894deaa161bf9fc6ebc2da0233b468d3482a762",
-   "source": "Yahoo",
-   "published": "2026-12-10T12:10:00+00:00",
-   "tickers": [
-    "CLDX"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "f8b7122e6d3b",
-   "headline": "Bristol Myers to Buy Halia Therapeutics for $1.8 Billion",
-   "summary": "Bristol Myers Squibb has agreed to buy clinical-stage biotechnology company Halia Therapeutics for an initial $1.8 billion in cash.",
-   "url": "https://finnhub.io/api/news?id=fac3240ca749b453490be214480cd3cabfd4a5ddca65c2ece5e09ade34e4ee02",
-   "source": "Yahoo",
-   "published": "2026-12-10T12:09:00+00:00",
-   "tickers": [
-    "BMY"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "564006dd9c9a",
-   "headline": "Hungary\u2019s OTP Bank discussed profit repatriation with Russia \u2013 report",
-   "summary": "The talks, held in early November, covered a potential arrangement allowing OTP to withdraw about 25% of profit from its Russian unit",
-   "url": "https://finnhub.io/api/news?id=335df48a0146519aedecf42e17743778b7911a92ceb842f252b7f4805fb56b32",
-   "source": "Yahoo",
-   "published": "2026-12-10T12:06:59+00:00",
-   "tickers": [
-    "NVS"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "963ff0266ad9",
-   "headline": "Merck\u2019s AI Cancer Drug Deal Adds a Pipeline Bet to Jim Cramer\u2019s Defensive Pick",
-   "summary": "We just published the list of Jim Cramer\u2019s AI & Biotech Playbook: 10 Stocks He\u2019s Backing for the Next Wave (2027), and Merck & Co., Inc. (NYSE:MRK) ranked 6th on this list. Biotech stocks rallied in 2026, and AI drug discovery drew fresh\u2026",
-   "url": "https://finnhub.io/api/news?id=407664c4608aad5645702106766d10c8914e6a32e456bb67734bc1a1f50a5eeb",
-   "source": "Yahoo",
-   "published": "2026-12-10T12:06:22+00:00",
-   "tickers": [
-    "MRK"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "3f1bccf91eb5",
-   "headline": "Jim Cramer\u2019s AI & Biotech Playbook: 5 Stocks He\u2019s Backing for the Next Wave (2027)",
-   "summary": "Biotech stocks rallied in 2026, and AI drug discovery drew fresh capital even as much of the work remained years away from generating drug sales. Through November 30, the State Street SPDR S&P Biotech ETF posted a 31.6% year-to-date total\u2026",
-   "url": "https://finnhub.io/api/news?id=c94221626da97a8795df5346453f9c5e00bc6ebb57fce45f334e6f2e33f053aa",
-   "source": "Yahoo",
-   "published": "2026-12-10T12:05:52+00:00",
-   "tickers": [
-    "LLY"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "5346aaf7a50a",
-   "headline": "Regeneron\u2019s Eylea Sales Tell Two Stories for a Jim Cramer Biotech Pick",
-   "summary": "We just published the list of Jim Cramer\u2019s AI & Biotech Playbook: 10 Stocks He\u2019s Backing for the Next Wave (2027), and Regeneron Pharmaceuticals, Inc. (NASDAQ:REGN) ranked 10th on this list. Biotech stocks rallied in 2026, and AI drug\u2026",
-   "url": "https://finnhub.io/api/news?id=5cb1d049210d0df2ead0b1079cb9298e262b65a2ec5ce166c542eb1986be097c",
-   "source": "Yahoo",
-   "published": "2026-12-10T12:05:25+00:00",
-   "tickers": [
-    "REGN"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "4d25925a5c2d",
-   "headline": "Amgen\u2019s $125 Million Lab Bet Adds a Growth Angle to a Jim Cramer Pick",
-   "summary": "We just published the list of Jim Cramer\u2019s AI & Biotech Playbook: 10 Stocks He\u2019s Backing for the Next Wave (2027), and Amgen Inc. (NASDAQ:AMGN) ranked 9th on this list. Biotech stocks rallied in 2026, and AI drug discovery drew fresh\u2026",
-   "url": "https://finnhub.io/api/news?id=dd67a333e04efb43365083a400e8b4594ea182e18ff5d8249f0d385191720184",
-   "source": "Yahoo",
-   "published": "2026-12-10T12:04:58+00:00",
-   "tickers": [
-    "AMGN"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "f3824958b537",
-   "headline": "How Is IQVIA\u2019s Stock Performance Compared to Other Health Care Stocks",
-   "summary": "Despite underperforming its health care sector peers over the past year, IQVIA continues to receive strong backing from Wall Street analysts, who remain highly optimistic about the stock\u2019s outlook.",
-   "url": "https://finnhub.io/api/news?id=04f0a58b64405e97ad04bff99be7f2af50b9b0f2f418d81fb9e99b386762fcd8",
-   "source": "Yahoo",
-   "published": "2026-12-10T12:04:35+00:00",
-   "tickers": [
-    "IQV"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "1614253e52e5",
-   "headline": "Johnson & Johnson\u2019s 2027 Outlook Sets an Earnings Bar for a Jim Cramer Favorite",
-   "summary": "We just published the list of Jim Cramer\u2019s AI & Biotech Playbook: 10 Stocks He\u2019s Backing for the Next Wave (2027), and Johnson & Johnson (NYSE:JNJ) ranked 7th on this list. Biotech stocks rallied in 2026, and AI drug discovery drew fresh\u2026",
-   "url": "https://finnhub.io/api/news?id=77270a11000d97ad4e80c1060da4e1ec0242bc94791fadf433fa5272d158bdb3",
-   "source": "Yahoo",
-   "published": "2026-12-10T12:03:53+00:00",
-   "tickers": [
-    "JNJ"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
