@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-20T09:16:47.690099+00:00",
+ "updated": "2026-12-20T09:31:51.670776+00:00",
  "quotes": {
   "ABBV": {
    "price": 285.17,
@@ -62,6 +62,10 @@
    "price": 267.19,
    "change_pct": 1.9
   },
+  "HALO": {
+   "price": 101.92,
+   "change_pct": -0.04
+  },
   "HCA": {
    "price": 490.26,
    "change_pct": 1.36
@@ -93,6 +97,10 @@
   "NVO": {
    "price": 38.49,
    "change_pct": -4.28
+  },
+  "NVS": {
+   "price": 148.82,
+   "change_pct": -0.59
   },
   "PFE": {
    "price": 25.79,
@@ -763,12 +771,17 @@
    "tickers": [
     "ABBV",
     "ARGX",
+    "BMY",
+    "HALO",
+    "JNJ",
     "LLY",
     "MRK",
     "NBIX",
     "NVO",
+    "NVS",
     "SNY",
-    "SRPT"
+    "SRPT",
+    "TAK"
    ],
    "tag": "M&A",
    "sectors": [
@@ -35241,65 +35254,6 @@
     "HUM"
    ],
    "tag": "Earnings",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "0571d0686bb1",
-   "headline": "Opinion: A chronic pain condition upended my life. It also made me lose the plot",
-   "summary": "Chronic pain upended my life. So why was it such a hard story to tell?",
-   "url": "https://www.statnews.com/2026/12/10/why-chronic-pain-is-so-hard-to-talk-about/?utm_campaign=rss",
-   "source": "STAT",
-   "published": "2026-12-10T09:30:00+00:00",
-   "tickers": [],
-   "tag": "News",
-   "sectors": []
-  },
-  {
-   "id": "1c1aac1f6b35",
-   "headline": "Alzheimer\u2019s research success brings \u2018hope\u2019 to Down syndrome community",
-   "summary": "Advocates for people with Down syndrome are hopeful that recent successes in Alzheimer's drug research could lead to new therapies for the community.",
-   "url": "https://www.statnews.com/2026/12/10/alzheimers-research-success-brings-hope-down-syndrome-community/?utm_campaign=rss",
-   "source": "STAT",
-   "published": "2026-12-10T09:30:00+00:00",
-   "tickers": [],
-   "tag": "News",
-   "sectors": []
-  },
-  {
-   "id": "f9e1919ace42",
-   "headline": "Opinion: STAT+: Combined B.S./M.D. programs trap teenagers who aren\u2019t ready to commit to medicine",
-   "summary": "Are B.S./M.D. programs a \"golden ticket\" \u2014 or a trap?",
-   "url": "https://www.statnews.com/2026/12/10/combined-bs-md-programs-commitment-medicine-mistake/?utm_campaign=rss",
-   "source": "STAT",
-   "published": "2026-12-10T09:30:00+00:00",
-   "tickers": [],
-   "tag": "News",
-   "sectors": []
-  },
-  {
-   "id": "75aab19313f2",
-   "headline": "STAT+: In a first, mouse embryos were grown entirely outside the womb until organs began forming",
-   "summary": "Scientists have grown mouse embryos from fertilization through the stage of development when organs begin forming entirely outside the uterus",
-   "url": "https://www.statnews.com/2026/12/10/lab-grown-mouse-embryos-organ-development-scientific-first/?utm_campaign=rss",
-   "source": "STAT",
-   "published": "2026-12-10T09:30:00+00:00",
-   "tickers": [],
-   "tag": "News",
-   "sectors": []
-  },
-  {
-   "id": "20f5febb864e",
-   "headline": "Mark Cuban Warns Bernie Sanders' Medicare for All Could Backfire Without UnitedHealth Breakup: 'Ideology Is Not a Strategy'",
-   "summary": "Mark Cuban warns Sanders' Medicare for All plan could leave UnitedHealth profiting through Optum unless lawmakers force a breakup.",
-   "url": "https://finnhub.io/api/news?id=cf026070e6db08cdc06dd73434e121c875b20ce11e78bc810767d35bb47176df",
-   "source": "Benzinga",
-   "published": "2026-12-10T09:18:34+00:00",
-   "tickers": [
-    "UNH"
-   ],
-   "tag": "Policy",
    "sectors": [
     "payers"
    ]
