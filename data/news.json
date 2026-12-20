@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-20T16:01:56.131503+00:00",
+ "updated": "2026-12-20T16:16:42.072201+00:00",
  "quotes": {
   "ABBV": {
    "price": 285.17,
@@ -81,6 +81,10 @@
   "LLY": {
    "price": 1315,
    "change_pct": -0.75
+  },
+  "MCK": {
+   "price": 1058.97,
+   "change_pct": 2.72
   },
   "MRK": {
    "price": 136.02,
@@ -753,6 +757,21 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "e2ab64391be5",
+   "headline": "McKesson Celebrates Passage of Main Street Pharmacy Access Act, Supporting Medicare Reimbursement for Pharmacist-Provided Care",
+   "summary": "IRVING, Texas, December 20, 2026--McKesson Corporation today celebrates the passage of the Main Street Pharmacy Access Act, marking a significant milestone for community pharmacy and supporting the role of local pharmacies in delivering\u2026",
+   "url": "https://finnhub.io/api/news?id=20ec2066ef94b15c6d43a325c51f77ac4e3f8f823f0a6d007d3b6daf239c61be",
+   "source": "Yahoo",
+   "published": "2026-12-20T15:07:00+00:00",
+   "tickers": [
+    "MCK"
+   ],
+   "tag": "Policy",
+   "sectors": [
+    "pharmacy"
+   ]
+  },
   {
    "id": "cc3c1369a6ac",
    "headline": "Eli Lilly's Next Weight-Loss Drug Just Beat Its Current Best Seller. Here's What It Means for Novo Nordisk, Viking, and Pfizer.",
@@ -33185,124 +33204,6 @@
    "sectors": [
     "biotech"
    ]
-  },
-  {
-   "id": "b2bce2cfe339",
-   "headline": "Artificial Intelligence in Medical Imaging Market Forecast to Grow from $1.62 Billion (2025) to $12.33 Billion by 2035, Profiling GE HealthCare, Microsoft, Tempus, Butterfly Network & Other Key Players",
-   "summary": "Demand for diagnostic accuracy, radiology workflow efficiency and early disease detection is accelerating adoption of AI imaging tools, with CT applications and North America leading the market.Dublin, Dec. 10, 2026 (GLOBE NEWSWIRE) --\u2026",
-   "url": "https://finnhub.io/api/news?id=222dc6207a19ed10262bc927f1c935e2fd3dafe1bb05b3c85765ed6d33f9bd1c",
-   "source": "Yahoo",
-   "published": "2026-12-10T16:13:00+00:00",
-   "tickers": [
-    "GEHC"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "ec44710d019e",
-   "headline": "Bristol Myers Squibb Is Going Shopping Again: A $2 Billion-Plus Halia Therapeutics Deal Could Land Thursday",
-   "summary": "A private Utah drugmaker with an experimental anemia pill could soon join Bristol Myers Squibb's roster. With Eliquis and Opdivo losing exclusivity in 2028, the real question is whether this bet reflects discipline or desperation.",
-   "url": "https://finnhub.io/api/news?id=373cf4113a0cd306b05281b91d3da69b80e9bbf06d70c82572f99631bcf580f2",
-   "source": "Yahoo",
-   "published": "2026-12-10T16:12:49+00:00",
-   "tickers": [
-    "BMY"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "19a18be5a817",
-   "headline": "Stryker snags FDA clearance for peripheral IVL system",
-   "summary": "Stryker inherited the peripheral IVL system following its acquisition of Amplitude Vascular Systems in April 2026.",
-   "url": "https://finnhub.io/api/news?id=5b9378930a50b96d2703881a1c4de0e43a3245c1688c1bb4e0e7b6909ace29f9",
-   "source": "Yahoo",
-   "published": "2026-12-10T16:11:08+00:00",
-   "tickers": [
-    "SYK"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "f47f6a426979",
-   "headline": "What Gilead Sciences Doubters Got Wrong",
-   "summary": "If Gilead Sciences was on your watchlist instead of in your portfolio, the past year may feel like a miss. For Gilead Sciences shareholders, the return over the past year was 44.9%, including dividends. That result arrived after analysts\u2026",
-   "url": "https://finnhub.io/api/news?id=854dc6596822db65b60e37bc0d36ecc51febf4dfacda418508ff1427e57820db",
-   "source": "Yahoo",
-   "published": "2026-12-10T16:09:15+00:00",
-   "tickers": [
-    "GILD"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "4d3e7037dec4",
-   "headline": "Viking Therapeutics Just Soared 13%. Is the Stock a Smart Buy for 2027?",
-   "summary": "Next year may be an important one for Viking.",
-   "url": "https://finnhub.io/api/news?id=f73e11e45bfb0e34c8ce6ac5ab09d231d22073f1e5660d7b5c8bc4baecafd6b0",
-   "source": "Yahoo",
-   "published": "2026-12-10T16:08:01+00:00",
-   "tickers": [
-    "LLY",
-    "NVO",
-    "VKTX"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "a320f17c560f",
-   "headline": "Bristol to buy Halia for $1.8B in bid for a better blood disease drug",
-   "summary": "Described by one analyst as a \u201csavvy\u201d move, Bristol Myers\u2019 first purchase since late last year complements a lucrative, existing drug franchise for myelodysplastic syndromes.",
-   "url": "https://www.biopharmadive.com/news/bristol-myers-halia-deal-acquire-myelodysplastic-syndromes-drug/876934/",
-   "source": "BioPharma Dive",
-   "published": "2026-12-10T16:04:00+00:00",
-   "tickers": [
-    "BMY"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "25d935ccc80a",
-   "headline": "Bristol to buy Halia for $1.8B in bid for a better blood disease drug",
-   "summary": "Described by one analyst as a \u201csavvy\u201d move, Bristol Myers\u2019 first purchase since late last year complements a lucrative, existing drug franchise for myelodysplastic syndromes.",
-   "url": "https://finnhub.io/api/news?id=534fdd1c2b61d0389cce025bc8ee6ecd37090c3572c4a48e944bd0ac1a09763a",
-   "source": "Yahoo",
-   "published": "2026-12-10T16:04:00+00:00",
-   "tickers": [
-    "BMY"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "718fd4342dbd",
-   "headline": "Health systems look to ambulatory care, AI to fuel growth",
-   "summary": "Hospital leaders see clinic expansion and deeper AI adoption as levers for expanding capacity and bolstering bottom lines, according to a new survey.",
-   "url": "https://www.healthcaredive.com/news/health-systems-look-to-ambulatory-care-ai-to-fuel-growth/876970/",
-   "source": "Healthcare Dive",
-   "published": "2026-12-10T16:01:52+00:00",
-   "tickers": [],
-   "tag": "Health AI",
-   "sectors": []
   }
  ]
 }
