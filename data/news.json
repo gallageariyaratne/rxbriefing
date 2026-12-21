@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-21T01:46:37.897455+00:00",
+ "updated": "2026-12-21T02:01:51.082732+00:00",
  "quotes": {
   "ABBV": {
    "price": 285.17,
@@ -33,6 +33,10 @@
   "DXCM": {
    "price": 79.15,
    "change_pct": -0.44
+  },
+  "ELV": {
+   "price": 370.79,
+   "change_pct": 1.05
   },
   "EXEL": {
    "price": 68.42,
@@ -73,6 +77,10 @@
   "MRK": {
    "price": 136.02,
    "change_pct": -1.36
+  },
+  "MRNA": {
+   "price": 240.76,
+   "change_pct": -0.53
   },
   "NBIX": {
    "price": 161.34,
@@ -726,6 +734,21 @@
  },
  "stories": [
   {
+   "id": "bba8ea9fb214",
+   "headline": "Eli Lilly\u2019s CEO, David Ricks, Just Announced Great News for Investors",
+   "summary": "The untapped anti-obesity drug market makes for a strong bull case for the stock.",
+   "url": "https://finnhub.io/api/news?id=dbf0cef8e612ade518c501999dfd8440b3dc0a7b559c862d758fa68372aabfab",
+   "source": "Yahoo",
+   "published": "2026-12-20T22:20:02+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "tag": "GLP-1",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "e495de0ed998",
    "headline": "Retirees Who Bought Bristol Myers for the Dividend Just Lost 10% in a Week. Abbvie Holders Got a 5% Raise",
    "summary": "A failed stroke trial rattled one of the biggest dividend payers in pharma, while its rival quietly lined up a bigger payout. Which income stock deserves a retiree's money depends on a trade-off most yield hunters overlook.",
@@ -742,6 +765,21 @@
    ]
   },
   {
+   "id": "073e2144a6c1",
+   "headline": "Micron CEO drops a bombshell after Micron\u2019s huge earnings beat",
+   "summary": "The CEO\u2019s latest comments offer another signal about what\u2019s driving Micron\u2019s momentum after its strong quarterly results.",
+   "url": "https://finnhub.io/api/news?id=fc784f65e85f8a133dbad4ccdcf2f8f98f4ab01e95c2c30a3d86db87df1e0644",
+   "source": "Yahoo",
+   "published": "2026-12-20T21:40:56+00:00",
+   "tickers": [
+    "MRNA"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "c95f8c540cb0",
    "headline": "3 US Defensive Stocks for Investors Worried About Inflation and Higher Rates",
    "summary": "Rising interest rates, stickier inflation and a live geopolitical shock around oil prices have pushed many investors to rethink how exposed their portfolios are to another rough patch for markets. Some are hunting for companies that might\u2026",
@@ -749,7 +787,8 @@
    "source": "Yahoo",
    "published": "2026-12-20T20:05:56+00:00",
    "tickers": [
-    "COR"
+    "COR",
+    "ELV"
    ],
    "tag": "News",
    "sectors": [
@@ -31760,36 +31799,6 @@
    "tag": "Health AI",
    "sectors": [
     "healthai"
-   ]
-  },
-  {
-   "id": "f27174ebeba7",
-   "headline": "Reported Earlier, Takeda Aims To Lead In Inflammation & Immunology, Neuroscience And Oncology By 2032, Targeting Core Operating Profit Margin Above 30% In Horizon Two, Backed By Two 2026 Launches",
-   "summary": "Two-horizon strategy is well underway, with Takeda\u2019s transformation designed to lay the foundation for accelerated and sustainable growthTherapeutic area focus in Inflammation & Immunology, Neuroscience and",
-   "url": "https://finnhub.io/api/news?id=6c65e88fd7bb245fcb38069d047c12810508510b04ffad0f4be27b0068f4de8c",
-   "source": "Benzinga",
-   "published": "2026-12-11T01:51:02+00:00",
-   "tickers": [
-    "TAK"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "1763fc6903c2",
-   "headline": "Humana Inc. (HUM) Shareholder/Analyst Call - Slideshow",
-   "summary": "2026-12-11. The following slide deck was published by Humana Inc.",
-   "url": "https://finnhub.io/api/news?id=5878971df981e1a62e57bb5b9c490efae46bd206924466da184fa4fa524e0055",
-   "source": "SeekingAlpha",
-   "published": "2026-12-11T01:49:28+00:00",
-   "tickers": [
-    "HUM"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "payers"
    ]
   }
  ]
