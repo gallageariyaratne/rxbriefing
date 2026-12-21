@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-21T01:16:40.692869+00:00",
+ "updated": "2026-12-21T01:31:34.968965+00:00",
  "quotes": {
   "ABBV": {
    "price": 285.17,
@@ -17,6 +17,10 @@
   "BMY": {
    "price": 54.98,
    "change_pct": 1.95
+  },
+  "COR": {
+   "price": 351.93,
+   "change_pct": 0.74
   },
   "CVS": {
    "price": 79.01,
@@ -721,6 +725,37 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "e495de0ed998",
+   "headline": "Retirees Who Bought Bristol Myers for the Dividend Just Lost 10% in a Week. Abbvie Holders Got a 5% Raise",
+   "summary": "A failed stroke trial rattled one of the biggest dividend payers in pharma, while its rival quietly lined up a bigger payout. Which income stock deserves a retiree's money depends on a trade-off most yield hunters overlook.",
+   "url": "https://finnhub.io/api/news?id=5e0bc809357bc175d424aa130eaedd8a275916359c60f9c0f18bcc597337ab84",
+   "source": "Yahoo",
+   "published": "2026-12-20T22:07:14+00:00",
+   "tickers": [
+    "BMY",
+    "JNJ"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "c95f8c540cb0",
+   "headline": "3 US Defensive Stocks for Investors Worried About Inflation and Higher Rates",
+   "summary": "Rising interest rates, stickier inflation and a live geopolitical shock around oil prices have pushed many investors to rethink how exposed their portfolios are to another rough patch for markets. Some are hunting for companies that might\u2026",
+   "url": "https://finnhub.io/api/news?id=b5f45ccc23d6e4ba96ad885bf7c421a74c1d825df97b358cddbbbf66db80e62d",
+   "source": "Yahoo",
+   "published": "2026-12-20T20:05:56+00:00",
+   "tickers": [
+    "COR"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharmacy"
+   ]
+  },
   {
    "id": "b26d47531baf",
    "headline": "STAT+: Congress passes major health package, confirms surgeon general and HHS appointees",
@@ -31755,52 +31790,6 @@
    "tag": "Analyst",
    "sectors": [
     "payers"
-   ]
-  },
-  {
-   "id": "894631779fa8",
-   "headline": "Why Glaukos Stock Bumped Higher on a Lousy Thursday for the Market",
-   "summary": "The eyecare-focused company had good news to report about a flagship product.",
-   "url": "https://finnhub.io/api/news?id=89d0e63736730abb62e65da23c1298ca97ab540c267aa6a4d9009843908e319c",
-   "source": "Yahoo",
-   "published": "2026-12-11T01:30:43+00:00",
-   "tickers": [
-    "GKOS"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "c60fa21455ef",
-   "headline": "VKTX Stock Cools Overnight After AbbVie Buyout Buzz Fuels Rally: Retail Bulls Brush Off Director\u2019s $3M Sale Plan",
-   "summary": "Retail bulls largely shrugged off the proposed sale after he adopted the trading plan on Sept. 4, 97 days before the filing.",
-   "url": "https://finnhub.io/api/news?id=bc333752383d1a3574a671d0bef4b096ea27ed8d007dd86f2190b0fa6fa4e241",
-   "source": "Yahoo",
-   "published": "2026-12-11T01:26:55+00:00",
-   "tickers": [
-    "ABBV",
-    "VKTX"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "68182c5ddc6d",
-   "headline": "Insulet (PODD) Appointed Two Independent Directors To Its Board",
-   "summary": "Insulet (NasdaqGS:PODD) added Tara Bunch and Patrick Spence as independent directors to its Board of Directors. Bunch brings senior leadership experience from major technology and consumer platforms to Insulet's governance structure.\u2026",
-   "url": "https://finnhub.io/api/news?id=04ca9f3ded8456d0b67c31557a420126aa35ebc06bf65f1c8c06f68260983664",
-   "source": "Yahoo",
-   "published": "2026-12-11T01:24:20+00:00",
-   "tickers": [
-    "PODD"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
    ]
   }
  ]
