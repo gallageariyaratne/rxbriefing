@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-21T12:01:48.461394+00:00",
+ "updated": "2026-12-21T12:16:34.178254+00:00",
  "quotes": {
   "ABBV": {
    "price": 285.17,
@@ -81,6 +81,10 @@
   "PFE": {
    "price": 25.79,
    "change_pct": -0.85
+  },
+  "REGN": {
+   "price": 1029.9,
+   "change_pct": 0.6
   },
   "ROIV": {
    "price": 41.68,
@@ -709,6 +713,21 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "79e8824bba30",
+   "headline": "Dupixent secures Japan approval for paediatric CSU",
+   "summary": "Regulatory clearance was supported by results from the LIBERTY-CUPID clinical trial programme.",
+   "url": "https://finnhub.io/api/news?id=8048b21a4c89586e4698b60776a4744bae06fc2ac25738e6099c474cf34c58a9",
+   "source": "Yahoo",
+   "published": "2026-12-21T10:45:23+00:00",
+   "tickers": [
+    "REGN"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "pharma"
+   ]
+  },
   {
    "id": "7182b16db386",
    "headline": "Globus Medical (NYSE:GMED): Strong Growth Meets Improving Technical Setup",
@@ -30798,81 +30817,6 @@
     "PFE"
    ],
    "tag": "Earnings",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "e784750b4320",
-   "headline": "Zoetis (ZTS) Is A Leading Name In Veterinary Oncology Through 2036",
-   "summary": "Zoetis (NYSE:ZTS) has been highlighted as a leading participant in the global veterinary oncology market, which is projected to more than double by 2036. Industry reports point to rising pet cancer cases, higher animal healthcare\u2026",
-   "url": "https://finnhub.io/api/news?id=7f74b498b7ecf54cdfa35210a299f9ccdad46ba0b9d0123ffa2f8fa72e6a6b41",
-   "source": "Yahoo",
-   "published": "2026-12-11T12:15:37+00:00",
-   "tickers": [
-    "ZTS"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "353922814917",
-   "headline": "Cencora (COR) Wins FTC Clearance, Is It Still 8% Below Fair Value?",
-   "summary": "The Federal Trade Commission has cleared Cencora (COR) to move forward with its proposed US$1.1b EyeSouth retina acquisition while placing tight limits on further deals in key metropolitan markets. Cencora shares trade at US$358.71, with\u2026",
-   "url": "https://finnhub.io/api/news?id=f02fa622a5ce8b9e6be65728df28e2b0b7d0a855e2e16463e4e563b31e09785d",
-   "source": "Yahoo",
-   "published": "2026-12-11T12:12:57+00:00",
-   "tickers": [
-    "COR"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "pharmacy"
-   ]
-  },
-  {
-   "id": "acb4ff91ad43",
-   "headline": "Correction: Regeneron Pharmaceuticals' Pasatru Recommended for EU Approval to Prevent Heterotopic Ossification",
-   "summary": "(Correction to specify the correct medical condition in the headline and fix the spelling of Regener",
-   "url": "https://finnhub.io/api/news?id=2057fec4754c4ba498aab84ca5d7905d9de55c32ef7432fe20d8dc70ff562f80",
-   "source": "Yahoo",
-   "published": "2026-12-11T12:11:39+00:00",
-   "tickers": [
-    "REGN"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "094fec9a5e0b",
-   "headline": "Wells Fargo Maintains Overweight on Humana, Raises Price Target to $621",
-   "summary": "Wells Fargo analyst Stephen Baxter maintains Humana (NYSE:HUM) with a Overweight and raises the price target from $602 to $621.",
-   "url": "https://finnhub.io/api/news?id=f51c73fec1ff379b9459e0838b4b0b95cd69db9c0d787c77ed3dfd49d272d3e8",
-   "source": "Benzinga",
-   "published": "2026-12-11T12:11:18+00:00",
-   "tickers": [
-    "HUM"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "21f17253f457",
-   "headline": "Merck Receives Positive EU CHMP Opinion for LIPFENDRA\u00ae (enlicitide) to Reduce LDL-C in Adults With Primary Hypercholesterolemia or Mixed Dyslipidemia",
-   "summary": "RAHWAY, N.J., December 11, 2026--Merck Receives Positive EU CHMP Opinion for LIPFENDRA\u00ae (enlicitide) to Reduce LDL-C in Adults With Primary Hypercholesterolemia or Mixed Dyslipidemia",
-   "url": "https://finnhub.io/api/news?id=472645502938ea2d26933264d55ea5d51bb976bf159e8d68bb2664ebcfdfd3e4",
-   "source": "Yahoo",
-   "published": "2026-12-11T12:10:00+00:00",
-   "tickers": [
-    "MRK"
-   ],
-   "tag": "FDA",
    "sectors": [
     "pharma"
    ]
