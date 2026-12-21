@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-21T02:01:51.082732+00:00",
+ "updated": "2026-12-21T02:16:47.358486+00:00",
  "quotes": {
   "ABBV": {
    "price": 285.17,
@@ -65,6 +65,10 @@
   "JNJ": {
    "price": 254.11,
    "change_pct": 0.47
+  },
+  "LH": {
+   "price": 380.37,
+   "change_pct": -0.4
   },
   "LLY": {
    "price": 1315,
@@ -756,6 +760,7 @@
    "source": "Yahoo",
    "published": "2026-12-20T22:07:14+00:00",
    "tickers": [
+    "ABBV",
     "BMY",
     "JNJ"
    ],
@@ -805,6 +810,21 @@
    "tickers": [],
    "tag": "Policy",
    "sectors": []
+  },
+  {
+   "id": "d54d8b8abbdc",
+   "headline": "Why Eli Lilly Stock Looks Risky and a Tough Competitor Seems to Be a Better Choice",
+   "summary": "Novo Nordisk's shares seem to be better positioned than LLY stock.",
+   "url": "https://finnhub.io/api/news?id=88223f107162c1d63a8771b49919ce2804391c0dd11cf883905009a5080a5c0a",
+   "source": "Yahoo",
+   "published": "2026-12-20T19:30:03+00:00",
+   "tickers": [
+    "NVO"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
   },
   {
    "id": "45452b9e4314",
@@ -901,7 +921,8 @@
    "published": "2026-12-20T15:06:19+00:00",
    "tickers": [
     "HIMS",
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "GLP-1",
    "sectors": [
@@ -921,6 +942,21 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "30ce7ee10a9b",
+   "headline": "Harbor SMID Cap Value ETF Q3 2026 Portfolio Performance",
+   "summary": "In the third quarter of 2026, the Harbor SMID Cap Value ETF (NAV) returned \u00e2\u0080\u00937.82%, underperforming its benchmark, the Russell 2500\u00c2\u00ae Value Index, which returned \u00e2\u0080\u00934.36%.",
+   "url": "https://finnhub.io/api/news?id=cd564d0dc1c8764849c2e3705ea91a00e7af961d0cce2daf6457b6890c70c46e",
+   "source": "SeekingAlpha",
+   "published": "2026-12-20T13:52:00+00:00",
+   "tickers": [
+    "LH"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "payers"
    ]
   },
   {
@@ -962,6 +998,7 @@
    "published": "2026-12-20T12:40:02+00:00",
    "tickers": [
     "LLY",
+    "NVO",
     "PFE"
    ],
    "tag": "GLP-1",
@@ -1023,7 +1060,8 @@
    "published": "2026-12-20T10:50:51+00:00",
    "tickers": [
     "HIMS",
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "FDA",
    "sectors": [
