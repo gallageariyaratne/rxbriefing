@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-21T04:31:34.946841+00:00",
+ "updated": "2026-12-21T04:46:35.408325+00:00",
  "quotes": {
   "ABBV": {
    "price": 285.17,
@@ -77,6 +77,10 @@
   "PFE": {
    "price": 25.79,
    "change_pct": -0.85
+  },
+  "ROIV": {
+   "price": 41.68,
+   "change_pct": -1.47
   },
   "UNH": {
    "price": 347.28,
@@ -698,6 +702,21 @@
  },
  "stories": [
   {
+   "id": "6d279975c3d4",
+   "headline": "GT Biopharma Is Upping The Dose In Its 2027 Clinical Trials",
+   "summary": "Cell therapies are costly to manufacture and hard on patients. GT Biopharma (NASDAQ:GTBP) is testing a leaner approach with higher-dose trials set for 2027.",
+   "url": "https://finnhub.io/api/news?id=d3226b240db58c634a2a8e194aca29a35b8d8e955a0e2858c0cead440ac6a582",
+   "source": "Yahoo",
+   "published": "2026-12-21T02:49:59+00:00",
+   "tickers": [
+    "PFE"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "ab03d7d6d805",
    "headline": "Gilead\u2019s $7.8B Cancer Bet, 3 FDA Deadlines And A New S&P 500 Entrant \u2014 Biotech Stocks To Watch This Week",
    "summary": "Gilead, Mineralys and Viatris face three FDA decisions during the holiday-shortened trading week after biotech stocks lagged Wall Street\u2019s rally.",
@@ -705,7 +724,8 @@
    "source": "Yahoo",
    "published": "2026-12-21T02:29:14+00:00",
    "tickers": [
-    "DXCM"
+    "DXCM",
+    "ROIV"
    ],
    "tag": "FDA",
    "sectors": [
@@ -31647,51 +31667,6 @@
    "tag": "News",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "143925bffe0d",
-   "headline": "Luigi Mangione's Double Jeopardy Bid Rejected: UnitedHealthcare CEO Brian Thompson's Murder Trial Set For February 2027",
-   "summary": "A judge rejected Luigi Mangione\u2019s double jeopardy bid, scheduling his state murder trial for February 2027.",
-   "url": "https://finnhub.io/api/news?id=2582bba982a4e94df3396ff00b4dbe37bfa63316dc3a02d7537b50541b6dfd33",
-   "source": "Benzinga",
-   "published": "2026-12-11T04:42:05+00:00",
-   "tickers": [
-    "UNH"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "8d7d690a26c9",
-   "headline": "Is Earnings Upgrade Altering The Investment Case For McKesson Stock?",
-   "summary": "McKesson secured a US$3.0b senior unsecured delayed draw term loan facility maturing in 2028, adding flexible funding capacity for acquisitions, debt repayment and general corporate uses, while paying a small ticking fee on undrawn\u2026",
-   "url": "https://finnhub.io/api/news?id=216bf700ef6bdded465172b445efb3549c05fcbb98d1176fb2db12fb59abbebb",
-   "source": "Yahoo",
-   "published": "2026-12-11T04:31:56+00:00",
-   "tickers": [
-    "MCK"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "pharmacy"
-   ]
-  },
-  {
-   "id": "ec6b18143097",
-   "headline": "Stryker (SYK) Wins FDA Clearance For Amplified IVL In Peripheral Artery Treatment",
-   "summary": "Stryker (NYSE:SYK) secured FDA 510(k) clearance for its Amplified IVL Pulse Peripheral Intravascular Lithotripsy System for peripheral arterial use. The Amplified IVL platform targets calcium modification in complex peripheral arterial\u2026",
-   "url": "https://finnhub.io/api/news?id=90982c504850992d46530af51299c203b88fb6ade0054737d7b37a3ee1a35c0e",
-   "source": "Yahoo",
-   "published": "2026-12-11T04:31:41+00:00",
-   "tickers": [
-    "SYK"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "medtech"
    ]
   }
  ]
