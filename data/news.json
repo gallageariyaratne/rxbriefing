@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-21T21:47:16.872657+00:00",
+ "updated": "2026-12-21T22:02:20.980113+00:00",
  "quotes": {
   "A": {
    "price": 186.86,
@@ -66,6 +66,10 @@
    "price": 238.5,
    "change_pct": 2.29
   },
+  "DOCS": {
+   "price": 30.24,
+   "change_pct": 2.79
+  },
   "DXCM": {
    "price": 80.29,
    "change_pct": 1.44
@@ -109,10 +113,6 @@
   "ILMN": {
    "price": 237.82,
    "change_pct": 1.86
-  },
-  "IRTC": {
-   "price": 118.8,
-   "change_pct": 0.9
   },
   "ISRG": {
    "price": 429.9,
@@ -830,6 +830,21 @@
  },
  "stories": [
   {
+   "id": "46374316705c",
+   "headline": "Doximity, Wolters Kluwer expand Ask, UpToDate integration",
+   "summary": "The expansion brings context from medical journals to Ask\u2019s answers, and expands UpToDate access to all Ask users.",
+   "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/doximity-wolters-kluwer-ink-expanded-partnership-ask-uptodate-integration",
+   "source": "Fierce Healthcare",
+   "published": "2026-12-21T22:00:32.940796+00:00",
+   "tickers": [
+    "DOCS"
+   ],
+   "tag": "News",
+   "sectors": [
+    "healthit"
+   ]
+  },
+  {
    "id": "f4e971282859",
    "headline": "25,000-nurse Kaiser Permanente union launches 2-day strike over AI",
    "summary": "The California Nurses Association said its demands for AI liability and data security protections were not being addressed in ongoing contract negotiations. Kaiser Permanente said its use of the technology is being mischaracterized, and\u2026",
@@ -1290,6 +1305,17 @@
    "sectors": [
     "medtech"
    ]
+  },
+  {
+   "id": "7eae6d0dfc6c",
+   "headline": "Trump administration revives proposal to expand association health plans",
+   "summary": "The Department of Labor is taking another swing at expanding AHPs, controversial coverage that allows small businesses to pool resources and join the same health plan. This time it\u2019s different, officials argued.",
+   "url": "https://www.healthcaredive.com/news/trump-administration-revives-proposal-to-expand-association-health-plans/886448/",
+   "source": "Healthcare Dive",
+   "published": "2026-12-21T16:19:32+00:00",
+   "tickers": [],
+   "tag": "News",
+   "sectors": []
   },
   {
    "id": "a0a8996c54c6",
@@ -30403,22 +30429,6 @@
    "tag": "Earnings",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "22b3d96edfc0",
-   "headline": "2 Outstanding Dividend Stocks to Load Up On",
-   "summary": "They combine long dividend-raising streaks with durable businesses.",
-   "url": "https://finnhub.io/api/news?id=013f03fcb7743f4c7b08c9d21d121de72f27cff03ba7968e07c13f9a151a5b9e",
-   "source": "Yahoo",
-   "published": "2026-12-11T21:58:01+00:00",
-   "tickers": [
-    "BDX",
-    "NVS"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
    ]
   }
  ]
