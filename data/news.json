@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-21T13:46:45.076451+00:00",
+ "updated": "2026-12-21T14:01:57.590639+00:00",
  "quotes": {
   "ABBV": {
    "price": 285.17,
@@ -9,6 +9,10 @@
   "ALNY": {
    "price": 172.37,
    "change_pct": 0.67
+  },
+  "AMGN": {
+   "price": 475.54,
+   "change_pct": 0.76
   },
   "AZN": {
    "price": 173.3,
@@ -58,10 +62,6 @@
    "price": 254.11,
    "change_pct": 0.47
   },
-  "LH": {
-   "price": 380.37,
-   "change_pct": -0.4
-  },
   "LLY": {
    "price": 1315,
    "change_pct": -0.75
@@ -97,6 +97,10 @@
   "ROIV": {
    "price": 41.68,
    "change_pct": -1.47
+  },
+  "SNY": {
+   "price": 51.56,
+   "change_pct": -0.31
   },
   "TGTX": {
    "price": 65.02,
@@ -721,6 +725,47 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "11152a853616",
+   "headline": "SuperDial secures $38.5M to advance agent-to-agent communication between providers and payers",
+   "summary": "SuperDial raised $38.5 million in series B financing as it expands beyond automating phone calls to building a broader AI platform for healthcare revenue cycle operations.",
+   "url": "https://www.fiercehealthcare.com/health-tech/superdial-secures-385m-advance-agent-agent-communication-between-providers-and-payers",
+   "source": "Fierce Healthcare",
+   "published": "2026-12-21T14:00:38.933882+00:00",
+   "tickers": [],
+   "tag": "Earnings",
+   "sectors": []
+  },
+  {
+   "id": "7ab6a739297d",
+   "headline": "AMGEN AND SOUFFL\u00c9 THERAPEUTICS ANNOUNCE BROAD STRATEGIC COLLABORATION TO ADVANCE siRNA MEDICINES",
+   "summary": "Collaboration Combines Amgen's Differentiated Capabilities in Human Genetics, Drug Discovery and Biologics Manufacturing With Souffl\u00e9's REMEDY\u2122 Cell-Specific Delivery Product Engine Amgen to Pay $500 Million Upfront and Plans to Make a\u2026",
+   "url": "https://www.prnewswire.com/news-releases/amgen-and-souffle-therapeutics-announce-broad-strategic-collaboration-to-advance-sirna-medicines-302972380.html",
+   "source": "PR Newswire",
+   "published": "2026-12-21T14:00:00+00:00",
+   "tickers": [
+    "AMGN"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "68612dc06945",
+   "headline": "Sanofi-ADR (NASDAQ:SNY) Looks Undervalued on Earnings and Cash Flow",
+   "summary": "SANOFI-ADR stands out on low valuation, strong profitability and cash flow, with solid dividend\u2014though health and growth risks warrant caution.",
+   "url": "https://finnhub.io/api/news?id=700144226da2376cdb150f49fcfee53039beeaff53d37407ef2782f3f933a7fd",
+   "source": "ChartMill",
+   "published": "2026-12-21T13:20:39+00:00",
+   "tickers": [
+    "SNY"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "pharma"
+   ]
+  },
   {
    "id": "cc872f8d0123",
    "headline": "Danaher to Present at J.P. Morgan Healthcare Conference",
@@ -30314,103 +30359,6 @@
    "tag": "Analyst",
    "sectors": [
     "tools"
-   ]
-  },
-  {
-   "id": "f20f22d067a1",
-   "headline": "IGA: Low Tech Exposure Makes This Fund Worth Considering",
-   "summary": "",
-   "url": "https://finnhub.io/api/news?id=b3cd30261197ea2693aae5fd20825f7682a295ed04ee3e9520205161b3496abb",
-   "source": "SeekingAlpha",
-   "published": "2026-12-11T14:00:53+00:00",
-   "tickers": [
-    "ABBV",
-    "JNJ",
-    "PFE"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "04585862038b",
-   "headline": "A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant\u2019s future",
-   "summary": "What does the future hold for Novartis after recent setbacks? This week on \"The Readout LOUD,\" listen to an in-depth interview with CEO Vas Narasimhan.",
-   "url": "https://www.statnews.com/2026/12/11/novartis-ceo-vas-narasimhan-interview-readout-loud-podcast/?utm_campaign=rss",
-   "source": "STAT",
-   "published": "2026-12-11T14:00:00+00:00",
-   "tickers": [
-    "NVS"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "e19f69d3cbcf",
-   "headline": "Barclays Maintains Overweight on Humana, Raises Price Target to $555",
-   "summary": "Barclays analyst Andrew Mok maintains Humana (NYSE:HUM) with a Overweight and raises the price target from $552 to $555.",
-   "url": "https://finnhub.io/api/news?id=d0494242fe0f0d3cb55cc52ceb10d1fc2944b5cdb4c949016bb48226329d5f6b",
-   "source": "Benzinga",
-   "published": "2026-12-11T13:55:35+00:00",
-   "tickers": [
-    "HUM"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "e370e15a7315",
-   "headline": "The Blood Thinners, Cancer Drugs and Vaccines at Your Pharmacy: $90,000 Across These 3 Drugmakers Pays More Than $3,700 a Year",
-   "summary": "Eliquis for blood clots, Keytruda and Opdivo for cancer, and Prevnar and Gardasil vaccines are all made by three of the largest U.S. drugmakers. People keep refilling these prescriptions and getting these shots whether stocks rise or\u2026",
-   "url": "https://finnhub.io/api/news?id=8a5b98d6a7f97b137401866cbbd3709b2986f26b0d91d3cd90f4fa9a6e0c9582",
-   "source": "Yahoo",
-   "published": "2026-12-11T13:55:08+00:00",
-   "tickers": [
-    "BMY",
-    "MRK",
-    "PFE"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "e88c630c01fb",
-   "headline": "What Sent Guardant Health Stock Lower?",
-   "summary": "Today's big story: Why Love The Yo-Yo Economy.",
-   "url": "https://finnhub.io/api/news?id=5a3e39905d74e29e479dff6be7436233d40c338091f218bb51a5bc6a05caeaca",
-   "source": "Yahoo",
-   "published": "2026-12-11T13:49:33+00:00",
-   "tickers": [
-    "GH"
-   ],
-   "tag": "News",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "8c4a73545234",
-   "headline": "Is AbbVie Priced Right Against Its Drug Peers?",
-   "summary": "Today's big story: Why Love The Yo-Yo Economy.",
-   "url": "https://finnhub.io/api/news?id=8c247770185c444f0726a32dcc650975f8ba8348b24ac6b1ebb8eaad9f046c63",
-   "source": "Yahoo",
-   "published": "2026-12-11T13:47:25+00:00",
-   "tickers": [
-    "ABBV",
-    "BMY",
-    "JNJ",
-    "LLY"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
