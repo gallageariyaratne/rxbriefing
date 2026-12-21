@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-21T22:17:45.766470+00:00",
+ "updated": "2026-12-21T22:32:24.698021+00:00",
  "quotes": {
   "A": {
    "price": 186.86,
@@ -57,6 +57,10 @@
   "CYTK": {
    "price": 50.23,
    "change_pct": -0.3
+  },
+  "DGX": {
+   "price": 268.34,
+   "change_pct": -1.28
   },
   "DH": {
    "price": 1.15,
@@ -117,6 +121,10 @@
   "ISRG": {
    "price": 429.9,
    "change_pct": 2.97
+  },
+  "JAZZ": {
+   "price": 239.32,
+   "change_pct": -0.03
   },
   "JNJ": {
    "price": 254.43,
@@ -217,6 +225,10 @@
   "VKTX": {
    "price": 28.03,
    "change_pct": -27.72
+  },
+  "VRTX": {
+   "price": 524.14,
+   "change_pct": -0.16
   }
  },
  "tickers": {
@@ -860,6 +872,21 @@
    "sectors": []
   },
   {
+   "id": "ee6bffeabeb8",
+   "headline": "Vertex Pharmaceuticals Reports Early Signs of Efficacy for VX-670 at Highest Dose",
+   "summary": "Vertex Pharmaceuticals (VRTX) said late Monday that its experimental treatment VX-670 was generally",
+   "url": "https://finnhub.io/api/news?id=5c6771155b4f45a784877ed4ae78c916d048c3384f99705ccc39e29df07394ec",
+   "source": "Yahoo",
+   "published": "2026-12-21T21:38:16+00:00",
+   "tickers": [
+    "VRTX"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "bff6a0a15fdf",
    "headline": "Viking Therapeutics M&A premium debate after AbbVie\u2019s Raynovent deal",
    "summary": "Investing.com -- Viking Therapeutics (VKTX) is at $28.15, down 27.41% (as of Dec 21, 3:47 PM EST). It had closed near $38.78 on the prior session. The cause was AbbVie (ABBV) licensing a rival obesity portfolio from China\u2019s Raynovent. The\u2026",
@@ -875,6 +902,36 @@
    ]
   },
   {
+   "id": "a996aeab29e2",
+   "headline": "Jazz Pharmaceuticals to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+   "summary": "Jazz Pharmaceuticals plc (NASDAQ: JAZZ) today announced that company management will participate in the 45th Annual J.P. Morgan Healthcare Conference. Renee Gala, president and chief executive officer of Jazz Pharmaceuticals, will provide\u2026",
+   "url": "https://finnhub.io/api/news?id=faa6baf4bebbbac168724c34508bc7af4310ac17c8dce2ebded9f86ca1711e46",
+   "source": "Yahoo",
+   "published": "2026-12-21T21:05:00+00:00",
+   "tickers": [
+    "JAZZ"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
+   "id": "18f04e895f84",
+   "headline": "Vertex Provides Update on Phase 1/2 GALILEO Study of VX-670 in Myotonic Dystrophy Type 1",
+   "summary": "BOSTON, December 21, 2026--Vertex Pharmaceuticals Incorporated (Nasdaq: VRTX) today provided an update on the Phase 1/2 GALILEO study evaluating VX-670, an investigational peptide-conjugated oligonucleotide for the potential treatment of\u2026",
+   "url": "https://finnhub.io/api/news?id=88978d33f7755f51ab29ff378cfd8c30177e62ce5701999de149e4bc5a47be78",
+   "source": "Yahoo",
+   "published": "2026-12-21T21:02:00+00:00",
+   "tickers": [
+    "VRTX"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "97acab0a6595",
    "headline": "Here\u2019s What $300,000 in 3 Big Pharma Dividend Stocks Pays Retirees Each Month in 2027",
    "summary": "Three drugmakers face a patent cliff, talc litigation, and pricing fights, yet their checks keep coming. One of them pays only eight months a year, and the gaps matter more than most retirees expect.",
@@ -882,7 +939,9 @@
    "source": "Yahoo",
    "published": "2026-12-21T20:47:51+00:00",
    "tickers": [
-    "ABBV"
+    "ABBV",
+    "BMY",
+    "JNJ"
    ],
    "tag": "Legal",
    "sectors": [
@@ -895,6 +954,21 @@
    "summary": "Dr. David Kendall joined the company on Monday, following the departure of longtime chief medical officer Dr. Trang Ly.",
    "url": "https://www.medtechdive.com/news/insulet-crowns-new-medical-chief-as-competitors-close-in/886504/",
    "source": "MedTech Dive",
+   "published": "2026-12-21T20:31:10+00:00",
+   "tickers": [
+    "PODD"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
+   "id": "1a8334bbd03d",
+   "headline": "Insulet crowns new medical chief as competitors close in",
+   "summary": "Dr. David Kendall joined the company on Monday, following the departure of longtime chief medical officer Dr. Trang Ly.",
+   "url": "https://finnhub.io/api/news?id=b6442be42be3a18aff3f338526bd7905e01707c3eabd2266d67d0ba5d00b8f01",
+   "source": "Yahoo",
    "published": "2026-12-21T20:31:10+00:00",
    "tickers": [
     "PODD"
@@ -931,6 +1005,21 @@
    ]
   },
   {
+   "id": "54714b0313f4",
+   "headline": "Pfizer Pays 6.6% but Hasn\u2019t Raised Its Dividend Since Early 2025. Retirees Are Being Paid to Wait or Set Up for a Cut",
+   "summary": "Pfizer's big yield looks safe on paper, yet its free cash flow barely covers the check it writes shareholders. With Eliquis patents expiring and a 2028 trough looming, one number shows how thin the cushion really is.",
+   "url": "https://finnhub.io/api/news?id=914e0170bb373ab93b05c883b032271875cdce7cc768c9f4cc21012038e2d7a6",
+   "source": "Yahoo",
+   "published": "2026-12-21T20:17:11+00:00",
+   "tickers": [
+    "BMY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "076faca1996d",
    "headline": "Biological Reagents Market Forecast to Grow from $26.60 Billion (2026) to $41.23 Billion by 2032, Profiling Thermo Fisher Scientific, Merck KGaA, Danaher & 21 Other Key Players",
    "summary": "Expanding molecular workflows, complex assays, automation and stricter validation requirements drive demand for reproducible enzymes, antibodies, nucleic-acid reagents and cell-culture components.Dublin, Dec. 21, 2026 (GLOBE NEWSWIRE) --\u2026",
@@ -953,7 +1042,9 @@
    "source": "Yahoo",
    "published": "2026-12-21T20:05:20+00:00",
    "tickers": [
-    "DXCM"
+    "DXCM",
+    "PODD",
+    "VRTX"
    ],
    "tag": "FDA",
    "sectors": [
@@ -1947,6 +2038,21 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "304ba3431f79",
+   "headline": "Is Quest Diagnostics Stock Outperforming the Dow?",
+   "summary": "Quest Diagnostics has outperformed the broader market in 2026, and analysts remain optimistic about the stock.",
+   "url": "https://finnhub.io/api/news?id=6250aaf1054ca4599f7d82aca9a97d695d3925e216f610326dd0b41a992d91e5",
+   "source": "Yahoo",
+   "published": "2026-12-21T14:17:27+00:00",
+   "tickers": [
+    "DGX"
+   ],
+   "tag": "Analyst",
+   "sectors": [
+    "payers"
    ]
   },
   {
@@ -30402,47 +30508,6 @@
    "tickers": [
     "ALNY",
     "DXCM"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "9b32fcad8788",
-   "headline": "FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency",
-   "summary": "The FDA approved Kindosys (sodium dichloroacetate) to treat primary pyruvate dehydrogenase complex deficiency (PDCD), as the first therapy approved for this rare, life-threatening disease.",
-   "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency",
-   "source": "FDA",
-   "published": "2026-12-11T22:29:40+00:00",
-   "tickers": [],
-   "tag": "FDA",
-   "sectors": []
-  },
-  {
-   "id": "9958fa617fa4",
-   "headline": "Tracking Stanley Druckenmiller's Duquesne Family Office Portfolio - Q3 2026 Update",
-   "summary": "Duquesne\u00e2\u0080\u0099s Q3 2026 13F portfolio fell from $5.21B to $4.47B, led by Natera at 17%; Seagate became a top-three stake at approximately 9%.",
-   "url": "https://finnhub.io/api/news?id=54277510aad1f57299a54fa7e1c57beaff6fb291096acf871ddd17e5e130b29f",
-   "source": "SeekingAlpha",
-   "published": "2026-12-11T22:27:43+00:00",
-   "tickers": [
-    "NTRA"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "5d821ef79c2c",
-   "headline": "Medtronic plc (MDT) Analyst/Investor Day Transcript",
-   "summary": "Medtronic plc (MDT) Analyst/Investor Day December 11, 2026 8:00 AM ESTCompany ParticipantsGeoffrey Martha - Chairman of the Board & CEOHarry Kiil -...",
-   "url": "https://finnhub.io/api/news?id=cb8a3a33ddeb3e1d20012163aea1efd7b00ebc20164ac291d20ae73fc5634ecb",
-   "source": "SeekingAlpha",
-   "published": "2026-12-11T22:19:10+00:00",
-   "tickers": [
-    "MDT"
    ],
    "tag": "Analyst",
    "sectors": [
