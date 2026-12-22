@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-22T01:32:30.697074+00:00",
+ "updated": "2026-12-22T01:47:30.741665+00:00",
  "quotes": {
   "A": {
    "price": 186.86,
@@ -9,6 +9,10 @@
   "ABBV": {
    "price": 287.33,
    "change_pct": 0.76
+  },
+  "ALHC": {
+   "price": 7.04,
+   "change_pct": 1.59
   },
   "ALNY": {
    "price": 173.27,
@@ -214,9 +218,17 @@
    "price": 26.11,
    "change_pct": 1.24
   },
+  "PHR": {
+   "price": 11.41,
+   "change_pct": 1.6
+  },
   "PODD": {
    "price": 142.37,
    "change_pct": 3.35
+  },
+  "PRVA": {
+   "price": 27.18,
+   "change_pct": 1.99
   },
   "REGN": {
    "price": 1029.86,
@@ -1024,7 +1036,8 @@
    "source": "Yahoo",
    "published": "2026-12-21T21:26:29+00:00",
    "tickers": [
-    "GDRX"
+    "GDRX",
+    "PHR"
    ],
    "tag": "M&A",
    "sectors": [
@@ -1499,6 +1512,21 @@
    ]
   },
   {
+   "id": "e239a7f89963",
+   "headline": "Pfizer Has Huge, Unusual Call Options Activity - Is PFE Too Cheap?",
+   "summary": "Pfizer showed unusually heavy call option volume on Friday at an at-the-money strike price expiring in about a month. The market has absorbed its disappointing 2027 guidance. PFE may be too cheap here.",
+   "url": "https://finnhub.io/api/news?id=56fb8408e253a18758b246b14f72865352abd55e9a464126d5bf7a2c4138581a",
+   "source": "Yahoo",
+   "published": "2026-12-21T18:30:03+00:00",
+   "tickers": [
+    "PFE"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "1b95e3431499",
    "headline": "Why Viking Therapeutics Shares Are Plunging Today",
    "summary": "AbbVie Makes Major Obesity Drug Move, Sending Viking Therapeutics Shares Tumbling",
@@ -1629,6 +1657,21 @@
    "tag": "Earnings",
    "sectors": [
     "tools"
+   ]
+  },
+  {
+   "id": "ca5df5e7a6f8",
+   "headline": "Can You Still Justify Buying Waystar Stock Today?",
+   "summary": "Waystar stock trades at about 40 times its earnings over the past year, close to twice the 21 times of the S&P 500. Buyers at that price are paying today for profit the business has not earned yet. So can you justify paying that much for\u2026",
+   "url": "https://finnhub.io/api/news?id=fa3ab5bd6d5086ffede209cabe2596aee52c9035a8a5bd4243d9ffce57eeb580",
+   "source": "Yahoo",
+   "published": "2026-12-21T17:23:41+00:00",
+   "tickers": [
+    "PHR"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "healthit"
    ]
   },
   {
@@ -1831,6 +1874,21 @@
    "tag": "M&A",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "6a727d6c377d",
+   "headline": "3 Medical Info Systems Stocks for 2027 as AI Targets Provider Costs",
+   "summary": "HNGE, PRVA and BTSG are well positioned to benefit as AI and digital care tools help providers address rising costs and staffing pressures.",
+   "url": "https://finnhub.io/api/news?id=9b86f5747ff48bacdac0da0bfb74e78f3928b9eefc46176a7b72b24f885fd417",
+   "source": "Yahoo",
+   "published": "2026-12-21T16:47:00+00:00",
+   "tickers": [
+    "PRVA"
+   ],
+   "tag": "Health AI",
+   "sectors": [
+    "healthit"
    ]
   },
   {
@@ -3047,6 +3105,36 @@
    "tag": "FDA",
    "sectors": [
     "biotech"
+   ]
+  },
+  {
+   "id": "14ac5bbf9777",
+   "headline": "Weight Watchers and Alignment Health Launch Co-Branded 2027 Medicare Advantage Plans",
+   "summary": "The collaboration provides qualified Alignment Health plan members in Los Angeles County, California, and Bexar County, Texas, with complimentary access to a Weight Watchers Core+ membership (for science-backed behavioral support) or a\u2026",
+   "url": "https://finnhub.io/api/news?id=45c6a5fc436a1738563fea6858161fc71096f192f446d354cd155f87ccbe213c",
+   "source": "Yahoo",
+   "published": "2026-12-21T13:00:00+00:00",
+   "tickers": [
+    "ALHC"
+   ],
+   "tag": "Policy",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
+   "id": "e6838bbf9ec7",
+   "headline": "Alignment Health Launches First Medicare Advantage Plans to Include a Weight Watchers Membership",
+   "summary": "Select 2027 plans in Los Angeles County, California, and Bexar County, Texas, offer eligible members a Weight Watchers Core+ or Med+ membership at no additional cost, with GLP-1 access through Med+ when clinically appropriateORANGE,\u2026",
+   "url": "https://finnhub.io/api/news?id=05ed702b783f314a953a9e25813d2c6fc50d0f34666c183f5de780b05bf8c81c",
+   "source": "Yahoo",
+   "published": "2026-12-21T13:00:00+00:00",
+   "tickers": [
+    "ALHC"
+   ],
+   "tag": "GLP-1",
+   "sectors": [
+    "payers"
    ]
   },
   {
@@ -31042,22 +31130,6 @@
    "tickers": [],
    "tag": "Policy",
    "sectors": []
-  },
-  {
-   "id": "752b174f54d0",
-   "headline": "Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle",
-   "summary": "Anthropic PBC and four other companies are set to join the Nasdaq 100 during the index\u2019s annual reconstitution, the benchmark\u2019s overseer said Friday.",
-   "url": "https://finnhub.io/api/news?id=84dfd48f4317c17190abc0deb60e0968c54ebc3823748c58f2d8cc9754b142b0",
-   "source": "Yahoo",
-   "published": "2026-12-12T01:43:33+00:00",
-   "tickers": [
-    "ALNY",
-    "DXCM"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
   }
  ]
 }
