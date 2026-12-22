@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-22T00:47:17.428684+00:00",
+ "updated": "2026-12-22T01:02:53.166144+00:00",
  "quotes": {
   "A": {
    "price": 186.86,
@@ -54,6 +54,10 @@
    "price": 350.07,
    "change_pct": 1.28
   },
+  "CRSP": {
+   "price": 40.99,
+   "change_pct": -0.51
+  },
   "CVS": {
    "price": 79.11,
    "change_pct": 0.13
@@ -77,6 +81,10 @@
   "DOCS": {
    "price": 30.24,
    "change_pct": 2.79
+  },
+  "DVA": {
+   "price": 161.62,
+   "change_pct": 0.17
   },
   "DXCM": {
    "price": 80.29,
@@ -125,6 +133,14 @@
   "INCY": {
    "price": 116.26,
    "change_pct": -0.93
+  },
+  "IONS": {
+   "price": 27,
+   "change_pct": -1.53
+  },
+  "IRTC": {
+   "price": 118.8,
+   "change_pct": 0.9
   },
   "ISRG": {
    "price": 429.9,
@@ -177,6 +193,10 @@
   "NVS": {
    "price": 146.82,
    "change_pct": -1.34
+  },
+  "PACB": {
+   "price": 1.54,
+   "change_pct": 0.65
   },
   "PFE": {
    "price": 26.11,
@@ -866,6 +886,7 @@
    "published": "2026-12-21T23:15:25+00:00",
    "tickers": [
     "CVS",
+    "DVA",
     "UNH"
    ],
    "tag": "News",
@@ -886,6 +907,21 @@
    "tag": "News",
    "sectors": [
     "healthit"
+   ]
+  },
+  {
+   "id": "fdd74e166105",
+   "headline": "Novo Nordisk Stock at 11 Times Earnings vs. Eli Lilly at 43: Which Is the Better Buy?",
+   "summary": "Novo Nordisk looks dirt cheap next to Lilly, yet its low multiple hides a one-time accounting boost, a losing head-to-head trial, and a 2027 price cut. Is the bargain real, or is it a trap?",
+   "url": "https://finnhub.io/api/news?id=a705ca5c58473fc1b8755df113d508b4550199aa1dda30df5f1cfc919f3dad00",
+   "source": "Yahoo",
+   "published": "2026-12-21T21:53:27+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -972,6 +1008,21 @@
    "tag": "Earnings",
    "sectors": [
     "payers"
+   ]
+  },
+  {
+   "id": "9db17c6b5d9e",
+   "headline": "Top Stock Reports for NVIDIA, Walmart & Merck",
+   "summary": "NVIDIA's AI growth, Walmart's digital expansion and Merck's strong drug portfolio support their prospects despite mounting industry-specific risks.",
+   "url": "https://finnhub.io/api/news?id=13487f726839711a4388e898eda0fc8fc4b25c7948689e1eaa75b489747d8f04",
+   "source": "Yahoo",
+   "published": "2026-12-21T21:05:00+00:00",
+   "tickers": [
+    "MRK"
+   ],
+   "tag": "Health AI",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -1109,6 +1160,21 @@
    "sectors": []
   },
   {
+   "id": "ec6d6c01aaae",
+   "headline": "Cell Penetrating Peptide-PMO Conjugate Market Forecast to Grow from $18.77 Million (2026) to $34.01 Million by 2032, Profiling Sarepta Therapeutics, PepGen, Avidity Biosciences & Other Key Players",
+   "summary": "Developers are moving from chemistry-only optimization toward integrated programs covering peptide and linker design, endosomal escape, tissue distribution, safety and manufacturing consistency.Dublin, Dec. 21, 2026 (GLOBE NEWSWIRE) --\u2026",
+   "url": "https://finnhub.io/api/news?id=3ccbfafcd3f99a084ebad8b24fcad17325bece83c7fc2e6786ccc772bbe24a3e",
+   "source": "Yahoo",
+   "published": "2026-12-21T20:30:00+00:00",
+   "tickers": [
+    "SRPT"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "1e8d53982fa6",
    "headline": "Edge AI Medical Software Market Forecast to Grow from $1.3 Billion (2026) to $6.34 Billion by 2033, Profiling NVIDIA, GE HealthCare, Siemens Healthineers & 7 Other Key Players",
    "summary": "Medical imaging diagnostics and remote patient monitoring lead demand for localized AI processing across hospitals, diagnostic centers and embedded and point-of-care devices, with North America the leading market.Dublin, Dec. 21, 2026\u2026",
@@ -1226,6 +1292,7 @@
    "source": "Yahoo",
    "published": "2026-12-21T19:58:42+00:00",
    "tickers": [
+    "MRK",
     "UNH"
    ],
    "tag": "M&A",
@@ -1336,7 +1403,8 @@
    "published": "2026-12-21T18:43:02+00:00",
    "tickers": [
     "GILD",
-    "MRNA"
+    "MRNA",
+    "RVMD"
    ],
    "tag": "News",
    "sectors": [
@@ -1829,7 +1897,8 @@
    "published": "2026-12-21T15:44:00+00:00",
    "tickers": [
     "MRK",
-    "MRNA"
+    "MRNA",
+    "SNY"
    ],
    "tag": "News",
    "sectors": [
@@ -1859,7 +1928,8 @@
    "source": "Yahoo",
    "published": "2026-12-21T15:41:00+00:00",
    "tickers": [
-    "JNJ"
+    "JNJ",
+    "SRPT"
    ],
    "tag": "FDA",
    "sectors": [
@@ -2285,6 +2355,21 @@
    ]
   },
   {
+   "id": "32575c89d055",
+   "headline": "Cathie Wood Sells $48.9 Million in Nvidia Stock, Bets on Biotech",
+   "summary": "Ark Invest trims major tech holdings while expanding its biotech exposure.",
+   "url": "https://finnhub.io/api/news?id=aec674be6388f27aba64defbfab81d4e6adfa79ee8870ff9ca9fbef7d3d14e85",
+   "source": "Yahoo",
+   "published": "2026-12-21T14:16:27+00:00",
+   "tickers": [
+    "CRSP"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "e7b8ac642d18",
    "headline": "EVAX Stock Jumps Pre-Market: Evaxion, Merck Expand Partnership To Develop AI-Based Bacterial Vaccines",
    "summary": "The companies will use Evaxion\u2019s AI-Immunology platform to design vaccine antigens that are generally difficult to manufacture due to solubility issues.",
@@ -2553,6 +2638,21 @@
    ]
   },
   {
+   "id": "cd1b45bd4204",
+   "headline": "Needham names this medtech stock a top conviction pick for 2027",
+   "summary": "Investing.com -- Needham has named iRhythm Technologies as its top pick in the medtech sector for 2027, adding the stock to its Conviction List, where it replaces SI-BONE.",
+   "url": "https://finnhub.io/api/news?id=a0701232528a46f3b22c554e9db407155100f1312dc89c0345f3ac26b1104662",
+   "source": "Yahoo",
+   "published": "2026-12-21T13:11:45+00:00",
+   "tickers": [
+    "IRTC"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
    "id": "212a18452349",
    "headline": "Should Investors Add Bausch + Lomb Stock to Their Portfolios Now?",
    "summary": "BLCO's Strong Buy case rests on premium surgical growth, broad eye-care demand and improving cash flow.",
@@ -2650,6 +2750,22 @@
    ]
   },
   {
+   "id": "012c3533aa3a",
+   "headline": "NVS' Rare Autoimmune Disorder Drug Misses Primary Goal in Study",
+   "summary": "Novartis' ianalumab misses a phase III goal in newly diagnosed ITP. Positive second-line data keep its broader development prospects in focus.",
+   "url": "https://finnhub.io/api/news?id=ce3279adebeb085788574f2a1e208e2205f82e5ad9a9230b80ad10dfbf5f7322",
+   "source": "Yahoo",
+   "published": "2026-12-21T13:01:00+00:00",
+   "tickers": [
+    "IONS",
+    "SNY"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "83d1b710d720",
    "headline": "Eli Lilly Likely to Move Patients to Newer Therapies Ahead of Tirzepatide Patent Expiry, Truist Says",
    "summary": "Eli Lilly (LLY) is expected to encourage patients to switch to newer therapies to sustain branded dr",
@@ -2707,6 +2823,36 @@
    "tag": "GLP-1",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "5c265b959dcd",
+   "headline": "Sarepta Therapeutics Announces Leadership Update",
+   "summary": "CAMBRIDGE, Mass., December 21, 2026--Sarepta Therapeutics, Inc. (NASDAQ:SRPT), the leader in precision genetic medicine for rare diseases, today announced a change to its leadership structure under which the functions that reported to the\u2026",
+   "url": "https://finnhub.io/api/news?id=29ff0a7dfd321f0f8038ce6a69185f4917fecb36f8eb1f73f2e46e89a193dd42",
+   "source": "Yahoo",
+   "published": "2026-12-21T12:30:00+00:00",
+   "tickers": [
+    "SRPT"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
+   "id": "455360ba5362",
+   "headline": "NCCN Expands Role of Tumor-Informed ctDNA-MRD Testing in Guidelines for Lymphoma and Pancreatic Cancer",
+   "summary": "AUSTIN, Texas, December 21, 2026--Natera, Inc. (NASDAQ: NTRA), a global leader in cell-free DNA and precision medicine, today shared highlights from recent updates to the National Comprehensive Cancer Network\u00ae (NCCN\u00ae) Clinical Practice\u2026",
+   "url": "https://finnhub.io/api/news?id=ae024e0b4b03ff69d7a3bccdd3c166087023c2dfd6c13682027e0c5d97fee0e9",
+   "source": "Yahoo",
+   "published": "2026-12-21T12:30:00+00:00",
+   "tickers": [
+    "NTRA"
+   ],
+   "tag": "News",
+   "sectors": [
+    "tools"
    ]
   },
   {
@@ -2770,6 +2916,21 @@
    "tag": "Health AI",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "ce2644f01fb8",
+   "headline": "PacBio Appoints Ana Schrank as Chief Financial Officer",
+   "summary": "Seasoned Healthcare CFO Brings More Than 25 Years of Financial and Operational LeadershipMENLO PARK, Calif., Dec. 21, 2026 (GLOBE NEWSWIRE) -- Pacific Biosciences of California, Inc. (NASDAQ: PACB), developer of the world\u2019s most advanced\u2026",
+   "url": "https://finnhub.io/api/news?id=422b655fffbc96d659ca93fb65be0505b1c739d3108379b1f525f5eb10ad603c",
+   "source": "Yahoo",
+   "published": "2026-12-21T12:00:00+00:00",
+   "tickers": [
+    "PACB"
+   ],
+   "tag": "News",
+   "sectors": [
+    "tools"
    ]
   },
   {
@@ -2885,7 +3046,8 @@
    "source": "Yahoo",
    "published": "2026-12-21T10:45:23+00:00",
    "tickers": [
-    "REGN"
+    "REGN",
+    "SNY"
    ],
    "tag": "FDA",
    "sectors": [
@@ -2901,7 +3063,8 @@
    "published": "2026-12-21T10:42:08+00:00",
    "tickers": [
     "MRK",
-    "MRNA"
+    "MRNA",
+    "NTRA"
    ],
    "tag": "M&A",
    "sectors": [
@@ -30636,22 +30799,6 @@
    "tag": "Analyst",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "810ed7e86409",
-   "headline": "Nasdaq Announces Annual Reconstitution of the Nasdaq-100 Index\u00ae",
-   "summary": "NEW YORK, Dec. 11, 2026 (GLOBE NEWSWIRE) -- Nasdaq (Nasdaq: NDAQ) today announced the results of the annual reconstitution of the Nasdaq-100 Index\u00ae (NDX\u00ae), which will become effective prior to market open on Monday, December 21, 2026. The\u2026",
-   "url": "https://finnhub.io/api/news?id=5402a88bcba6cf03fca4941947eff1c704b85c684aafbcaa4e16f57602e5484d",
-   "source": "Yahoo",
-   "published": "2026-12-12T01:00:00+00:00",
-   "tickers": [
-    "ALNY",
-    "DXCM"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
    ]
   }
  ]
