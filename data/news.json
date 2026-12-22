@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-22T01:02:53.166144+00:00",
+ "updated": "2026-12-22T01:17:34.431475+00:00",
  "quotes": {
   "A": {
    "price": 186.86,
@@ -98,6 +98,10 @@
    "price": 197.35,
    "change_pct": 0.22
   },
+  "GDRX": {
+   "price": 2.09,
+   "change_pct": 2.96
+  },
   "GEHC": {
    "price": 77.82,
    "change_pct": -0.13
@@ -153,6 +157,14 @@
   "JNJ": {
    "price": 254.43,
    "change_pct": 0.13
+  },
+  "LFST": {
+   "price": 15.16,
+   "change_pct": 0.07
+  },
+  "LH": {
+   "price": 380.49,
+   "change_pct": 0.03
   },
   "LLY": {
    "price": 1314.47,
@@ -233,6 +245,10 @@
   "SYK": {
    "price": 291.46,
    "change_pct": 0.38
+  },
+  "TEM": {
+   "price": 71.22,
+   "change_pct": 5.18
   },
   "TGTX": {
    "price": 65.22,
@@ -878,6 +894,21 @@
  },
  "stories": [
   {
+   "id": "dece750a372b",
+   "headline": "Can DexCom (DXCM) Justify Its Price As Cash Flow Builds?",
+   "summary": "DexCom has seen its share price move in different directions over recent years, and the question now is whether the current valuation lines up with the cash flows the business can realistically produce. With that in mind, the focus turns\u2026",
+   "url": "https://finnhub.io/api/news?id=de330b7057888830e82f0436735920f3f77ef67621677fa4129223d4d2f74ac8",
+   "source": "Yahoo",
+   "published": "2026-12-21T23:18:19+00:00",
+   "tickers": [
+    "DXCM"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
    "id": "783eb82d7f0b",
    "headline": "Social Security Cuts Could Lift UnitedHealth Stock And Other Senior Care Plays",
    "summary": "Social Security\u2019s earlier projected insolvency date has turned a long running policy debate into a live money question for retirees and anyone planning to fund retirement through the market. Changes to benefits, taxes, and senior spending\u2026",
@@ -917,7 +948,8 @@
    "source": "Yahoo",
    "published": "2026-12-21T21:53:27+00:00",
    "tickers": [
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "Earnings",
    "sectors": [
@@ -963,6 +995,21 @@
    "tag": "Clinical",
    "sectors": [
     "biotech"
+   ]
+  },
+  {
+   "id": "e873699d80fb",
+   "headline": "Software buyout targets for 2027: 12 US names that fit the take-private profile",
+   "summary": "Investing.com -- A screen of US software and IT services stocks with market caps of $500M\u2013$10B, filtered for price/sales under 5x, free-cash-flow yield above 4%, and a price at least 25% below the 52-week high, returned 43 names. The 12\u2026",
+   "url": "https://finnhub.io/api/news?id=83842105997fde2dc6261471b51ebc0755b57728652568eadfc5043ded30bb37",
+   "source": "Yahoo",
+   "published": "2026-12-21T21:26:29+00:00",
+   "tickers": [
+    "GDRX"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "pharmacy"
    ]
   },
   {
@@ -1324,7 +1371,8 @@
    "published": "2026-12-21T19:42:39+00:00",
    "tickers": [
     "ABBV",
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "GLP-1",
    "sectors": [
@@ -1357,7 +1405,8 @@
     "AZN",
     "ILMN",
     "MRK",
-    "MRNA"
+    "MRNA",
+    "TEM"
    ],
    "tag": "Health AI",
    "sectors": [
@@ -1372,7 +1421,8 @@
    "source": "Yahoo",
    "published": "2026-12-21T19:20:04+00:00",
    "tickers": [
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "News",
    "sectors": [
@@ -1387,7 +1437,8 @@
    "source": "Yahoo",
    "published": "2026-12-21T19:07:02+00:00",
    "tickers": [
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "News",
    "sectors": [
@@ -1589,6 +1640,21 @@
    ]
   },
   {
+   "id": "b3501446f3d9",
+   "headline": "What Could Novo Nordisk (CPSE:NOVO B) FDA Approval Mean For Its Obesity Push?",
+   "summary": "Novo Nordisk (CPSE:NOVO B) received FDA approval for Glemway (CagriSema) for long term weight management in adults. The drug combines a GLP-1 receptor agonist with an amylin analogue, creating a first in class obesity treatment category.\u2026",
+   "url": "https://finnhub.io/api/news?id=22760f7ae0561604810e81aef3b01bb02edd2984ade61080011910bd3de8b5f2",
+   "source": "Yahoo",
+   "published": "2026-12-21T17:11:58+00:00",
+   "tickers": [
+    "NVO"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "8a6b7a79377d",
    "headline": "Eli Lilly (LLY) Is Under Fresh Obesity Drug Price Pressure",
    "summary": "Eli Lilly (NYSE: LLY) is facing fresh pricing pressure after Novo Nordisk secured FDA approval for Glemway, an obesity drug positioned at a materially lower list price than Zepbound. Novo Nordisk plans to market Glemway as a lower cost\u2026",
@@ -1596,7 +1662,8 @@
    "source": "Yahoo",
    "published": "2026-12-21T17:11:00+00:00",
    "tickers": [
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "FDA",
    "sectors": [
@@ -1627,7 +1694,8 @@
    "published": "2026-12-21T17:05:00+00:00",
    "tickers": [
     "HIMS",
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "GLP-1",
    "sectors": [
@@ -1643,7 +1711,8 @@
    "published": "2026-12-21T16:55:33+00:00",
    "tickers": [
     "ABBV",
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "M&A",
    "sectors": [
@@ -1673,7 +1742,8 @@
    "source": "Yahoo",
    "published": "2026-12-21T16:39:13+00:00",
    "tickers": [
-    "HIMS"
+    "HIMS",
+    "NVO"
    ],
    "tag": "GLP-1",
    "sectors": [
@@ -1757,6 +1827,21 @@
    ]
   },
   {
+   "id": "0622a904ade9",
+   "headline": "Labcorp Holdings Stock: Is LH Outperforming the Health Care Sector?",
+   "summary": "Labcorp Holdings has outperformed the Health Care sector over the past year, and analysts are highly optimistic about the stock\u2019s prospects.",
+   "url": "https://finnhub.io/api/news?id=5442946ced8fbc82b4ebdc7e31a61f081f6bc34ae2f273307b9f6ad6a867a1dc",
+   "source": "Yahoo",
+   "published": "2026-12-21T16:22:59+00:00",
+   "tickers": [
+    "LH"
+   ],
+   "tag": "Analyst",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
    "id": "7eea1ad6cd69",
    "headline": "HIMS Expands Weight Loss Platform With Novo's Latest Drug Glemway",
    "summary": "Hims & Hers adds Glemway to its weight loss lineup, expanding its Novo Nordisk collaboration as shipments are expected to begin in early January 2027.",
@@ -1765,7 +1850,8 @@
    "published": "2026-12-21T16:21:00+00:00",
    "tickers": [
     "GKOS",
-    "HIMS"
+    "HIMS",
+    "NVO"
    ],
    "tag": "GLP-1",
    "sectors": [
@@ -1967,6 +2053,21 @@
    ]
   },
   {
+   "id": "b7f1011cc24e",
+   "headline": "Slovenia tops The Economist's ranking of best-performing economies in 2026",
+   "summary": "Former bailout countries Greece and Portugal both made the top five, while Germany, once a byword for fiscal discipline, slid towards the bottom.",
+   "url": "https://finnhub.io/api/news?id=68792ac82618bb912a4cd8f1137604b2bd6f00bb84d818cf9e29487aa01582f9",
+   "source": "Yahoo",
+   "published": "2026-12-21T15:30:48+00:00",
+   "tickers": [
+    "NVO"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "a48726659f30",
    "headline": "CHAI releases playbooks to help healthcare tackle AI-enabled cyberattacks",
    "summary": "The Coalition for Health AI\u2019s latest guidance aims to help organizations fight AI-backed cyber crime, and use that same AI technology to shore up security in their own systems.",
@@ -1976,6 +2077,21 @@
    "tickers": [],
    "tag": "Health AI",
    "sectors": []
+  },
+  {
+   "id": "9a8d9fd81791",
+   "headline": "ALT Stock Heads For Best Day In Almost A Year: Altimmune Secures Key Regulatory Designation In AUD Drug Development",
+   "summary": "The U.S. Food and Drug Administration granted Breakthrough Therapy designation to Pemvidutide, making it the first experimental AUD treatment to receive the status",
+   "url": "https://finnhub.io/api/news?id=8b8a81b5491966f171b96a2e206fe83499cb6a22d651dc09cb70dde554194939",
+   "source": "Yahoo",
+   "published": "2026-12-21T15:28:34+00:00",
+   "tickers": [
+    "ALT"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "biotech"
+   ]
   },
   {
    "id": "c050e0604ec1",
@@ -2076,7 +2192,8 @@
    "published": "2026-12-21T15:03:00+00:00",
    "tickers": [
     "ABBV",
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "GLP-1",
    "sectors": [
@@ -2219,7 +2336,8 @@
    "published": "2026-12-21T14:42:00+00:00",
    "tickers": [
     "ABBV",
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "M&A",
    "sectors": [
@@ -2724,7 +2842,8 @@
    "source": "Yahoo",
    "published": "2026-12-21T13:01:00+00:00",
    "tickers": [
-    "ENSG"
+    "ENSG",
+    "LFST"
    ],
    "tag": "News",
    "sectors": [
@@ -2766,6 +2885,21 @@
    ]
   },
   {
+   "id": "673f1d6fb9e2",
+   "headline": "Altimmune Receives FDA Breakthrough Therapy Designation for Pemvidutide in Alcohol Use Disorder",
+   "summary": "First AUD therapeutic candidate to receive FDA Breakthrough Therapy designationMORRISTOWN, N.J., Dec. 21, 2026 (GLOBE NEWSWIRE) -- Altimmune, Inc. (Nasdaq: ALT), a biopharmaceutical company advancing pemvidutide, an investigational\u2026",
+   "url": "https://finnhub.io/api/news?id=cdb6e01378884e5156ad551bb8aee20ed4ec02e395a721636d6dc561e235698c",
+   "source": "Yahoo",
+   "published": "2026-12-21T13:00:00+00:00",
+   "tickers": [
+    "ALT"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "83d1b710d720",
    "headline": "Eli Lilly Likely to Move Patients to Newer Therapies Ahead of Tirzepatide Patent Expiry, Truist Says",
    "summary": "Eli Lilly (LLY) is expected to encourage patients to switch to newer therapies to sustain branded dr",
@@ -2773,7 +2907,8 @@
    "source": "Yahoo",
    "published": "2026-12-21T12:38:30+00:00",
    "tickers": [
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "GLP-1",
    "sectors": [
@@ -2788,7 +2923,8 @@
    "source": "Yahoo",
    "published": "2026-12-21T12:34:00+00:00",
    "tickers": [
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "FDA",
    "sectors": [
@@ -3064,7 +3200,8 @@
    "tickers": [
     "MRK",
     "MRNA",
-    "NTRA"
+    "NTRA",
+    "TEM"
    ],
    "tag": "M&A",
    "sectors": [
@@ -30709,96 +30846,6 @@
    "tag": "News",
    "sectors": [
     "biotech"
-   ]
-  },
-  {
-   "id": "825957a42bbc",
-   "headline": "What Does Moderna (MRNA) Need After Its Positive EU Flu Vaccine Opinion?",
-   "summary": "Moderna (NasdaqGS:MRNA) received a positive opinion from the EMA's CHMP for its mRNA flu vaccine candidate mFLUSIVA. The CHMP view supports potential EU marketing authorisation for mFLUSIVA, which targets seasonal influenza using mRNA\u2026",
-   "url": "https://finnhub.io/api/news?id=307e2d6f58821cd5a8d7da8708f40f1d68a40b283aa83ad4efb95a4191bf8d7d",
-   "source": "Yahoo",
-   "published": "2026-12-12T01:14:52+00:00",
-   "tickers": [
-    "MRNA"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "212744e65717",
-   "headline": "Spadel (ENXTBR:SPA) Stock Looks Rich Against Its Earnings Base",
-   "summary": "Spadel has delivered a powerful run over the past few years, which naturally puts the spotlight on whether the current share price lines up with what its earnings can support. With the stock now around \u20ac348.0, the key issue for you is\u2026",
-   "url": "https://finnhub.io/api/news?id=34e64d9a3cedd74dfad9375fc45de3ab304549bbc77a648b8072064436aac0d0",
-   "source": "Yahoo",
-   "published": "2026-12-12T01:14:23+00:00",
-   "tickers": [
-    "NVS"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "df5157baccfb",
-   "headline": "3 U.S. Biotech Stocks Riding The Onshoring Push Investors Should Watch",
-   "summary": "U.S. biotech is suddenly front page again, as Washington weighs BIO\u2019s \u201cBIO Advance\u201d blueprint and fresh limits on China that could reshape where drugs are discovered and produced. That mix of policy support, supply chain stress and active\u2026",
-   "url": "https://finnhub.io/api/news?id=5ae1f32f435ee09891c956578249dea0ae094389a6af244ec887773657cb9bea",
-   "source": "Yahoo",
-   "published": "2026-12-12T01:13:19+00:00",
-   "tickers": [
-    "RGEN"
-   ],
-   "tag": "News",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "c6cad50a6665",
-   "headline": "CEO Retirement Might Change The Case For Investing In Ultragenyx Stock (RARE)",
-   "summary": "Ultragenyx Pharmaceutical reported that founder, president, and CEO Emil D. Kakkis retired from all executive and Board positions as of December 4, 2026. CFO and executive vice president, corporate strategy Howard Horn is stepping in as\u2026",
-   "url": "https://finnhub.io/api/news?id=4479547294f74e6dab067c9ec4e45d9706029c9e6189b36197238b5cffc02dc7",
-   "source": "Yahoo",
-   "published": "2026-12-12T01:11:52+00:00",
-   "tickers": [
-    "RARE"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "50023a31a7ee",
-   "headline": "Cardinal Health (CAH) Stock Looks Fairly Valued On Earnings",
-   "summary": "Cardinal Health has been a powerful performer in recent years, which puts a spotlight on whether the current share price lines up with what the business earns. With that kind of backdrop, the key issue for investors is whether the stock's\u2026",
-   "url": "https://finnhub.io/api/news?id=bf4ef357d50a40b0c9a47b0b749bcd111f7bf513cbe3f73254d830a7d31c9948",
-   "source": "Yahoo",
-   "published": "2026-12-12T01:11:23+00:00",
-   "tickers": [
-    "CAH"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "pharmacy"
-   ]
-  },
-  {
-   "id": "50c938448406",
-   "headline": "Pfizer (PFE) Stock Fair Value Edges Higher After Split Analyst Views",
-   "summary": "Pfizer\u2019s updated fair value estimate has moved from US$29.72 to US$30.45 per share. This feeds into the latest round of price target resets across Wall Street. Analysts now cluster their targets in the high US$20s to mid US$30s,\u2026",
-   "url": "https://finnhub.io/api/news?id=d839d4e43098192d45a47487c5117e4c08e11a8f70cdfdada98bd200ba72123f",
-   "source": "Yahoo",
-   "published": "2026-12-12T01:10:48+00:00",
-   "tickers": [
-    "PFE"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
