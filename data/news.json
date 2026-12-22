@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-22T11:03:08.161030+00:00",
+ "updated": "2026-12-22T11:17:30.907520+00:00",
  "quotes": {
   "A": {
    "price": 186.86,
@@ -45,6 +45,10 @@
   "BMY": {
    "price": 55.75,
    "change_pct": 1.4
+  },
+  "BNTX": {
+   "price": 84.43,
+   "change_pct": -0.67
   },
   "BRKR": {
    "price": 60.28,
@@ -229,6 +233,10 @@
   "PRVA": {
    "price": 27.18,
    "change_pct": 1.99
+  },
+  "REGN": {
+   "price": 1029.86,
+   "change_pct": -0.0
   },
   "RMD": {
    "price": 241.25,
@@ -910,6 +918,17 @@
  },
  "stories": [
   {
+   "id": "ffc06d2dbe00",
+   "headline": "2027 Outlook: Medicare Advantage's star ratings set for more volatility",
+   "summary": "Significant shifts in methodology and yo-yoing scores have pushed insurers to embrace legal avenues to seek change. And that is likely to be the status quo, with more policy changes on the way.",
+   "url": "https://www.fiercehealthcare.com/payers/2027-outlook-medicare-advantages-star-ratings-set-more-volatility",
+   "source": "Fierce Healthcare",
+   "published": "2026-12-22T11:15:28.052571+00:00",
+   "tickers": [],
+   "tag": "Policy",
+   "sectors": []
+  },
+  {
    "id": "dcf0aaaca962",
    "headline": "STAT+: Key Senate Democrat asks for input on how to spend billions to rebuild U.S. public health system",
    "summary": "Sen. Patty Murray is crafting a plan to spend billions on science and public health.",
@@ -919,6 +938,21 @@
    "tickers": [],
    "tag": "Policy",
    "sectors": []
+  },
+  {
+   "id": "ed48b8f3a069",
+   "headline": "Regeneron Pharmaceuticals (NASDAQ:REGN) Pairs High Growth Momentum With a Breakout Setup",
+   "summary": "Regeneron (REGN) clears a high-growth momentum screen with technical rating 10, setup rating 8, and a constructive breakout setup near 52-week highs.",
+   "url": "https://finnhub.io/api/news?id=b3fbf1a8855aa037d9cd3fd47e34c0bb6fbafd97cb02e93c87123217f30fca32",
+   "source": "ChartMill",
+   "published": "2026-12-22T10:21:17+00:00",
+   "tickers": [
+    "REGN"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
   },
   {
    "id": "eb3473f2aee6",
@@ -1132,6 +1166,21 @@
    "tag": "News",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "77ce42196858",
+   "headline": "BioNTech (BNTX) Stock May Be Pricey As Oncology Filing News Lands",
+   "summary": "BioNTech has gone from pandemic spotlight to a much quieter share price, and the question now is whether today's valuation can still be explained by what the company earns from its products. With the Covid vaccine surge behind it and\u2026",
+   "url": "https://finnhub.io/api/news?id=613df30b6a70b0235c1209740b4b2da9aaae64557c34a4708e3f2b48ef28674a",
+   "source": "Yahoo",
+   "published": "2026-12-22T02:09:23+00:00",
+   "tickers": [
+    "BNTX"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -31057,51 +31106,6 @@
     "PFE"
    ],
    "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "36bf4b1126b0",
-   "headline": "Veeva (VEEV) Stock Could Be A Bargain On Cash Flow",
-   "summary": "Veeva Systems has delivered a strong three year share gain while more recent trading has been choppy, which puts the focus squarely on whether the current price is aligned with the cash the business is expected to generate. After a sharp\u2026",
-   "url": "https://finnhub.io/api/news?id=e0e8aeb2252749a6029d7b46c9528d8101a5d879920d5fafc4665a871415819a",
-   "source": "Yahoo",
-   "published": "2026-12-12T11:11:52+00:00",
-   "tickers": [
-    "VEEV"
-   ],
-   "tag": "News",
-   "sectors": [
-    "healthit"
-   ]
-  },
-  {
-   "id": "880807bea472",
-   "headline": "CRISPR Therapeutics (CRSP) Following ARK Buying Faces A Cheap Or Pricey Valuation Debate",
-   "summary": "CRISPR Therapeutics (CRSP) drew fresh attention after Cathie Wood\u2019s ARK Innovation ETF added more shares on consecutive days, even as the gene editing specialist trades at a premium valuation and carries a Zacks Rank #3 Hold rating.\u2026",
-   "url": "https://finnhub.io/api/news?id=2cd77a170b05f158cab88276bb0e5eae0229038b18656571ff28dd2a8c93ba4d",
-   "source": "Yahoo",
-   "published": "2026-12-12T11:10:15+00:00",
-   "tickers": [
-    "CRSP"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "0d527b24727f",
-   "headline": "GLP 1 Drug Stocks to Watch After Eli Lilly Foundayo Approval",
-   "summary": "Wall Street is suddenly treating GLP-1 diabetes drugs like a new power source for U.S. healthcare, and Eli Lilly\u2019s freshly approved Foundayo pill just plugged into a much larger socket. This shift in attention creates both enthusiasm and\u2026",
-   "url": "https://finnhub.io/api/news?id=e1cbe7364fdc56061b8c19c9e7387a629e9ac829ae17eb0681ea0f74470d6d69",
-   "source": "Yahoo",
-   "published": "2026-12-12T11:08:29+00:00",
-   "tickers": [
-    "LLY"
-   ],
-   "tag": "FDA",
    "sectors": [
     "pharma"
    ]
