@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-22T12:17:30.698359+00:00",
+ "updated": "2026-12-22T12:32:39.749715+00:00",
  "quotes": {
   "A": {
    "price": 186.86,
@@ -201,10 +201,6 @@
   "NTLA": {
    "price": 9.69,
    "change_pct": -0.1
-  },
-  "NTRA": {
-   "price": 325.06,
-   "change_pct": 3.83
   },
   "NVO": {
    "price": 38.14,
@@ -910,6 +906,21 @@
  },
  "stories": [
   {
+   "id": "1bbebc77d756",
+   "headline": "STAT+: FDA approves Gilead\u2019s multiple myeloma cell therapy Zenddmya",
+   "summary": "A CAR-T therapy for multiple myeloma from Gilead Sciences won FDA approval, setting up a showdown with another cell therapy.",
+   "url": "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/?utm_campaign=rss",
+   "source": "STAT",
+   "published": "2026-12-22T12:20:56+00:00",
+   "tickers": [
+    "GILD"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "3c5626d024f8",
    "headline": "2027 Outlook: Value-based care enters its 'prove-it' year as budgets tighten",
    "summary": "Operationalizing value-based care remains painstakingly hard. Here are the top predictions for the next era of VBC, based on interviews with 18 experts across markets.",
@@ -932,6 +943,21 @@
    "sectors": []
   },
   {
+   "id": "4310f31a4bd8",
+   "headline": "Barron\u2019s Jack Hough: Dividends Gave Rise to the Stock Market. Here\u2019s Why Retirees Should Care in a Downturn",
+   "summary": "When the VIX spiked past 35 in November, one type of retiree had no reason to sell. Barron's Jack Hough says boards quietly protect one shareholder payout above all others, and six long-running stocks put his claim to the test.",
+   "url": "https://finnhub.io/api/news?id=dc115732300950d57acf01ef5e917ce97f56e716996271910fe6d94c8feb3d3d",
+   "source": "Yahoo",
+   "published": "2026-12-22T11:17:05+00:00",
+   "tickers": [
+    "JNJ"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "ffc06d2dbe00",
    "headline": "2027 Outlook: Medicare Advantage's star ratings set for more volatility",
    "summary": "Significant shifts in methodology and yo-yoing scores have pushed insurers to embrace legal avenues to seek change. And that is likely to be the status quo, with more policy changes on the way.",
@@ -952,6 +978,21 @@
    "tickers": [],
    "tag": "Policy",
    "sectors": []
+  },
+  {
+   "id": "84a6e1fc3717",
+   "headline": "Stock Futures Mixed After Four-Day Rally \u2014 NVDA, ORCL, INTC, VKTX In Focus",
+   "summary": "Oil prices climbed as concerns over attacks in the Strait of Hormuz outweighed pressure from rising Saudi crude exports.",
+   "url": "https://finnhub.io/api/news?id=8a9bb9d3da220816f427069e10371b96b5e349c7a115c96d78da19b7a2f950e0",
+   "source": "Yahoo",
+   "published": "2026-12-22T10:53:03+00:00",
+   "tickers": [
+    "VKTX"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
   },
   {
    "id": "ed48b8f3a069",
@@ -1160,7 +1201,8 @@
    "source": "Yahoo",
    "published": "2026-12-22T03:43:58+00:00",
    "tickers": [
-    "ABBV"
+    "ABBV",
+    "VKTX"
    ],
    "tag": "M&A",
    "sectors": [
@@ -1205,7 +1247,8 @@
    "source": "Yahoo",
    "published": "2026-12-22T01:08:56+00:00",
    "tickers": [
-    "ABBV"
+    "ABBV",
+    "VKTX"
    ],
    "tag": "M&A",
    "sectors": [
@@ -31046,36 +31089,6 @@
    "tag": "News",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "bf6a5347857e",
-   "headline": "CVS Health: Excellent Valuation, Exceptional Risks",
-   "summary": "CVS Health remains a Hold, as attractive valuation nearly warrants a Buy, but mounting healthcare cost pressures outweigh the potential reward.",
-   "url": "https://finnhub.io/api/news?id=714087b96853cbef3821bbd5be4ba23cf12d2efc7d7ed04d9d4475cc9fa3b41c",
-   "source": "SeekingAlpha",
-   "published": "2026-12-12T12:18:10+00:00",
-   "tickers": [
-    "CVS"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "c2e7d194b2c2",
-   "headline": "Can HIVEN Integration Change The Case For Integra LifeSciences Stock",
-   "summary": "Marginum Ltd. reported that its HIVEN device for intraoperative tissue fluorescence detection in high grade glioma surgery now works alongside Integra LifeSciences Holdings' CUSA Clarity ultrasonic aspirator, with CE marking under EU MDR\u2026",
-   "url": "https://finnhub.io/api/news?id=45ba261e12f938045effedd4017d30a025734c90fd54bd9068d838089b6d26f7",
-   "source": "Yahoo",
-   "published": "2026-12-12T12:16:49+00:00",
-   "tickers": [
-    "IART"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
    ]
   }
  ]
