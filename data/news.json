@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-22T02:08:42.718519+00:00",
+ "updated": "2026-12-22T02:17:39.467273+00:00",
  "quotes": {
   "A": {
    "price": 186.86,
@@ -9,6 +9,10 @@
   "ABBV": {
    "price": 287.33,
    "change_pct": 0.76
+  },
+  "ABSI": {
+   "price": 8.97,
+   "change_pct": 0.34
   },
   "ALHC": {
    "price": 7.04,
@@ -917,6 +921,21 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "906d060a5aec",
+   "headline": "Viking Therapeutics (VKTX) Stock May Be 20% Undervalued As Takeover Hopes Fade",
+   "summary": "Viking Therapeutics has seen its share price swing sharply as takeover hopes have flared and then cooled, which leaves a simple but important question for investors. Is the current valuation grounded in what the business can realistically\u2026",
+   "url": "https://finnhub.io/api/news?id=884bd9e48c6d69b81f8ebfa59e97a6ce072c9e9158f568b5ddaf4fffbc1dc14b",
+   "source": "Yahoo",
+   "published": "2026-12-22T01:08:56+00:00",
+   "tickers": [
+    "ABBV"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "pharma"
+   ]
+  },
   {
    "id": "dece750a372b",
    "headline": "Can DexCom (DXCM) Justify Its Price As Cash Flow Builds?",
@@ -2696,6 +2715,7 @@
    "source": "Yahoo",
    "published": "2026-12-21T14:16:27+00:00",
    "tickers": [
+    "ABSI",
     "CRSP"
    ],
    "tag": "News",
@@ -3174,6 +3194,21 @@
    "tag": "News",
    "sectors": [
     "biotech"
+   ]
+  },
+  {
+   "id": "aade9ac61816",
+   "headline": "Absci to Participate in the J.P. Morgan 2027 Healthcare Conference",
+   "summary": "VANCOUVER, Wash. and NEW YORK, Dec. 21, 2026 (GLOBE NEWSWIRE) -- Absci Corporation (Nasdaq: ABSI), a regenerative health company empowering people to live fuller lives, today announced the company will be participating in the upcoming\u2026",
+   "url": "https://finnhub.io/api/news?id=638f2252d6dc07a203593fafa6f2cb303652692fedd735e9bfaf9db245f8a362",
+   "source": "Yahoo",
+   "published": "2026-12-21T13:00:00+00:00",
+   "tickers": [
+    "ABSI"
+   ],
+   "tag": "News",
+   "sectors": [
+    "healthai"
    ]
   },
   {
@@ -31127,36 +31162,6 @@
    "tag": "FDA",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "c9d2b414a9f6",
-   "headline": "Bristol Myers Squibb (BMY) Agrees $1.8 Billion Halia Acquisition",
-   "summary": "Bristol-Myers Squibb (NYSE:BMY) agreed to acquire Halia Therapeutics for up to US$1.8b to expand its hematology pipeline. The deal brings in Halia's lead asset ofirnoflast, a clinical-stage drug candidate for patients with lower-risk\u2026",
-   "url": "https://finnhub.io/api/news?id=ec4125b35935a903b6e23911dbd61d1fa6eb1acee174f5d0c570cc4e270e7d22",
-   "source": "Yahoo",
-   "published": "2026-12-12T02:15:39+00:00",
-   "tickers": [
-    "BMY"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "9d75215deb39",
-   "headline": "Is Viking Therapeutics (VKTX) Still Undervalued As Takeover Talk And VK2735 Excitement Build?",
-   "summary": "Viking Therapeutics (VKTX) just logged a near 16% jump on December 10 during a weak biotech session, after takeover chatter and interest in its obesity drug VK2735 drew fresh attention to the stock. For context, Viking Therapeutics has a\u2026",
-   "url": "https://finnhub.io/api/news?id=26984ed913d6a50859b43b7b8d78f4a59e15c205e1b22350f6218635efb76724",
-   "source": "Yahoo",
-   "published": "2026-12-12T02:14:05+00:00",
-   "tickers": [
-    "VKTX"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "biotech"
    ]
   }
  ]
