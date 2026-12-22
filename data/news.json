@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-22T14:02:59.124540+00:00",
+ "updated": "2026-12-22T14:17:36.128503+00:00",
  "quotes": {
   "A": {
    "price": 186.86,
@@ -110,6 +110,10 @@
    "price": 275,
    "change_pct": 2.92
   },
+  "GSK": {
+   "price": 47.78,
+   "change_pct": -0.19
+  },
   "HCA": {
    "price": 492.43,
    "change_pct": 0.44
@@ -141,6 +145,10 @@
   "JNJ": {
    "price": 254.43,
    "change_pct": 0.13
+  },
+  "KRYS": {
+   "price": 348.37,
+   "change_pct": 0.54
   },
   "LH": {
    "price": 380.49,
@@ -874,6 +882,33 @@
  },
  "stories": [
   {
+   "id": "53c3ba1dd816",
+   "headline": "How healthcare can prepare for Q-Day",
+   "summary": "Harvest-now, decrypt-later attacks put long-lived patient data at risk well before Q-Day arrives.",
+   "url": "https://www.fiercehealthcare.com/sponsored/how-healthcare-can-prepare-q-day",
+   "source": "Fierce Healthcare",
+   "published": "2026-12-22T14:15:31.734560+00:00",
+   "tickers": [],
+   "tag": "News",
+   "sectors": []
+  },
+  {
+   "id": "b7a62436bd5f",
+   "headline": "STAT+: Pharmalittle: We\u2019re reading about a Gilead CAR-T approval, GSK pausing enrollment in ADC trials, and more",
+   "summary": "The FDA greenlighted Gilead\u2019s CAR-T therapy for multiple myeloma, amid a boom of new treatments for the blood cancer",
+   "url": "https://www.statnews.com/pharmalot/2026/12/22/gilead-zenddyma-approved-multiple-myeloma-gsk-pauses-trial-enrollment/?utm_campaign=rss",
+   "source": "STAT",
+   "published": "2026-12-22T14:06:02+00:00",
+   "tickers": [
+    "GILD",
+    "GSK"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "e274bb4dd9a5",
    "headline": "Cannabis Stocks\u2019 Narrow Rally Favors Profitable Leaders Over Pure Plays",
    "summary": "Cannabis stocks are splitting into two markets: profitable healthcare leaders outperform while pure-play producers lag in a narrow rally.",
@@ -881,6 +916,7 @@
    "source": "ChartMill",
    "published": "2026-12-22T13:06:03+00:00",
    "tickers": [
+    "ABBV",
     "JAZZ"
    ],
    "tag": "Analyst",
@@ -1241,10 +1277,14 @@
    "source": "SeekingAlpha",
    "published": "2026-12-22T08:15:41+00:00",
    "tickers": [
+    "ABBV",
+    "AZN",
     "INSM",
+    "KRYS",
     "LLY",
     "MDGL",
     "MRK",
+    "NVO",
     "PFE",
     "RVMD",
     "SNY"
@@ -1280,6 +1320,21 @@
     "AZN"
    ],
    "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "61cd2f3abb4b",
+   "headline": "Regeneron Pharmaceuticals Announces Registrational Cohort B Of Phase 3 ACCESS-1 Trial Data; Cemdisiran And Pozelimab Combination Met Co-Primary Endpoints Of Transfusion Avoidance And Hemolysis Control, As Well As Key Secondary Endpoints",
+   "summary": "In the registrational Cohort B of the Phase 3 ACCESS-1 trial, 74.0% of cemdi-poze treated patients remained transfusion free compared to 59.7% of eculizumab treated patients. Cemdi-poze treated patients demonstrated a",
+   "url": "https://finnhub.io/api/news?id=815ac00b73d8d82bdffb7fe734ef7d908cdc2273c7fdb489d9b3a0a5ddb25bb8",
+   "source": "Benzinga",
+   "published": "2026-12-22T08:07:45+00:00",
+   "tickers": [
+    "REGN"
+   ],
+   "tag": "Clinical",
    "sectors": [
     "pharma"
    ]
@@ -3342,6 +3397,21 @@
    ]
   },
   {
+   "id": "3adf35389894",
+   "headline": "Anthropic Erases $147 Billion in Nasdaq 100 Debut, 10-Year Yield Tops 5%: Stock Market Today",
+   "summary": "Anthropic loses $147 billion on its first day in the Nasdaq 100, chip-equipment stocks slide on a China bill and the 10-year yield tops 5%.",
+   "url": "https://finnhub.io/api/news?id=8afd6ccb6136952017a917ef33882caf613dc31a9650ac5d25302191bf913446",
+   "source": "Benzinga",
+   "published": "2026-12-21T13:56:30+00:00",
+   "tickers": [
+    "ABBV"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "a2914eefa3b6",
    "headline": "Can Corcept's Lifyorli Create Long-Term Value Beyond Korlym?",
    "summary": "CORT aims to build on Lifyorli's early sales momentum as it explores ways to diversify its revenue base from its lead Cushing's syndrome drug, Korlym.",
@@ -3942,6 +4012,21 @@
    "tag": "M&A",
    "sectors": [
     "healthit"
+   ]
+  },
+  {
+   "id": "8c1e1a514e67",
+   "headline": "Cars.com, Sana Biotechnology, KNOT Offshore Partners And Other Big Stocks Moving Higher On Monday",
+   "summary": "U.S. stocks rose; Cars.com surged after Capital One\u2019s $993M acquisition deal, while Sana, AST SpaceMobile and others posted major gains.",
+   "url": "https://finnhub.io/api/news?id=b912fbd8894bfefa6b5f7247f230dac4982a8e05eaa9f15d237fe91674c6b7c0",
+   "source": "Benzinga",
+   "published": "2026-12-21T11:36:06+00:00",
+   "tickers": [
+    "TEM"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "healthai"
    ]
   },
   {
