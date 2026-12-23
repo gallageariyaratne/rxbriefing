@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-23T01:46:51.848442+00:00",
+ "updated": "2026-12-23T02:02:51.488200+00:00",
  "quotes": {
   "A": {
    "price": 184.28,
@@ -77,6 +77,10 @@
   "COR": {
    "price": 359.46,
    "change_pct": 2.66
+  },
+  "CRSP": {
+   "price": 39.24,
+   "change_pct": -4.27
   },
   "CVS": {
    "price": 79.17,
@@ -933,6 +937,21 @@
    ]
   },
   {
+   "id": "6f82e32f55bc",
+   "headline": "Jim Cramer makes emphatic buy call on major airline stock",
+   "summary": "Cramer delivers a strong Delta Air Lines endorsement as investors weigh the airline\u2019s growth prospects.",
+   "url": "https://finnhub.io/api/news?id=4803d48942169cd650bcca0a585c8b26b96c374a7ad51d19821bfccaa24fbab0",
+   "source": "Yahoo",
+   "published": "2026-12-23T01:03:00+00:00",
+   "tickers": [
+    "MRK"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "5dc28ec5b8aa",
    "headline": "HitGen establece una colaboraci\u00f3n estrat\u00e9gica centrada en m\u00faltiples objetivos con Pfizer",
    "summary": "-HitGen establece una colaboraci\u00f3n estrat\u00e9gica centrada en m\u00faltiples objetivos con Pfizer para avanzar en terapias basadas en la proximidad inducida La colaboraci\u00f3n aprovechar\u00e1 la innovadora plataforma tecnol\u00f3gica de HitGen para descubrir\u2026",
@@ -1110,6 +1129,21 @@
    "tag": "News",
    "sectors": [
     "pharmacy"
+   ]
+  },
+  {
+   "id": "c39fd6eff7ea",
+   "headline": "CRISPR Therapeutics AG (CRSP) Falls More Steeply Than Broader Market: What Investors Need to Know",
+   "summary": "CRISPR Therapeutics AG (CRSP) concluded the recent trading session at $39.24, signifying a -4.27% move from its prior day's close.",
+   "url": "https://finnhub.io/api/news?id=40b63dade3a3b357eb6254624cd964f66a59d57bc159a384090627ae33fab86d",
+   "source": "Yahoo",
+   "published": "2026-12-22T22:00:03+00:00",
+   "tickers": [
+    "CRSP"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -3280,6 +3314,7 @@
    "published": "2026-12-22T12:44:00+00:00",
    "tickers": [
     "GEHC",
+    "NTRA",
     "PODD"
    ],
    "tag": "News",
