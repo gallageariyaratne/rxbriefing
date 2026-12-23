@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-23T22:17:23.559717+00:00",
+ "updated": "2026-12-23T22:32:21.210287+00:00",
  "quotes": {
   "A": {
    "price": 183.83,
@@ -189,6 +189,10 @@
   "REGN": {
    "price": 1043.34,
    "change_pct": 1.08
+  },
+  "RMD": {
+   "price": 241.81,
+   "change_pct": 1.26
   },
   "RXST": {
    "price": 7.45,
@@ -850,6 +854,21 @@
  },
  "stories": [
   {
+   "id": "e46a2ea6b944",
+   "headline": "ResMed Inc. Enters into $2,000,000,000 Senior Unsecured Revolving Credit Facility",
+   "summary": "",
+   "url": "https://finnhub.io/api/news?id=532d6b4f7db62a2061942a9f23f7acd26e7d0124ec41e8c55b044aad5d9bf314",
+   "source": "Fintel",
+   "published": "2026-12-23T21:09:48+00:00",
+   "tickers": [
+    "RMD"
+   ],
+   "tag": "Financing",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
    "id": "930fbbe427fa",
    "headline": "Is Johnson & Johnson Stock A Safe Investment?",
    "summary": "Johnson & Johnson has had a good year. Counting dividends, $100,000 put in the stock a year ago is worth about $125,000 today. If you will soon retire and live on this money, is it safe? The company is strong, but the stock has lost a\u2026",
@@ -857,6 +876,7 @@
    "source": "Yahoo",
    "published": "2026-12-23T20:10:04+00:00",
    "tickers": [
+    "JNJ",
     "MDT"
    ],
    "tag": "News",
@@ -877,6 +897,21 @@
    "tag": "M&A",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "5913dc97d3d4",
+   "headline": "CVS Health (CVS) Backs New Medicare Coverage For Pharmacist Services",
+   "summary": "CVS Health (NYSE:CVS) welcomed the Equitable Community Access to Pharmacist Services Act, recently passed within the Health Care Extenders and Improvement Act. The new bipartisan law broadens Medicare coverage for pharmacist services,\u2026",
+   "url": "https://finnhub.io/api/news?id=9b2d86cd6c1f95ade0c1aeab16b8ac897fcd5a2edec31ee3827e52d46aec20bb",
+   "source": "Yahoo",
+   "published": "2026-12-23T20:07:09+00:00",
+   "tickers": [
+    "CVS"
+   ],
+   "tag": "Policy",
+   "sectors": [
+    "payers"
    ]
   },
   {
@@ -36156,36 +36191,6 @@
     "AZN"
    ],
    "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "fc4e6d6ea188",
-   "headline": "Johnson & Johnson reports strong remission rates in relapsed or refractory acute myeloid leukemia with bleximenib, an investigational menin inhibitor",
-   "summary": "More than half of patients with KMT2A-rearranged and 40.4% with NPM1-mutated relapsed or refractory acute myeloid leukemia achieved complete remission, with full or partial recovery of blood counts Safety data support low rates of serious\u2026",
-   "url": "https://www.prnewswire.com/news-releases/johnson--johnson-reports-strong-remission-rates-in-relapsed-or-refractory-acute-myeloid-leukemia-with-bleximenib-an-investigational-menin-inhibitor-302966165.html",
-   "source": "PR Newswire",
-   "published": "2026-12-13T22:30:00+00:00",
-   "tickers": [
-    "JNJ"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "cb2d68290a29",
-   "headline": "Johnson & Johnson reports strong remission rates in relapsed or refractory acute myeloid leukemia with bleximenib, an investigational menin inhibitor",
-   "summary": "Johnson & Johnson (NYSE: JNJ) today announced results from the Phase 2 cAMeLot-1 study evaluating bleximenib, an investigational oral menin inhibitor, in patients with relapsed or refractory (R/R) acute myeloid leukemia (AML) with KMT2A\u2026",
-   "url": "https://finnhub.io/api/news?id=22fd35bf5203551fba8fc79394647424029dc1c697ce6682c4a4bd9afb9ea66a",
-   "source": "Yahoo",
-   "published": "2026-12-13T22:30:00+00:00",
-   "tickers": [
-    "JNJ"
-   ],
-   "tag": "Clinical",
    "sectors": [
     "pharma"
    ]
