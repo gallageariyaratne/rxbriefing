@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-23T00:32:35.838711+00:00",
+ "updated": "2026-12-23T00:47:32.951514+00:00",
  "quotes": {
   "A": {
    "price": 184.28,
@@ -13,6 +13,10 @@
   "ABT": {
    "price": 105.98,
    "change_pct": 0.41
+  },
+  "ALHC": {
+   "price": 6.94,
+   "change_pct": -1.42
   },
   "ALNY": {
    "price": 171.62,
@@ -49,6 +53,10 @@
   "BSX": {
    "price": 45.85,
    "change_pct": 0.68
+  },
+  "CAH": {
+   "price": 275.4,
+   "change_pct": 1.93
   },
   "CI": {
    "price": 261.59,
@@ -917,6 +925,36 @@
    ]
   },
   {
+   "id": "45fc6f55e40d",
+   "headline": "Pfizer\u2019s Six Percent Dividend Pays Investors To Wait",
+   "summary": "Miller Tabak chief market strategist Matt Maley sees room for a deeper market pullback, even as he identifies stocks he would buy.",
+   "url": "https://finnhub.io/api/news?id=de84a89bf67e61904b399afb193ca9d84aa6b5a33c593bd6a03aed57aa1f6aea",
+   "source": "Yahoo",
+   "published": "2026-12-22T22:21:30+00:00",
+   "tickers": [
+    "PFE"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "3a08feaeeb34",
+   "headline": "Why the Market Dipped But Cardinal Health (CAH) Gained Today",
+   "summary": "The latest trading day saw Cardinal Health (CAH) settling at $275.4, representing a +1.93% change from its previous close.",
+   "url": "https://finnhub.io/api/news?id=2ae096c5e3088e1820138dd34a682e99a9f6ec0c4c3ba5839da1c2da35280917",
+   "source": "Yahoo",
+   "published": "2026-12-22T22:15:03+00:00",
+   "tickers": [
+    "CAH"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharmacy"
+   ]
+  },
+  {
    "id": "3bd17cb2d00e",
    "headline": "Johnson & Johnson (JNJ) Stock Could Be 47% Below Fair Value Despite Myeloma Trial Data",
    "summary": "Johnson & Johnson has delivered a strong share price run over the past few years, helped by a steady stream of oncology and medtech headlines, which naturally raises the question of whether the current valuation is fully supported by the\u2026",
@@ -944,6 +982,21 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "9f270d5dc0ec",
+   "headline": "UnitedHealth Group (UNH) Registers a Bigger Fall Than the Market: Important Facts to Note",
+   "summary": "UnitedHealth Group (UNH) closed the most recent trading day at $344.11, moving 1.32% from the previous trading session.",
+   "url": "https://finnhub.io/api/news?id=390247e1d0622ff4421a444bf016fb539b03432d84edecc12d0563721b2f179d",
+   "source": "Yahoo",
+   "published": "2026-12-22T21:50:04+00:00",
+   "tickers": [
+    "UNH"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
    ]
   },
   {
@@ -1443,6 +1496,21 @@
    ]
   },
   {
+   "id": "3e21108f5d3a",
+   "headline": "Here's Why AGL's Medical Cost Control Remains Key to Profitability",
+   "summary": "agilon health's profitability hinges on medical cost control as limited claims visibility clouds trends and clinical programs target avoidable hospital use.",
+   "url": "https://finnhub.io/api/news?id=137b32c6861802422233de185aa20917fc65f8c7d9bba9946e88dd52851bae81",
+   "source": "Yahoo",
+   "published": "2026-12-22T17:30:00+00:00",
+   "tickers": [
+    "ALHC"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
    "id": "c62db476ec69",
    "headline": "Jim Cramer Names These 2 Healthcare Stocks He\u2019d Own",
    "summary": "Jim Cramer wants both a drugmaker facing a patent cliff and an insurer battered by audits. One has surged this year, the other has lagged, and the risks behind each could decide which call actually pays off.",
@@ -1761,6 +1829,21 @@
    ]
   },
   {
+   "id": "06115f36dd9d",
+   "headline": "Alignment Health Named to Orange County Business Journal\u2019s Companies That Care 2026 list",
+   "summary": "Recognition highlights the company\u2019s commitment to serving Orange County and empowering seniors to live healthier, more independent livesORANGE, Calif., Dec. 22, 2026 (GLOBE NEWSWIRE) -- Alignment Healthcare, Inc. (NASDAQ: ALHC), an\u2026",
+   "url": "https://finnhub.io/api/news?id=bf9fc450bcc4e50795406e2dd17df6ccdc13e86a4af837155dec500de62fcd95",
+   "source": "Yahoo",
+   "published": "2026-12-22T16:00:00+00:00",
+   "tickers": [
+    "ALHC"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
    "id": "031901e3a0cc",
    "headline": "Supervised drug consumption site in Rhode Island is sued by Justice Department",
    "summary": "The Trump administration moves against another harm reduction effort, this time one of two supervised drug consumption sites in the U.S.",
@@ -2020,6 +2103,7 @@
    "source": "Yahoo",
    "published": "2026-12-22T15:31:00+00:00",
    "tickers": [
+    "GSK",
     "MRK"
    ],
    "tag": "News",
