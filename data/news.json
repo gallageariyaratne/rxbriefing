@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-23T02:47:35.292854+00:00",
+ "updated": "2026-12-23T03:03:04.075815+00:00",
  "quotes": {
   "A": {
    "price": 184.28,
@@ -286,6 +286,10 @@
    "price": 53.18,
    "change_pct": 1.7
   },
+  "SRPT": {
+   "price": 13.25,
+   "change_pct": -2.57
+  },
   "SYK": {
    "price": 291.99,
    "change_pct": 0.18
@@ -317,10 +321,6 @@
   "VKTX": {
    "price": 27.91,
    "change_pct": -0.43
-  },
-  "VRTX": {
-   "price": 517.44,
-   "change_pct": -1.28
   }
  },
  "tickers": {
@@ -953,6 +953,21 @@
    ]
   },
   {
+   "id": "c210734a6464",
+   "headline": "From SpaceX To Apple: Jim Cramer Names 5 Stocks Worth Gifting Your Kids This Christmas",
+   "summary": "CNBC\u2019s Jim Cramer recommended investing in SpaceX, Anthropic, Eli Lilly, Amazon and Apple alongside S&P 500 index funds as gifts for your kids this Christmas.",
+   "url": "https://finnhub.io/api/news?id=fa366fd32b0cd620afd4cef7c6402d2328b24f1e3b4db7d8305ad9e98f777efc",
+   "source": "Yahoo",
+   "published": "2026-12-23T01:27:22+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "368362f8ac64",
    "headline": "Strategist picks Chevron & Pfizer for dividends as S&P risks rise",
    "summary": "Miller Tabak chief market strategist Matt Maley sees room for a deeper market pullback, even as he identifies stocks he would buy.",
@@ -1066,9 +1081,25 @@
    "published": "2026-12-23T00:43:59+00:00",
    "tickers": [
     "ABBV",
+    "LLY",
     "VKTX"
    ],
    "tag": "GLP-1",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "265668a330c8",
+   "headline": "AOR ETF: Smaller Falls, but What Did It Cost?",
+   "summary": "The iShares Core 60/40 Balanced Allocation ETF (AOR) rose about 2% over the past week. An S&P 500 fund, which holds about 500 of the largest US companies, rose about 5%. This fund is built to move less than the market both ways, and it\u2026",
+   "url": "https://finnhub.io/api/news?id=331677b59ec63d23f4b0c31cce720511fbfbdca504d4f50ae0092f073fb9e670",
+   "source": "Yahoo",
+   "published": "2026-12-23T00:33:45+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "tag": "News",
    "sectors": [
     "pharma"
    ]
@@ -1084,6 +1115,21 @@
     "ABBV"
    ],
    "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "e1c1c411715d",
+   "headline": "How Eli Lilly (LLY) Grew Revenue 39% as Drug Prices Fell 15%",
+   "summary": "Eli Lilly and Company (NYSE:LLY) ranks ninth among the 10 non-tech stocks that beat the leading AI chipmaker over five years. Imagine two investors each putting $10,000 to work on November 30, 2021, one in Eli Lilly and the other in the\u2026",
+   "url": "https://finnhub.io/api/news?id=c85d1e68adc1c5a677be330fa27239cfaaceb050ffada7b92db169b535377985",
+   "source": "Yahoo",
+   "published": "2026-12-23T00:15:43+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "tag": "Earnings",
    "sectors": [
     "pharma"
    ]
@@ -1491,7 +1537,8 @@
    "published": "2026-12-22T20:37:35+00:00",
    "tickers": [
     "DHR",
-    "MCK"
+    "MCK",
+    "TMO"
    ],
    "tag": "Earnings",
    "sectors": [
@@ -2064,7 +2111,8 @@
    "published": "2026-12-22T17:06:00+00:00",
    "tickers": [
     "GILD",
-    "JNJ"
+    "JNJ",
+    "LEGN"
    ],
    "tag": "FDA",
    "sectors": [
@@ -2079,7 +2127,8 @@
    "source": "Yahoo",
    "published": "2026-12-22T17:04:22+00:00",
    "tickers": [
-    "GILD"
+    "GILD",
+    "LEGN"
    ],
    "tag": "FDA",
    "sectors": [
@@ -2384,6 +2433,21 @@
    ]
   },
   {
+   "id": "f2f46695820b",
+   "headline": "Asian Equities Traded in the US as American Depositary Receipts Fall in Tuesday Trading",
+   "summary": "Asian equities traded in the US as American depositary receipts were falling on Tuesday morning, dow",
+   "url": "https://finnhub.io/api/news?id=2cac09169ac7f7de38d386787a9f38f9a6ea8d50120d06a639568c7903d884d1",
+   "source": "Yahoo",
+   "published": "2026-12-22T15:45:51+00:00",
+   "tickers": [
+    "LEGN"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "b2372a2d6956",
    "headline": "PEGylated Proteins Market Forecast to Grow from $2.22 Billion (2026) to $4.58 Billion by 2033, Profiling Merck KGaA, Thermo Fisher Scientific, NOF & 7 Other Key Players",
    "summary": "Longer-acting biologics, PEGylated biosimilars and outsourced GMP conjugation services are driving demand, with North America holding 40.6% of the market and China the fastest-growing country.Dublin, Dec. 22, 2026 (GLOBE NEWSWIRE) --\u2026",
@@ -2543,7 +2607,8 @@
    "published": "2026-12-22T15:40:00+00:00",
    "tickers": [
     "GILD",
-    "JNJ"
+    "JNJ",
+    "LEGN"
    ],
    "tag": "FDA",
    "sectors": [
@@ -3132,7 +3197,8 @@
    "source": "Yahoo",
    "published": "2026-12-22T14:27:24+00:00",
    "tickers": [
-    "GILD"
+    "GILD",
+    "LEGN"
    ],
    "tag": "FDA",
    "sectors": [
@@ -3435,7 +3501,8 @@
    "source": "Yahoo",
    "published": "2026-12-22T13:09:08+00:00",
    "tickers": [
-    "GILD"
+    "GILD",
+    "SRPT"
    ],
    "tag": "FDA",
    "sectors": [
@@ -3591,6 +3658,21 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "b25f9934d362",
+   "headline": "Legend Biotech to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+   "summary": "BRIDGEWATER, N.J., Dec. 22, 2026 (GLOBE NEWSWIRE) -- Legend Biotech Corporation (NASDAQ: LEGN) (Legend Biotech), a global leader in cell therapy, today announced that Ingrid Zhang, the company\u2019s Chief Executive Officer, will provide the\u2026",
+   "url": "https://finnhub.io/api/news?id=bd6996c65cd031f38b0350ed2280421ecf5eabb4ebeb0792ddc892d772187ac1",
+   "source": "Yahoo",
+   "published": "2026-12-22T13:00:00+00:00",
+   "tickers": [
+    "LEGN"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
    ]
   },
   {
