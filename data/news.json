@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-24T00:47:31.779132+00:00",
+ "updated": "2026-12-24T01:02:48.844637+00:00",
  "quotes": {
   "A": {
    "price": 183.83,
@@ -57,6 +57,10 @@
   "CI": {
    "price": 262.76,
    "change_pct": 0.45
+  },
+  "CLOV": {
+   "price": 4.03,
+   "change_pct": -0.74
   },
   "COR": {
    "price": 360.89,
@@ -121,6 +125,10 @@
   "INCY": {
    "price": 114.28,
    "change_pct": 0.19
+  },
+  "IONS": {
+   "price": 26.54,
+   "change_pct": -0.71
   },
   "IQV": {
    "price": 272.32,
@@ -862,6 +870,21 @@
  },
  "stories": [
   {
+   "id": "f0149a70b4f5",
+   "headline": "5 Stocks Where Reinvesting Dividends Added Over $15,000 to a $10,000 Investment",
+   "summary": "Over a decade, reinvesting dividends added more than $15,000 to each of these five $10,000 investments. The winner paid 63 cents a share for 12 straight quarters. How did your dividend income rise 11 times in a row? On December 16, 2016,\u2026",
+   "url": "https://finnhub.io/api/news?id=0ab8f50dd4ba1720b40c383e6ae7781526ec31e07ea885df58d79639caa97cf0",
+   "source": "Yahoo",
+   "published": "2026-12-23T23:35:27+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "bcc60ddcc764",
    "headline": "UnitedHealth (UNH) Lost 17 Hedge Fund Holders. One Fund Grew Its Stake Sixfold",
    "summary": "UnitedHealth Group Incorporated (NYSE:UNH) ranks seventh on our list of 10 stocks held by more hedge funds than a $1.49 trillion electric carmaker. A hedge fund can buy another million shares of a stock it already owns without moving the\u2026",
@@ -874,6 +897,36 @@
    "tag": "News",
    "sectors": [
     "payers"
+   ]
+  },
+  {
+   "id": "a2b023370f5e",
+   "headline": "How One Lab Order Can Lead to Years of Sales for Thermo Fisher (TMO)",
+   "summary": "Thermo Fisher Scientific Inc. (NYSE:TMO) takes ninth place in our ranking of 10 stocks held by more hedge funds than a $1.49 trillion electric carmaker. In June 2026, a payments company led all ten stocks on our list with 158 hedge fund\u2026",
+   "url": "https://finnhub.io/api/news?id=713383b1915c650766defb0b793a7d3313cf4ef54efa8c689ebdaeb32f1b9399",
+   "source": "Yahoo",
+   "published": "2026-12-23T23:32:26+00:00",
+   "tickers": [
+    "TMO"
+   ],
+   "tag": "News",
+   "sectors": [
+    "tools"
+   ]
+  },
+  {
+   "id": "d0570d17d450",
+   "headline": "ASML Holding (ASML) Sees Demand Outpacing Supply. Can Upgrades Help?",
+   "summary": "ASML Holding N.V. (NASDAQ:ASML) ranks eighth among the 10 stocks more popular with hedge funds than a $1.49 trillion electric carmaker. At the end of September 2026, hedge funds held $21.9 billion in the electric carmaker and $9.1 billion\u2026",
+   "url": "https://finnhub.io/api/news?id=e42b8891a2f083397f5fc4dfd17ab62c151dbc0b2153ff988c66ee59568ceaf4",
+   "source": "Yahoo",
+   "published": "2026-12-23T23:32:01+00:00",
+   "tickers": [
+    "TMO"
+   ],
+   "tag": "Analyst",
+   "sectors": [
+    "tools"
    ]
   },
   {
@@ -899,7 +952,8 @@
    "source": "Yahoo",
    "published": "2026-12-23T22:50:03+00:00",
    "tickers": [
-    "ABBV"
+    "ABBV",
+    "LLY"
    ],
    "tag": "GLP-1",
    "sectors": [
@@ -1122,6 +1176,21 @@
    "published": "2026-12-23T18:33:32+00:00",
    "tickers": [
     "PFE"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "24a827d41389",
+   "headline": "Moderna Stock Forecast: Cancer Vaccine Ambitions Could Open a New Chapter for This Former Pandemic Star",
+   "summary": "Moderna's personalized cancer vaccine is showing promise, potentially giving the former pandemic winner a new reason to shine.",
+   "url": "https://finnhub.io/api/news?id=c2572e04f54da1dd529d7a016de424eaa66697ade96afd5fdaf6b85cff4029b3",
+   "source": "Yahoo",
+   "published": "2026-12-23T18:26:04+00:00",
+   "tickers": [
+    "MRNA"
    ],
    "tag": "News",
    "sectors": [
@@ -1618,7 +1687,8 @@
    "published": "2026-12-23T15:12:00+00:00",
    "tickers": [
     "BMY",
-    "PFE"
+    "PFE",
+    "SNY"
    ],
    "tag": "News",
    "sectors": [
@@ -1823,6 +1893,7 @@
    "source": "Yahoo",
    "published": "2026-12-23T14:43:00+00:00",
    "tickers": [
+    "CLOV",
     "PRVA",
     "VEEV"
    ],
@@ -2125,7 +2196,8 @@
    "published": "2026-12-23T13:50:00+00:00",
    "tickers": [
     "BMY",
-    "LLY"
+    "LLY",
+    "SNY"
    ],
    "tag": "Analyst",
    "sectors": [
@@ -2140,9 +2212,25 @@
    "source": "Yahoo",
    "published": "2026-12-23T13:44:00+00:00",
    "tickers": [
+    "IONS",
     "MRK"
    ],
    "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "8405914a60cc",
+   "headline": "5 Value Stocks With Impressive EV-to-EBITDA Ratios to Scoop Up",
+   "summary": "CLDT, ZIM, OPHC, AVT and SNY stand out with attractive EV-to-EBITDA ratios and a strong earnings outlook.",
+   "url": "https://finnhub.io/api/news?id=df1bd5b5b243171ff16ec7d273f78101c8b35079bdd1e27509a32d0c42c0cc58",
+   "source": "Yahoo",
+   "published": "2026-12-23T13:42:00+00:00",
+   "tickers": [
+    "SNY"
+   ],
+   "tag": "Earnings",
    "sectors": [
     "pharma"
    ]
