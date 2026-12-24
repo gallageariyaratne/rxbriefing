@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-24T18:32:19.702785+00:00",
+ "updated": "2026-12-24T18:47:19.018234+00:00",
  "quotes": {
   "A": {
    "price": 185.38,
@@ -17,6 +17,10 @@
   "ABT": {
    "price": 108.06,
    "change_pct": 1.21
+  },
+  "ALGN": {
+   "price": 147.26,
+   "change_pct": 0.55
   },
   "AMGN": {
    "price": 476.48,
@@ -857,12 +861,43 @@
    "source": "Yahoo",
    "published": "2026-12-24T17:38:18+00:00",
    "tickers": [
+    "BIIB",
     "BMRN",
     "VRTX"
    ],
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "c611e532a07a",
+   "headline": "UnitedHealthcare and Jefferson Health renew relationship with multi-year agreement that expands access to care across Pennsylvania",
+   "summary": "New agreement maintains continued access to Jefferson Health hospitals, facilities and physicians. Lehigh Valley Health Network returns to UnitedHealthcare's network Jan. 1, 2027. Agreement gives more Medicaid and Dual Special Needs Plan\u2026",
+   "url": "https://finnhub.io/api/news?id=308f4480f0b54ac14b5c88cd19b918497ec8c57f79ace5200023aa3312fd34a7",
+   "source": "Yahoo",
+   "published": "2026-12-24T17:28:00+00:00",
+   "tickers": [
+    "UNH"
+   ],
+   "tag": "Policy",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
+   "id": "ead158e4552c",
+   "headline": "Sector Update: Healthcare Stocks Advance Thursday Afternoon",
+   "summary": "Healthcare stocks rose Thursday afternoon with the NYSE Healthcare Index and the State Street Health",
+   "url": "https://finnhub.io/api/news?id=669f99ba404334ec147e4a69f4b03cc323e613e3c2bbf13677d61bae5379faf0",
+   "source": "Yahoo",
+   "published": "2026-12-24T17:23:10+00:00",
+   "tickers": [
+    "INCY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -888,11 +923,27 @@
    "source": "Yahoo",
    "published": "2026-12-24T17:06:07+00:00",
    "tickers": [
-    "BSX"
+    "BSX",
+    "ISRG"
    ],
    "tag": "News",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "cd542dd8cfdf",
+   "headline": "Does Invesco's SPHD ETF Really Protect A Stock Portfolio?",
+   "summary": "This week the Invesco S&P 500 High Dividend Low Volatility ETF (SPHD) went its own way again. Over the past five trading days it rose about 3%, while the S&P 500 fund, which holds the 500 largest US companies, gained almost 6%. If it is\u2026",
+   "url": "https://finnhub.io/api/news?id=0d89a4b8ce083c2c2effc57075cbdd3df22f60d04cc97369da295411596f1509",
+   "source": "Yahoo",
+   "published": "2026-12-24T16:55:24+00:00",
+   "tickers": [
+    "PFE"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -911,6 +962,37 @@
    ]
   },
   {
+   "id": "ded1c7b6d222",
+   "headline": "CAH's Nuclear Business Gains Momentum: Can Theranostics Drive Growth?",
+   "summary": "Cardinal Health's nuclear business is gaining traction as PET and theranostics demand grows. Capacity expansion and AI route optimization could support its precision-medicine opportunity.",
+   "url": "https://finnhub.io/api/news?id=2d2c85640507a7dfb7561f9d8290f2dce7c3b08b078294759a9300eba4c98493",
+   "source": "Yahoo",
+   "published": "2026-12-24T16:37:00+00:00",
+   "tickers": [
+    "ALGN",
+    "CAH"
+   ],
+   "tag": "Health AI",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
+   "id": "32dda3f5ec75",
+   "headline": "Is Edwards Lifesciences Stock Worth Keeping in Your Portfolio Now?",
+   "summary": "EW's structural heart growth and strong liquidity support its outlook, while currency pressure and a premium valuation temper the case for adding shares.",
+   "url": "https://finnhub.io/api/news?id=91f63ec2d9ad3a0800d25dfe67d14c91a59a9c6f76398c8546055378675df4b3",
+   "source": "Yahoo",
+   "published": "2026-12-24T16:35:00+00:00",
+   "tickers": [
+    "GEHC"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
    "id": "ba5821616e3c",
    "headline": "Are You Sure You Understand JNJ Stock's Risk?",
    "summary": "Owning Johnson & Johnson has felt comfortable. The stock returned about 26% over the past year with dividends, and you may hold it as the steady name that holds up when riskier stocks fall. The shares now sit about 10% below their\u2026",
@@ -918,11 +1000,27 @@
    "source": "Yahoo",
    "published": "2026-12-24T16:30:16+00:00",
    "tickers": [
+    "ISRG",
     "JNJ"
    ],
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "663e01f8538b",
+   "headline": "What Makes Glaukos (GKOS) a Strong Momentum Stock: Buy Now?",
+   "summary": "Does Glaukos (GKOS) have what it takes to be a top stock pick for momentum investors? Let's find out.",
+   "url": "https://finnhub.io/api/news?id=6d2fd150ce638f71eb414e30621e7659f356ffed14d492ce67e361e9211099e2",
+   "source": "Yahoo",
+   "published": "2026-12-24T16:00:03+00:00",
+   "tickers": [
+    "GKOS"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
    ]
   },
   {
@@ -948,7 +1046,8 @@
    "source": "Yahoo",
    "published": "2026-12-24T15:27:00+00:00",
    "tickers": [
-    "CVS"
+    "CVS",
+    "UNH"
    ],
    "tag": "Earnings",
    "sectors": [
@@ -1391,6 +1490,21 @@
    "tag": "FDA",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "546720f93f0e",
+   "headline": "Is Charles River Laboratories Stock Outperforming the Nasdaq?",
+   "summary": "Charles River Laboratories has outpaced the Nasdaq Composite over the past year, with Wall Street analysts maintaining a bullish outlook on the stock\u2019s future prospects.",
+   "url": "https://finnhub.io/api/news?id=762f1f475d13a38353d0fcb585777da57be48a312b2de653bb768a7cfdee5ce6",
+   "source": "Yahoo",
+   "published": "2026-12-24T10:48:59+00:00",
+   "tickers": [
+    "CRL"
+   ],
+   "tag": "Analyst",
+   "sectors": [
+    "tools"
    ]
   },
   {
@@ -33125,83 +33239,6 @@
     "JNJ"
    ],
    "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "98a019a9018c",
-   "headline": "Enteral Nutrition Market Forecast to Grow from $10.4 Billion (2025) to $16.3 Billion by 2032, Profiling Abbott, Danone, Fresenius Kabi & Other Key Players",
-   "summary": "Liquid formulas are forecast to reach $12.6 billion by 2032, while China grows 10.2% a year as aging populations and home enteral feeding expand demand.Dublin, Dec. 14, 2026 (GLOBE NEWSWIRE) -- \"Enteral Nutrition - Global Strategic\u2026",
-   "url": "https://finnhub.io/api/news?id=c080931f6e5b6cc065b203d202db0f854c9f75afaa00f8a4419abc64d1b41543",
-   "source": "Yahoo",
-   "published": "2026-12-14T18:46:00+00:00",
-   "tickers": [
-    "ABT"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "17835d260d8b",
-   "headline": "BMY Stock Slides After Another Setback For Experimental Blood Thinner. Here's What ChatGPT Thinks Investors Should Watch",
-   "summary": "Quick Read Bristol Myers Squibb (NYSE:BMY) shares fell after its Phase 3 LIBREXIA Stroke trial failed to meet its primary endpoint, marking another setback for its experimental blood thinner, milvexian. The disappointment follows the\u2026",
-   "url": "https://finnhub.io/api/news?id=ac1c5d7316b02684f37c66188c4e6696255a834d7cdd9c702ce5acffbe064c16",
-   "source": "Yahoo",
-   "published": "2026-12-14T18:43:15+00:00",
-   "tickers": [
-    "BMY",
-    "JNJ"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "7798de52df7b",
-   "headline": "Better Dividend Stock: CVS vs. Becton Dickinson",
-   "summary": "Key TakeawaysCVS Health yields 3. 3% and Becton, Dickinson yields 2.",
-   "url": "https://finnhub.io/api/news?id=1a31ce2439c1472b8e3ccfb31372b38d3891719f21b98c9b55b2dd2194a2c783",
-   "source": "Yahoo",
-   "published": "2026-12-14T18:38:10+00:00",
-   "tickers": [
-    "BDX",
-    "CVS"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "3cccdf4cfed8",
-   "headline": "CORPWATCH: IFC tops 2026 Ukraine target with $1.9bn of business financing",
-   "summary": "The International Finance Corporation (IFC), the World Bank's private-sector arm, beat its 2026 Ukraine target with about $1. 9bn of financing for local businesses, its country head said on December 11.",
-   "url": "https://finnhub.io/api/news?id=b4ff24dbc07699735abfd52ad58895557dd1de92253bb9a1d246bdccab2c49d3",
-   "source": "Yahoo",
-   "published": "2026-12-14T18:36:24+00:00",
-   "tickers": [
-    "NVS"
-   ],
-   "tag": "Financing",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "09e6b074492f",
-   "headline": "Johnson & Johnson Announces Data From A Phase 1 Study Evaluating JNJ-9968; Phase 1 Data Show A Median 99% Reduction In Mutation Burden Among Durable Platelet Responders",
-   "summary": "Johnson & Johnson (NYSE:JNJ) today announced data from a Phase 1 study evaluating JNJ-9968, an investigational, first-in-class mutant calreticulin (CALRmut)\u00d7CD3 T-cell-engaging antibody, in patients with CALRmut",
-   "url": "https://finnhub.io/api/news?id=3a6014206f456a0218b95c0221d07a7c74a9b1ba4e63c7bb8e16cf8e19eeac02",
-   "source": "Benzinga",
-   "published": "2026-12-14T18:32:04+00:00",
-   "tickers": [
-    "JNJ"
-   ],
-   "tag": "Clinical",
    "sectors": [
     "pharma"
    ]
