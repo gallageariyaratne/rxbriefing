@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-24T14:02:50.383731+00:00",
+ "updated": "2026-12-24T14:17:23.317871+00:00",
  "quotes": {
   "A": {
    "price": 183.83,
@@ -34,10 +34,6 @@
    "price": 176.67,
    "change_pct": 0.6
   },
-  "BDX": {
-   "price": 210.63,
-   "change_pct": 1.01
-  },
   "BIIB": {
    "price": 300.63,
    "change_pct": 0.82
@@ -57,6 +53,10 @@
   "CAH": {
    "price": 278.11,
    "change_pct": 0.98
+  },
+  "CI": {
+   "price": 262.76,
+   "change_pct": 0.45
   },
   "CLOV": {
    "price": 4.03,
@@ -130,10 +130,6 @@
    "price": 256.17,
    "change_pct": 0.69
   },
-  "LH": {
-   "price": 379.71,
-   "change_pct": 0.2
-  },
   "LLY": {
    "price": 1329.23,
    "change_pct": 0.57
@@ -157,6 +153,10 @@
   "MRNA": {
    "price": 252.12,
    "change_pct": 1.13
+  },
+  "NBIX": {
+   "price": 165.39,
+   "change_pct": 2.19
   },
   "NTRA": {
    "price": 313.49,
@@ -866,6 +866,21 @@
  },
  "stories": [
   {
+   "id": "a97c804fe973",
+   "headline": "What Could Still Lift Eli Lilly Stock?",
+   "summary": "The biggest thing that could still lift Eli Lilly stock is how many people have yet to start its weight-loss and diabetes drugs. Lilly already leads that market in the US, and its shares closed on Wednesday not far below their highest\u2026",
+   "url": "https://finnhub.io/api/news?id=79ffa6669c548b6e46f0a2fc6a980257b67880fc42c4334f8f3e684d1f1a6627",
+   "source": "Yahoo",
+   "published": "2026-12-24T12:40:17+00:00",
+   "tickers": [
+    "ABBV"
+   ],
+   "tag": "GLP-1",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "401488636ec3",
    "headline": "UBS Picks Top Pharma and Biotech Stocks for 2027 as Major Drug Catalysts Approach",
    "summary": "UBS Sees More Upside for Eli Lilly, Biogen and Vertex With Targets Reaching $1,720",
@@ -1045,6 +1060,7 @@
    "source": "SeekingAlpha",
    "published": "2026-12-24T07:59:00+00:00",
    "tickers": [
+    "NBIX",
     "VRTX"
    ],
    "tag": "Earnings",
@@ -1673,6 +1689,21 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "2f6b5f21c3ee",
+   "headline": "\u2018Let Me Tell You How Corrupt It Is\u2019: Mark Cuban Says PBMs Threaten to Turn a $5 Copay Into $50 If Drugmakers Sell Through His Pharmacy",
+   "summary": "Turning away a pharmacy with millions of customers sounds like a strange way to sell medicine. The explanation, though, may have less to do with the pharmacy than with the companies that help decide what patients pay at",
+   "url": "https://finnhub.io/api/news?id=e458faa7c427553e6a2b1e0cc4b5e78dee45df7d046677604527417ceca60a95",
+   "source": "Benzinga",
+   "published": "2026-12-23T19:00:06+00:00",
+   "tickers": [
+    "CI"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
    ]
   },
   {
@@ -3462,6 +3493,21 @@
    "tag": "Analyst",
    "sectors": [
     "payers"
+   ]
+  },
+  {
+   "id": "78a6f4854195",
+   "headline": "8 Of 11 Sectors Rise In Wednesday Trading As Defensive Sectors Lead",
+   "summary": "The 0.86-percentage-point sector range was more than three times the 0.51-percentage-point index range, while SPY gained 0.01% and IWM fell 0.25%.",
+   "url": "https://finnhub.io/api/news?id=e60d8bc3ab1216bf233e2aca38d75b735ee1d403a41c0ca5b102c8435f5f9fc9",
+   "source": "Benzinga",
+   "published": "2026-12-23T12:00:21+00:00",
+   "tickers": [
+    "ABBV"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -34498,98 +34544,6 @@
    "tag": "Analyst",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "eb887937f49a",
-   "headline": "JP Morgan Maintains Overweight on Ascendis Pharma, Raises Price Target to $317",
-   "summary": "JP Morgan analyst Jessica Fye maintains Ascendis Pharma (NASDAQ:ASND) with a Overweight and raises the price target from $300 to $317.",
-   "url": "https://finnhub.io/api/news?id=47f0a8273aa709ad83b104d72d7ff939516dab8607a24b41a6cf98ff150fca1b",
-   "source": "Benzinga",
-   "published": "2026-12-14T14:13:31+00:00",
-   "tickers": [
-    "ASND"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "73d39c629f7f",
-   "headline": "Cantor Fitzgerald Maintains Neutral on Sarepta Therapeutics, Lowers Price Target to $17",
-   "summary": "Cantor Fitzgerald analyst Kristen Kluska maintains Sarepta Therapeutics (NASDAQ:SRPT) with a Neutral and lowers the price target from $21 to $17.",
-   "url": "https://finnhub.io/api/news?id=130213522db69cff47787c5cbd7de9f9baff45a2296c537d1223cf567f6d2937",
-   "source": "Benzinga",
-   "published": "2026-12-14T14:12:35+00:00",
-   "tickers": [
-    "SRPT"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "e8dccddcad6e",
-   "headline": "Bristol Myers Squibb Takes A Header On A 'Stunning' Failure",
-   "summary": "Bristol Myers Squibb reported a \"stunning\" failure on Monday. Its stroke prevention drug, milvexian, missed Phase 3 expectations.",
-   "url": "https://finnhub.io/api/news?id=f82435e2f36e0341028dd7b1092fd14e70d157782ba3307ee4eaa9912bbbbb8a",
-   "source": "Yahoo",
-   "published": "2026-12-14T14:11:12+00:00",
-   "tickers": [
-    "BMY"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "c0efe2ba0ec4",
-   "headline": "Pfizer (PFE) Reports Phase 3 ELREXFIO Win In Multiple Myeloma",
-   "summary": "Pfizer (NYSE:PFE) reported new Phase 3 MagnetisMM-5 results showing ELREXFIO monotherapy outperformed a leading daratumumab-based triplet in relapsed or refractory multiple myeloma. The study data showed longer progression-free survival\u2026",
-   "url": "https://finnhub.io/api/news?id=b0a3da126ce5ab0f727405d1b55445dc27a5afe9ac26d17d4d187ac2ea63a23a",
-   "source": "Yahoo",
-   "published": "2026-12-14T14:07:27+00:00",
-   "tickers": [
-    "PFE"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "5fb552c9b0f2",
-   "headline": "Lilly Gets FDA Nod for Oral GLP-1 Pill Foundayo in Type II Diabetes",
-   "summary": "LLY wins FDA nod for Foundayo to treat adults with type II diabetes, expanding the drug's use beyond chronic weight management in obesity.",
-   "url": "https://finnhub.io/api/news?id=23c828879b5fc0508cceb477c07373c78dc9570e0eb3bf7fb0cfe9b357504e86",
-   "source": "Yahoo",
-   "published": "2026-12-14T14:07:00+00:00",
-   "tickers": [
-    "LLY",
-    "NVO",
-    "VKTX"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "75471e809871",
-   "headline": "How Is ResMed's Stock Performance Compared to Other Medical Devices Stocks?",
-   "summary": "ResMed has outperformed the Medical Devices industry over the past year, and analysts are cautiously optimistic about the stock\u2019s prospects.",
-   "url": "https://finnhub.io/api/news?id=4e17a0dda68c21753e8fce058f62fc95e0cbfc491d3ecfcb689bd3bbec709929",
-   "source": "Yahoo",
-   "published": "2026-12-14T14:05:35+00:00",
-   "tickers": [
-    "RMD"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "medtech"
    ]
   }
  ]
