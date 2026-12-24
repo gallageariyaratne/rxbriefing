@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-24T01:47:37.377867+00:00",
+ "updated": "2026-12-24T02:02:57.845854+00:00",
  "quotes": {
   "A": {
    "price": 183.83,
@@ -25,6 +25,10 @@
   "AMGN": {
    "price": 473.88,
    "change_pct": 1.48
+  },
+  "AMWL": {
+   "price": 12.51,
+   "change_pct": 3.39
   },
   "AZN": {
    "price": 176.67,
@@ -66,6 +70,10 @@
    "price": 360.89,
    "change_pct": 0.4
   },
+  "CRSP": {
+   "price": 39.97,
+   "change_pct": 1.86
+  },
   "CVS": {
    "price": 79.34,
    "change_pct": 0.21
@@ -81,6 +89,10 @@
   "DVA": {
    "price": 163.18,
    "change_pct": 1.22
+  },
+  "EW": {
+   "price": 105.77,
+   "change_pct": -0.02
   },
   "GEHC": {
    "price": 79.06,
@@ -157,6 +169,10 @@
   "MCK": {
    "price": 1086.48,
    "change_pct": 0.58
+  },
+  "MDGL": {
+   "price": 456.39,
+   "change_pct": 3.63
   },
   "MDT": {
    "price": 93.34,
@@ -1043,6 +1059,22 @@
    ]
   },
   {
+   "id": "6ba450e1b63b",
+   "headline": "Boston Scientific: Looking Beyond The 2027 Earnings Trough",
+   "summary": "Easing cybersecurity headwinds and manufacturing normalization should support Boston Scientific's revenue and earnings.",
+   "url": "https://finnhub.io/api/news?id=815fbf01a416a4877f344ce49c754e40e74ca2365f398476e349f664d2679c78",
+   "source": "SeekingAlpha",
+   "published": "2026-12-23T20:34:34+00:00",
+   "tickers": [
+    "EW",
+    "SYK"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
    "id": "0683ce4afdd7",
    "headline": "5 Next Generation Stocks to Buy According to Hedge Funds",
    "summary": "Next generation stocks are bets on technology that is still early in its commercial life. They are companies building things like artificial intelligence, quantum computers, space systems and the advanced chips behind them, and investors\u2026",
@@ -1116,6 +1148,8 @@
    "published": "2026-12-23T20:00:04+00:00",
    "tickers": [
     "GSK",
+    "LLY",
+    "MDGL",
     "NVO"
    ],
    "tag": "News",
@@ -1269,6 +1303,21 @@
    "tag": "Earnings",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "046a394a89e9",
+   "headline": "American Well's Earnings Call: 3 Takeaways for Investors",
+   "summary": "Amwell\u2019s cash, zero debt and health-plan reach of more than 90 million covered lives provide a financial and commercial base for its turnaround, despite continuing losses.",
+   "url": "https://finnhub.io/api/news?id=52ac5fdaf1f7d31a900088f76fefdb0e12966f23c045d0d000099f1a3b5753d9",
+   "source": "Yahoo",
+   "published": "2026-12-23T18:20:02+00:00",
+   "tickers": [
+    "AMWL"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "healthit"
    ]
   },
   {
@@ -2403,6 +2452,7 @@
     "BIIB",
     "GILD",
     "JNJ",
+    "LEGN",
     "PFE",
     "REGN"
    ],
@@ -2561,6 +2611,21 @@
    "tag": "News",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "5ec25a257704",
+   "headline": "Investors Heavily Search CRISPR Therapeutics AG (CRSP): Here is What You Need to Know",
+   "summary": "CRISPR Therapeutics (CRSP) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
+   "url": "https://finnhub.io/api/news?id=a0da1372437ab395a0a0851f74a408d47fce04d94e98ad99fc713ff1ff4c96a1",
+   "source": "Yahoo",
+   "published": "2026-12-23T13:00:03+00:00",
+   "tickers": [
+    "CRSP"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -36375,52 +36440,6 @@
    "tag": "FDA",
    "sectors": [
     "biotech"
-   ]
-  },
-  {
-   "id": "0063958d442a",
-   "headline": "Reported Saturday, Moderna Presents Updated Phase 1/2 mRNA-2808 Data At ASH 2026 Showing 45% Overall Response Rate, Including Two Stringent Complete Responses, In Heavily Pretreated Relapsed/Refractory Multiple Myeloma Patients",
-   "summary": "mRNA-2808 demonstrated an overall response rate of 45% (10 of 22), including two stringent complete responses, in heavily pretreated, response-evaluable patients with relapsed/refractory multiple myelomaAll three",
-   "url": "https://finnhub.io/api/news?id=a36a9dca6078640f3ec1c173385b2301dac9de859019a592d11111805f9417ac",
-   "source": "Benzinga",
-   "published": "2026-12-14T02:00:49+00:00",
-   "tickers": [
-    "MRNA"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "95c9abe42f2a",
-   "headline": "Rhythm Pharmaceuticals shares are trading higher after the company announced it received FDA approval for an expanded indication for IMCIVREE to treat patients living with acquired hypothalamic obesity.",
-   "summary": "",
-   "url": "https://finnhub.io/api/news?id=23017af3a7272bc21dff6a906dd99f76a3110265766ddd453003a1f1b9614cb7",
-   "source": "Benzinga",
-   "published": "2026-12-14T01:56:38+00:00",
-   "tickers": [
-    "AZN"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "fa5bb1090b3f",
-   "headline": "Sellas\u2019 Second Leukemia Bet And Pfizer\u2019s 2027 Outlook Lead This Week\u2019s Biotech Watchlist As 2 FDA Deadlines Loom",
-   "summary": "Pfizer will outline its 2027 financial outlook on Tuesday as fresh trial data support earlier use of its blood cancer drug Elrexfio.",
-   "url": "https://finnhub.io/api/news?id=82bbc8df883124a08c0dc2dd335d265726b7bbe9f4daa63015be4652a89dcda3",
-   "source": "Yahoo",
-   "published": "2026-12-14T01:50:51+00:00",
-   "tickers": [
-    "NVO",
-    "PFE"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
