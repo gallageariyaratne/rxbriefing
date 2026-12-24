@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-24T12:17:25.658851+00:00",
+ "updated": "2026-12-24T12:32:48.077067+00:00",
  "quotes": {
   "A": {
    "price": 183.83,
@@ -41,6 +41,10 @@
   "BIIB": {
    "price": 300.63,
    "change_pct": 0.82
+  },
+  "BMRN": {
+   "price": 63.78,
+   "change_pct": 0.95
   },
   "BMY": {
    "price": 56.1,
@@ -886,6 +890,22 @@
  },
  "stories": [
   {
+   "id": "401488636ec3",
+   "headline": "UBS Picks Top Pharma and Biotech Stocks for 2027 as Major Drug Catalysts Approach",
+   "summary": "UBS Sees More Upside for Eli Lilly, Biogen and Vertex With Targets Reaching $1,720",
+   "url": "https://finnhub.io/api/news?id=4c871251f14116ccbafccda1f228fcd39a238dd88e1694a01784c96005b9678e",
+   "source": "Yahoo",
+   "published": "2026-12-24T11:28:11+00:00",
+   "tickers": [
+    "BMRN",
+    "VRTX"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "1d5144d8ee7d",
    "headline": "TG Therapeutics (NASDAQ:TGTX) Combines Strong Growth With a High-Quality Technical Setup",
    "summary": "TG Therapeutics (TGTX) pairs rapid revenue growth with a constructive breakout setup near $70.48 resistance, making it a strong-growth watchlist candidate.",
@@ -901,6 +921,21 @@
    ]
   },
   {
+   "id": "a992758cc1d2",
+   "headline": "Jim Cramer Has a Rule for Buying Stocks After Lawsuits and 3M Is Putting It to the Test",
+   "summary": "Jim Cramer says investors should ignore management and analysts when lawsuits hit, then act on one specific signal. 3M just reached that moment after years of PFAS payouts and a halved dividend, but retirees face a catch.",
+   "url": "https://finnhub.io/api/news?id=494a5fe04fa00fd1e32ca9dac3a3d9070bcd129d41be3e5d739c48ad0ea065ea",
+   "source": "Yahoo",
+   "published": "2026-12-24T11:17:17+00:00",
+   "tickers": [
+    "JNJ"
+   ],
+   "tag": "Analyst",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "c7a570d80ea2",
    "headline": "Ascendis Pharma (NASDAQ:ASND): High Growth Momentum Meets a Breakout Setup",
    "summary": "Ascendis Pharma passes ChartMill\u2019s high-growth, technical and setup screen, pairing strong earnings momentum with an orderly, risk-defined chart setup.",
@@ -913,6 +948,21 @@
    "tag": "Earnings",
    "sectors": [
     "biotech"
+   ]
+  },
+  {
+   "id": "d185cf8ee7f2",
+   "headline": "CVS Health (CVS) Stock Looks Like A Bargain On Current Earnings",
+   "summary": "CVS Health has delivered a 12.7% total return over the past three years, yet the more pressing issue for investors today is whether the current US$79.34 share price is properly supported by the company\u2019s earnings power. With the stock\u2026",
+   "url": "https://finnhub.io/api/news?id=31551f915d81c01ded561ee4ad5c63a9a35fc32f212c472aa77439b9741c5da1",
+   "source": "Yahoo",
+   "published": "2026-12-24T10:09:10+00:00",
+   "tickers": [
+    "CVS"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "payers"
    ]
   },
   {
@@ -1078,7 +1128,8 @@
    "source": "Yahoo",
    "published": "2026-12-24T04:21:13+00:00",
    "tickers": [
-    "BIIB"
+    "BIIB",
+    "NVS"
    ],
    "tag": "Legal",
    "sectors": [
@@ -35312,67 +35363,6 @@
    "tag": "Earnings",
    "sectors": [
     "medtech"
-   ]
-  },
-  {
-   "id": "915756878453",
-   "headline": "Arrowhead Pharmaceuticals Sells FDA Priority Review Voucher for $210 Million",
-   "summary": "PASADENA, Calif., December 14, 2026--Arrowhead Pharmaceuticals, Inc. (NASDAQ: ARWR) today announced that it has entered into an agreement to sell its U.S. Food and Drug Administration (FDA) Rare Pediatric Disease Priority Review Voucher\u2026",
-   "url": "https://finnhub.io/api/news?id=6718d2281b41fa96d0a3862e6ca288eae4616472034bf732ef2f77a983524a2f",
-   "source": "Yahoo",
-   "published": "2026-12-14T12:30:00+00:00",
-   "tickers": [
-    "ARWR"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "de292ed374c7",
-   "headline": "This Group Will Pay For AI Profits In 2027. It Owns 88% Of Stocks",
-   "summary": "For questions about this article or underlying research, email help@trefis.com.",
-   "url": "https://finnhub.io/api/news?id=2c0cb5df91480f6899f42d49d21ea621774235a4ab30a139f5ab8082e8fd669c",
-   "source": "Yahoo",
-   "published": "2026-12-14T12:22:34+00:00",
-   "tickers": [
-    "PFE"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "be418fdefd1f",
-   "headline": "Bristol, J&J blood thinner fails: Here's what you need to know",
-   "summary": "CNBC's Annika Kim Constantino joins 'Squawk on the Street' with the latest clinical trial news.",
-   "url": "https://finnhub.io/api/news?id=454461dfdf539573c2edd441a3e0ade0bdbfacee2e0167b8bf04a0fad0790c7d",
-   "source": "CNBC",
-   "published": "2026-12-14T12:22:03+00:00",
-   "tickers": [
-    "BMY",
-    "JNJ"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "f73f9969a1f2",
-   "headline": "Wells Fargo Maintains Overweight on Merck & Co, Raises Price Target to $175",
-   "summary": "Wells Fargo analyst Mohit Bansal maintains Merck & Co (NYSE:MRK) with a Overweight and raises the price target from $165 to $175.",
-   "url": "https://finnhub.io/api/news?id=c2ea7c3bf764c4c1506e59377b5d9bfe97002f6bb6b253edac4bfb57e75c29cd",
-   "source": "Benzinga",
-   "published": "2026-12-14T12:17:13+00:00",
-   "tickers": [
-    "MRK"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
