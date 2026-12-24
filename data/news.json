@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-24T01:25:44.784959+00:00",
+ "updated": "2026-12-24T01:32:29.593222+00:00",
  "quotes": {
   "A": {
    "price": 183.83,
@@ -189,6 +189,10 @@
   "OMCL": {
    "price": 31.5,
    "change_pct": -2.96
+  },
+  "OSCR": {
+   "price": 26.08,
+   "change_pct": -1.17
   },
   "PFE": {
    "price": 26.45,
@@ -1034,7 +1038,8 @@
    "source": "Yahoo",
    "published": "2026-12-23T20:57:25+00:00",
    "tickers": [
-    "BIIB"
+    "BIIB",
+    "NVS"
    ],
    "tag": "News",
    "sectors": [
@@ -1083,7 +1088,8 @@
    "tickers": [
     "ABBV",
     "LLY",
-    "NVO"
+    "NVO",
+    "VKTX"
    ],
    "tag": "M&A",
    "sectors": [
@@ -1211,7 +1217,8 @@
    "published": "2026-12-23T18:38:53+00:00",
    "tickers": [
     "ABBV",
-    "MRNA"
+    "MRNA",
+    "VKTX"
    ],
    "tag": "News",
    "sectors": [
@@ -1445,7 +1452,8 @@
    "source": "Yahoo",
    "published": "2026-12-23T17:04:47+00:00",
    "tickers": [
-    "BIIB"
+    "BIIB",
+    "NVS"
    ],
    "tag": "News",
    "sectors": [
@@ -1883,7 +1891,8 @@
    "source": "Yahoo",
    "published": "2026-12-23T14:45:43+00:00",
    "tickers": [
-    "BIIB"
+    "BIIB",
+    "NVS"
    ],
    "tag": "Policy",
    "sectors": [
@@ -2121,6 +2130,21 @@
    "tickers": [],
    "tag": "Policy",
    "sectors": []
+  },
+  {
+   "id": "836bb5049480",
+   "headline": "Here's Why Investors Should Retain Equitable Holdings Stock for Now",
+   "summary": "EQH's retirement inflows, private markets expansion and merger savings support its hold case, while market exposure and integration risks warrant caution.",
+   "url": "https://finnhub.io/api/news?id=d246cf7e29cdc0f51dacc5fd755cfe5a8e0bd53e33041ee1d74ff0a28239fc34",
+   "source": "Yahoo",
+   "published": "2026-12-23T14:22:00+00:00",
+   "tickers": [
+    "OSCR"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "payers"
+   ]
   },
   {
    "id": "b18d9a6c6ce0",
