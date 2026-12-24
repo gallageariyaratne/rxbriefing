@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-24T08:32:35.529424+00:00",
+ "updated": "2026-12-24T08:47:29.613823+00:00",
  "quotes": {
   "A": {
    "price": 183.83,
@@ -233,10 +233,6 @@
   "SYK": {
    "price": 295.44,
    "change_pct": 1.18
-  },
-  "TAK": {
-   "price": 21.49,
-   "change_pct": -0.32
   },
   "TDOC": {
    "price": 8.42,
@@ -916,6 +912,7 @@
    "source": "Yahoo",
    "published": "2026-12-24T06:27:16+00:00",
    "tickers": [
+    "BIIB",
     "VRTX"
    ],
    "tag": "News",
@@ -966,6 +963,21 @@
    "tag": "Policy",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "4946349f46ff",
+   "headline": "The Zacks Analyst Blog Highlights Assurant, BrightSpring, United Rentals, Nucor and Humana",
+   "summary": "Assurant, BrightSpring, United Rentals, Nucor and Humana are included in this Analyst Blog.",
+   "url": "https://finnhub.io/api/news?id=2cc2f4bcc923cfcd223c44119bcfd43401bf286af9b15ee869f51bad06358cc8",
+   "source": "Yahoo",
+   "published": "2026-12-24T05:07:00+00:00",
+   "tickers": [
+    "HUM"
+   ],
+   "tag": "Analyst",
+   "sectors": [
+    "payers"
    ]
   },
   {
@@ -36356,51 +36368,6 @@
     "NVO"
    ],
    "tag": "Earnings",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "1894f02c8797",
-   "headline": "Dividend Harvesting Portfolio Week 302: $30,200 Allocated, $3,545 In Projected Dividends",
-   "summary": "Dividend Harvesting Portfolio ends week 302 at $39,959.80, with $3,544.52 in projected annual income as rate hikes pressure REITs.",
-   "url": "https://finnhub.io/api/news?id=b736067e3436e892160929c3e1aa8df46ea2a492d326fdd96d7f4a92e65c4d08",
-   "source": "SeekingAlpha",
-   "published": "2026-12-14T08:45:00+00:00",
-   "tickers": [
-    "PFE"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "daf3436a21d3",
-   "headline": "Improved Pharma Expands UV/Vis Capabilities for Peptide and Biologics Research",
-   "summary": "Improved Pharma is pleased to announce the acquisition of an Agilent Technologies Cary 60 UV-VIS Spectrophotometer equipped with a SoloVPE\u00ae variable pathlength system. The addition of this advanced analytical technology supports the\u2026",
-   "url": "https://finnhub.io/api/news?id=bd55ed3a03cdaadf7462a0f2411eb70139fba9828c0fb84e018a75a2ee1cda9b",
-   "source": "Yahoo",
-   "published": "2026-12-14T08:37:00+00:00",
-   "tickers": [
-    "A"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "012eb49c9179",
-   "headline": "Genmab, AbbVie Say Experimental Therapy Cuts Risk of Death in Lymphoma Patients",
-   "summary": "A late-stage trial of an experimental cancer treatment, involving an antibody co-developed by the two companies, has helped cut the risk of the disease spreading in patients.",
-   "url": "https://finnhub.io/api/news?id=112dbaf533215dd08268e65eac620846187aa58a9851edc52ad66631de1684b0",
-   "source": "Yahoo",
-   "published": "2026-12-14T08:37:00+00:00",
-   "tickers": [
-    "ABBV"
-   ],
-   "tag": "News",
    "sectors": [
     "pharma"
    ]
