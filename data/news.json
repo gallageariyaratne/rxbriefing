@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-24T00:32:18.429913+00:00",
+ "updated": "2026-12-24T00:47:31.779132+00:00",
  "quotes": {
   "A": {
    "price": 183.83,
@@ -178,6 +178,10 @@
    "price": 151.26,
    "change_pct": 1.13
   },
+  "OMCL": {
+   "price": 31.5,
+   "change_pct": -2.96
+  },
   "PFE": {
    "price": 26.45,
    "change_pct": 0.69
@@ -185,6 +189,10 @@
   "PODD": {
    "price": 141.85,
    "change_pct": 2.25
+  },
+  "PRVA": {
+   "price": 26.47,
+   "change_pct": -1.08
   },
   "REGN": {
    "price": 1043.34,
@@ -205,6 +213,10 @@
   "TAK": {
    "price": 21.49,
    "change_pct": -0.32
+  },
+  "TDOC": {
+   "price": 8.42,
+   "change_pct": -0.47
   },
   "TMO": {
    "price": 719.78,
@@ -850,6 +862,21 @@
  },
  "stories": [
   {
+   "id": "bcc60ddcc764",
+   "headline": "UnitedHealth (UNH) Lost 17 Hedge Fund Holders. One Fund Grew Its Stake Sixfold",
+   "summary": "UnitedHealth Group Incorporated (NYSE:UNH) ranks seventh on our list of 10 stocks held by more hedge funds than a $1.49 trillion electric carmaker. A hedge fund can buy another million shares of a stock it already owns without moving the\u2026",
+   "url": "https://finnhub.io/api/news?id=ea6252d8e37de812eb3189688dcf3dbc0f4c1fb7b0a3df49a1f0d0f813115bfc",
+   "source": "Yahoo",
+   "published": "2026-12-23T23:32:27+00:00",
+   "tickers": [
+    "UNH"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
    "id": "abc4eb6ae963",
    "headline": "Danaher (DHR) Gained 16 Hedge Fund Holders as Recurring Sales Hit $5.4 Billion",
    "summary": "Danaher Corporation (NYSE:DHR) ranks tenth on our list of 10 stocks more popular with hedge funds than a $1.49 trillion electric carmaker. How much is a $2.35 billion stake worth in our quarterly ranking of hedge funds\u2019 favorite stocks?\u2026",
@@ -1472,7 +1499,8 @@
    "source": "Yahoo",
    "published": "2026-12-23T15:37:00+00:00",
    "tickers": [
-    "HIMS"
+    "HIMS",
+    "TDOC"
    ],
    "tag": "M&A",
    "sectors": [
@@ -1795,6 +1823,7 @@
    "source": "Yahoo",
    "published": "2026-12-23T14:43:00+00:00",
    "tickers": [
+    "PRVA",
     "VEEV"
    ],
    "tag": "Health AI",
@@ -1810,7 +1839,8 @@
    "source": "Yahoo",
    "published": "2026-12-23T14:42:00+00:00",
    "tickers": [
-    "CAH"
+    "CAH",
+    "OMCL"
    ],
    "tag": "News",
    "sectors": [
