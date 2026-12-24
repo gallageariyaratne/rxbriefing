@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-24T09:17:19.827451+00:00",
+ "updated": "2026-12-24T09:32:29.518193+00:00",
  "quotes": {
   "A": {
    "price": 183.83,
@@ -105,6 +105,10 @@
   "GSK": {
    "price": 48.95,
    "change_pct": 0.89
+  },
+  "HALO": {
+   "price": 102.17,
+   "change_pct": -0.26
   },
   "HIMS": {
    "price": 13.37,
@@ -882,6 +886,39 @@
  },
  "stories": [
   {
+   "id": "d87323a8b7d3",
+   "headline": "STAT+: 3 hurdles to major health care reforms that could trip up the new Congress",
+   "summary": "The realities of legislating are likely to complicate Democrats' bold health care ambitions.",
+   "url": "https://www.statnews.com/2026/12/24/3-obstacles-health-care-reform-new-congress/?utm_campaign=rss",
+   "source": "STAT",
+   "published": "2026-12-24T09:30:00+00:00",
+   "tickers": [],
+   "tag": "Policy",
+   "sectors": []
+  },
+  {
+   "id": "6a49d2468fbf",
+   "headline": "Opinion: Women\u2019s health needs more than recognition. It needs science",
+   "summary": "Advancing women\u2019s health research requires more than simply recognizing that this work has been underprioritized, writes Sarah Temkin.",
+   "url": "https://www.statnews.com/2026/12/24/womens-health-research-nih-research-executive-order-definition-science/?utm_campaign=rss",
+   "source": "STAT",
+   "published": "2026-12-24T09:30:00+00:00",
+   "tickers": [],
+   "tag": "News",
+   "sectors": []
+  },
+  {
+   "id": "ed7de8522a00",
+   "headline": "STAT+: Inside Ron Wyden\u2019s evolution on \u2018Medicare for All\u2019",
+   "summary": "Wyden is teaming up with Sanders to push for a much larger government role in health care.",
+   "url": "https://www.statnews.com/2026/12/24/ron-wyden-evolution-medicare-for-all/?utm_campaign=rss",
+   "source": "STAT",
+   "published": "2026-12-24T09:30:00+00:00",
+   "tickers": [],
+   "tag": "Policy",
+   "sectors": []
+  },
+  {
    "id": "7d55e1e7995f",
    "headline": "Is CVS open on Christmas?",
    "summary": "CVS customers should check some important details before heading out to purchase medication or collect prescriptions during the holiday.",
@@ -1001,6 +1038,21 @@
    "tag": "Legal",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "dafe97c851c4",
+   "headline": "Halozyme Therapeutics: A Decent But Not Great Entry Point",
+   "summary": "Halozyme Therapeutics looks investable after a roughly 25% selloff, with shares at 9.7 times FY27 estimated non-GAAP earnings.",
+   "url": "https://finnhub.io/api/news?id=89f56099b25db831f42d8ecfa2df201e5e68ebe6e7f4a09aab6b71e1c4defa5c",
+   "source": "SeekingAlpha",
+   "published": "2026-12-24T03:58:16+00:00",
+   "tickers": [
+    "HALO"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -36146,129 +36198,6 @@
    "tag": "Analyst",
    "sectors": [
     "healthit"
-   ]
-  },
-  {
-   "id": "98903bec0692",
-   "headline": "DexCom (NASDAQ:DXCM) Offers Affordable Growth With Strong Profitability and Financial Health",
-   "summary": "DexCom fits an affordable growth screen with strong EPS/revenue growth, top profitability, solid financial health, and reasonable peer valuation.",
-   "url": "https://finnhub.io/api/news?id=c4a09d931145c561812ff1e62a15cf313bdf617a435f9d22ba3358abede0a9bf",
-   "source": "ChartMill",
-   "published": "2026-12-14T09:31:03+00:00",
-   "tickers": [
-    "DXCM"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "36ce4304b426",
-   "headline": "Opinion: Invivyd CEO: The measles discussion-to-innovation ratio is all wrong",
-   "summary": "\u201cLet\u2019s start arguing less about vaccines, and start innovating more for the benefit of human health,\u201d writes Invivyd\u2019s Marc Elia.",
-   "url": "https://www.statnews.com/2026/12/14/measles-vaccine-alternatives-monoclonal-antibodies-invivyd-oped/?utm_campaign=rss",
-   "source": "STAT",
-   "published": "2026-12-14T09:30:00+00:00",
-   "tickers": [],
-   "tag": "News",
-   "sectors": []
-  },
-  {
-   "id": "e4b98c9ca734",
-   "headline": "A teen\u2019s heart stopped after years of drinking Monster. The company fought the family\u2019s lawsuit with studies it sponsored",
-   "summary": "In an injury trial, the maker of Monster energy drinks used studies, funded through a shell company, that found its drinks do not endanger the heart.",
-   "url": "https://www.statnews.com/2026/12/14/monster-energy-drink-injury-lawsuit-funded-studies/?utm_campaign=rss",
-   "source": "STAT",
-   "published": "2026-12-14T09:30:00+00:00",
-   "tickers": [],
-   "tag": "Legal",
-   "sectors": []
-  },
-  {
-   "id": "9a2002e359a9",
-   "headline": "AI could make the biggest impact at safety-net hospitals. Can they implement it safely?",
-   "summary": "AI could be a boon to safety-net hospitals. But with fewer resources, can they implement it safely?",
-   "url": "https://www.statnews.com/2026/12/14/deploying-ai-tools-safety-net-hospitals-lessons-parkland-health/?utm_campaign=rss",
-   "source": "STAT",
-   "published": "2026-12-14T09:30:00+00:00",
-   "tickers": [],
-   "tag": "Health AI",
-   "sectors": []
-  },
-  {
-   "id": "9efaaa30f85a",
-   "headline": "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Futures Rise as Trump Hints at Renewed US Offensive Against Iran \u2014 RYTM, XPRO, VNDA in Focus (UPDATED)",
-   "summary": "U.S. stock futures rose on Monday, as the Dow Jones, S&P 500, and Nasdaq 100 indices advanced, following Thursday's mixed close.",
-   "url": "https://finnhub.io/api/news?id=6f17c9218678d925641c0a3562102ba5b1fc292feac511c46ce9b3f525f6349d",
-   "source": "Benzinga",
-   "published": "2026-12-14T09:26:54+00:00",
-   "tickers": [
-    "AZN"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "7ba856917bbb",
-   "headline": "Sarepta's Muscular Dystrophy Program Shows Functional Gains",
-   "summary": "Sarepta Therapeutics shares Phase 1/2 trial data for SRP-1001 in FSHD1 and SRP-1003 in DM1, outlining plans for registrational development.",
-   "url": "https://finnhub.io/api/news?id=78a9dc3dac08303881f8300bc14e12141d52e847410274125ac4ece8521a3c03",
-   "source": "Benzinga",
-   "published": "2026-12-14T09:25:53+00:00",
-   "tickers": [
-    "SRPT"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "1e322cd9509a",
-   "headline": "Guggenheim Maintains Buy on Johnson & Johnson, Raises Price Target to $295",
-   "summary": "Guggenheim analyst Vamil Divan maintains Johnson & Johnson (NYSE:JNJ) with a Buy and raises the price target from $281 to $295.",
-   "url": "https://finnhub.io/api/news?id=815b681e4663df820686f5a4badc6bbd7915e992e40ab40b8931633861a03e55",
-   "source": "Benzinga",
-   "published": "2026-12-14T09:20:29+00:00",
-   "tickers": [
-    "JNJ"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "f2b8a16f4569",
-   "headline": "JP Morgan Upgrades Waters to Overweight, Raises Price Target to $570",
-   "summary": "JP Morgan analyst Casey Woodring upgrades Waters (NYSE:WAT) from Neutral to Overweight and raises the price target from $470 to $570.",
-   "url": "https://finnhub.io/api/news?id=64687cecdbd93be9082f0193c3f367c4e8d6b614c888c9b1add5f17ee7c3fe6e",
-   "source": "Benzinga",
-   "published": "2026-12-14T09:19:23+00:00",
-   "tickers": [
-    "WAT"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "8ad940751846",
-   "headline": "B of A Securities Upgrades United Therapeutics to Buy, Raises Price Target to $676",
-   "summary": "B of A Securities analyst Greg Harrison upgrades United Therapeutics (NASDAQ:UTHR) from Neutral to Buy and raises the price target from $650 to $676.",
-   "url": "https://finnhub.io/api/news?id=c2da07dd7fdcc149bc2eb7a7c2720d486327213184b15cdb9afc7f388cffee8d",
-   "source": "Benzinga",
-   "published": "2026-12-14T09:16:13+00:00",
-   "tickers": [
-    "UTHR"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "biotech"
    ]
   }
  ]
