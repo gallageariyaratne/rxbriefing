@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-24T18:02:55.530186+00:00",
+ "updated": "2026-12-24T18:17:19.605263+00:00",
  "quotes": {
   "A": {
    "price": 185.38,
@@ -82,6 +82,10 @@
    "price": 239.53,
    "change_pct": 1.22
   },
+  "DXCM": {
+   "price": 81.64,
+   "change_pct": 1.34
+  },
   "EW": {
    "price": 106.15,
    "change_pct": 0.36
@@ -105,6 +109,10 @@
   "HALO": {
    "price": 103.31,
    "change_pct": 1.12
+  },
+  "HCA": {
+   "price": 515.51,
+   "change_pct": 1.2
   },
   "HIMS": {
    "price": 13.27,
@@ -845,6 +853,36 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "f86931729c11",
+   "headline": "Can HCA Healthcare (HCA) Stay Cheap After The $400M Revenue Hit?",
+   "summary": "HCA Healthcare has delivered strong multi year share-price gains, yet a recent hit from more uninsured patients and lower future profit guidance has put fresh focus on whether the current valuation is still supported by its cash flows.\u2026",
+   "url": "https://finnhub.io/api/news?id=156bdc0a7a675ea50d004bf419a7e5128b282925fc0be120a6bec6403bcb597a",
+   "source": "Yahoo",
+   "published": "2026-12-24T17:08:22+00:00",
+   "tickers": [
+    "HCA"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
+   "id": "1972c88de2cb",
+   "headline": "How Long Has The KOMP ETF Taken To Recover?",
+   "summary": "At Wednesday's close, the State Street SPDR S&P Kensho New Economies Composite ETF (KOMP) sat about 20% below its highest close of the past 12 months, set in early June, counting dividends. For a buyer the record is mixed, because after\u2026",
+   "url": "https://finnhub.io/api/news?id=b9b8106bcbc6fc16d64c4b963f387face0a14c3b2e84a1514f7b34f0edbed657",
+   "source": "Yahoo",
+   "published": "2026-12-24T16:45:05+00:00",
+   "tickers": [
+    "DXCM"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
+   ]
+  },
   {
    "id": "3cc2167a2cde",
    "headline": "TG Therapeutics (TGTX) Stock Looks Fully Priced After Its 287% Run",
@@ -33133,51 +33171,6 @@
     "MRK"
    ],
    "tag": "Clinical",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "5746a8724ee4",
-   "headline": "AstraZeneca (LSE:AZN) Could Be 13% Undervalued Following Reported Rhythm Deal Talks",
-   "summary": "AstraZeneca (LSE:AZN) is back in focus after reports it is closing in on a roughly $10b acquisition of Rhythm Pharmaceuticals. The potential deal would deepen its presence in rare disease and obesity treatments. Investors have already\u2026",
-   "url": "https://finnhub.io/api/news?id=5535a55fb0cfdd6914ae3b9d982ac1ad56d64321bc962acfac3fe0ab35a4b91f",
-   "source": "Yahoo",
-   "published": "2026-12-14T18:12:03+00:00",
-   "tickers": [
-    "AZN"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "7084147ad1fe",
-   "headline": "S&P 500 Unusual Volume Movers: IBM, HBAN, BMY and BA in Latest Session",
-   "summary": "S&P 500 unusual volume movers in the latest session include IBM, HBAN, BMY and BA, with trading above 50-day averages and mixed share prices.",
-   "url": "https://finnhub.io/api/news?id=ea40be4e7653a02cc0b1a534064ba4c6c5f2d88403690ddd74dfce4ed15f6263",
-   "source": "ChartMill",
-   "published": "2026-12-14T18:05:30+00:00",
-   "tickers": [
-    "BMY"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "92a2fdbff7af",
-   "headline": "Oracle, Nvidia, Anthropic, Bristol Myers, Boeing, Meta, DJT, and More Stocks That Explain Today\u2019s Market",
-   "summary": "Oracle advances in the run-up to the software company\u2019s earnings, while Anthropic rises ahead of its post-IPO lockup expiring.",
-   "url": "https://finnhub.io/api/news?id=a66cb5ddb746ff727b1302d025023d30b62b50348861530cc560d2cb74687a79",
-   "source": "Yahoo",
-   "published": "2026-12-14T18:03:00+00:00",
-   "tickers": [
-    "BMY"
-   ],
-   "tag": "Earnings",
    "sectors": [
     "pharma"
    ]
