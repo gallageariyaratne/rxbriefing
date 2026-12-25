@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-25T00:32:10.507412+00:00",
+ "updated": "2026-12-25T00:47:07.317500+00:00",
  "quotes": {
   "A": {
    "price": 185.35,
@@ -182,6 +182,10 @@
    "price": 728.27,
    "change_pct": 1.18
   },
+  "TWST": {
+   "price": 122.13,
+   "change_pct": -2.23
+  },
   "UNH": {
    "price": 350.35,
    "change_pct": 1.17
@@ -197,6 +201,10 @@
   "VRTX": {
    "price": 525.41,
    "change_pct": 0.59
+  },
+  "ZTS": {
+   "price": 84.35,
+   "change_pct": 1.74
   }
  },
  "tickers": {
@@ -814,6 +822,36 @@
  },
  "stories": [
   {
+   "id": "321a63fa685d",
+   "headline": "A $300,000 Portfolio in Pfizer, Plains All American and Kraft Heinz Pays $19,730 a Year in Dividends. Here\u2019s What Happens if One Cuts",
+   "summary": "Key TakeawaysA hypothetical $300,000 portfolio split evenly across Pfizer, Plains All American and Kraft Heinz pays about $19,700 a year in dividends at today\u2019s prices, or about $1,640 a month. Plains All American and Kraft Heinz cover\u2026",
+   "url": "https://finnhub.io/api/news?id=429468de776821b639722e5d32742ce928e6c28e47db98ab95da0768887298c5",
+   "source": "Yahoo",
+   "published": "2026-12-24T22:36:53+00:00",
+   "tickers": [
+    "PFE"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "333469ec98be",
+   "headline": "Zoetis (ZTS) Surpasses Market Returns: Some Facts Worth Knowing",
+   "summary": "Zoetis (ZTS) closed at $84.35 in the latest trading session, marking a +1.74% move from the prior day.",
+   "url": "https://finnhub.io/api/news?id=117e3fd030d71041a23f78c18efbc15c684ec820cd1cb4f04ca17f4d697c5abf",
+   "source": "Yahoo",
+   "published": "2026-12-24T22:15:03+00:00",
+   "tickers": [
+    "ZTS"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "fa46a6a644cb",
    "headline": "AbbVie (ABBV) Could Be 6% Undervalued On FDA Resubmission News",
    "summary": "FDA resubmission puts AbbVie\u2019s aesthetic pipeline back in focus AbbVie (ABBV) has put its aesthetics unit in the spotlight after resubmitting its Biologics License Application for trenibotulinumtoxinE, or trenibotE, to the U.S. Food and\u2026",
@@ -826,6 +864,36 @@
    "tag": "FDA",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "c297d3da255c",
+   "headline": "Abbott (ABT) Rises Higher Than Market: Key Facts",
+   "summary": "The latest trading day saw Abbott (ABT) settling at $108.03, representing a +1.18% change from its previous close.",
+   "url": "https://finnhub.io/api/news?id=46630b9cc8d41be1d12cd23723b9b6fdba1448c7bafebf495796ed0524f6639a",
+   "source": "Yahoo",
+   "published": "2026-12-24T21:50:02+00:00",
+   "tickers": [
+    "ABT"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
+   "id": "8b2409eb8caa",
+   "headline": "UnitedHealth Group (UNH) Outperforms Broader Market: What You Need to Know",
+   "summary": "UnitedHealth Group (UNH) concluded the recent trading session at $350.35, signifying a +1.17% move from its prior day's close.",
+   "url": "https://finnhub.io/api/news?id=fcbe9fe261e6e0c0015c9576821ea6eda44edbc5bd68a354505df33e9705517a",
+   "source": "Yahoo",
+   "published": "2026-12-24T21:45:04+00:00",
+   "tickers": [
+    "UNH"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
    ]
   },
   {
@@ -1188,6 +1256,21 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "0fd34fc934bb",
+   "headline": "Market Recognizes Twist Bioscience\u2019s (TWST) Key Role in AI Drug and Protein Discovery",
+   "summary": "Parnassus Investments, an investment management firm, released its third-quarter 2026 investor letter for the \u201cParnassus Growth Equity Fund.\u201d The letter can be downloaded here. The Fund (Investor Shares) returned 4.44% (net of fees),\u2026",
+   "url": "https://finnhub.io/api/news?id=9f9f7c4c72ec74b83bee3184fc4d7def60d78b6b88ffcff385140a1f7aa66f61",
+   "source": "Yahoo",
+   "published": "2026-12-24T16:23:32+00:00",
+   "tickers": [
+    "TWST"
+   ],
+   "tag": "Health AI",
+   "sectors": [
+    "tools"
    ]
   },
   {
