@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-25T11:17:09.701082+00:00",
+ "updated": "2026-12-25T11:32:07.018923+00:00",
  "quotes": {
   "A": {
    "price": 185.35,
@@ -41,6 +41,10 @@
   "BMRN": {
    "price": 63.65,
    "change_pct": -0.2
+  },
+  "BMY": {
+   "price": 56.53,
+   "change_pct": 0.77
   },
   "BSX": {
    "price": 47.05,
@@ -841,6 +845,21 @@
    "tag": "News",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "2d0961373e94",
+   "headline": "Dividend Champion, Contender, And Challenger Highlights: Week Of December 27",
+   "summary": "Dividend activity for Champions, Contenders and Challengers in the week of December 27 includes dividend changes and upcoming ex-dividend and pay dates.",
+   "url": "https://finnhub.io/api/news?id=f12449888cf1bd62202bb06dac677d511d51ca12e0c5d1b493e9ae603444ddc5",
+   "source": "SeekingAlpha",
+   "published": "2026-12-25T06:03:19+00:00",
+   "tickers": [
+    "BMY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -32001,111 +32020,6 @@
     "BIIB"
    ],
    "tag": "Analyst",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "427d26bb4bc3",
-   "headline": "AstraZeneca (NYSE:AZN) as a GARP Candidate: Growth at a Reasonable Price With Thin Margin of Safety",
-   "summary": "AstraZeneca fits Peter Lynch\u2019s growth-at-a-reasonable-price screen, with solid ROE and PEG near 1, but thin liquidity and slowing growth.",
-   "url": "https://finnhub.io/api/news?id=ed6351bf9b405f802378715722508781819269a48cc9afe20a617f5d3a1a750f",
-   "source": "ChartMill",
-   "published": "2026-12-15T11:30:35+00:00",
-   "tickers": [
-    "AZN"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "796c0402fbc5",
-   "headline": "Henry Schein to Participate in the J.P. Morgan Conference in January",
-   "summary": "MELVILLE, N.Y., December 15, 2026--Henry Schein, Inc., the world\u2019s largest provider of healthcare solutions to office-based dental and medical practitioners, announced today that Fred Lowery, Chief Executive Officer, and Emmanuel Caprais,\u2026",
-   "url": "https://finnhub.io/api/news?id=54f3010984e2a89fd6bf877664878dba664d7aeb6040941e72d11e9f85ff1be5",
-   "source": "Yahoo",
-   "published": "2026-12-15T11:30:00+00:00",
-   "tickers": [
-    "HSIC"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharmacy"
-   ]
-  },
-  {
-   "id": "32d1251b34ff",
-   "headline": "How Risky Is Bristol-Myers Squibb Stock?",
-   "summary": "If you own Bristol Myers Squibb, you may have bought it as one of the steadier stocks in your account. Then on Monday, December 14, it lost 8.4%, its biggest one-day move in a year. The S&P 500 slipped only about 1% that day, so this\u2026",
-   "url": "https://finnhub.io/api/news?id=094036d13818a5b9fbf76ca0b39a84b3f5b1a53c94871108411bfb4ee009e25f",
-   "source": "Yahoo",
-   "published": "2026-12-15T11:24:01+00:00",
-   "tickers": [
-    "BMY"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "ca451d747193",
-   "headline": "What's Going on With Absci Stock On Tuesday?",
-   "summary": "Absci reports interim Phase 2a data for ABS-201, showing significant hair count increases and a favorable safety profile.",
-   "url": "https://finnhub.io/api/news?id=3524d0ef6e56b058b138b79b9cd0f6269e39a155ac082df112c28f6f6c9c3506",
-   "source": "Benzinga",
-   "published": "2026-12-15T11:20:59+00:00",
-   "tickers": [
-    "ABSI"
-   ],
-   "tag": "News",
-   "sectors": [
-    "healthai"
-   ]
-  },
-  {
-   "id": "71f16abad508",
-   "headline": "Leerink Partners Maintains Market Perform on Sarepta Therapeutics, Lowers Price Target to $13",
-   "summary": "Leerink Partners analyst Joseph Schwartz maintains Sarepta Therapeutics (NASDAQ:SRPT) with a Market Perform and lowers the price target from $20 to $13.",
-   "url": "https://finnhub.io/api/news?id=51c933e9a4ce6c1cb68a691fbc41ab981d44c25aa3f7b27e23a08e7e014e45fc",
-   "source": "Benzinga",
-   "published": "2026-12-15T11:20:49+00:00",
-   "tickers": [
-    "SRPT"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "6eb866e30e57",
-   "headline": "Leerink Partners Maintains Market Perform on Bristol-Myers Squibb, Lowers Price Target to $55",
-   "summary": "Leerink Partners analyst David Risinger maintains Bristol-Myers Squibb (NYSE:BMY) with a Market Perform and lowers the price target from $59 to $55.",
-   "url": "https://finnhub.io/api/news?id=bf14527e41004878c9df33c6a95147e4c67a1ab3947bc1395be99b3f4a9fe9f7",
-   "source": "Benzinga",
-   "published": "2026-12-15T11:18:41+00:00",
-   "tickers": [
-    "BMY"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "b2024c4db225",
-   "headline": "How Much Upside Is Left In AbbVie Stock?",
-   "summary": "A lot of growth is already in the price of AbbVie stock. At Monday's close it cost about 49 times what the company earned over the past year, against about 21 times for the S&P 500. That came after a year in which it returned about 32%\u2026",
-   "url": "https://finnhub.io/api/news?id=a69ef3520497137b3256867d576b6fd904596b4eef6cb0e69a4e77091233287e",
-   "source": "Yahoo",
-   "published": "2026-12-15T11:17:42+00:00",
-   "tickers": [
-    "ABBV"
-   ],
-   "tag": "News",
    "sectors": [
     "pharma"
    ]
