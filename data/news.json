@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-25T00:17:02.353850+00:00",
+ "updated": "2026-12-25T00:32:10.507412+00:00",
  "quotes": {
   "A": {
    "price": 185.35,
@@ -41,10 +41,6 @@
   "BMRN": {
    "price": 63.65,
    "change_pct": -0.2
-  },
-  "BMY": {
-   "price": 56.53,
-   "change_pct": 0.77
   },
   "BSX": {
    "price": 47.05,
@@ -157,6 +153,10 @@
   "OPCH": {
    "price": 31.53,
    "change_pct": 0.16
+  },
+  "OSCR": {
+   "price": 26,
+   "change_pct": -0.31
   },
   "PFE": {
    "price": 26.71,
@@ -829,6 +829,21 @@
    ]
   },
   {
+   "id": "e104a65befc8",
+   "headline": "CVS Health (CVS) Rises Higher Than Market: Key Facts",
+   "summary": "In the most recent trading session, CVS Health (CVS) closed at $80.43, indicating a +1.37% shift from the previous trading day.",
+   "url": "https://finnhub.io/api/news?id=a4bd5f7699d8f40ccfed129c76729a118a34d9b21a840d97e6e594b63abd8b62",
+   "source": "Yahoo",
+   "published": "2026-12-24T21:45:03+00:00",
+   "tickers": [
+    "CVS"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
    "id": "45c9d31cbeb7",
    "headline": "VKTX, GPCR, MBX Stocks Drop This Christmas Week As AbbVie-Raynovent Obesity Drug Deal Cools Takeover Talk",
    "summary": "AbbVie announced a licensing deal with China\u2019s Guangdong Raynovent Biotech for RAY1225, an experimental obesity drug, on Monday.",
@@ -1370,6 +1385,21 @@
    "published": "2026-12-24T13:40:04+00:00",
    "tickers": [
     "HUM"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
+   "id": "d246d9511c0d",
+   "headline": "Is Oscar Health (OSCR) Stock Undervalued Right Now?",
+   "summary": "Here at Zacks, our focus is on the proven Zacks Rank system, which emphasizes earnings estimates and estimate revisions to find great stocks. Nevertheless, we are always paying attention to the latest value, growth, and momentum trends to\u2026",
+   "url": "https://finnhub.io/api/news?id=24b5ed232717aec61116b4016d99f1a92f7cdc13cc47c0b2832d744bc866fc63",
+   "source": "Yahoo",
+   "published": "2026-12-24T13:40:03+00:00",
+   "tickers": [
+    "OSCR"
    ],
    "tag": "Earnings",
    "sectors": [
@@ -32649,36 +32679,6 @@
     "JNJ"
    ],
    "tag": "M&A",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "75a7d869a60e",
-   "headline": "Eli Lilly Just Announced a $30 Billion Buyback and a Dividend Increase. Don\u2019t Rush to Buy LLY Stock, Though.",
-   "summary": "Eli Lilly announced a $30 billion share buyback and a 15% dividend increase to $1.99 per share on the same day retatrutide outperformed Zepbound in a Phase 3 trial.",
-   "url": "https://finnhub.io/api/news?id=41399e72699d2542960cc61dc800a00ca7311b2474c9ff7ab0f1ba8d5e2c396b",
-   "source": "Yahoo",
-   "published": "2026-12-15T00:30:03+00:00",
-   "tickers": [
-    "LLY"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "58a02ece094c",
-   "headline": "Johnson & Johnson Announces Executive Committee Retirements and Appointments",
-   "summary": "",
-   "url": "https://finnhub.io/api/news?id=3c768f8de1df67aa0af8d491e3743a4eb60535f36ecb2b5fe4a4a67c5e603aa8",
-   "source": "Fintel",
-   "published": "2026-12-15T00:20:38+00:00",
-   "tickers": [
-    "JNJ"
-   ],
-   "tag": "News",
    "sectors": [
     "pharma"
    ]
