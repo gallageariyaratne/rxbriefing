@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-25T11:32:07.018923+00:00",
+ "updated": "2026-12-25T11:47:10.817585+00:00",
  "quotes": {
   "A": {
    "price": 185.35,
@@ -61,6 +61,10 @@
   "DXCM": {
    "price": 81.62,
    "change_pct": 1.32
+  },
+  "ENSG": {
+   "price": 201.73,
+   "change_pct": 1.35
   },
   "EW": {
    "price": 106.12,
@@ -818,6 +822,21 @@
  },
  "stories": [
   {
+   "id": "af953ae9b648",
+   "headline": "Amgen (NASDAQ:AMGN) Sets Up for Breakout With Perfect Technical Rating",
+   "summary": "AMGN scores 10/10 technical health and 9/10 setup quality in ChartMill\u2019s Technical Breakouts screen, showing strong trend and tight consolidation.",
+   "url": "https://finnhub.io/api/news?id=0c18d5f0e2463881cd56683396feb29d9439536978c83646d6c9d16d74c03009",
+   "source": "ChartMill",
+   "published": "2026-12-25T11:00:36+00:00",
+   "tickers": [
+    "AMGN"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "f668008948d5",
    "headline": "Insulet (PODD) Faces A Fair Value Reset As Omnipod 5 Growth Stays In Focus",
    "summary": "Insulet (PODD) is back in focus after a fresh cut to its fair value estimate to US$169.16, sharpening attention on how competitive pressures may intersect with recent share price underperformance. Recent trading reflects that shift in\u2026",
@@ -855,7 +874,9 @@
    "source": "SeekingAlpha",
    "published": "2026-12-25T06:03:19+00:00",
    "tickers": [
-    "BMY"
+    "BMY",
+    "CAH",
+    "ENSG"
    ],
    "tag": "News",
    "sectors": [
@@ -31898,126 +31919,6 @@
    "published": "2026-12-15T11:48:06+00:00",
    "tickers": [
     "JNJ"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "15752e3cbede",
-   "headline": "Morgan Stanley Maintains Overweight on Gilead Sciences, Raises Price Target to $198",
-   "summary": "Morgan Stanley analyst Matthew Harrison maintains Gilead Sciences (NASDAQ:GILD) with a Overweight and raises the price target from $183 to $198.",
-   "url": "https://finnhub.io/api/news?id=aab009184e284e7f9d290b8a204a4658c22ca62de03e15f725df317c21a4bc2d",
-   "source": "Benzinga",
-   "published": "2026-12-15T11:45:50+00:00",
-   "tickers": [
-    "GILD"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "a98c09408204",
-   "headline": "Pfizer Reaffirms Full-Year 2026 Guidance and Provides Full-Year 2027 Guidance",
-   "summary": "NEW YORK, December 15, 2026--Pfizer Inc. (NYSE:PFE) today provided its full-year 2027 guidance(2) and reaffirmed all components of its November 3, 2026 full-year 2026 guidance(2). Full-year 2026 Adjusted(3) diluted EPS guidance(2) of\u2026",
-   "url": "https://finnhub.io/api/news?id=ef1900fd0cc0727966065d4b894cb190aa503915c909ff422299e6e8b9bee605",
-   "source": "Yahoo",
-   "published": "2026-12-15T11:45:00+00:00",
-   "tickers": [
-    "PFE"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "2945d89bb087",
-   "headline": "Merck\u2019s Tulisokibart Met Primary and Ranked Secondary Endpoints in Phase 3 ATLAS-UC Induction and Maintenance Study in Patients With Moderately to Severely Active Ulcerative Colitis (UC)",
-   "summary": "RAHWAY, N.J., December 15, 2026--Merck (NYSE: MRK), known as MSD outside of the United States and Canada, today announced topline results from the Phase 3 ATLAS-UC induction and maintenance study (Study 1) evaluating tulisokibart\u2026",
-   "url": "https://finnhub.io/api/news?id=8f1b50cba25620414728f359a0e2f3e12e150d75458f0b5b481a5a44fce05e85",
-   "source": "Yahoo",
-   "published": "2026-12-15T11:45:00+00:00",
-   "tickers": [
-    "MRK"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "a7c5b6741851",
-   "headline": "Is Elevance Health Stock A Buy After Its Slide?",
-   "summary": "If you've been thinking about buying Elevance Health, the past month may have given you second thoughts. The health insurer raised its 2026 profit outlook in October, yet the stock lost about 15% over the past month, against about 8% for\u2026",
-   "url": "https://finnhub.io/api/news?id=ac591f4044b252af2c970cddca0c16834f5b94337658cd7e4931df33a03a849d",
-   "source": "Yahoo",
-   "published": "2026-12-15T11:43:30+00:00",
-   "tickers": [
-    "ELV"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "286597183616",
-   "headline": "Morgan Stanley Maintains Overweight on Eli Lilly, Raises Price Target to $1795",
-   "summary": "Morgan Stanley analyst Terence Flynn maintains Eli Lilly (NYSE:LLY) with a Overweight and raises the price target from $1596 to $1795.",
-   "url": "https://finnhub.io/api/news?id=5e98ca805654c3f9607b5cfe7d2d360e70bfdc4ed38069caf1a7124e529a59a0",
-   "source": "Benzinga",
-   "published": "2026-12-15T11:42:06+00:00",
-   "tickers": [
-    "LLY"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "cb755c78c289",
-   "headline": "Here's How Much $1,000 Invested In Natera 10 Years Ago Would Be Worth Today",
-   "summary": "A $1,000 investment in Natera Inc (NASDAQ:NTRA) 10 years ago would be worth about $24,902 as of Tuesday, assuming dividends were not reinvested. That represents a price return of about 2,390% over the period.",
-   "url": "https://finnhub.io/api/news?id=efe17cc60c3fbdeffe04c9b71d8c9f1540baeebbb27a24abf7992b039d3f1344",
-   "source": "Benzinga",
-   "published": "2026-12-15T11:40:15+00:00",
-   "tickers": [
-    "NTRA"
-   ],
-   "tag": "News",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "1e539107adc7",
-   "headline": "Why Is Incyte Stock Going Up?",
-   "summary": "Incyte stock rose 5.9% on Monday, December 14, 2026. The S&P 500 fell 1.2% the same day. Incyte's gain came on positive test results in blood cancer, for an experimental drug the company had presented over the weekend. But the drug is\u2026",
-   "url": "https://finnhub.io/api/news?id=d52e6995e1d4c4e7e4c3e3d83e15286791f79627de430f5d10ab961c6116870d",
-   "source": "Yahoo",
-   "published": "2026-12-15T11:37:06+00:00",
-   "tickers": [
-    "INCY"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "06e7b9a40d2a",
-   "headline": "Morgan Stanley Maintains Equal-Weight on Biogen, Raises Price Target to $305",
-   "summary": "Morgan Stanley analyst Matthew Harrison maintains Biogen (NASDAQ:BIIB) with a Equal-Weight and raises the price target from $238 to $305.",
-   "url": "https://finnhub.io/api/news?id=3f62c21a2e36d74c3c97b97eb412c9368f5517d0d19507eccd755420cc85acf6",
-   "source": "Benzinga",
-   "published": "2026-12-15T11:32:48+00:00",
-   "tickers": [
-    "BIIB"
    ],
    "tag": "Analyst",
    "sectors": [
