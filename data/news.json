@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-25T00:47:07.317500+00:00",
+ "updated": "2026-12-25T01:02:15.616906+00:00",
  "quotes": {
   "A": {
    "price": 185.35,
@@ -17,6 +17,10 @@
   "ALGN": {
    "price": 147.23,
    "change_pct": 0.53
+  },
+  "ALNY": {
+   "price": 172,
+   "change_pct": -0.43
   },
   "AMGN": {
    "price": 476.44,
@@ -49,6 +53,10 @@
   "CAH": {
    "price": 278.85,
    "change_pct": 0.27
+  },
+  "CLOV": {
+   "price": 3.96,
+   "change_pct": -1.74
   },
   "COR": {
    "price": 363.28,
@@ -822,6 +830,21 @@
  },
  "stories": [
   {
+   "id": "f5bffeb942db",
+   "headline": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
+   "summary": "President Donald Trump told NBC News on Thursday that he does not plan to veto the sweeping export-control legislation.",
+   "url": "https://finnhub.io/api/news?id=e6bca07326ccdbeb920761c00c133d0e3cd261dd5c15de5efcc07d6011507f64",
+   "source": "Yahoo",
+   "published": "2026-12-24T23:48:01+00:00",
+   "tickers": [
+    "MRNA"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "321a63fa685d",
    "headline": "A $300,000 Portfolio in Pfizer, Plains All American and Kraft Heinz Pays $19,730 a Year in Dividends. Here\u2019s What Happens if One Cuts",
    "summary": "Key TakeawaysA hypothetical $300,000 portfolio split evenly across Pfizer, Plains All American and Kraft Heinz pays about $19,700 a year in dividends at today\u2019s prices, or about $1,640 a month. Plains All American and Kraft Heinz cover\u2026",
@@ -832,6 +855,37 @@
     "PFE"
    ],
    "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "020a29d79e81",
+   "headline": "Moderna CEO St\u00e9phane Bancel Just Announced Great News for Investors",
+   "summary": "Bancel is optimistic about 2027, but after the stock's massive run this year, investors may want to be patient.",
+   "url": "https://finnhub.io/api/news?id=40da7122d821769dcbb0ead5248b6914b84438b8e9b8bb16285a91757a4c8984",
+   "source": "Yahoo",
+   "published": "2026-12-24T22:35:02+00:00",
+   "tickers": [
+    "MRNA"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "1e43ef5975c9",
+   "headline": "What HIMS Stock Needs to Rebound in 2027",
+   "summary": "For Hims & Hers Health (HIMS) stock to rebound in 2027, I think the telehealth provider needs to turn rising sales per subscriber into higher profits. According to Hims\u2019 Q3 results, monthly revenue per average subscriber climbed from $81\u2026",
+   "url": "https://finnhub.io/api/news?id=247e6bf3a813bf5424195ed9788c1c38967aeb350c0d4f9cfa2b977fb414b9e5",
+   "source": "Yahoo",
+   "published": "2026-12-24T22:19:18+00:00",
+   "tickers": [
+    "HIMS",
+    "LLY"
+   ],
+   "tag": "Earnings",
    "sectors": [
     "pharma"
    ]
@@ -879,6 +933,21 @@
    "tag": "News",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "85846263eff3",
+   "headline": "Eli Lilly (LLY) Surpasses Market Returns: Some Facts Worth Knowing",
+   "summary": "Eli Lilly (LLY) concluded the recent trading session at $1, signifying a +1.55% move from its prior day's close.",
+   "url": "https://finnhub.io/api/news?id=4338d9540bcbd8a7d8f2147bdf5f1fbd086cedf3a68c8369723f052a223201fd",
+   "source": "Yahoo",
+   "published": "2026-12-24T21:45:06+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -1684,6 +1753,7 @@
    "source": "Yahoo",
    "published": "2026-12-24T12:30:09+00:00",
    "tickers": [
+    "ALNY",
     "VRTX"
    ],
    "tag": "Earnings",
@@ -2170,6 +2240,7 @@
    "source": "Yahoo",
    "published": "2026-12-24T04:39:00+00:00",
    "tickers": [
+    "CLOV",
     "TEM",
     "VEEV"
    ],
