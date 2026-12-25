@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-25T02:02:32.359743+00:00",
+ "updated": "2026-12-25T02:17:42.596805+00:00",
  "quotes": {
   "A": {
    "price": 185.35,
@@ -33,6 +33,10 @@
   "ASND": {
    "price": 264.86,
    "change_pct": -0.12
+  },
+  "AZN": {
+   "price": 178.47,
+   "change_pct": 1.02
   },
   "BDX": {
    "price": 212.41,
@@ -912,7 +916,8 @@
    "published": "2026-12-24T22:19:18+00:00",
    "tickers": [
     "HIMS",
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "Earnings",
    "sectors": [
@@ -962,6 +967,21 @@
    "tag": "News",
    "sectors": [
     "tools"
+   ]
+  },
+  {
+   "id": "394422c3e980",
+   "headline": "Why Astrazeneca (AZN) Outpaced the Stock Market Today",
+   "summary": "Astrazeneca (AZN) concluded the recent trading session at $178.47, signifying a +1.02% move from its prior day's close.",
+   "url": "https://finnhub.io/api/news?id=337e00257b145426257fa500394e1da934eec5f88652566f97c0e85122257b55",
+   "source": "Yahoo",
+   "published": "2026-12-24T22:15:02+00:00",
+   "tickers": [
+    "AZN"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -1262,6 +1282,21 @@
    ]
   },
   {
+   "id": "3d239c5670be",
+   "headline": "Novo Nordisk's New Weight Loss Drug Is Here. Is the Stock Finally a Buy?",
+   "summary": "Glemway gives Novo Nordisk a new weight-loss drug that undercuts Zepbound on price. But is that enough to win back the market?",
+   "url": "https://finnhub.io/api/news?id=3be326eb4bbabc6ae33b11ee1324e8b9f610e6fcebaf6115f0fa39aeb08b3e18",
+   "source": "Yahoo",
+   "published": "2026-12-24T17:25:02+00:00",
+   "tickers": [
+    "NVO"
+   ],
+   "tag": "GLP-1",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "ead158e4552c",
    "headline": "Sector Update: Healthcare Stocks Advance Thursday Afternoon",
    "summary": "Healthcare stocks rose Thursday afternoon with the NYSE Healthcare Index and the State Street Health",
@@ -1269,6 +1304,7 @@
    "source": "Yahoo",
    "published": "2026-12-24T17:23:10+00:00",
    "tickers": [
+    "AZN",
     "INCY",
     "IONS"
    ],
@@ -1431,6 +1467,21 @@
     "MRNA"
    ],
    "tag": "Analyst",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "f9c8b09ceaac",
+   "headline": "European Equities Traded in the US as American Depositary Receipts Rise Thursday",
+   "summary": "European equities traded in the US as American depositary receipts were rising on Thursday, up 0.4%",
+   "url": "https://finnhub.io/api/news?id=b8008dfdcc37b46f44260ec7fc70c9522d3ee4354bd130210d409bd132435a7f",
+   "source": "Yahoo",
+   "published": "2026-12-24T16:18:34+00:00",
+   "tickers": [
+    "NVO"
+   ],
+   "tag": "News",
    "sectors": [
     "pharma"
    ]
@@ -1663,6 +1714,21 @@
     "RVMD"
    ],
    "tag": "FDA",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "947bc54bfcb4",
+   "headline": "Why AstraZeneca\u2019s Lupus Win Could Make ETFs Worth A Look",
+   "summary": "You can own AstraZeneca outright or hold it through a fund that owns AstraZeneca alongside many other businesses. Holding just one stock leaves you carrying company specific issues alone, such as what Simply Wall St flags as a high level\u2026",
+   "url": "https://finnhub.io/api/news?id=227b2642a46494eba1153b06262452f6c23a34d621ad451d2a9baebb129cba92",
+   "source": "Yahoo",
+   "published": "2026-12-24T13:09:09+00:00",
+   "tickers": [
+    "AZN"
+   ],
+   "tag": "News",
    "sectors": [
     "pharma"
    ]
