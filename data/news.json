@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-25T16:02:35.465025+00:00",
+ "updated": "2026-12-25T16:17:19.558491+00:00",
  "quotes": {
   "ABBV": {
    "price": 292.66,
@@ -117,6 +117,10 @@
   "MCK": {
    "price": 1092.9,
    "change_pct": 0.59
+  },
+  "MDT": {
+   "price": 94.28,
+   "change_pct": 1.01
   },
   "MEDP": {
    "price": 650.86,
@@ -801,6 +805,51 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "34d4db14d1b9",
+   "headline": "2 Dividend Stocks to Buy Now and Never Sell",
+   "summary": "You can hold these stocks through every market storm.",
+   "url": "https://finnhub.io/api/news?id=2e39d713f30279a561af5220280f3460ecf2cece70d06e0c0790312aba39fb9d",
+   "source": "Yahoo",
+   "published": "2026-12-25T15:20:02+00:00",
+   "tickers": [
+    "MDT"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
+   "id": "b874d2e0b856",
+   "headline": "AbbVie Inc. (ABBV) is Attracting Investor Attention: Here is What You Should Know",
+   "summary": "Recently, Zacks.com users have been paying close attention to AbbVie (ABBV). This makes it worthwhile to examine what the stock has in store.",
+   "url": "https://finnhub.io/api/news?id=484f1d23bf1824cd8b425210fba0dcf8e5844c92ad116095f4567bf49908879c",
+   "source": "Yahoo",
+   "published": "2026-12-25T13:00:06+00:00",
+   "tickers": [
+    "ABBV"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "08e053c52e67",
+   "headline": "McKesson Corporation (MCK) is Attracting Investor Attention: Here is What You Should Know",
+   "summary": "McKesson (MCK) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
+   "url": "https://finnhub.io/api/news?id=7cf707f097562b4f3f2d6706944490bb4d49d4b2eaab146e4bcbd25e505e98bd",
+   "source": "Yahoo",
+   "published": "2026-12-25T13:00:05+00:00",
+   "tickers": [
+    "MCK"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharmacy"
+   ]
+  },
   {
    "id": "8e2c3defd9c5",
    "headline": "The Biggest AI Opportunity Since 2023 May Be in Healthcare: 3 Stocks to Watch Now",
@@ -29539,151 +29588,6 @@
     "PFE"
    ],
    "tag": "Earnings",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "13a6c02b885d",
-   "headline": "\u2018Very fruitful for us post-2030\u2019: AstraZeneca just dropped $11.2B on a drugmaker whose sales jumped 69% in 9 months",
-   "summary": "Big drugmakers are staring down patent expiries that could wipe out billions in sales.",
-   "url": "https://finnhub.io/api/news?id=8fe327e0a42908036efbb89537a4d4974c89f9758a011e896c7689fdbfc725e5",
-   "source": "Yahoo",
-   "published": "2026-12-15T16:15:00+00:00",
-   "tickers": [
-    "AZN",
-    "LLY"
-   ],
-   "tag": "Legal",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "332b0a5d3294",
-   "headline": "Chipotle Grill Backlash; Cloudflare Moves on Deal News | Stock Movers",
-   "summary": "On this episode of Stock Movers: - Chipotle (CMG) shares fell after the company caught social-media backlash for use of Teflon coatings on their grills. In a statement, Chipotle said third-party testing supported the safety of its grills,\u2026",
-   "url": "https://finnhub.io/api/news?id=63e5b49bcf5140e831f9eba3ed1e5b4a034c67a7355c441bd7220f40d15f1f51",
-   "source": "Yahoo",
-   "published": "2026-12-15T16:13:55+00:00",
-   "tickers": [
-    "PFE"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "b2634e1d1920",
-   "headline": "Pfizer Forecasts 2027 Decline, Sees Revenue and Earnings Bottoming in 2028",
-   "summary": "Pfizer (NYSE:PFE) expects revenue and adjusted earnings to decline in 2027 as patent expirations outweigh growth from newer medicines, and executives said they expect both revenue and earnings to reach a low point in 2028 before the\u2026",
-   "url": "https://finnhub.io/api/news?id=a998541030ac3acf2c42f508ff9e97a39c8c2f6a757a80c436a474e039c0b418",
-   "source": "Yahoo",
-   "published": "2026-12-15T16:12:58+00:00",
-   "tickers": [
-    "PFE"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "4d8b1354f98b",
-   "headline": "Thermo Fisher, Other Life Science Tools Companies' Recovery Gains Traction in 2026, BofA Securities Says",
-   "summary": "Thermo Fisher Scientific (TMO), Danaher (DHR), Agilent (A) and other Life Sciences Tools companies h",
-   "url": "https://finnhub.io/api/news?id=85a92e3a2645951a33c3c4ce0f36843b3d67d189643e491d343494ff2f38dbfe",
-   "source": "Yahoo",
-   "published": "2026-12-15T16:11:24+00:00",
-   "tickers": [
-    "A",
-    "DHR",
-    "TMO"
-   ],
-   "tag": "News",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "73e71da87852",
-   "headline": "AbbVie vs. Amgen: Which Pharmaceutical Stock Is a Better Buy for 2027?",
-   "summary": "Amgen keeps higher net margins while AbbVie's immunology and neuroscience portfolio drives double-digit revenue growth, but which fits your 2027 plan?",
-   "url": "https://finnhub.io/api/news?id=266611c919beb452f04110a04e1b5e132a039a49c28a17ba79b5569be6c1ec5b",
-   "source": "Yahoo",
-   "published": "2026-12-15T16:08:37+00:00",
-   "tickers": [
-    "ABBV",
-    "AMGN",
-    "CAH",
-    "COR",
-    "MCK"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "1389f1029f27",
-   "headline": "Absci shares plunge 38% despite positive hair loss drug trial results",
-   "summary": "Absci (ABSI:NASDAQ) shares fell 38% to $6.36 Tuesday morning after the company reported interim Phase 2a proof-of-concept results for ABS-201, its experimental antibody for pattern hair loss. At 26 weeks, the 300-milligram group averaged\u2026",
-   "url": "https://finnhub.io/api/news?id=4cc1e68948a5ceb2cfdd39b81e804ce29d1e98c4928a5a7cbf44ef1ada2fde15",
-   "source": "Yahoo",
-   "published": "2026-12-15T16:07:00+00:00",
-   "tickers": [
-    "ABSI"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "healthai"
-   ]
-  },
-  {
-   "id": "fc7ed9f947a7",
-   "headline": "AstraZeneca Agrees to Acquire Rhythm Pharma in $10.1B Deal",
-   "summary": "AZN's $10.1-billion Rhythm deal adds an approved rare obesity drug and pipeline candidates, with earnings accretion expected from 2030.",
-   "url": "https://finnhub.io/api/news?id=e5a06647f628054d3df5f6faa7768e9d57743b0f9ec17896d9c70a3c06e5a311",
-   "source": "Yahoo",
-   "published": "2026-12-15T16:06:00+00:00",
-   "tickers": [
-    "AZN"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "da0000042d02",
-   "headline": "Hinge Health Builds AI-Powered GI Care to Broaden Its Digital Platform",
-   "summary": "HNGE is expanding beyond MSK care with an AI-powered GI program that could deepen client relationships and broaden its digital platform.",
-   "url": "https://finnhub.io/api/news?id=384bd958ea08844bcbed3ca2b8ca9dcdf1fbc39410518d9a95c2541281e54fcd",
-   "source": "Yahoo",
-   "published": "2026-12-15T16:02:00+00:00",
-   "tickers": [
-    "HIMS",
-    "TDOC"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "healthit"
-   ]
-  },
-  {
-   "id": "e1102b88fe51",
-   "headline": "Biotech Sector Setup Positive Going Into 2027, BofA Securities Says",
-   "summary": "The biotechnology sector's setup is positive going into 2027 after a \"strong\" 2026, BofA Securities",
-   "url": "https://finnhub.io/api/news?id=43ad8670c80c666700a0065e09fb694468e1b5747161c101dc160bcd077381ed",
-   "source": "Yahoo",
-   "published": "2026-12-15T16:01:55+00:00",
-   "tickers": [
-    "CRSP",
-    "MRNA",
-    "RVMD"
-   ],
-   "tag": "News",
    "sectors": [
     "pharma"
    ]
