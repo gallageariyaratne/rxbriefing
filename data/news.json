@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-25T14:47:06.156322+00:00",
+ "updated": "2026-12-25T15:02:27.278735+00:00",
  "quotes": {
   "A": {
    "price": 185.38,
@@ -57,6 +57,10 @@
   "DXCM": {
    "price": 81.64,
    "change_pct": 1.34
+  },
+  "ELV": {
+   "price": 387.57,
+   "change_pct": 1.09
   },
   "ENSG": {
    "price": 201.77,
@@ -814,6 +818,22 @@
  },
  "stories": [
   {
+   "id": "8e2c3defd9c5",
+   "headline": "The Biggest AI Opportunity Since 2023 May Be in Healthcare: 3 Stocks to Watch Now",
+   "summary": "Tempus AI, Hinge Health and HeartFlow pair AI-driven growth with healthcare's steady demand, as Matt McCall sees healthcare AI where chip stocks stood in 2023.",
+   "url": "https://finnhub.io/api/news?id=d71a41fdf54387d2cd2e83957da03397ac660af3117525b2e003ef4b37f91b03",
+   "source": "Yahoo",
+   "published": "2026-12-25T12:50:00+00:00",
+   "tickers": [
+    "MRK",
+    "MRNA"
+   ],
+   "tag": "Health AI",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "82ae1c59ac38",
    "headline": "IDEXX Laboratories (NASDAQ:IDXX) Screens as a Quality Stock With Exceptional Capital Efficiency",
    "summary": "IDEXX Laboratories (IDXX) passes quality investing screens with strong ROIC, cash conversion, and growth, but premium valuation is a key risk.",
@@ -841,6 +861,21 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "4a01c06fd56e",
+   "headline": "Amazon Is Seth Klarman\u2019s Biggest Position: $933 Million, 18% of His Stock Portfolio",
+   "summary": "Key TakeawaysOn Sept. 30, Amazon was the biggest position for Seth Klarman\u2019s Baupost Group: 3.",
+   "url": "https://finnhub.io/api/news?id=3917edbd3cce40d858fd58ba805c76a3a55a85541d46481fcfce39b33e2ccc90",
+   "source": "Yahoo",
+   "published": "2026-12-25T12:07:52+00:00",
+   "tickers": [
+    "ELV"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
    ]
   },
   {
@@ -1961,6 +1996,21 @@
    ]
   },
   {
+   "id": "99fd49f22e8f",
+   "headline": "Moderna, Recordati Achieve Encouraging Clinical Firsts In Propionic Acidemia Trial",
+   "summary": "Moderna and Recordati report positive Paramount study results for mRNA-3927, cutting propionic acidemia hospitalizations by 52%.",
+   "url": "https://finnhub.io/api/news?id=b80f570146b46e030d31c9595e2746d24a7f332783ded1cbf5696988d9de37f6",
+   "source": "Benzinga",
+   "published": "2026-12-24T13:25:47+00:00",
+   "tickers": [
+    "MRNA"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "cc7a2bf44809",
    "headline": "4 Drug, Biotech Stocks Surging More Than 50% in 2026 With Room to Grow",
    "summary": "MRNA, ALKS, IOVA and RVMD rise more than 50% in 2026 as clinical wins, FDA approvals and M&A deals revive sector momentum heading into 2027.",
@@ -2123,7 +2173,8 @@
    "source": "Benzinga",
    "published": "2026-12-24T12:48:34+00:00",
    "tickers": [
-    "ICLR"
+    "ICLR",
+    "IRTC"
    ],
    "tag": "Analyst",
    "sectors": [
@@ -2201,6 +2252,7 @@
    "source": "Benzinga",
    "published": "2026-12-24T12:24:13+00:00",
    "tickers": [
+    "DNLI",
     "VKTX"
    ],
    "tag": "News",
@@ -2249,6 +2301,7 @@
    "published": "2026-12-24T12:00:19+00:00",
    "tickers": [
     "JNJ",
+    "LLY",
     "UNH"
    ],
    "tag": "News",
@@ -30164,164 +30217,6 @@
    "tickers": [],
    "tag": "Policy",
    "sectors": []
-  },
-  {
-   "id": "7ed14da18b1f",
-   "headline": "New England Biolabs\u00ae launches Monarch\u00ae dsRNA Removal Kit with AVIPure\u00ae Resin, bringing scale-up ready dsRNA removal to the benchtop",
-   "summary": "NEB's\u00ae spin column-based kit is powered by Repligen's\u00ae dsRNA-selective resin, enabling benchtop dsRNA purification that can easily scale into bioprocessing IPSWICH, Mass., Dec. 15, 2026 /PRNewswire/ -- New England Biolabs (NEB) today\u2026",
-   "url": "https://www.prnewswire.com/news-releases/new-england-biolabs-launches-monarch-dsrna-removal-kit-with-avipure-resin-bringing-scale-up-ready-dsrna-removal-to-the-benchtop-302967526.html",
-   "source": "PR Newswire",
-   "published": "2026-12-15T15:00:00+00:00",
-   "tickers": [
-    "RGEN"
-   ],
-   "tag": "News",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "34d0044e3b5f",
-   "headline": "Health Net Invests $2 Million to Help Bring 55 Affordable Homes for Lodi Seniors",
-   "summary": "Health Net, one of California's most experienced Medi-Cal managed care health plans and a company of Centene Corporation (NYSE: CNC), today announced a $2 million grant to Lodi Seniors at Salas Park, a planned 55-apartment affordable\u2026",
-   "url": "https://finnhub.io/api/news?id=92a71ccd0b6a90c4c7d4ff5835604355fbbec9c3bc08074247f078c797948771",
-   "source": "Yahoo",
-   "published": "2026-12-15T15:00:00+00:00",
-   "tickers": [
-    "CNC"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "c8d7bbfbecb9",
-   "headline": "Oracle, Tesla, Anthropic, Cloudflare, and More Stocks That Explain Today\u2019s Market",
-   "summary": "Oracle\u2019s strong second-quarter results boost its shares, as well as other AI stocks including Broadcom, Coherent, Micron, and Sandisk.",
-   "url": "https://finnhub.io/api/news?id=a67b90a0b05171e3258d3dad02ec02584c6f2c2645d48693958f1f9afc0b3229",
-   "source": "Yahoo",
-   "published": "2026-12-15T14:58:00+00:00",
-   "tickers": [
-    "PFE"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "2cbde49a780c",
-   "headline": "Novavax Stock Slips Despite Expanded Pfizer Deal: What's Going On?",
-   "summary": "Novavax shares are slipping Tuesday despite announcing that Pfizer expanded its license to use the company's Matrix-M adjuvant.",
-   "url": "https://finnhub.io/api/news?id=0ca70ac02194d917883c4358d8328d59ee3a3538676dba110c2ad2e801b294b5",
-   "source": "Benzinga",
-   "published": "2026-12-15T14:57:23+00:00",
-   "tickers": [
-    "PFE"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "831b12297b94",
-   "headline": "JP Morgan Maintains Overweight on Trex Bio, Raises Price Target to $23",
-   "summary": "JP Morgan analyst Brian Cheng maintains Trex Bio (NASDAQ:TRXB) with a Overweight and raises the price target from $20 to $23.",
-   "url": "https://finnhub.io/api/news?id=266342888d54707f06f6e5b668952d18ea150ce509e4b7de4aa103ead7baffdd",
-   "source": "Benzinga",
-   "published": "2026-12-15T14:57:13+00:00",
-   "tickers": [
-    "TRXB"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "a996835a0031",
-   "headline": "STAT+: The top earning health tech CEOs",
-   "summary": "In this edition of STAT's Health Tech: Top health tech CEO pay, Nobel laureate David Baker faces allegations of fake data, and more",
-   "url": "https://www.statnews.com/2026/12/15/the-top-ceo-pay-david-baker-faces-allegations-health-tech/?utm_campaign=rss",
-   "source": "STAT",
-   "published": "2026-12-15T14:53:45+00:00",
-   "tickers": [],
-   "tag": "News",
-   "sectors": []
-  },
-  {
-   "id": "8d72496958b7",
-   "headline": "Down 8% on a Failed Trial, Is It Time to Buy the Bristol Myers Stock Dip?",
-   "summary": "Bristol Myers just lost its best hope to replace Eliquis, while partner Johnson & Johnson barely flinched. The stock now looks cheap on paper, but a bigger rival for income investors may be hiding in plain sight.",
-   "url": "https://finnhub.io/api/news?id=664f1e89bb2f550fd51d07d54fb25ebc1ff8dd93eb60e300852def70da8c2fca",
-   "source": "Yahoo",
-   "published": "2026-12-15T14:52:36+00:00",
-   "tickers": [
-    "BMY",
-    "JNJ"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "952b5f3fe183",
-   "headline": "FDA Approves First Treatment for Severe Sj\u00f6gren\u2019s Disease, a Chronic Autoimmune Condition",
-   "summary": "FDA Approves First Treatment for Severe Sj\u00f6gren\u2019s Disease, a Chronic Autoimmune Condition",
-   "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
-   "source": "FDA",
-   "published": "2026-12-15T14:52:27+00:00",
-   "tickers": [],
-   "tag": "FDA",
-   "sectors": []
-  },
-  {
-   "id": "1cc5cb49a500",
-   "headline": "Europe Healthcare Cold Chain Logistics Market Forecast to Grow from $12 Billion (2025) to $28.42 Billion by 2035, Profiling Kuehne + Nagel, DHL Group, Cencora & Other Key Players",
-   "summary": "Germany led in 2025 and Spain is forecast to grow fastest, as cell and gene therapies drive demand for deep frozen storage and transportation across Europe.Dublin, Dec. 15, 2026 (GLOBE NEWSWIRE) -- \"Europe Healthcare Cold Chain Logistics\u2026",
-   "url": "https://finnhub.io/api/news?id=fcd0ce856b6a0fa832e29cc06d7ab13485182b00e79558f8142da2adc540348a",
-   "source": "Yahoo",
-   "published": "2026-12-15T14:52:00+00:00",
-   "tickers": [
-    "COR"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharmacy"
-   ]
-  },
-  {
-   "id": "a33515d96236",
-   "headline": "Pfizer Issues Downbeat 2027 Outlook Amid Product Exclusivity Losses",
-   "summary": "Pfizer (PFE) on Tuesday issued a full-year 2027 outlook that fell short of Wall Street estimates ami",
-   "url": "https://finnhub.io/api/news?id=24d956c6d474b5392fd3aef9fa66b1994113c67b1b150f7a0c7b9cfe7a9705c6",
-   "source": "Yahoo",
-   "published": "2026-12-15T14:49:47+00:00",
-   "tickers": [
-    "PFE"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "116712460221",
-   "headline": "AstraZeneca Pays for a Different Kind of Obesity Bet",
-   "summary": "AstraZeneca is spending up to $11.2 billion on Rhythm Pharmaceuticals, buying its way deeper into obesity without trying to beat Novo Nordisk and Eli Lilly at their own game.",
-   "url": "https://finnhub.io/api/news?id=65000094caee87a54a83f3ea23fb3aa7c509e14299dccaf9d1995b72b56b4c1c",
-   "source": "Yahoo",
-   "published": "2026-12-15T14:46:42+00:00",
-   "tickers": [
-    "AZN"
-   ],
-   "tag": "GLP-1",
-   "sectors": [
-    "pharma"
-   ]
   }
  ]
 }
