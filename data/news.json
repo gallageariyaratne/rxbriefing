@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-25T18:02:05.019452+00:00",
+ "updated": "2026-12-25T18:17:13.821115+00:00",
  "quotes": {
   "ABBV": {
    "price": 292.66,
@@ -41,6 +41,10 @@
   "CVS": {
    "price": 80.45,
    "change_pct": 1.4
+  },
+  "DHR": {
+   "price": 239.53,
+   "change_pct": 1.22
   },
   "ELV": {
    "price": 387.57,
@@ -757,6 +761,21 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "22f1fc158ffd",
+   "headline": "The Fund exited Cooper Companies (COO) Following Channel Inventory Build and Failed Divestment.",
+   "summary": "Generation Investment Management, an investment management firm, released its third-quarter 2026 investor letter for \u201cGlobal Equity Strategy.\u201d The letter can be downloaded here. The letter examined shifting market leadership and quality\u2026",
+   "url": "https://finnhub.io/api/news?id=9a557944e3be7df8f6546f8f614b13e93e07870e7631ee2748c880c73df94e09",
+   "source": "Yahoo",
+   "published": "2026-12-25T17:42:01+00:00",
+   "tickers": [
+    "DHR"
+   ],
+   "tag": "News",
+   "sectors": [
+    "tools"
+   ]
+  },
   {
    "id": "64539fe6c97e",
    "headline": "This 1 Stock Hasn\u2019t Had a Down Year Since 2008",
@@ -28968,32 +28987,6 @@
    "tag": "Earnings",
    "sectors": [
     "payers"
-   ]
-  },
-  {
-   "id": "c8e2f860e45f",
-   "headline": "Epic, health systems disclose new details in patient data lawsuit as Health Gorilla dismissed from the case",
-   "summary": "In a newly filed motion, Epic and the other plaintiffs reveal new details about how the companies allegedly obtained and sold sensitive patient health information for financial gain while also attempting to conceal their reasons for\u2026",
-   "url": "https://www.fiercehealthcare.com/health-tech/epic-health-systems-disclose-new-details-patient-data-lawsuit-health-gorilla-dismissed",
-   "source": "Fierce Healthcare",
-   "published": "2026-12-15T18:15:22.246701+00:00",
-   "tickers": [],
-   "tag": "Legal",
-   "sectors": []
-  },
-  {
-   "id": "c945ca04eb84",
-   "headline": "How AstraZeneca Is Buying Its Way Into Weight Loss",
-   "summary": "AstraZeneca is buying Rhythm Pharmaceuticals for up to $11.2 billion, sidestepping the crowded GLP-1 market to corner a specialized niche of rare obesity.",
-   "url": "https://finnhub.io/api/news?id=abec69aeffc4c9bf27d4dceb9113bdb3d68b58922df6361b2a8fada941c8cca3",
-   "source": "Yahoo",
-   "published": "2026-12-15T18:02:00+00:00",
-   "tickers": [
-    "AZN"
-   ],
-   "tag": "GLP-1",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
