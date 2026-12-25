@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-25T01:47:16.016627+00:00",
+ "updated": "2026-12-25T02:02:32.359743+00:00",
  "quotes": {
   "A": {
    "price": 185.35,
@@ -66,6 +66,10 @@
    "price": 360.28,
    "change_pct": 2.14
   },
+  "CRSP": {
+   "price": 40.21,
+   "change_pct": 0.6
+  },
   "CVS": {
    "price": 80.43,
    "change_pct": 1.37
@@ -113,6 +117,14 @@
   "INCY": {
    "price": 114.94,
    "change_pct": 0.58
+  },
+  "IONS": {
+   "price": 26.97,
+   "change_pct": 1.62
+  },
+  "IRTC": {
+   "price": 123.25,
+   "change_pct": 1.37
   },
   "ISRG": {
    "price": 438.28,
@@ -170,6 +182,10 @@
    "price": 26,
    "change_pct": -0.31
   },
+  "PACB": {
+   "price": 1.68,
+   "change_pct": 1.2
+  },
   "PFE": {
    "price": 26.71,
    "change_pct": 0.98
@@ -181,6 +197,10 @@
   "PRVA": {
    "price": 26.49,
    "change_pct": 0.08
+  },
+  "RVMD": {
+   "price": 184.72,
+   "change_pct": 0.78
   },
   "SYK": {
    "price": 298.98,
@@ -930,6 +950,21 @@
    ]
   },
   {
+   "id": "745059b33d02",
+   "headline": "Pacific Biosciences of California (PACB) Laps the Stock Market: Here's Why",
+   "summary": "Pacific Biosciences of California (PACB) concluded the recent trading session at $1.68, signifying a +1.2% move from its prior day's close.",
+   "url": "https://finnhub.io/api/news?id=4edee9f0955db949753b2ea09986ca78f101b2b9de5c27eb4388f8bfcbdbb99e",
+   "source": "Yahoo",
+   "published": "2026-12-24T22:15:02+00:00",
+   "tickers": [
+    "PACB"
+   ],
+   "tag": "News",
+   "sectors": [
+    "tools"
+   ]
+  },
+  {
    "id": "fa46a6a644cb",
    "headline": "AbbVie (ABBV) Could Be 6% Undervalued On FDA Resubmission News",
    "summary": "FDA resubmission puts AbbVie\u2019s aesthetic pipeline back in focus AbbVie (ABBV) has put its aesthetics unit in the spotlight after resubmitting its Biologics License Application for trenibotulinumtoxinE, or trenibotE, to the U.S. Food and\u2026",
@@ -1234,7 +1269,8 @@
    "source": "Yahoo",
    "published": "2026-12-24T17:23:10+00:00",
    "tickers": [
-    "INCY"
+    "INCY",
+    "IONS"
    ],
    "tag": "News",
    "sectors": [
@@ -1296,7 +1332,8 @@
    "source": "Yahoo",
    "published": "2026-12-24T16:45:05+00:00",
    "tickers": [
-    "DXCM"
+    "DXCM",
+    "IRTC"
    ],
    "tag": "News",
    "sectors": [
@@ -1622,7 +1659,8 @@
    "source": "Yahoo",
    "published": "2026-12-24T13:21:00+00:00",
    "tickers": [
-    "MRNA"
+    "MRNA",
+    "RVMD"
    ],
    "tag": "FDA",
    "sectors": [
@@ -2213,6 +2251,21 @@
    ]
   },
   {
+   "id": "37a0c45f1dbc",
+   "headline": "Revolution Medicines (RVMD) Stock Looks Overvalued Following Its 6x Five Year Run",
+   "summary": "Revolution Medicines has delivered a powerful multi year share price run, so the immediate question for anyone looking at the stock today is how that market value stacks up against the book value on its balance sheet. With so much of the\u2026",
+   "url": "https://finnhub.io/api/news?id=c61162f387bd9cb400eb9c7547f97e83d350cd861573fbb96218be11e54dc16e",
+   "source": "Yahoo",
+   "published": "2026-12-24T06:11:07+00:00",
+   "tickers": [
+    "RVMD"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "6fd5e05dbfa6",
    "headline": "Incyte Japan Announces Approval of Niktimvo\u00ae (axatilimab) for the Treatment of Chronic Graft-Versus-Host Disease (GVHD)",
    "summary": "TOKYO, December 24, 2026--Incyte Japan Announces Approval of Niktimvo\u00ae (axatilimab) for the Treatment of Chronic Graft-Versus-Host Disease (GVHD)",
@@ -2317,6 +2370,21 @@
     "HALO"
    ],
    "tag": "Earnings",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
+   "id": "aadaf765fabe",
+   "headline": "TSM Gets A $9M ARK Vote Of Confidence As Cathie Wood Trims Shopify And Anthropic",
+   "summary": "ARK Investment Management made six trades on Wednesday, buying shares worth $10.5 million and selling shares worth $11.8 million.",
+   "url": "https://finnhub.io/api/news?id=c0f9cca4d437855e7483b47df267e4a16a6dd97fac4222031e27b250b0ab5d80",
+   "source": "Yahoo",
+   "published": "2026-12-24T03:48:58+00:00",
+   "tickers": [
+    "CRSP"
+   ],
+   "tag": "News",
    "sectors": [
     "biotech"
    ]
@@ -32706,71 +32774,6 @@
    "tag": "News",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "bc573ec61b2a",
-   "headline": "Bristol-Myers (BMY) Takes a Nasty Hit After Trial Setback",
-   "summary": "Bristol-Myers Squibb Company (NYSE:BMY) is one of the 10 Stocks Investors Are Dumping Across Wall Street Right Now. Bristol-Myers extended its losing streak to a third consecutive day on Monday, slashing 8.4 percent to close at $54.87\u2026",
-   "url": "https://finnhub.io/api/news?id=611d430d3c7d6ffecf0afb18962a0e141d2253af49868445e629921420f211fb",
-   "source": "Yahoo",
-   "published": "2026-12-15T01:59:56+00:00",
-   "tickers": [
-    "BMY",
-    "JNJ"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "a345589db39d",
-   "headline": "VKTX Stock Rallies 28% In Four Sessions As Buyout Speculation Builds \u2013 Here\u2019s Why AbbVie\u2019s Flight Trail Has Viking Traders Watching",
-   "summary": "Levin Capital estimated a 10% takeover probability and outlined conditions that could double those odds to 20%.",
-   "url": "https://finnhub.io/api/news?id=f9d873f3ac57006ddcfc8427ecb4d6f4b84612ca7eea9a87822df43a21ebc925",
-   "source": "Yahoo",
-   "published": "2026-12-15T01:58:21+00:00",
-   "tickers": [
-    "ABBV",
-    "VKTX"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "a7a775edce8e",
-   "headline": "CRISPR Therapeutics (CRSP) is Suddenly Under Pressure. What Sent Investors Running?",
-   "summary": "CRISPR Therapeutics AG (NASDAQ:CRSP) is one of the 10 Stocks Investors Are Dumping Across Wall Street Right Now. CRISPR Therapeutics dropped its share price by 8.26 percent on Monday to close at $39.43 amid broader market pessimism\u2026",
-   "url": "https://finnhub.io/api/news?id=3dfe13b1271ab774d0e622921537db3fec88287c509cc10e3761d26d7c6754e7",
-   "source": "Yahoo",
-   "published": "2026-12-15T01:57:31+00:00",
-   "tickers": [
-    "CRSP",
-    "NTLA"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "8a6aed80df97",
-   "headline": "Intellia Therapeutics (NTLA) 1. Takes a Beating. What Spooked Investors?",
-   "summary": "Intellia Therapeutics (NASDAQ:NTLA) is one of the 10 Stocks Investors Are Dumping Across Wall Street Right Now. Intellia Therapeutics (NASDAQ:NTLA) dropped its share price by 7.74 percent on Monday to close at $9.18 apiece, as investors\u2026",
-   "url": "https://finnhub.io/api/news?id=5932a4a69a999d5fc52a1e5d574e4b27ce127b95c8feb328de78def9048c2b41",
-   "source": "Yahoo",
-   "published": "2026-12-15T01:49:48+00:00",
-   "tickers": [
-    "BEAM",
-    "CRSP",
-    "NTLA"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
    ]
   }
  ]
