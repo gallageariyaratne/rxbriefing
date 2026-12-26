@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-26T14:31:40.255512+00:00",
+ "updated": "2026-12-26T14:46:33.626812+00:00",
  "quotes": {
   "ABBV": {
    "price": 292.62,
@@ -25,10 +25,6 @@
   "GILD": {
    "price": 163.33,
    "change_pct": 0.84
-  },
-  "GSK": {
-   "price": 49.4,
-   "change_pct": 0.92
   },
   "HIMS": {
    "price": 13.26,
@@ -93,6 +89,10 @@
   "VRTX": {
    "price": 525.41,
    "change_pct": 0.59
+  },
+  "ZTS": {
+   "price": 84.35,
+   "change_pct": 1.74
   }
  },
  "tickers": {
@@ -709,6 +709,21 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "53a61e022a40",
+   "headline": "Zoetis (NYSE:ZTS): A Quality Dividend Stock Built on Strong Payout Coverage and Best-in-Class Profitability",
+   "summary": "Zoetis dividend stock offers strong payout coverage and high profitability, but investors should monitor leverage and dividend growth sustainability.",
+   "url": "https://finnhub.io/api/news?id=31e77e5d114b4104dd632112c69b66ea171926c51c3c5224ae365f3be6fa9101",
+   "source": "ChartMill",
+   "published": "2026-12-26T13:40:47+00:00",
+   "tickers": [
+    "ZTS"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
   {
    "id": "9e12edc5ee11",
    "headline": "Veeva Systems (NYSE:VEEV) Pairs Strong Growth With a Quality Technical Setup",
@@ -26082,122 +26097,6 @@
    "tag": "FDA",
    "sectors": [
     "biotech"
-   ]
-  },
-  {
-   "id": "de9901eb966b",
-   "headline": "UnitedHealth lifts 2026 profit forecast, sets cautious revenue target",
-   "summary": "UnitedHealth Group Inc (NYSE:UNH, XETRA:UNH), the largest U.S. health insurer, raised its 2026 profit and revenue forecasts but set a cautious 2027 revenue target below Wall Street expectations. The insurer now expects 2026 earnings of\u2026",
-   "url": "https://finnhub.io/api/news?id=6b33033fce828409aebed68c1bf9da4ed223c4d5ce23dcf00374152f087b55c6",
-   "source": "Yahoo",
-   "published": "2026-12-16T14:43:00+00:00",
-   "tickers": [
-    "UNH"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "a293b3464352",
-   "headline": "STAT+: Medicare\u2019s obesity drug pilot is taking off, but unequally",
-   "summary": "From July until the end of November, 1.1 million seniors filled 3.6 million prescriptions for GLP-1 weight loss drugs, according to the new data.",
-   "url": "https://www.statnews.com/2026/12/16/biotech-news-medicare-obesity-drug-program-takes-off-but-unequally/?utm_campaign=rss",
-   "source": "STAT",
-   "published": "2026-12-16T14:40:48+00:00",
-   "tickers": [],
-   "tag": "GLP-1",
-   "sectors": []
-  },
-  {
-   "id": "1efedb522837",
-   "headline": "STAT+: Pharmalittle: We\u2019re reading about a GSK data licensing deal, the FDA user fee system, and more",
-   "summary": "Incoming Senate health committee chair Bernie Sanders plans to push for structural changes to the user fee system that helps fund the FDA",
-   "url": "https://www.statnews.com/pharmalot/2026/12/16/gsk-data-licensing-deal-fda-user-fee-system/?utm_campaign=rss",
-   "source": "STAT",
-   "published": "2026-12-16T14:35:56+00:00",
-   "tickers": [
-    "GSK"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "51f8157d5ac0",
-   "headline": "CMS extends HealthCare.gov sign-up deadline amid enrollment friction",
-   "summary": "Stricter ID checks enacted by the Trump administration are jamming the ACA sign-up process, raising concerns that eligible people won\u2019t be able to enroll for 2027. The CMS said it pushed back the deadline in response.",
-   "url": "https://www.healthcaredive.com/news/cms-extends-healthcaregov-sign-up-deadline-amid-enrollment-friction/886012/",
-   "source": "Healthcare Dive",
-   "published": "2026-12-16T14:33:07+00:00",
-   "tickers": [],
-   "tag": "Policy",
-   "sectors": []
-  },
-  {
-   "id": "21ecd1f08d15",
-   "headline": "Revision Bioimplants Market Forecast to Grow from $3.33 Billion (2026) to $4.76 Billion by 2030, Profiling Stryker, Zimmer Biomet, Smith & Nephew & 20 Other Key Players",
-   "summary": "Rising implant failures and joint replacement volumes are driving demand for durable, patient-specific and 3D-printed revision implants, with North America dominant and Asia-Pacific the fastest-growing.Dublin, Dec. 16, 2026 (GLOBE\u2026",
-   "url": "https://finnhub.io/api/news?id=883af11a96de071f251b2ee2c1c64bdebada2d6bab9e9965e666b5c4b92e5d36",
-   "source": "Yahoo",
-   "published": "2026-12-16T14:33:00+00:00",
-   "tickers": [
-    "SYK",
-    "ZBH"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "79cefafd6493",
-   "headline": "Alkermes Soars 14% on Positive Sleep Disorder Trial Results: \u201cAn Exciting Development\u201d",
-   "summary": "Key TakeawaysAlkermes shares jumped 14% after its orexin drug alixorexton met its main goals in a Phase 2 study in idiopathic hypersomnia. The 24 mg split dose did best, and two of the three once-daily doses missed significance, so the\u2026",
-   "url": "https://finnhub.io/api/news?id=02e8af8cc792b2db563efe9f74487afadbdd973882ebc8b042392990517106ab",
-   "source": "Yahoo",
-   "published": "2026-12-16T14:32:16+00:00",
-   "tickers": [
-    "JAZZ",
-    "TAK"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "c465408c1d91",
-   "headline": "Robotic Visualization Systems Market Forecast to Grow from $2.31 Billion (2026) to $3.44 Billion by 2030, Profiling Intuitive Surgical, Medtronic, Stryker & 17 Other Key Players",
-   "summary": "Demand for minimally invasive surgery is driving adoption of 4K 3D and fluorescence-guided robotic imaging, with North America the largest region and Asia-Pacific the fastest-growing.Dublin, Dec. 16, 2026 (GLOBE NEWSWIRE) -- \"Robotic\u2026",
-   "url": "https://finnhub.io/api/news?id=ea8c2c3d54263cdff75dd02e21909ad8ec0256e68aa1119b0f868d13f2a6bc28",
-   "source": "Yahoo",
-   "published": "2026-12-16T14:32:00+00:00",
-   "tickers": [
-    "ISRG",
-    "MDT",
-    "SYK"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "0e3b608947cb",
-   "headline": "The Soda, the Toothpaste and the Nicotine Pouch: $90,000 Across These 3 European Consumer Giants Pays More Than $2,800 a Year",
-   "summary": "One European tobacco giant carries most of the income in this trio, yet its cash flow dropped sharply last year while fewer people smoke every year. Is that payout safe enough for a retirement plan built on dividends alone?",
-   "url": "https://finnhub.io/api/news?id=ae225d597ecdf4903f006d872fc4ad73f76d8b3735013eb31da72135eec9708a",
-   "source": "Yahoo",
-   "published": "2026-12-16T14:31:54+00:00",
-   "tickers": [
-    "GSK"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
