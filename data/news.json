@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-26T02:01:56.182933+00:00",
+ "updated": "2026-12-26T02:16:56.808467+00:00",
  "quotes": {
   "ABBV": {
    "price": 292.62,
@@ -13,6 +13,10 @@
   "AMGN": {
    "price": 476.44,
    "change_pct": 0.54
+  },
+  "AZN": {
+   "price": 178.47,
+   "change_pct": 1.02
   },
   "BDX": {
    "price": 212.41,
@@ -110,10 +114,6 @@
    "price": 143.9,
    "change_pct": 1.45
   },
-  "REGN": {
-   "price": 1049.51,
-   "change_pct": 0.59
-  },
   "SYK": {
    "price": 298.98,
    "change_pct": 1.2
@@ -121,10 +121,6 @@
   "TEM": {
    "price": 66.57,
    "change_pct": -0.91
-  },
-  "TMO": {
-   "price": 728.27,
-   "change_pct": 1.18
   },
   "VEEV": {
    "price": 274.38,
@@ -1034,6 +1030,21 @@
     "GSK"
    ],
    "tag": "Analyst",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "5bdc640b1acc",
+   "headline": "AstraZeneca\u2019s (AZN) Broad Base and R&D Pipeline Anchor Growth Outlook",
+   "summary": "Parnassus Investments, an investment management firm, released its third-quarter 2026 investor letter for the \u201cParnassus Core Equity Fund.\u201d A copy of the letter can be downloaded here. During the quarter, the S&P 500 advanced modestly\u2026",
+   "url": "https://finnhub.io/api/news?id=4de71da2f893391695fa6e827c3acaa28efa6198cb31631a6b5fe4abcb579a43",
+   "source": "Yahoo",
+   "published": "2026-12-25T14:20:24+00:00",
+   "tickers": [
+    "AZN"
+   ],
+   "tag": "News",
    "sectors": [
     "pharma"
    ]
@@ -27841,37 +27852,6 @@
     "NBIX"
    ],
    "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "460f35c0143a",
-   "headline": "How New COO Appointment Will Impact ESAB (ESAB) Investors",
-   "summary": "ESAB Corporation recently appointed Ranjana Bhagwakar as Executive Vice President and Chief Operating Officer, with responsibility for regional Fabrication Technology leaders, Global Product, EBXai, and enterprise manufacturing and\u2026",
-   "url": "https://finnhub.io/api/news?id=5debd7778048ed2c0b52a4334fa69987c7850c1d0f595e6ec6e69824ccd27b29",
-   "source": "Yahoo",
-   "published": "2026-12-16T02:08:30+00:00",
-   "tickers": [
-    "DHR",
-    "GEHC"
-   ],
-   "tag": "News",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "32e80774e51b",
-   "headline": "Incyte (INCY) Stock Gets Fair Value Bump After Pipeline Progress And Analyst Target Changes",
-   "summary": "Analyst work on Incyte now points to a slightly higher fair value estimate, with the modeled price target moving from US$131.08 to US$134.88. That shift lines up with a research backdrop where some firms have pushed targets into the\u2026",
-   "url": "https://finnhub.io/api/news?id=d7efa25e6003e43b80ea5f47f7c25eaeb8c7e4a5b1481a68dede4342e9b44f04",
-   "source": "Yahoo",
-   "published": "2026-12-16T02:06:57+00:00",
-   "tickers": [
-    "INCY"
-   ],
-   "tag": "Analyst",
    "sectors": [
     "biotech"
    ]
