@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-26T01:01:56.938187+00:00",
+ "updated": "2026-12-26T01:16:42.350456+00:00",
  "quotes": {
   "ABBV": {
    "price": 292.62,
@@ -62,10 +62,6 @@
    "price": 103.31,
    "change_pct": 1.2
   },
-  "HUM": {
-   "price": 435.11,
-   "change_pct": 0.08
-  },
   "IDXX": {
    "price": 732.14,
    "change_pct": 1.06
@@ -101,6 +97,10 @@
   "NTRA": {
    "price": 313.89,
    "change_pct": 0.13
+  },
+  "NVO": {
+   "price": 39.61,
+   "change_pct": 0.84
   },
   "PFE": {
    "price": 26.71,
@@ -757,7 +757,8 @@
    "source": "Yahoo",
    "published": "2026-12-25T23:05:01+00:00",
    "tickers": [
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "GLP-1",
    "sectors": [
@@ -27929,81 +27930,6 @@
    "tag": "News",
    "sectors": [
     "payers"
-   ]
-  },
-  {
-   "id": "fa61c1dd306e",
-   "headline": "How Investors May Respond To SI-BONE (SIBN) Adding Ray Baker To Its Board",
-   "summary": "SI-BONE recently appointed Ray Baker, M.D., a spine and pain medicine leader with executive roles at Boston Scientific and Relievant Medsystems, to its board and compensation committee, effective 3 December 2026. Dr. Baker\u2019s mix of\u2026",
-   "url": "https://finnhub.io/api/news?id=2c6c2c998ebafe73759c4b796e64fc41261715f49ea241f2734635128e07f87c",
-   "source": "Yahoo",
-   "published": "2026-12-16T01:16:04+00:00",
-   "tickers": [
-    "BSX"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "d2880d42e4b5",
-   "headline": "Zimmer Biomet (ZBH) Stock Looks Undervalued As Its 16% Gain Continues",
-   "summary": "Zimmer Biomet Holdings has delivered a 16.4% gain over the past year, even though its longer term track record over three and five years has been weaker. That gap between the recent share price climb and the more mixed history puts the\u2026",
-   "url": "https://finnhub.io/api/news?id=0997b8ef32390e7e55ea243c8476f4976eb23a142d147ed2171b7769e5b9ee07",
-   "source": "Yahoo",
-   "published": "2026-12-16T01:12:20+00:00",
-   "tickers": [
-    "ZBH"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "5c41f01244d6",
-   "headline": "Neurocrine Biosciences Maps 2027 Trial Readouts, Addresses VYKAT XR Safety Concerns",
-   "summary": "Neurocrine Biosciences (NASDAQ:NBIX) outlined plans for a series of clinical trial readouts in 2027 and presented early-stage research in immunology and neurological diseases at its 2026 R&D Day, while addressing safety concerns\u2026",
-   "url": "https://finnhub.io/api/news?id=5807eae06a4a82d09b2721ecd85e99ad8c27dfe059497d8526af91b989b9de7d",
-   "source": "Yahoo",
-   "published": "2026-12-16T01:12:19+00:00",
-   "tickers": [
-    "NBIX"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "8c34f246fb20",
-   "headline": "Incyte (INCY) Could Be 13% Undervalued As INCA033989 Data Lifts Pipeline Hopes",
-   "summary": "Incyte stock reacts to new INCA033989 data Incyte (INCY) is back in focus after fresh Phase 1 results for its antibody INCA033989 in myelofibrosis and related CALR driven diseases, supported by Breakthrough Therapy designation and plans\u2026",
-   "url": "https://finnhub.io/api/news?id=a0b142ac35e169786dc88413327c882f2403df315a5c489f612f1026e7640ec9",
-   "source": "Yahoo",
-   "published": "2026-12-16T01:11:15+00:00",
-   "tickers": [
-    "INCY"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "1c556f113c74",
-   "headline": "Why Recursion Pharmaceuticals Fell Even As Sales Rose",
-   "summary": "Recursion Pharmaceuticals has packed 2026 with headlines, from fresh REC-4881 data to new financing and deeper FDA engagement, yet the experience for long-term holders tells a different story. For Recursion Pharmaceuticals shareholders,\u2026",
-   "url": "https://finnhub.io/api/news?id=f4a5fa678aaec0dfa98e38afa874693a35ee753a14d0cac4a256c06d13ae6842",
-   "source": "Yahoo",
-   "published": "2026-12-16T01:10:18+00:00",
-   "tickers": [
-    "RXRX"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "healthai"
    ]
   }
  ]
