@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-26T13:46:39.751484+00:00",
+ "updated": "2026-12-26T14:01:44.966501+00:00",
  "quotes": {
   "ABBV": {
    "price": 292.62,
@@ -57,6 +57,10 @@
   "JNJ": {
    "price": 257.76,
    "change_pct": 0.62
+  },
+  "LEGN": {
+   "price": 16.88,
+   "change_pct": -0.12
   },
   "LLY": {
    "price": 1349.81,
@@ -713,6 +717,21 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "a20a65263813",
+   "headline": "A $1.5 Billion Hedge Fund\u2019s Stock Portfolio Is 51% in 3 Stocks. Alibaba Is Down 21% Since Sept. 30",
+   "summary": "Key TakeawaysA $1. 5 billion hedge fund had 51% of its US stock portfolio in PDD Holdings, Alibaba and Legend Biotech at Sept.",
+   "url": "https://finnhub.io/api/news?id=842c27937b65d69e214fc38aae10e05a080b3911a2703441ddae85a60622eee6",
+   "source": "Yahoo",
+   "published": "2026-12-26T12:22:08+00:00",
+   "tickers": [
+    "LEGN"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
   {
    "id": "ed4ed6111bed",
    "headline": "Wall Street's 2027 Wish List: 3 Healthcare Stocks Worth Unwrapping Now",
@@ -26248,140 +26267,6 @@
    "tag": "Health AI",
    "sectors": [
     "tools"
-   ]
-  },
-  {
-   "id": "610e5c343e40",
-   "headline": "Telepsychiatry Software Market Forecast to Grow from $2.14 Billion (2026) to $3.38 Billion by 2030, Profiling Teladoc Health, Talkspace, Iris Telehealth & 17 Other Key Players",
-   "summary": "Rising mental health needs and clinician shortages are driving adoption of virtual psychiatry platforms with AI analytics, with North America the largest region and Asia-Pacific the fastest-growing.Dublin, Dec. 16, 2026 (GLOBE NEWSWIRE)\u2026",
-   "url": "https://finnhub.io/api/news?id=98fd22001a46e82336dcfc88972c1c68641801dbd415a0e69fe4a801fd9a84f5",
-   "source": "Yahoo",
-   "published": "2026-12-16T14:01:00+00:00",
-   "tickers": [
-    "TDOC"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "healthit"
-   ]
-  },
-  {
-   "id": "0c2b802bd353",
-   "headline": "STAT+: Democrats press legislation to bolster domestic pharmaceutical production",
-   "summary": "Three Democratic lawmakers reintroduced two bills that would bolster U.S. domestic pharmaceuticals manufacturing and, they say, lower drug prices.",
-   "url": "https://www.statnews.com/pharmalot/2026/12/16/democrats-press-legislation-bolster-domestic-pharma-production/?utm_campaign=rss",
-   "source": "STAT",
-   "published": "2026-12-16T14:00:00+00:00",
-   "tickers": [],
-   "tag": "Policy",
-   "sectors": []
-  },
-  {
-   "id": "b3df754dcd1a",
-   "headline": "10x Genomics Announces Collaboration to Advance Research in Diagnostic Applications of Single Cell and Spatial Technologies Across Pancreatic, Kidney and Prostate Cancers",
-   "summary": "Collaboration with Moores Cancer Center at UC San Diego aims to identify biomarkers of treatment response and resistance that could enable more precise therapy selection PLEASANTON, Calif., Dec. 16, 2026 /PRNewswire/ -- 10x Genomics, Inc.\u2026",
-   "url": "https://www.prnewswire.com/news-releases/10x-genomics-announces-collaboration-to-advance-research-in-diagnostic-applications-of-single-cell-and-spatial-technologies-across-pancreatic-kidney-and-prostate-cancers-302968560.html",
-   "source": "PR Newswire",
-   "published": "2026-12-16T14:00:00+00:00",
-   "tickers": [
-    "TXG"
-   ],
-   "tag": "News",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "064892f9e434",
-   "headline": "10x Genomics Announces Collaboration to Advance Research in Diagnostic Applications of Single Cell and Spatial Technologies Across Pancreatic, Kidney and Prostate Cancers",
-   "summary": "10x Genomics, Inc. (Nasdaq: TXG), the life science technology leader focused on accelerating science and advancing human health, today announced a multi-year research collaboration with Moores Cancer Center at UC San Diego, San Diego's\u2026",
-   "url": "https://finnhub.io/api/news?id=1d6406de2fd97daee8b99fe2456f67e19042db63fbee96167f45ecf77a3ac0b2",
-   "source": "Yahoo",
-   "published": "2026-12-16T14:00:00+00:00",
-   "tickers": [
-    "TXG"
-   ],
-   "tag": "News",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "b341dc50d9c2",
-   "headline": "Wednesday\u2019s Top Analysts\u2019 Dividend Stock Calls From Wall Street: Pfizer, General Motors, General Dynamics and More",
-   "summary": "Three firms slashed targets on a 6.5% yielder while HSBC and Morgan Stanley split on two blue-chip names. Income investors face a harder question than which stock wins: does a safe payout mean a safe share price?",
-   "url": "https://finnhub.io/api/news?id=2e5dec1983b66863b62eb3b727ced16511a1be45e2d32d83306c09ec6d44aecb",
-   "source": "Yahoo",
-   "published": "2026-12-16T13:57:50+00:00",
-   "tickers": [
-    "PFE"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "83faa0da32b2",
-   "headline": "European Commission approves Lilly's Foundayo (orforglipron), a once-daily GLP-1 pill for weight management and type 2 diabetes in adults",
-   "summary": "Adults taking Foundayo lost an average of 12.4 kg (27.3 lbs) on the highest dose among those who stayed on treatment, and 11.3 kg (24.9 lbs) regardless of trial completion in the ATTAIN-1 clinical trial at 72 weeks1-3 In the ACHIEVE\u2026",
-   "url": "https://www.prnewswire.com/news-releases/european-commission-approves-lillys-foundayo-orforglipron-a-once-daily-glp-1-pill-for-weight-management-and-type-2-diabetes-in-adults-302969356.html",
-   "source": "PR Newswire",
-   "published": "2026-12-16T13:55:00+00:00",
-   "tickers": [
-    "LLY"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "847c40a5a697",
-   "headline": "European Commission approves Lilly's Foundayo (orforglipron), a once-daily GLP-1 pill for weight management and type 2 diabetes in adults",
-   "summary": "Eli Lilly and Company (NYSE: LLY), today announced that the European Commission (EC) has granted marketing authorization for Foundayo (orforglipron), a once-daily pill, without fasting restrictions, for weight management and for the\u2026",
-   "url": "https://finnhub.io/api/news?id=4aaa84f7afbffd2e0edd0a60ba19d2bbf18fbcd08b618d3d32b4cc36f48d0b7a",
-   "source": "Yahoo",
-   "published": "2026-12-16T13:55:00+00:00",
-   "tickers": [
-    "LLY"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "d99469b84a90",
-   "headline": "Retirees: 4 Unstoppable Dividend King Healthcare Stocks That Have Raised Payouts for 50+ Years",
-   "summary": "Patients keep filling prescriptions and hospitals keep ordering syringes, recession or not. Four healthcare giants turned that steady demand into decades of bigger paychecks for shareholders, but each hides a risk retirees should weigh\u2026",
-   "url": "https://finnhub.io/api/news?id=6fbc1202b64cd16a741b3e5d2132e07cd5641deedccdd9438082bc2f919a2133",
-   "source": "Yahoo",
-   "published": "2026-12-16T13:52:40+00:00",
-   "tickers": [
-    "ABBV",
-    "ABT",
-    "BDX",
-    "JNJ"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "11f7d02d7816",
-   "headline": "Krystal Biotech Reports Improvements in Hailey-Hailey Disease Lesions in Early-Stage KB111 Study",
-   "summary": "Krystal Biotech, Inc. (NASDAQ:KRYS) has announced positive results from HALITE-1, an early-stage clinical study evaluating KB111, an investigational topical genetic medicine for the treatment of Hailey-Hailey disease (HHD).",
-   "url": "https://finnhub.io/api/news?id=2c0f05f3e86474209315722b59fa039753effd69de7fdce42278926dcf067fb3",
-   "source": "Yahoo",
-   "published": "2026-12-16T13:51:06+00:00",
-   "tickers": [
-    "KRYS"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
    ]
   }
  ]
