@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-27T14:16:42.458359+00:00",
+ "updated": "2026-12-27T14:31:31.133187+00:00",
  "quotes": {
   "ABBV": {
    "price": 292.62,
@@ -13,6 +13,10 @@
   "ARWR": {
    "price": 44.27,
    "change_pct": 0.64
+  },
+  "BMY": {
+   "price": 56.53,
+   "change_pct": 0.77
   },
   "DOCS": {
    "price": 30.6,
@@ -680,6 +684,21 @@
     "ABBV"
    ],
    "tag": "Legal",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "5fd73fa14d7e",
+   "headline": "Merck Just Raised Its Dividend but the Drug Behind Nearly Half Its Revenue Faces a 2028 Patent Cliff",
+   "summary": "Merck keeps handing shareholders bigger checks while its biggest moneymaker counts down to generic competition. Can the cash machine fund payouts through the squeeze, or will the pipeline need to rescue income investors first?",
+   "url": "https://finnhub.io/api/news?id=a41792f74c0588d47ecc3a176bfd01d87c757c4a3c1ae197462152fda4710ee4",
+   "source": "Yahoo",
+   "published": "2026-12-27T13:07:08+00:00",
+   "tickers": [
+    "BMY"
+   ],
+   "tag": "Earnings",
    "sectors": [
     "pharma"
    ]
@@ -21916,53 +21935,6 @@
     "JNJ"
    ],
    "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "c12b223da24b",
-   "headline": "Fidelis Care Joins Pro Football Hall of Famers to Inspire Bronx Students with Messages of Resilience and Hope",
-   "summary": "Fidelis Care, a company of Centene Corporation (NYSE: CNC), in partnership with the Pro Football Hall of Fame and the New York Urban League, today hosted a Strong Youth Strong Communities (SYSC) Summit for more than 500 students at Bronx\u2026",
-   "url": "https://finnhub.io/api/news?id=55c01ba348f683361f729bacb1bfccf310f67d4acd19985911cc2d567b0b876e",
-   "source": "Yahoo",
-   "published": "2026-12-17T14:30:00+00:00",
-   "tickers": [
-    "CNC"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "152dfca1eb97",
-   "headline": "BMO Capital's Evan Seigerman: Moderna's cancer vaccine data fuels 2027 pharma picks",
-   "summary": "Evan Seigerman, BMO Capital Markets head of healthcare research, joins 'Power Lunch' to discuss the big wins in health care.",
-   "url": "https://finnhub.io/api/news?id=1267c8fd37e42c07a4efabbfb2bd4b32ec68d8fb82374fa6d9eacecbb3d81f7e",
-   "source": "CNBC",
-   "published": "2026-12-17T14:25:59+00:00",
-   "tickers": [
-    "MRK",
-    "MRNA"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "5e7ce56ba09b",
-   "headline": "UBS desk expects Moderna squeeze to fade on unclear interim data",
-   "summary": "Investing.com -- Moderna shares remained up around 22% on Thursday, but UBS desk commentary warned that the sharp rally following its latest cancer vaccine update could fade once the market opened, as investors take a closer look at what\u2026",
-   "url": "https://finnhub.io/api/news?id=168c070688668f4fa369ea2b6723018c0f3f48bf3f52c4fa624112be53efb6b2",
-   "source": "Yahoo",
-   "published": "2026-12-17T14:20:15+00:00",
-   "tickers": [
-    "MRK",
-    "MRNA"
-   ],
-   "tag": "Clinical",
    "sectors": [
     "pharma"
    ]
