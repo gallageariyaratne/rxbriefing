@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-27T10:31:27.941750+00:00",
+ "updated": "2026-12-27T10:46:24.608728+00:00",
  "quotes": {
   "ABBV": {
    "price": 292.62,
@@ -13,6 +13,10 @@
   "ARWR": {
    "price": 44.27,
    "change_pct": 0.64
+  },
+  "DOCS": {
+   "price": 30.6,
+   "change_pct": 0
   },
   "ISRG": {
    "price": 438.28,
@@ -670,6 +674,21 @@
  },
  "stories": [
   {
+   "id": "1467b357a1bd",
+   "headline": "LUNAR NEW YEAR: STEP INTO THE YEAR OF THE GOAT WITH DR. MARTENS",
+   "summary": "Lunar New Year is here, and Dr. Martens is celebrating the Year of the Goat with its 2027 Lunar New Year collection: DM's Icons transformed in leather embossed with a goat-horn texture and finished with fire-red details. Cut from polished\u2026",
+   "url": "https://finnhub.io/api/news?id=e5ef64a77faac27607cd51711a4b6155e14aa87ba478e146c8842de22c0fa539",
+   "source": "Yahoo",
+   "published": "2026-12-27T10:00:00+00:00",
+   "tickers": [
+    "DOCS"
+   ],
+   "tag": "News",
+   "sectors": [
+    "healthit"
+   ]
+  },
+  {
    "id": "8d930c56c5a2",
    "headline": "UBS names top small- and mid-cap biotech picks for 2027",
    "summary": "Investing.com-- UBS has named 13 small- and mid-cap biotechnology and pharmaceutical stocks as its top picks for 2027, citing upcoming clinical trial results, regulatory decisions and opportunities to expand commercial drug portfolios.",
@@ -1007,6 +1026,21 @@
    "tag": "FDA",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "772ee9e289a9",
+   "headline": "A $9.4 Billion Fund Bought These 3 Stocks Last Quarter",
+   "summary": "Key TakeawaysA $9. 4 billion fund opened new positions in Synopsys and Intuitive Surgical in the third quarter and nearly tripled its stake in Stryker.",
+   "url": "https://finnhub.io/api/news?id=b56f92d0f36440268c451d3dbb6505383dee1cee2a01646f483178a0fb0f8880",
+   "source": "Yahoo",
+   "published": "2026-12-26T05:39:53+00:00",
+   "tickers": [
+    "ISRG"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
    ]
   },
   {
@@ -23302,36 +23336,6 @@
    "tag": "Health AI",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "0876beaf733e",
-   "headline": "Ascendis Pharma (NASDAQ:ASND) Offers Strong Growth and a High-Quality Technical Setup",
-   "summary": "Ascendis Pharma (ASND) shows strong growth and technical strength with a constructive pullback setup, though valuation and market risks warrant caution.",
-   "url": "https://finnhub.io/api/news?id=27b1f6c29702b88db3b1c054d87e7298bec48c54ad8c6ac4fefc5fa6b69d1f9a",
-   "source": "ChartMill",
-   "published": "2026-12-17T10:40:52+00:00",
-   "tickers": [
-    "ASND"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "b42df3db58bd",
-   "headline": "How Is Align Technology Stock Performance Compared to Other Health Care Equipment Stocks",
-   "summary": "While Align Technology has surpassed its industry peers recently, analysts remain moderately optimistic about the stock\u2019s prospects.",
-   "url": "https://finnhub.io/api/news?id=e8950a181a4272b0a353a769efe2b6f7096ce404c11871bd1a8ce740189c09b1",
-   "source": "Yahoo",
-   "published": "2026-12-17T10:33:51+00:00",
-   "tickers": [
-    "ALGN"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "medtech"
    ]
   }
  ]
