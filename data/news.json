@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-27T10:16:23.650375+00:00",
+ "updated": "2026-12-27T10:31:27.941750+00:00",
  "quotes": {
   "ABBV": {
    "price": 292.62,
@@ -9,6 +9,10 @@
   "ABT": {
    "price": 108.03,
    "change_pct": 1.18
+  },
+  "ARWR": {
+   "price": 44.27,
+   "change_pct": 0.64
   },
   "ISRG": {
    "price": 438.28,
@@ -45,14 +49,6 @@
   "VEEV": {
    "price": 274.38,
    "change_pct": 0.78
-  },
-  "VKTX": {
-   "price": 28.77,
-   "change_pct": 2.28
-  },
-  "VRTX": {
-   "price": 525.41,
-   "change_pct": 0.59
   },
   "ZTS": {
    "price": 84.35,
@@ -673,6 +669,21 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "8d930c56c5a2",
+   "headline": "UBS names top small- and mid-cap biotech picks for 2027",
+   "summary": "Investing.com-- UBS has named 13 small- and mid-cap biotechnology and pharmaceutical stocks as its top picks for 2027, citing upcoming clinical trial results, regulatory decisions and opportunities to expand commercial drug portfolios.",
+   "url": "https://finnhub.io/api/news?id=531eef07c573aa66800e8d7bcb03fe8153c2f3222971e4cfb59526a4f6b5b94b",
+   "source": "Yahoo",
+   "published": "2026-12-27T08:34:11+00:00",
+   "tickers": [
+    "ARWR"
+   ],
+   "tag": "Clinical",
+   "sectors": [
+    "biotech"
+   ]
+  },
   {
    "id": "ad41a1e5b5bc",
    "headline": "2 Beaten-Down Healthcare Stocks to Buy for 2027 and Beyond",
@@ -23321,36 +23332,6 @@
    "tag": "Analyst",
    "sectors": [
     "medtech"
-   ]
-  },
-  {
-   "id": "cdab6f37e2f0",
-   "headline": "Sarepta Therapeutics, Inc. (SRPT) Discusses Multiple Ascending Dose Data for SRP-1001 in FSHD and DM1 Transcript",
-   "summary": "Sarepta Therapeutics, Inc. (SRPT) Discusses Multiple Ascending Dose Data for SRP-1001 in FSHD and DM1 December 14, 2026 8:30 AM ESTCompany...",
-   "url": "https://finnhub.io/api/news?id=941b92c0634682a5d6745d59cd47717b288487bd73527576295079f1f4abaf14",
-   "source": "SeekingAlpha",
-   "published": "2026-12-17T10:30:00+00:00",
-   "tickers": [
-    "SRPT"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "4104aa18e772",
-   "headline": "Market Open: December 17, 2026",
-   "summary": "CNBC brings you fast, accurate, and actionable business news and market updates.",
-   "url": "https://finnhub.io/api/news?id=2b58f669ffde8f48fd1fc4e3f696df6206de9130d7674c9300697f12009c7cb5",
-   "source": "CNBC",
-   "published": "2026-12-17T10:26:23+00:00",
-   "tickers": [
-    "MRNA"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
