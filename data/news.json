@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-27T01:46:39.022850+00:00",
+ "updated": "2026-12-27T02:01:56.374599+00:00",
  "quotes": {
   "ABBV": {
    "price": 292.62,
@@ -45,6 +45,10 @@
   "MRNA": {
    "price": 250.86,
    "change_pct": -0.5
+  },
+  "NTRA": {
+   "price": 313.89,
+   "change_pct": 0.13
   },
   "PFE": {
    "price": 26.71,
@@ -755,6 +759,21 @@
    "tag": "Earnings",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "e1fbdfb2f9b9",
+   "headline": "Billionaire Stanley Druckenmiller Says He\u2019s Just Trying \u201cto Not Lose Money.\u201d Yet 29% of His Portfolio Sits in 1 Growth Stock.",
+   "summary": "Druckenmiller remains bullish on Natera, a medical diagnostics company.",
+   "url": "https://finnhub.io/api/news?id=5d15558794148c5d6d075d7dd43beaec03bc911c7e001c32c6cdc31bf991ed3e",
+   "source": "Yahoo",
+   "published": "2026-12-26T15:35:02+00:00",
+   "tickers": [
+    "NTRA"
+   ],
+   "tag": "News",
+   "sectors": [
+    "tools"
    ]
   },
   {
@@ -23967,26 +23986,6 @@
    "tag": "News",
    "sectors": [
     "healthai"
-   ]
-  },
-  {
-   "id": "ff4920767c4d",
-   "headline": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
-   "summary": "AI stocks fueled a market bounce with Micron earnings and Commerce Secretary Lutnick's testimony ahead. F5 Networks, 10X Genomics led new buys.",
-   "url": "https://finnhub.io/api/news?id=f0b663bbfbd68fb6479356b8b23cf0f435b5903b1ef60517c6ccd9b3f9298697",
-   "source": "Yahoo",
-   "published": "2026-12-17T01:55:04+00:00",
-   "tickers": [
-    "A",
-    "EXEL",
-    "GH",
-    "MRK",
-    "MRNA",
-    "TXG"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "tools"
    ]
   }
  ]
