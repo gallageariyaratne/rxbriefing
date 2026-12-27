@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Archive — RxBriefing</title>
+<meta name="description" content="Every RxBriefing healthcare stock news story, archived by month and searchable. Pharma, biotech, medtech, payers, health IT and AI.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23141414'/><text x='16' y='23' font-size='18' text-anchor='middle' fill='white' font-family='Georgia,serif' font-weight='700'>Rx</text></svg>">
+<style>
+  :root { --paper:#FAF9F6; --paper2:#F1EFE9; --ink:#141414; --ink2:#3A3A38; --mute:#6B6B66; --rule:#D9D6CF; --rule2:#EAE7E0;
+    --red:#B42318; --green:#137A3A; box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px); }
+  :root[data-theme="dark"] { --paper:#121212; --paper2:#1B1B1B; --ink:#EDEBE6; --ink2:#CFCCC4; --mute:#9A978F; --rule:#2E2E2C; --rule2:#232321; --red:#E5604F; --green:#4CC77A; }
+  html { scroll-padding-top:env(safe-area-inset-top,0px); }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font-family:Arial,Helvetica,sans-serif; font-size:15px; line-height:1.45; -webkit-font-smoothing:antialiased; }
+  a { color:inherit; text-decoration:none; } a:hover { text-decoration:underline; text-underline-offset:2px; }
+  button { font:inherit; }
+  .wrap { max-width:1180px; margin:0 auto; padding:0 18px; }
+  .dateline { display:flex; justify-content:space-between; align-items:center; font-size:12px; color:var(--mute); padding:8px 0; border-bottom:1px solid var(--rule); }
+  .dateline button { background:none; border:0; padding:0; color:var(--mute); cursor:pointer; text-decoration:underline; text-underline-offset:2px; }
+  .mast { display:flex; align-items:flex-end; justify-content:space-between; gap:20px; padding:16px 0 12px; }
+  .logo { display:flex; align-items:center; gap:12px; }
+  .logo .mark { width:44px; height:44px; background:var(--ink); color:var(--paper); display:grid; place-items:center; font-weight:700; font-size:22px; letter-spacing:-.03em; }
+  .logo .name { font-weight:700; font-size:34px; letter-spacing:-.02em; line-height:1; }
+  .logo .sub { font-size:12px; color:var(--mute); margin-top:4px; }
+  nav.sections { border-top:2px solid var(--ink); border-bottom:1px solid var(--rule); }
+  nav.sections ul { list-style:none; margin:0; padding:0; display:flex; gap:22px; overflow-x:auto; scrollbar-width:none; font-size:13px; font-weight:600; letter-spacing:.02em; text-transform:uppercase; }
+  nav.sections a { display:block; padding:10px 0; white-space:nowrap; } nav.sections a.cur { box-shadow:inset 0 -3px 0 var(--red); }
+  nav.sections .rss { margin-left:auto; color:var(--mute); font-weight:500; text-transform:none; }
+  h1 { font-size:clamp(24px,3vw,32px); line-height:1.15; letter-spacing:-.01em; margin:22px 0 6px; }
+  .lede { color:var(--ink2); margin:0 0 14px; max-width:720px; }
+  .controls { display:flex; flex-wrap:wrap; gap:8px; align-items:center; padding:10px 0; border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); }
+  .controls select, .controls input { border:1px solid var(--rule); background:var(--paper); color:var(--ink); padding:7px 10px; font:inherit; font-size:13px; border-radius:0; }
+  .controls input { flex:1; min-width:200px; }
+  .count { font-size:12px; color:var(--mute); padding:12px 0 2px; }
+  article { display:grid; grid-template-columns:92px minmax(0,1fr); gap:14px; padding:12px 0; border-bottom:1px solid var(--rule2); }
+  article .t { font-size:11px; color:var(--mute); padding-top:5px; line-height:1.3; }
+  article h3 { font-weight:600; font-size:18px; line-height:1.28; margin:0 0 4px; }
+  article p { margin:0 0 6px; color:var(--ink2); font-size:14px; line-height:1.4; }
+  .meta { display:flex; flex-wrap:wrap; align-items:center; gap:4px 10px; font-size:12px; color:var(--mute); }
+  .tick { font-size:12px; font-weight:500; color:var(--ink); border:1px solid var(--rule); padding:1px 6px; background:var(--paper2); }
+  .tag { font-weight:700; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--ink2); }
+  .acts { margin-left:auto; display:flex; gap:10px; }
+  .acts button { background:none; border:0; padding:0; color:var(--mute); font-size:12px; cursor:pointer; }
+  .acts button:hover { color:var(--ink); text-decoration:underline; }
+  .acts button[data-saved="true"] { color:var(--red); font-weight:600; }
+  @media (max-width:520px) { article { grid-template-columns:1fr; gap:2px; } }
+  .pager { display:flex; gap:14px; padding:18px 0; font-size:13px; align-items:center; flex-wrap:wrap; }
+  .pager button { background:none; border:0; padding:0; color:var(--mute); cursor:pointer; }
+  .pager button[aria-current="page"] { color:var(--ink); font-weight:700; }
+  .pager button:disabled { opacity:.35; cursor:default; }
+  .empty { padding:40px 0; color:var(--mute); }
+  footer { border-top:1px solid var(--rule); padding:16px 0 30px; color:var(--mute); font-size:12px; line-height:1.6; margin-top:20px; }
+  footer a { text-decoration:underline; }
+  .toast { position:fixed; left:50%; bottom:calc(24px + env(safe-area-inset-bottom,0px)); transform:translateX(-50%); background:var(--ink); color:var(--paper); padding:8px 14px; font-size:13px; opacity:0; transition:opacity .2s; pointer-events:none; }
+  .toast.show { opacity:1; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="dateline"><span id="today"></span><button id="theme" type="button">Dark mode</button></div>
+  <header class="mast">
+    <a class="logo" href="/"><span class="mark">Rx</span><span><span class="name">RxBriefing</span><div class="sub">Healthcare stock news · pharma, biotech, medtech, payers, health IT &amp; AI</div></span></a>
+  </header>
+  <nav class="sections"><ul>
+    <li><a href="/">News</a></li><li><a href="/companies/">Companies</a></li><li><a href="/archive/" class="cur">Archive</a></li><li><a href="/pipeline/">Pipeline 101</a></li>
+    <li class="rss"><a href="/feed.xml">RSS</a> · <a href="/daily.xml">Daily email feed</a></li>
+  </ul></nav>
+
+  <h1>Archive</h1>
+  <p class="lede">Every story RxBriefing has run, kept by month. The homepage shows the last 10 days; nothing older is deleted, it lives here. Pick a month, or search across all of them.</p>
+
+  <div class="controls">
+    <select id="month" aria-label="Month"></select>
+    <input id="q" type="search" placeholder="Search headlines, tickers or tags" aria-label="Search the archive">
+  </div>
+  <div class="count" id="count">Loading archive…</div>
+  <div id="list"></div>
+  <div class="pager" id="pager"></div>
+</div>
+
+<footer><div class="wrap">
+  RxBriefing aggregates public headlines from company press releases, the FDA, SEC EDGAR, ClinicalTrials.gov and trade publications, and links to the original source. Prices are delayed. Nothing here is investment advice. Some links may be affiliate links.
+  <br><a href="/">News</a> · <a href="/archive/">Archive</a> · <a href="/feed.xml">RSS</a> · <a href="/companies/">Companies</a> · <a href="/pipeline/">Pipeline 101</a>
+</div></footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(async function () {
+  const PAGE = 25;
+  const $ = (s) => document.querySelector(s);
+  const esc = (s) => String(s || "").replace(/[&<>\"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  let index = null, cache = {}, stories = [], page = 1, query = "", saved = new Set();
+
+  const root = document.documentElement;
+  const applyTheme = (t) => { root.dataset.theme = t; $("#theme").textContent = t === "dark" ? "Light mode" : "Dark mode"; };
+  try { applyTheme(localStorage.getItem("rxb-theme") || "light"); } catch (e) { applyTheme("light"); }
+  $("#theme").onclick = () => { const t = root.dataset.theme === "dark" ? "light" : "dark"; applyTheme(t); try { localStorage.setItem("rxb-theme", t); } catch (e) {} };
+  try { saved = new Set(JSON.parse(localStorage.getItem("rxb-saved") || "[]")); } catch (e) {}
+  $("#today").textContent = new Date().toLocaleDateString("en-US", {weekday:"long", month:"long", day:"numeric", year:"numeric"});
+
+  const monthLabel = (m) => new Date(m + "-15T12:00:00Z").toLocaleDateString("en-US", {month:"long", year:"numeric", timeZone:"UTC"});
+  const dateLabel = (iso) => new Date(iso).toLocaleDateString([], {month:"short", day:"numeric", year:"numeric"});
+
+  async function loadMonth(m) {
+    if (!cache[m]) {
+      const r = await fetch(`/data/archive/${m}.json`);
+      cache[m] = r.ok ? (await r.json()).stories : [];
+    }
+    return cache[m];
+  }
+
+  async function loadScope() {
+    const sel = $("#month").value;
+    $("#count").textContent = "Loading…";
+    if (sel === "all") {
+      const all = await Promise.all(index.months.map(m => loadMonth(m.month)));
+      stories = all.flat().sort((a, b) => b.published.localeCompare(a.published));
+    } else {
+      stories = await loadMonth(sel);
+    }
+    page = 1;
+    render();
+  }
+
+  function render() {
+    const rows = query
+      ? stories.filter(s => (s.headline + " " + (s.summary || "") + " " + (s.tickers || []).join(" ") + " " + (s.tag || "") + " " + (s.source || "")).toLowerCase().includes(query))
+      : stories;
+    const pages = Math.max(1, Math.ceil(rows.length / PAGE));
+    page = Math.min(page, pages);
+    const slice = rows.slice((page - 1) * PAGE, page * PAGE);
+    const sel = $("#month").value;
+    $("#count").textContent = `${rows.length.toLocaleString()} ${query ? "matching " : ""}stories` +
+      (sel === "all" ? ` · all ${index.months.length} months · ${index.total.toLocaleString()} archived in total`
+                     : ` · ${monthLabel(sel)} · ${index.total.toLocaleString()} archived in total`) +
+      (pages > 1 ? ` · page ${page} of ${pages}` : "");
+    $("#list").innerHTML = slice.length ? slice.map(s => `<article data-id="${s.id}"><div class="t">${dateLabel(s.published)}</div><div>
+      <h3><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.headline)}</a></h3>${s.summary ? `<p>${esc(s.summary)}</p>` : ""}
+      <div class="meta">${(s.tickers || []).slice(0, 4).map(t => `<a class="tick" href="/company/${t}/">${esc(t)}</a>`).join("")}<span class="tag">${esc(s.tag)}</span><span>${esc(s.source)}</span>
+      <span class="acts"><button type="button" data-act="save" data-saved="${saved.has(s.id)}">${saved.has(s.id) ? "Saved" : "Save"}</button><button type="button" data-act="copy">Copy link</button></span></div>
+      </div></article>`).join("")
+      : `<div class="empty">No stories match.</div>`;
+    const pg = $("#pager"); pg.innerHTML = "";
+    if (pages > 1) {
+      const mk = (l, n, cur) => { const b = document.createElement("button"); b.type = "button"; b.textContent = l;
+        if (cur) b.setAttribute("aria-current", "page"); b.disabled = n < 1 || n > pages;
+        b.onclick = () => { page = n; render(); $("#count").scrollIntoView(); }; pg.appendChild(b); };
+      mk("‹ Newer", page - 1);
+      for (let i = 1; i <= pages; i++) if (i <= 2 || i > pages - 2 || Math.abs(i - page) <= 1) mk(String(i), i, i === page);
+      mk("Older ›", page + 1);
+    }
+  }
+
+  document.addEventListener("click", e => {
+    const b = e.target.closest("button[data-act]"); if (!b) return;
+    const id = b.closest("[data-id]").dataset.id, s = stories.find(x => x.id === id);
+    if (b.dataset.act === "save") { saved.has(id) ? saved.delete(id) : saved.add(id);
+      try { localStorage.setItem("rxb-saved", JSON.stringify([...saved])); } catch (err) {}
+      b.dataset.saved = String(saved.has(id)); b.textContent = saved.has(id) ? "Saved" : "Save"; toast(saved.has(id) ? "Saved" : "Removed"); }
+    else if (b.dataset.act === "copy" && s) navigator.clipboard?.writeText(s.url).then(() => toast("Link copied"));
+  });
+  let tt; function toast(msg) { const t = $("#toast"); t.textContent = msg; t.classList.add("show"); clearTimeout(tt); tt = setTimeout(() => t.classList.remove("show"), 1400); }
+
+  try {
+    index = await (await fetch("/data/archive/index.json")).json();
+  } catch (e) {
+    $("#count").textContent = "Archive is being built. Check back after the next update.";
+    return;
+  }
+  const sel = $("#month");
+  sel.innerHTML = `<option value="all">All months (${index.total.toLocaleString()} stories)</option>` +
+    index.months.map(m => `<option value="${m.month}">${monthLabel(m.month)} (${m.count.toLocaleString()})</option>`).join("");
+  const wanted = new URLSearchParams(location.search).get("month");
+  sel.value = index.months.some(m => m.month === wanted) ? wanted : index.months[0].month;
+  sel.addEventListener("change", loadScope);
+  $("#q").addEventListener("input", e => { query = e.target.value.trim().toLowerCase(); page = 1; render(); });
+  await loadScope();
+})();
+</script>
+</body>
+</html>

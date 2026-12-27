@@ -7,7 +7,9 @@ What this does, in order:
   3. Keeps only stories that mention one of our tickers / companies
   4. Tags each story (FDA, Clinical, M&A, Earnings, ...)
   5. Fetches today's % price change for each ticker that appears
-  6. Merges with the stories we already saved (data/news.json), keeps the last 10 days
+  6. Merges with the stories we already saved (data/news.json), keeps the last
+     10 days on the homepage, and archives every story forever by month in
+     data/archive/YYYY-MM.json (served at /archive/)
   7. Writes site/data/news.json + feed.xml + daily.xml + sitemap.xml
 
 Run it with:  python build.py
@@ -30,6 +32,8 @@ import requests
 ROOT = Path(__file__).parent
 SITE = ROOT / "site"
 DATA_FILE = ROOT / "data" / "news.json"
+ARCHIVE_DIR = ROOT / "data" / "archive"          # permanent monthly archive (committed)
+SITE_ARCHIVE_DIR = SITE / "data" / "archive"     # copy deployed to Cloudflare
 SITE_URL = os.environ.get("SITE_URL", "https://rxbriefing.com")
 SITE_NAME = "RxBriefing"
 FINNHUB_KEY = os.environ.get("FINNHUB_API_KEY", "").strip()
@@ -228,6 +232,61 @@ def fetch_quotes(symbols):
     return quotes
 
 
+# ---------------------------------------------------------------- archive
+def update_archive(stories):
+    """Archive every story forever, one JSON file per month.
+
+    The homepage keeps only KEEP_DAYS, but nothing is ever deleted here:
+    stories are merged into data/archive/YYYY-MM.json (committed back to the
+    repo by the workflow) and copied to site/data/archive/ for /archive/.
+    """
+    ARCHIVE_DIR.mkdir(parents=True, exist_ok=True)
+    SITE_ARCHIVE_DIR.mkdir(parents=True, exist_ok=True)
+
+    by_month = {}
+    for s in stories:
+        if s.get("id") and s.get("published"):
+            by_month.setdefault(s["published"][:7], {})[s["id"]] = s
+
+    months = []
+    for path in sorted(ARCHIVE_DIR.glob("????-??.json")):
+        month = path.stem
+        try:
+            existing = {s["id"]: s for s in json.loads(path.read_text()).get("stories", [])}
+        except (json.JSONDecodeError, KeyError, TypeError):
+            existing = {}
+        for sid, s in by_month.pop(month, {}).items():
+            if sid in existing:
+                old = existing[sid]
+                old["tickers"] = sorted(set(old.get("tickers", [])) | set(s.get("tickers", [])))
+                if s["published"] < old["published"]:
+                    old["published"] = s["published"]
+            else:
+                existing[sid] = s
+        rows = sorted(existing.values(), key=lambda s: s["published"], reverse=True)
+        text = json.dumps({"month": month, "stories": rows}, separators=(",", ":"))
+        path.write_text(text)
+        (SITE_ARCHIVE_DIR / path.name).write_text(text)
+        months.append({"month": month, "count": len(rows),
+                       "oldest": rows[-1]["published"] if rows else None,
+                       "newest": rows[0]["published"] if rows else None})
+
+    for month, fresh in sorted(by_month.items()):   # a month with no file yet
+        rows = sorted(fresh.values(), key=lambda s: s["published"], reverse=True)
+        text = json.dumps({"month": month, "stories": rows}, separators=(",", ":"))
+        (ARCHIVE_DIR / f"{month}.json").write_text(text)
+        (SITE_ARCHIVE_DIR / f"{month}.json").write_text(text)
+        months.append({"month": month, "count": len(rows),
+                       "oldest": rows[-1]["published"], "newest": rows[0]["published"]})
+
+    months.sort(key=lambda m: m["month"], reverse=True)
+    index = {"updated": datetime.now(timezone.utc).isoformat(),
+             "total": sum(m["count"] for m in months), "months": months}
+    (SITE_ARCHIVE_DIR / "index.json").write_text(json.dumps(index))
+    print(f"Archive: {index['total']} stories in {len(months)} months")
+    return index
+
+
 # ---------------------------------------------------------------- main
 def main():
     tickers = load_tickers()
@@ -261,6 +320,9 @@ def main():
         s["tag"] = tag(s["headline"], s["summary"])
         s["sectors"] = sorted({tickers[t]["sector"] for t in s["tickers"] if t in tickers})
         merged[s["id"]] = s
+
+    # Archive everything before the homepage window drops the older stories.
+    update_archive(list(merged.values()))
 
     cutoff = (datetime.now(timezone.utc) - timedelta(days=KEEP_DAYS)).isoformat()
     stories = sorted((s for s in merged.values() if s["published"] >= cutoff),
@@ -337,6 +399,7 @@ def write_daily_feed(stories, quotes):
 
 def write_sitemap():
     urls = [f"<url><loc>{SITE_URL}/</loc><changefreq>hourly</changefreq></url>",
+            f"<url><loc>{SITE_URL}/archive/</loc><changefreq>daily</changefreq></url>",
             f"<url><loc>{SITE_URL}/pipeline/</loc><changefreq>monthly</changefreq></url>"]
     for d in sorted((SITE / "company").glob("*/index.html")) if (SITE / "company").exists() else []:
         urls.append(f"<url><loc>{SITE_URL}/company/{d.parent.name}/</loc><changefreq>daily</changefreq></url>")
