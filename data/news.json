@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-27T16:46:22.222811+00:00",
+ "updated": "2026-12-27T17:01:31.908641+00:00",
  "quotes": {
   "ABBV": {
    "price": 292.62,
@@ -33,6 +33,10 @@
   "JNJ": {
    "price": 257.76,
    "change_pct": 0.62
+  },
+  "LLY": {
+   "price": 1349.81,
+   "change_pct": 1.55
   },
   "MRK": {
    "price": 138.86,
@@ -682,7 +686,8 @@
    "published": "2026-12-27T14:50:02+00:00",
    "tickers": [
     "ABBV",
-    "ISRG"
+    "ISRG",
+    "LLY"
    ],
    "tag": "M&A",
    "sectors": [
@@ -20846,124 +20851,6 @@
    "published": "2026-12-17T17:04:44+00:00",
    "tickers": [
     "MRNA"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "672171d121c3",
-   "headline": "Merck Canada announces completion of pCPA negotiations for WELIREG\u00ae (belzutifan) in two indications",
-   "summary": "Merck (NYSE: MRK), known as MSD outside of the United States and Canada, announced today that the pan-Canadian Pharmaceutical Alliance (pCPA) has completed negotiations and issued letters of intent for WELIREG\u00ae (belzutifan) in two\u2026",
-   "url": "https://finnhub.io/api/news?id=02524744a851ed39d805c02e5c45079f43cfdcaadb99477bfae1babbae61fbba",
-   "source": "Yahoo",
-   "published": "2026-12-17T17:00:00+00:00",
-   "tickers": [
-    "MRK"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "c0f0717d2206",
-   "headline": "Press Release: Sanofi and Cheplapharm announce the signing of their strategic partnership agreement for mature medicines",
-   "summary": "Sanofi and Cheplapharm announce the signing of their strategic partnership agreement for mature medicines Paris, December 17, 2026. Following the completion of the information and consultation process with the relevant employee\u2026",
-   "url": "https://finnhub.io/api/news?id=e5a11e367bf220da9f6d39dbcdc41303cb01e5dad24883a0cca160d90f61e304",
-   "source": "Yahoo",
-   "published": "2026-12-17T17:00:00+00:00",
-   "tickers": [
-    "SNY"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "d03e5f1e4ec9",
-   "headline": "Lilly\u2019s Foundayo secures EC approval in weight management, T2D",
-   "summary": "This regulatory blessing comes as Lilly and cardiometabolic rival Novo battle it out in the oral GLP-1RA arena.",
-   "url": "https://finnhub.io/api/news?id=636717f38722936a966025c7a54d661e1cf7b5506bb165c59aea8e6c47d95c54",
-   "source": "Yahoo",
-   "published": "2026-12-17T16:59:10+00:00",
-   "tickers": [
-    "LLY"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "ee915d80e21a",
-   "headline": "Moderna's Personalized Cancer Vaccine Showed Promise in Bladder Cancer Trial. Its Shares Are Soaring.",
-   "summary": "The experimental mRNA vaccine, used with Keytruda after surgery, helped support plans to expand clinical development. Formal statistical analysis is still pending.",
-   "url": "https://finnhub.io/api/news?id=bcf4e0559774968b155547b93ab25e42756bdf86e8b248223ae19d5910355e26",
-   "source": "Yahoo",
-   "published": "2026-12-17T16:57:54+00:00",
-   "tickers": [
-    "MRK",
-    "MRNA"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "dcf0f413ccec",
-   "headline": "STAT+: Kennedy gives health department employees extra days off for the holidays",
-   "summary": "Health secretary Robert F. Kennedy Jr. is giving HHS employees extra days off for the holidays, a major shift from how the Trump administration has previously treated federal workers.",
-   "url": "https://www.statnews.com/2026/12/17/kennedy-gives-hhs-workers-extra-days-off-holidays/?utm_campaign=rss",
-   "source": "STAT",
-   "published": "2026-12-17T16:54:29+00:00",
-   "tickers": [],
-   "tag": "Policy",
-   "sectors": []
-  },
-  {
-   "id": "d0346190b526",
-   "headline": "UnitedHealth's Earnings Growth Set to Accelerate in 2028, RBC Says",
-   "summary": "UnitedHealth Group (UNH) is expected to see stronger earnings growth in 2028, driven by AI-related s",
-   "url": "https://finnhub.io/api/news?id=d15054cc81be77c3913ee2575caa84987c215c11017be7a15e20300250cde49a",
-   "source": "Yahoo",
-   "published": "2026-12-17T16:54:18+00:00",
-   "tickers": [
-    "UNH"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "17acae359909",
-   "headline": "EUROAPI signs a six-year agreement with Sanofi for the supply of APIs - Sanofi and EPIC Bpifrance extend their shareholding lock-up commitments",
-   "summary": "Paris, 17 December 2026 - EUROAPI announces today the signing of a six-year Master Supply Agreement1 (\u201cMSA\u201d) with Sanofi for the supply of Active Pharmaceutical Ingredients (APIs). This agreement covers 18 products (APIs and\u2026",
-   "url": "https://finnhub.io/api/news?id=498bf62df1714b872eae1a50428d63199741e9b337a6c7c596fe3dd4bd4191cc",
-   "source": "Yahoo",
-   "published": "2026-12-17T16:53:00+00:00",
-   "tickers": [
-    "SNY"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "a45827573729",
-   "headline": "Regenerative Medicine Market Forecast to Grow from $23.9 Billion (2026) to $62.69 Billion by 2031, Profiling Novartis, Gilead Sciences, Vericel & 22 Other Key Players",
-   "summary": "Cell therapy leads by product and musculoskeletal disorders by therapeutic area, while Asia-Pacific is set for significant growth as approvals and personalized medicine expand.Dublin, Dec. 17, 2026 (GLOBE NEWSWIRE) -- \"Regenerative\u2026",
-   "url": "https://finnhub.io/api/news?id=11604eee957a18e431a1d84fba0eea96ab889d504a17bfd834a7ffeb76b9933b",
-   "source": "Yahoo",
-   "published": "2026-12-17T16:49:00+00:00",
-   "tickers": [
-    "GILD",
-    "NVS"
    ],
    "tag": "News",
    "sectors": [
