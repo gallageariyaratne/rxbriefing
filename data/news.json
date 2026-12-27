@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-27T14:01:40.342547+00:00",
+ "updated": "2026-12-27T14:16:42.458359+00:00",
  "quotes": {
   "ABBV": {
    "price": 292.62,
@@ -37,6 +37,10 @@
   "NTRA": {
    "price": 313.89,
    "change_pct": 0.13
+  },
+  "NVO": {
+   "price": 39.61,
+   "change_pct": 0.84
   },
   "PFE": {
    "price": 26.71,
@@ -665,6 +669,36 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "251b1e234fee",
+   "headline": "AbbVie is up 28% in 2026, with 24 Buys and 1 Sell. Here\u2019s Where The Stock is Headed.",
+   "summary": "Two blockbuster drugs have buried the Humira patent cliff, and Wall Street still leaves room on the table. What would AbbVie need to deliver in 2027 to turn a steady performer into a standout, and what could derail it?",
+   "url": "https://finnhub.io/api/news?id=614a6588ed121e3c9a7616241e661159526889283c81f552e7376db5deca446d",
+   "source": "Yahoo",
+   "published": "2026-12-27T13:33:50+00:00",
+   "tickers": [
+    "ABBV"
+   ],
+   "tag": "Legal",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "944718edbeb6",
+   "headline": "Novo Nordisk (CPSE:NOVO B) Could Be 68% Undervalued Following Glemway Approval",
+   "summary": "Fresh US approval of Glemway, Novo Nordisk (CPSE:NOVO B) new once weekly obesity drug that combines semaglutide and cagrilintide, is the immediate catalyst drawing investor attention to the stock. Against that backdrop, Novo Nordisk\u2019s\u2026",
+   "url": "https://finnhub.io/api/news?id=4528815d642172ab3d24a014422a0e29ebbf87f8aa1a0be6d6738e9af35b07c9",
+   "source": "Yahoo",
+   "published": "2026-12-27T13:07:03+00:00",
+   "tickers": [
+    "NVO"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "pharma"
+   ]
+  },
   {
    "id": "1467b357a1bd",
    "headline": "LUNAR NEW YEAR: STEP INTO THE YEAR OF THE GOAT WITH DR. MARTENS",
@@ -21929,92 +21963,6 @@
     "MRNA"
    ],
    "tag": "Clinical",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "c07b3168ac47",
-   "headline": "Bean, formerly Hey Nouri, nabs $15M seed funding to expand virtual pediatric obesity clinic",
-   "summary": "The clinic is in-network with more than 500 insurance plans, covering approximately 85% of commercially insured individuals in 31 states.",
-   "url": "https://www.fiercehealthcare.com/finance/bean-formerly-hey-nouri-nabs-15m-seed-funding-expand-virtual-pediatric-obesity-clinic",
-   "source": "Fierce Healthcare",
-   "published": "2026-12-17T14:15:31.541266+00:00",
-   "tickers": [],
-   "tag": "GLP-1",
-   "sectors": []
-  },
-  {
-   "id": "8a64f7f6d656",
-   "headline": "Social network Roon opens up platform to all US-based physicians",
-   "summary": "Physicians outside the U.S. can join by invitation, with broader international access expected in the coming months, executives say.",
-   "url": "https://www.fiercehealthcare.com/providers/social-network-roon-opens-platform-all-us-based-physicians",
-   "source": "Fierce Healthcare",
-   "published": "2026-12-17T14:15:31.540447+00:00",
-   "tickers": [],
-   "tag": "News",
-   "sectors": []
-  },
-  {
-   "id": "aeb6b84d3154",
-   "headline": "Lutnick faces grilling on chip exports, Moderna surges on cancer vaccine progress",
-   "summary": "The 8:30 hosts Julie Hyman, Jake Conley, and Pras Subramanian break down what's ahead for Commerce Secretary Howard Lutnick at today's US Senate hearing on export control oversight and alleged smuggling of chips into China. Veda Partners\u2026",
-   "url": "https://finnhub.io/api/news?id=1aa93ca280cafc08fdcc1129bece1ba90e6b339b51e333a07f43d241d515c44c",
-   "source": "Yahoo",
-   "published": "2026-12-17T14:11:18+00:00",
-   "tickers": [
-    "MRK",
-    "MRNA"
-   ],
-   "tag": "Policy",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "5f3ee81ec1e0",
-   "headline": "Nvidia Jumps 10% on Trump's China Chip Comments, S&P 500 Rallies 2.9%: Stock Market Today",
-   "summary": "Nvidia surged 10% after Trump left the door open to selling China lower-end AI chips, sending the S&P 500 to its best day since Nov. 23.",
-   "url": "https://finnhub.io/api/news?id=07a9943eb9db90b5cf7b7adec3739cba919a710db571f5c62dada4f827943ae4",
-   "source": "Benzinga",
-   "published": "2026-12-17T14:10:58+00:00",
-   "tickers": [
-    "MRK",
-    "MRNA"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "1f30de78d9f0",
-   "headline": "Pfizer Has Walked Off a Patent Cliff Before. Here\u2019s What the Stock Did Last Time.",
-   "summary": "Pfizer's 2027 guidance rattled income investors, and management has already named 2028 as the trough. The last patent cliff produced an odd sequence of dividend and share price moves, and whether it repeats depends on two things.",
-   "url": "https://finnhub.io/api/news?id=22de53edd1292a04a9a8dc8b99dcf2de4fd9e15273b923357cfe467ce9a067ba",
-   "source": "Yahoo",
-   "published": "2026-12-17T14:10:11+00:00",
-   "tickers": [
-    "BMY",
-    "PFE"
-   ],
-   "tag": "Legal",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "a3b324debabb",
-   "headline": "Moderna Shoots 20% Higher On Cancer Vaccine Data; But Analysts Have Questions",
-   "summary": "Merck and Moderna said Thursday promising results in bladder cancer give them confidence to move their cancer vaccine forward.",
-   "url": "https://finnhub.io/api/news?id=c5b69294ddeb870a2061148b261ceec248bd4ff2db607f92f20a53795607d14a",
-   "source": "Yahoo",
-   "published": "2026-12-17T14:06:30+00:00",
-   "tickers": [
-    "MRK",
-    "MRNA"
-   ],
-   "tag": "Analyst",
    "sectors": [
     "pharma"
    ]
