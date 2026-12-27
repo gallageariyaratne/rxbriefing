@@ -68,9 +68,10 @@
   </ul></nav>
 
   <h1>Archive</h1>
-  <p class="lede">Every story RxBriefing has run, kept by month. The homepage shows the last 10 days; nothing older is deleted, it lives here. Pick a month, or search across all of them.</p>
+  <p class="lede">Every story RxBriefing has run, kept by year and month. The homepage shows the last 10 days; nothing older is deleted, it lives here. Pick a year and month, or search across all of them.</p>
 
   <div class="controls">
+    <select id="year" aria-label="Year"></select>
     <select id="month" aria-label="Month"></select>
     <input id="q" type="search" placeholder="Search headlines, tickers or tags" aria-label="Search the archive">
   </div>
@@ -110,11 +111,25 @@
     return cache[m];
   }
 
+  const monthsInScope = () => {
+    const y = $("#year").value;
+    return index.months.filter(m => y === "all" || m.month.startsWith(y + "-"));
+  };
+
+  function fillMonths(keep) {
+    const months = monthsInScope();
+    const total = months.reduce((n, m) => n + m.count, 0);
+    const sel = $("#month");
+    sel.innerHTML = `<option value="all">All months (${total.toLocaleString()} stories)</option>` +
+      months.map(m => `<option value="${m.month}">${monthLabel(m.month)} (${m.count.toLocaleString()})</option>`).join("");
+    sel.value = months.some(m => m.month === keep) ? keep : months[0].month;
+  }
+
   async function loadScope() {
     const sel = $("#month").value;
     $("#count").textContent = "Loading…";
     if (sel === "all") {
-      const all = await Promise.all(index.months.map(m => loadMonth(m.month)));
+      const all = await Promise.all(monthsInScope().map(m => loadMonth(m.month)));
       stories = all.flat().sort((a, b) => b.published.localeCompare(a.published));
     } else {
       stories = await loadMonth(sel);
@@ -130,10 +145,12 @@
     const pages = Math.max(1, Math.ceil(rows.length / PAGE));
     page = Math.min(page, pages);
     const slice = rows.slice((page - 1) * PAGE, page * PAGE);
-    const sel = $("#month").value;
+    const sel = $("#month").value, yr = $("#year").value;
     $("#count").textContent = `${rows.length.toLocaleString()} ${query ? "matching " : ""}stories` +
-      (sel === "all" ? ` · all ${index.months.length} months · ${index.total.toLocaleString()} archived in total`
-                     : ` · ${monthLabel(sel)} · ${index.total.toLocaleString()} archived in total`) +
+      (sel !== "all" ? ` · ${monthLabel(sel)}`
+                     : yr !== "all" ? ` · all of ${yr} (${monthsInScope().length} months)`
+                     : ` · all ${index.months.length} months`) +
+      ` · ${index.total.toLocaleString()} archived in total` +
       (pages > 1 ? ` · page ${page} of ${pages}` : "");
     $("#list").innerHTML = slice.length ? slice.map(s => `<article data-id="${s.id}"><div class="t">${dateLabel(s.published)}</div><div>
       <h3><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.headline)}</a></h3>${s.summary ? `<p>${esc(s.summary)}</p>` : ""}
@@ -168,12 +185,20 @@
     $("#count").textContent = "Archive is being built. Check back after the next update.";
     return;
   }
-  const sel = $("#month");
-  sel.innerHTML = `<option value="all">All months (${index.total.toLocaleString()} stories)</option>` +
-    index.months.map(m => `<option value="${m.month}">${monthLabel(m.month)} (${m.count.toLocaleString()})</option>`).join("");
-  const wanted = new URLSearchParams(location.search).get("month");
-  sel.value = index.months.some(m => m.month === wanted) ? wanted : index.months[0].month;
-  sel.addEventListener("change", loadScope);
+  const years = [...new Set(index.months.map(m => m.month.slice(0, 4)))];
+  const yearSel = $("#year");
+  yearSel.innerHTML = `<option value="all">All years (${index.total.toLocaleString()} stories)</option>` +
+    years.map(y => {
+      const n = index.months.filter(m => m.month.startsWith(y + "-")).reduce((a, m) => a + m.count, 0);
+      return `<option value="${y}">${y} (${n.toLocaleString()})</option>`;
+    }).join("");
+  const params = new URLSearchParams(location.search);
+  const wantedMonth = params.get("month"), wantedYear = params.get("year");
+  yearSel.value = years.includes(wantedYear) ? wantedYear
+    : (index.months.some(m => m.month === wantedMonth) ? wantedMonth.slice(0, 4) : years[0]);
+  fillMonths(wantedMonth);
+  yearSel.addEventListener("change", () => { fillMonths(); loadScope(); });
+  $("#month").addEventListener("change", loadScope);
   $("#q").addEventListener("input", e => { query = e.target.value.trim().toLowerCase(); page = 1; render(); });
   await loadScope();
 })();
