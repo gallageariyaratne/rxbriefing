@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-28T10:46:32.026214+00:00",
+ "updated": "2026-12-28T11:01:50.393316+00:00",
  "quotes": {
   "ABBV": {
    "price": 292.62,
@@ -29,6 +29,10 @@
   "BMY": {
    "price": 56.53,
    "change_pct": 0.77
+  },
+  "CRSP": {
+   "price": 40.21,
+   "change_pct": 0.6
   },
   "CVS": {
    "price": 80.43,
@@ -801,6 +805,21 @@
    "tickers": [],
    "tag": "News",
    "sectors": []
+  },
+  {
+   "id": "0f5edee9e5b8",
+   "headline": "Prediction: This Healthcare Stock Could Double Your Money by the End of 2027",
+   "summary": "This biotech has key catalysts on the horizon.",
+   "url": "https://finnhub.io/api/news?id=fc7299f0cdb1a5762de5b5cb676ea505303b5283dabfb3375137af1df4542136",
+   "source": "Yahoo",
+   "published": "2026-12-28T09:15:01+00:00",
+   "tickers": [
+    "CRSP"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
   },
   {
    "id": "4dab026d2095",
@@ -19219,78 +19238,6 @@
    "tag": "Analyst",
    "sectors": [
     "biotech"
-   ]
-  },
-  {
-   "id": "aa6a9a7a5f6f",
-   "headline": "From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab\u2019s future",
-   "summary": "Genmab\u2019s revenue is mostly based on royalties. Now, three \u201clandmark\u201d studies have triggered a potential blockbuster turnaround.",
-   "url": "https://www.biopharmadive.com/news/from-royalties-to-clinical-riches-how-3-trial-readouts-may-have-reshaped-g/886139/",
-   "source": "BioPharma Dive",
-   "published": "2026-12-18T11:00:00+00:00",
-   "tickers": [],
-   "tag": "Clinical",
-   "sectors": []
-  },
-  {
-   "id": "21e00182b0bb",
-   "headline": "The Best Holiday Gifts Are the Ones That Keep Giving: VinFast Unveils the 2027 VF 8 with Enhanced Safety and Long-Term Ownership Value",
-   "summary": "As American drivers look to maximize the long-term return on their next vehicle purchase, durability and total cost of ownership are rivaling upfront price as top buying priorities. Responding to this shift, VinFast today spotlighted the\u2026",
-   "url": "https://finnhub.io/api/news?id=777ad27d0c7dd07662984f5663bb723f35d213a5c947a0fa9df2c01cdb61d49c",
-   "source": "Yahoo",
-   "published": "2026-12-18T11:00:00+00:00",
-   "tickers": [
-    "NVS"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "6d9b3c2ee7a2",
-   "headline": "The Ensign Group, Inc. Increases Quarterly Dividend to $0.0675 Per Share",
-   "summary": "SAN JUAN CAPISTRANO, Calif., Dec. 18, 2026 (GLOBE NEWSWIRE) -- The Ensign Group, Inc. (Nasdaq: ENSG), the parent company of the EnsignTM group of companies, which invest in and provide skilled nursing and senior living services, physical,\u2026",
-   "url": "https://finnhub.io/api/news?id=7c879f934e1f96867e99391cd1902abeb158189c85dbc0418a8dab45f0165e7b",
-   "source": "Yahoo",
-   "published": "2026-12-18T11:00:00+00:00",
-   "tickers": [
-    "ENSG"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "e49e64c04665",
-   "headline": "Doximity and Wolters Kluwer Expand Partnership to Bring Trusted Medical Research into Ask Answers and Extend UpToDate to All Users",
-   "summary": "SAN FRANCISCO & WALTHAM, Mass., December 18, 2026--Doximity (NYSE: DOCS), the leading digital platform for U.S. medical professionals, and Wolters Kluwer Health today announced an expanded partnership that brings rich content from dozens\u2026",
-   "url": "https://finnhub.io/api/news?id=b672e9e3cdbdcaed312470ea7ac2372099b4a5e53f3c39cad0699d5b6f3d5ddb",
-   "source": "Yahoo",
-   "published": "2026-12-18T11:00:00+00:00",
-   "tickers": [
-    "DOCS"
-   ],
-   "tag": "News",
-   "sectors": [
-    "healthit"
-   ]
-  },
-  {
-   "id": "df877d532882",
-   "headline": "Lilly Will Flood Europe With New Obesity Pill Starting This Year",
-   "summary": "Eli Lilly & Co. is planning a fast launch across Europe for its new obesity and diabetes pill Foundayo, setting it up to be first to market with an obesity pill in some countries.",
-   "url": "https://finnhub.io/api/news?id=503abb6f38294a50c9c05162d573b53869b4a89cc44191f802170301452f4a34",
-   "source": "Yahoo",
-   "published": "2026-12-18T10:57:12+00:00",
-   "tickers": [
-    "LLY",
-    "NVO"
-   ],
-   "tag": "GLP-1",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
