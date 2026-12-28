@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-28T14:02:21.934844+00:00",
+ "updated": "2026-12-28T14:16:51.863449+00:00",
  "quotes": {
   "ABBV": {
    "price": 292.62,
@@ -18,6 +18,10 @@
    "price": 264.86,
    "change_pct": -0.12
   },
+  "AZN": {
+   "price": 178.47,
+   "change_pct": 1.02
+  },
   "BDX": {
    "price": 212.41,
    "change_pct": 0.85
@@ -33,10 +37,6 @@
   "CRSP": {
    "price": 40.21,
    "change_pct": 0.6
-  },
-  "CVS": {
-   "price": 80.43,
-   "change_pct": 1.37
   },
   "DHR": {
    "price": 239.49,
@@ -746,6 +746,36 @@
  },
  "stories": [
   {
+   "id": "3fc96ddaa4d4",
+   "headline": "A Weak Year Hasn't Made Abbott Stock Cheap",
+   "summary": "A stock that has trailed its rivals for a year usually ends up the cheap one in its group. Abbott Laboratories has lost about 11% over the past year, counting dividends, and only one of five big health care rivals did worse. Yet Abbott\u2026",
+   "url": "https://finnhub.io/api/news?id=ff0cdf83208bf7bed1481a923b1bbd95748b8fe2c28223d7e10fdddc12ab884f",
+   "source": "Yahoo",
+   "published": "2026-12-28T13:30:06+00:00",
+   "tickers": [
+    "DHR"
+   ],
+   "tag": "News",
+   "sectors": [
+    "tools"
+   ]
+  },
+  {
+   "id": "a7f8632833bb",
+   "headline": "Why Corning (GLW) Rebound History May Not Help",
+   "summary": "If you are weighing Corning after its latest fall, the stock's own history looks encouraging, because it has usually been higher a year after a big drop. In each of those drops, though, the whole market was falling too. Corning's slide in\u2026",
+   "url": "https://finnhub.io/api/news?id=b16e0766e13f6c68a1330693013a46c4fe3d04ebc7aff58a56658855780125d6",
+   "source": "Yahoo",
+   "published": "2026-12-28T13:26:32+00:00",
+   "tickers": [
+    "DHR"
+   ],
+   "tag": "News",
+   "sectors": [
+    "tools"
+   ]
+  },
+  {
    "id": "e501f5a4f66d",
    "headline": "Danaher Schedules Fourth Quarter 2026 Earnings Conference Call",
    "summary": "WASHINGTON, Dec. 28, 2026 /PRNewswire/ -- Danaher Corporation (NYSE: DHR) announced that it will webcast its quarterly earnings conference call for the fourth quarter 2026 on Wednesday, January 27, 2027 beginning at 8:00 a.m. ET and\u2026",
@@ -758,6 +788,36 @@
    "tag": "Earnings",
    "sectors": [
     "tools"
+   ]
+  },
+  {
+   "id": "b172c8bbf733",
+   "headline": "Danaher Schedules Fourth Quarter 2026 Earnings Conference Call",
+   "summary": "Danaher Corporation (NYSE: DHR) announced that it will webcast its quarterly earnings conference call for the fourth quarter 2026 on Wednesday, January 27, 2027 beginning at 8:00 a.m. ET and lasting approximately one hour. During the\u2026",
+   "url": "https://finnhub.io/api/news?id=c6559f2b5052d75e261094aae0545b4628c14c57cac41c4e1b88488026c858ab",
+   "source": "Yahoo",
+   "published": "2026-12-28T13:15:00+00:00",
+   "tickers": [
+    "DHR"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "tools"
+   ]
+  },
+  {
+   "id": "d1e88d66b028",
+   "headline": "Weight-Loss Wars Heat Up Ahead Of 2027 \u2014 NVO, LLY, GPCR, ABBV And AMGN Lead Biotech\u2019s Year-End Watchlist",
+   "summary": "Novo will cut Wegovy\u2019s list price by about 50% and Ozempic\u2019s by 35%, while Lilly plans price cuts of up to 71% on two diabetes treatments.",
+   "url": "https://finnhub.io/api/news?id=36e71e2c06a5e0ec9493267aa99cdbf37a868968033d6f2ad46dfd80daffaf7c",
+   "source": "Yahoo",
+   "published": "2026-12-28T13:08:10+00:00",
+   "tickers": [
+    "ABBV"
+   ],
+   "tag": "GLP-1",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -960,8 +1020,11 @@
    "source": "SeekingAlpha",
    "published": "2026-12-28T08:31:59+00:00",
    "tickers": [
+    "ABBV",
+    "AZN",
     "LLY",
-    "MRK"
+    "MRK",
+    "REGN"
    ],
    "tag": "Earnings",
    "sectors": [
@@ -18360,82 +18423,6 @@
    "tag": "Health AI",
    "sectors": [
     "payers"
-   ]
-  },
-  {
-   "id": "ce2ed8252c73",
-   "headline": "Hims Expands Erectile Dysfunction Care With New Daily Tropical Gummy and On-Demand Oral Spray",
-   "summary": "SAN FRANCISCO, December 18, 2026--Hims & Hers Health, Inc. (NYSE: HIMS) today announced two new erectile dysfunction (ED) treatment formats for eligible men: a daily Tropical Tadalafil Gummy and an on-demand Oral Sildenafil Spray,\u2026",
-   "url": "https://finnhub.io/api/news?id=60c9105018be87817df94a0e70c1e06ff081905fd4a7c54c3308b5281dc65c35",
-   "source": "Yahoo",
-   "published": "2026-12-18T14:15:00+00:00",
-   "tickers": [
-    "HIMS"
-   ],
-   "tag": "News",
-   "sectors": [
-    "healthit"
-   ]
-  },
-  {
-   "id": "f3b69df93f15",
-   "headline": "3 Things to Know About NeuroOne's Q4",
-   "summary": "NeuroOne guided for fiscal 2027 revenue of at least $12 million, while its cash fell to $3 million and it faces a Nasdaq hearing on Jan. 28, 2027.",
-   "url": "https://finnhub.io/api/news?id=212ed7a333237e26134c9d63c45e107c2b691a9cdf49b0ce75c05bb535c5f700",
-   "source": "Yahoo",
-   "published": "2026-12-18T14:10:56+00:00",
-   "tickers": [
-    "ZBH"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "6b2814ace526",
-   "headline": "Life Sciences Demand Recovery and Biotech R&D Spending Optimism Lifted Thermo Fisher (TMO)",
-   "summary": "Voya Investment Management released its third-quarter 2026 investor letter for its \u201cVoya Large Cap Value Fund.\u201d The letter cna be downloaded here. Large-cap equities rose in Q3 2026, while mid- and small-cap indices declined, with value\u2026",
-   "url": "https://finnhub.io/api/news?id=c5271b124a8a8691dde95fab3030dee278fb66b23e2137b451fc7766a022489c",
-   "source": "Yahoo",
-   "published": "2026-12-18T14:10:44+00:00",
-   "tickers": [
-    "TMO"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "60cc2d20cddf",
-   "headline": "Her Divorce Settlement Left Her $450,000 at 61. Turning It Into a Monthly Check Comes Down to Three Choices",
-   "summary": "Three portfolios can turn the same settlement into very different monthly checks, and the biggest one is not the safest. Before choosing, she has to weigh falling rates, flat payouts, and a gap before Medicare begins.",
-   "url": "https://finnhub.io/api/news?id=94f15a25e83ebf44367760a8905c23d7b7bc505a2894614d067248e9bded4bbb",
-   "source": "Yahoo",
-   "published": "2026-12-18T14:09:13+00:00",
-   "tickers": [
-    "JNJ"
-   ],
-   "tag": "Legal",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "57f36a2d2728",
-   "headline": "Is MTUM's 22% Dip a Chance to Buy More?",
-   "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
-   "url": "https://finnhub.io/api/news?id=558810f9d264d33267903f9d546cf466b5c1a78ef9c3fd0eeb90e66340e91dd6",
-   "source": "Yahoo",
-   "published": "2026-12-18T14:03:41+00:00",
-   "tickers": [
-    "JNJ",
-    "LLY"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
