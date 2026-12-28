@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-28T11:01:50.393316+00:00",
+ "updated": "2026-12-28T11:17:02.557087+00:00",
  "quotes": {
   "ABBV": {
    "price": 292.62,
@@ -37,6 +37,10 @@
   "CVS": {
    "price": 80.43,
    "change_pct": 1.37
+  },
+  "DXCM": {
+   "price": 81.62,
+   "change_pct": 1.32
   },
   "ENSG": {
    "price": 201.73,
@@ -848,7 +852,9 @@
    "source": "SeekingAlpha",
    "published": "2026-12-28T05:00:30+00:00",
    "tickers": [
-    "ABT"
+    "ABT",
+    "DXCM",
+    "MDT"
    ],
    "tag": "Analyst",
    "sectors": [
@@ -19118,126 +19124,6 @@
    "tag": "Policy",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "a40948eee653",
-   "headline": "Can DaVita Stock Rise 30% From Here?",
-   "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
-   "url": "https://finnhub.io/api/news?id=4ed1bea2831bb6453b54f3ac87f92fc72817dd60c09d40534652a8b37798438d",
-   "source": "Yahoo",
-   "published": "2026-12-18T11:13:38+00:00",
-   "tickers": [
-    "DVA"
-   ],
-   "tag": "Policy",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "4fb03b71aa12",
-   "headline": "Novo Nordisk (NYSE:NVO): A Quality-Investing Case Built on High Returns on Capital",
-   "summary": "Novo Nordisk (NVO) quality-investing analysis: strong ROIC and EBIT growth, manageable debt, but revenue growth and liquidity warrant caution.",
-   "url": "https://finnhub.io/api/news?id=6ab635743c350e7eb83f9258810b15ee8a2b3773064860ecb75a731301d3c2b4",
-   "source": "ChartMill",
-   "published": "2026-12-18T11:10:36+00:00",
-   "tickers": [
-    "NVO"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "8400ff2a126a",
-   "headline": "Novo Nordisk (NVO) Stock May Be Below Fair Value On Earnings Power",
-   "summary": "Novo Nordisk has seen its share price fall over several timeframes, which naturally raises a question for investors about whether the current valuation still lines up with what its earnings can support. With the stock under pressure, the\u2026",
-   "url": "https://finnhub.io/api/news?id=8c08ab674218ef5dc7c882f1ccfef9728479684dfea15ab927b2790a4f50843a",
-   "source": "Yahoo",
-   "published": "2026-12-18T11:10:09+00:00",
-   "tickers": [
-    "NVO"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "b4ac01fecf28",
-   "headline": "CVS Health (CVS) Co Led $70 Million Series B In AI Care Funding",
-   "summary": "CVS Health (NYSE:CVS), via CVS Health Ventures, co-led a US$70 million Series B round for Ellipsis Health to expand its AI Care Manager platform. The funding round brings in existing partner Salesforce as a key collaborator around\u2026",
-   "url": "https://finnhub.io/api/news?id=6739e8614c3e0bd00dda5babef8bfb1ad765a75d74ce97f232d7aee299882beb",
-   "source": "Yahoo",
-   "published": "2026-12-18T11:09:59+00:00",
-   "tickers": [
-    "CVS"
-   ],
-   "tag": "Financing",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "8162876776e5",
-   "headline": "Bruker (BRKR) Wins FDA Clearance, Is The Upside Already Priced In?",
-   "summary": "Bruker (BRKR) has moved into focus after U.S. regulators cleared its Bruker Wave system for faster antimicrobial susceptibility testing, alongside fresh launches in microscopy and spatial transcriptomics that broaden its scientific tools\u2026",
-   "url": "https://finnhub.io/api/news?id=c699a0eb2c3133b88048973a69cc6bd627b47f667e0bbe1c70ce593b01add2bc",
-   "source": "Yahoo",
-   "published": "2026-12-18T11:09:46+00:00",
-   "tickers": [
-    "BRKR"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "50d482fd3899",
-   "headline": "What Does GSK (LSE:GSK) Gain From Its Clement Therapeutics Acquisition?",
-   "summary": "GSK (LSE:GSK) has agreed to acquire privately held Clement Therapeutics to expand its respiratory drug portfolio. The deal brings CMT-133, a long-acting bispecific antibody being developed for COPD and asthma, into GSK's pipeline. CMT-133\u2026",
-   "url": "https://finnhub.io/api/news?id=efe5619487b50def755a1d49cbd9727dcfbe07f926185dcc18d532f545ac3989",
-   "source": "Yahoo",
-   "published": "2026-12-18T11:09:13+00:00",
-   "tickers": [
-    "GSK"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "9c68722fa1a5",
-   "headline": "Stryker (SYK) Stock Could Trade At A Discount To Fair Value",
-   "summary": "Stryker has seen its share price drift lower over the past year, and the stock now trades around US$290.88, which naturally raises a question for investors about whether that level is still aligned with the cash the business is expected\u2026",
-   "url": "https://finnhub.io/api/news?id=8ad9ff1908f2b642e2e5c7c1f68f63fdf1a3cf6ae5df6aed7d4b9b0ee298da57",
-   "source": "Yahoo",
-   "published": "2026-12-18T11:08:20+00:00",
-   "tickers": [
-    "SYK"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "7c3d4961b7af",
-   "headline": "Wells Fargo Maintains Overweight on Axsome Therapeutics, Lowers Price Target to $242",
-   "summary": "Wells Fargo analyst Benjamin Burnett maintains Axsome Therapeutics (NASDAQ:AXSM) with a Overweight and lowers the price target from $256 to $242.",
-   "url": "https://finnhub.io/api/news?id=35cfb604bfea8d146653bee80be1797b0d7d2f6d4789fa8f0b1b10ef95ad7c12",
-   "source": "Benzinga",
-   "published": "2026-12-18T11:03:33+00:00",
-   "tickers": [
-    "AXSM"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "biotech"
    ]
   }
  ]
