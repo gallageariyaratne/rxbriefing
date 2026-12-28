@@ -1,10 +1,14 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-28T00:31:52.169374+00:00",
+ "updated": "2026-12-28T00:46:31.347173+00:00",
  "quotes": {
   "ABBV": {
    "price": 292.62,
    "change_pct": 0.65
+  },
+  "AMGN": {
+   "price": 476.44,
+   "change_pct": 0.54
   },
   "ARWR": {
    "price": 44.27,
@@ -13,6 +17,10 @@
   "BDX": {
    "price": 212.41,
    "change_pct": 0.85
+  },
+  "BIIB": {
+   "price": 304.43,
+   "change_pct": 1.26
   },
   "BMY": {
    "price": 56.53,
@@ -690,6 +698,36 @@
  },
  "stories": [
   {
+   "id": "1640c385d3f9",
+   "headline": "Social Security Retirees Get a Bigger Check in 2027. These 3 Healthcare Dividend Stocks Can Raise Your Income Even More",
+   "summary": "Social Security checks are going to rise, on average, by $75 in 2027, but high-yield stocks like Medtronic, Novo Nordisk, and Pfizer can add even more to the kitty.",
+   "url": "https://finnhub.io/api/news?id=bf6ecb8ed0303feb4b1f8fb40a6d365fb7cb80a277d66861538f4ed590d439cd",
+   "source": "Yahoo",
+   "published": "2026-12-28T00:05:02+00:00",
+   "tickers": [
+    "PFE"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "5ccae25a8eaf",
+   "headline": "LEQEMBI\u00ae (lecanemab) Subcutaneous Formulation Launched in China as an Initiation Treatment for Early Alzheimer\u2019s Disease",
+   "summary": "The First and Only Anti-Amyloid Therapy in China that Enables At-Home Administration for Alzheimer\u2019s Disease, a Progressive Neurodegenerative DiseaseTOKYO and CAMBRIDGE, Mass., Dec. 27, 2026 (GLOBE NEWSWIRE) -- Eisai Co., Ltd. and Biogen\u2026",
+   "url": "https://finnhub.io/api/news?id=7c35abd6876bed4f19303af02dca23b8204e91ecaf3129ed28138d584893a0ee",
+   "source": "Yahoo",
+   "published": "2026-12-27T23:30:00+00:00",
+   "tickers": [
+    "BIIB"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "246714c06864",
    "headline": "Amgen Is Up Nearly 50% This Year and Just Raised Its Dividend Another 4.8%",
    "summary": "Amgen keeps handing shareholders a bigger check while carrying $54 billion in debt and watching blockbuster drugs lose ground to biosimilars. Can retirees trust that income, and what three signals will show whether it stays safe?",
@@ -698,6 +736,7 @@
    "published": "2026-12-27T23:07:41+00:00",
    "tickers": [
     "ABBV",
+    "AMGN",
     "JNJ"
    ],
    "tag": "News",
