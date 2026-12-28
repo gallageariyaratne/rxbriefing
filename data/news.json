@@ -1,14 +1,14 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-28T21:02:45.262402+00:00",
+ "updated": "2026-12-28T21:17:26.260870+00:00",
  "quotes": {
   "ABBV": {
    "price": 293.21,
    "change_pct": 0.2
   },
   "ABT": {
-   "price": 107.54,
-   "change_pct": -0.45
+   "price": 107.52,
+   "change_pct": -0.47
   },
   "AMGN": {
    "price": 474.83,
@@ -75,8 +75,8 @@
    "change_pct": 0.08
   },
   "DHR": {
-   "price": 239.07,
-   "change_pct": -0.18
+   "price": 239.1,
+   "change_pct": -0.16
   },
   "DXCM": {
    "price": 81.76,
@@ -123,8 +123,8 @@
    "change_pct": -0.61
   },
   "HUM": {
-   "price": 439.72,
-   "change_pct": 1.06
+   "price": 439.91,
+   "change_pct": 1.1
   },
   "IDXX": {
    "price": 730.1,
@@ -135,8 +135,8 @@
    "change_pct": 0.61
   },
   "IQV": {
-   "price": 275.45,
-   "change_pct": -0.44
+   "price": 275.4,
+   "change_pct": -0.46
   },
   "ISRG": {
    "price": 436.4,
@@ -151,8 +151,8 @@
    "change_pct": 0.53
   },
   "LLY": {
-   "price": 1346.15,
-   "change_pct": -0.27
+   "price": 1346.24,
+   "change_pct": -0.26
   },
   "MCK": {
    "price": 1098.5,
@@ -171,8 +171,8 @@
    "change_pct": 0.83
   },
   "MRK": {
-   "price": 138.27,
-   "change_pct": -0.42
+   "price": 138.22,
+   "change_pct": -0.46
   },
   "MRNA": {
    "price": 234.82,
@@ -226,9 +226,17 @@
    "price": 310.89,
    "change_pct": 0.06
   },
+  "TMDX": {
+   "price": 98.05,
+   "change_pct": -0.76
+  },
   "TMO": {
    "price": 727.25,
    "change_pct": -0.14
+  },
+  "TXG": {
+   "price": 70.79,
+   "change_pct": -0.04
   },
   "UNH": {
    "price": 355.21,
@@ -869,6 +877,51 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "d8f6c01f01e8",
+   "headline": "Surgery Partners opens talks with UnitedHealth Group over rival acquisition bid",
+   "summary": "The Dec. 22 bid from UnitedHealth values the company at $28 per share in cash and ticking fees of up to an additional $2 per share for stockholders.",
+   "url": "https://www.fiercehealthcare.com/providers/bon-secours-mercy-health-acquire-majority-stake-surgery-partners",
+   "source": "Fierce Healthcare",
+   "published": "2026-12-28T21:15:26.708490+00:00",
+   "tickers": [
+    "UNH"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
+   "id": "af81349de923",
+   "headline": "TransMedics to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+   "summary": "ANDOVER, Mass., Dec. 28, 2026 /PRNewswire/ -- TransMedics Group, Inc. (\"TransMedics\") (NASDAQ: TMDX), a medical technology company that is transforming organ transplant therapy for patients with end-stage lung, heart, and liver failure,\u2026",
+   "url": "https://www.prnewswire.com/news-releases/transmedics-to-present-at-the-45th-annual-jp-morgan-healthcare-conference-302975457.html",
+   "source": "PR Newswire",
+   "published": "2026-12-28T21:05:00+00:00",
+   "tickers": [
+    "TMDX"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
+   "id": "05005bbcda38",
+   "headline": "10x Genomics to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+   "summary": "PLEASANTON, Calif., Dec. 28, 2026 /PRNewswire/ -- 10x Genomics, Inc. (Nasdaq: TXG), the life science technology leader focused on accelerating science and advancing human health, announced today that members of its management team will\u2026",
+   "url": "https://www.prnewswire.com/news-releases/10x-genomics-to-present-at-the-45th-annual-jp-morgan-healthcare-conference-302975394.html",
+   "source": "PR Newswire",
+   "published": "2026-12-28T21:05:00+00:00",
+   "tickers": [
+    "TXG"
+   ],
+   "tag": "News",
+   "sectors": [
+    "tools"
+   ]
+  },
   {
    "id": "d964615c375b",
    "headline": "3 Opportunities Cencora Highlighted on Its Latest Earnings Call",
@@ -18342,52 +18395,6 @@
    "tag": "FDA",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "75fc5e1aeb2d",
-   "headline": "Alignment Healthcare (ALHC) Stock Still Looks Pricey Next To Its Earnings",
-   "summary": "Alignment Healthcare has seen its share price under pressure over the past year, which puts a spotlight on what investors are really paying for its earnings today. With the stock trading at US$7.04 at the last close, the immediate\u2026",
-   "url": "https://finnhub.io/api/news?id=81f657fee45152c612d2aba785f5ebd3ed1aa0b8d2c66f14cdabab810ffbbed2",
-   "source": "Yahoo",
-   "published": "2026-12-18T21:11:34+00:00",
-   "tickers": [
-    "ALHC"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "e4c84aa5c6c2",
-   "headline": "North America Electronic Health Record Market Forecast to Grow from $22.25 Billion (2024) to $44.2 Billion by 2031, Profiling Oracle, eClinicalWorks, McKesson & 7 Other Key Players",
-   "summary": "Federal interoperability policy, Canada's connected care legislation and growing use of cloud-based and AI-enabled EHR platforms are supporting growth, with the United States the largest market.Dublin, Dec. 18, 2026 (GLOBE NEWSWIRE) --\u2026",
-   "url": "https://finnhub.io/api/news?id=4a4ae9812b1439bf59cfc08ead1aae7f897265a59668f762d343fb3e392f8d9e",
-   "source": "Yahoo",
-   "published": "2026-12-18T21:10:00+00:00",
-   "tickers": [
-    "MCK"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "pharmacy"
-   ]
-  },
-  {
-   "id": "6ba3baed639b",
-   "headline": "Air Quality Monitoring Market Forecast to Grow from $7.23 Billion (2025) to $14.37 Billion by 2034, Profiling Agilent Technologies, Thermo Fisher Scientific, Siemens & 7 Other Key Players",
-   "summary": "Stricter air quality rules, public health concerns and AI-based forecasting that combines sensor, satellite and weather data are driving investment, with Europe the largest regional market.Dublin, Dec. 18, 2026 (GLOBE NEWSWIRE) -- \"Air\u2026",
-   "url": "https://finnhub.io/api/news?id=2a02697def51fd1443e3cfdcc4905ced79ac9a769f0ea60dec48695f2b129e6b",
-   "source": "Yahoo",
-   "published": "2026-12-18T21:02:00+00:00",
-   "tickers": [
-    "A",
-    "TMO"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "tools"
    ]
   }
  ]
