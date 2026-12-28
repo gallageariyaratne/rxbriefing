@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-28T08:46:38.033955+00:00",
+ "updated": "2026-12-28T09:01:44.032988+00:00",
  "quotes": {
   "ABBV": {
    "price": 292.62,
@@ -37,6 +37,10 @@
   "ENSG": {
    "price": 201.73,
    "change_pct": 1.35
+  },
+  "GILD": {
+   "price": 163.33,
+   "change_pct": 0.84
   },
   "HUM": {
    "price": 435.11,
@@ -719,7 +723,9 @@
    "tickers": [
     "ABBV",
     "AMGN",
-    "BIIB"
+    "BIIB",
+    "GILD",
+    "LLY"
    ],
    "tag": "Analyst",
    "sectors": [
@@ -19452,21 +19458,6 @@
    "tag": "Earnings",
    "sectors": [
     "biotech"
-   ]
-  },
-  {
-   "id": "cea3b2126683",
-   "headline": "Bernie Sanders Calls Employer Health Insurance 'Absurdity and Cruelty' as Tom Emmer Warns Medicare for All Means 'Government-Only Health Care'",
-   "summary": "Bernie Sanders renews his Medicare for All push as employers restrict spousal coverage and Republicans criticize government-run healthcare.",
-   "url": "https://finnhub.io/api/news?id=068e09979c411ef939515a6c48adf894b3399e61b1229ac57ace9943da961598",
-   "source": "Benzinga",
-   "published": "2026-12-18T08:55:20+00:00",
-   "tickers": [
-    "UNH"
-   ],
-   "tag": "Policy",
-   "sectors": [
-    "payers"
    ]
   }
  ]
