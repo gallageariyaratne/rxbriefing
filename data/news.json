@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-28T00:01:35.463188+00:00",
+ "updated": "2026-12-28T00:16:42.135031+00:00",
  "quotes": {
   "ABBV": {
    "price": 292.62,
@@ -9,6 +9,10 @@
   "ARWR": {
    "price": 44.27,
    "change_pct": 0.64
+  },
+  "BDX": {
+   "price": 212.41,
+   "change_pct": 0.85
   },
   "BMY": {
    "price": 56.53,
@@ -37,6 +41,10 @@
   "LLY": {
    "price": 1349.81,
    "change_pct": 1.55
+  },
+  "MDT": {
+   "price": 94.26,
+   "change_pct": 0.99
   },
   "MRK": {
    "price": 138.86,
@@ -681,6 +689,37 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "246714c06864",
+   "headline": "Amgen Is Up Nearly 50% This Year and Just Raised Its Dividend Another 4.8%",
+   "summary": "Amgen keeps handing shareholders a bigger check while carrying $54 billion in debt and watching blockbuster drugs lose ground to biosimilars. Can retirees trust that income, and what three signals will show whether it stays safe?",
+   "url": "https://finnhub.io/api/news?id=2544f6b16d0825e48a23edf2effe18986c07902a7e9b74cf23c16f879c67ae80",
+   "source": "Yahoo",
+   "published": "2026-12-27T23:07:41+00:00",
+   "tickers": [
+    "ABBV"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "954f5aeb6509",
+   "headline": "3 Health Care Dividend Stocks That Don\u2019t Depend on Blockbuster Drugs",
+   "summary": "Drugmakers live one patent cliff from disaster, but hospitals keep buying catheters, implants and syringes no matter what. Three device makers turn that routine demand into growing payouts, and only one of them hides a dividend ratio that\u2026",
+   "url": "https://finnhub.io/api/news?id=1cb4f00de9df02894161fd051694d50ee661de8f9867e488b9c93c83184788ef",
+   "source": "Yahoo",
+   "published": "2026-12-27T22:07:55+00:00",
+   "tickers": [
+    "BDX",
+    "MDT"
+   ],
+   "tag": "Legal",
+   "sectors": [
+    "medtech"
+   ]
+  },
   {
    "id": "bc2db00f60f5",
    "headline": "Prediction: These 2 Biotech Stocks Will Deliver Market-Beating Returns Over the Next 5 Years",
@@ -19756,22 +19795,6 @@
     "BMY"
    ],
    "tag": "Clinical",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "f917253f2549",
-   "headline": "NVO Stock Advances After-Hours On Glemway FDA Nod, Intensifying Obesity Market Share Fight With Lilly",
-   "summary": "Glemway pairs semaglutide\u2014the active ingredient in Wegovy and Ozempic\u2014with cagrilintide, another compound that promotes satiety.",
-   "url": "https://finnhub.io/api/news?id=36c2ea3643d4d79f21f783645c5eb7504ad76b59e344adbf5363a4bc7b351869",
-   "source": "Yahoo",
-   "published": "2026-12-18T00:13:16+00:00",
-   "tickers": [
-    "LLY",
-    "NVO"
-   ],
-   "tag": "FDA",
    "sectors": [
     "pharma"
    ]
