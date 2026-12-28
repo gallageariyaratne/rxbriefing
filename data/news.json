@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-28T11:46:41.664918+00:00",
+ "updated": "2026-12-28T12:01:52.935512+00:00",
  "quotes": {
   "ABBV": {
    "price": 292.62,
@@ -97,6 +97,10 @@
   "SDGR": {
    "price": 24.27,
    "change_pct": 0.54
+  },
+  "SNY": {
+   "price": 54.19,
+   "change_pct": 0.71
   },
   "SYK": {
    "price": 298.98,
@@ -730,6 +734,21 @@
  },
  "stories": [
   {
+   "id": "4dca4b6670fa",
+   "headline": "Moderna vs. BioNTech: Moderna's Cancer Breakthrough Changes the Equation, but Which Stock Is the Better Buy for 2027?",
+   "summary": "Moderna's progress toward a potential cancer treatment approval is raising the stakes in its rivalry with BioNTech, as both former COVID vaccine leaders pursue a new era of growth.",
+   "url": "https://finnhub.io/api/news?id=53c23f8e8fc7695ac01567fe8daa6bba3fefa866fe2ff9b594d8016ebb524077",
+   "source": "Yahoo",
+   "published": "2026-12-28T10:35:02+00:00",
+   "tickers": [
+    "MRNA"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "bd111e65fb3a",
    "headline": "Ascendis Pharma (NASDAQ:ASND) Meets High-Growth Momentum and Minervini Trend Template",
    "summary": "ASCENDIS PHARMA (ASND) pairs High Growth Momentum with a Minervini Stage 2 uptrend screen, showing strong technicals and growth but execution risks.",
@@ -837,7 +856,9 @@
    "source": "SeekingAlpha",
    "published": "2026-12-28T06:15:25+00:00",
    "tickers": [
-    "SDGR"
+    "LLY",
+    "SDGR",
+    "SNY"
    ],
    "tag": "News",
    "sectors": [
@@ -18936,119 +18957,6 @@
    "tag": "Analyst",
    "sectors": [
     "tools"
-   ]
-  },
-  {
-   "id": "a42d084d1c87",
-   "headline": "11 Of 11 Sectors Rise In Friday Trading As Communication Services Leads With A 2.33% Gain",
-   "summary": "All 11 sectors are advancing, with growth sectors providing the leadership. The leaders are separated rather than clustered.",
-   "url": "https://finnhub.io/api/news?id=f3d12402b396c22d98d1a780ca2cabdd258b2d027df7a363d91de99cfae29471",
-   "source": "Benzinga",
-   "published": "2026-12-18T12:01:20+00:00",
-   "tickers": [
-    "ABBV",
-    "JNJ",
-    "UNH"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "3d0ab70fe1eb",
-   "headline": "THQ: Monthly Pay And Back To An Attractive Valuation (Rating Upgrade)",
-   "summary": "The abrdn Healthcare Opportunities Fund has become more attractive as its discount widens to 8.15% from the narrow discount earlier this year.",
-   "url": "https://finnhub.io/api/news?id=407ebfbcb654e6a867285a9ed0901c147d130b52bea5f9b73ec2db306ea67ddf",
-   "source": "SeekingAlpha",
-   "published": "2026-12-18T12:00:46+00:00",
-   "tickers": [
-    "DHR",
-    "TMO"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "bec1a32e21a9",
-   "headline": "11 Of 11 Sectors Rise In Friday Trading As Growth Sectors Provide Leadership",
-   "summary": "All 11 sectors are advancing, with growth sectors providing the leadership. The leaders are separated rather than clustered.",
-   "url": "https://finnhub.io/api/news?id=8c395d174ec0d8f4cdeaf5b8c6b1ce02726c221a3838939447e5c9cb73160dbe",
-   "source": "Benzinga",
-   "published": "2026-12-18T12:00:39+00:00",
-   "tickers": [
-    "ABBV",
-    "JNJ",
-    "UNH"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "aa222697e993",
-   "headline": "GE HealthCare and Tufts Medical form Care Alliance pact",
-   "summary": "The strategic partnership will initially focus on standardising imaging technologies across Tufts' health system.",
-   "url": "https://finnhub.io/api/news?id=16db44b63d39cae371798e71fa633d6bd05e86be8f1e117a7fe432fe4592a661",
-   "source": "Yahoo",
-   "published": "2026-12-18T11:53:51+00:00",
-   "tickers": [
-    "GEHC"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "f18c994d08af",
-   "headline": "Should You Buy Acadia Healthcare Stock as Earnings Estimates Rise?",
-   "summary": "ACHC's rising earnings estimates, expanding psychiatric care and stronger cash flow support its outlook, despite debt and labor cost pressures.",
-   "url": "https://finnhub.io/api/news?id=f22c7fb0fa2f8a2f53edbe4dbea2f4fcbe96d115688e2651f4f229c4ed791a2d",
-   "source": "Yahoo",
-   "published": "2026-12-18T11:53:00+00:00",
-   "tickers": [
-    "ENSG",
-    "UNH"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "055259b8e400",
-   "headline": "Market Chatter: Eli Lilly to Begin Foundayo Launch in Europe This Month",
-   "summary": "Eli Lilly (LLY) plans to begin launching its Foundayo obesity and diabetes pill across Europe this m",
-   "url": "https://finnhub.io/api/news?id=0d3375d8c2dc4b770472fb0397c277295536f34e4f7051807fa0cc5a4755499e",
-   "source": "Yahoo",
-   "published": "2026-12-18T11:47:34+00:00",
-   "tickers": [
-    "LLY",
-    "NVO"
-   ],
-   "tag": "GLP-1",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "73509ee4786f",
-   "headline": "Moderna Stock Slides As Cancer Trial Rally Fades: What's Going On?",
-   "summary": "Moderna is sliding Friday, extending a sharp pullback from Thursday's spike on early results from its bladder cancer trial with Merck.",
-   "url": "https://finnhub.io/api/news?id=10b03f0a332d826781cae067b42da37cbad6a929ead5bf6ca8bd767d6bb23459",
-   "source": "Benzinga",
-   "published": "2026-12-18T11:46:26+00:00",
-   "tickers": [
-    "MRK",
-    "MRNA"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
