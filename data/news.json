@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-28T10:16:41.333293+00:00",
+ "updated": "2026-12-28T10:32:01.511929+00:00",
  "quotes": {
   "ABBV": {
    "price": 292.62,
@@ -13,6 +13,10 @@
   "AMGN": {
    "price": 476.44,
    "change_pct": 0.54
+  },
+  "ASND": {
+   "price": 264.86,
+   "change_pct": -0.12
   },
   "BDX": {
    "price": 212.41,
@@ -713,6 +717,21 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "bd111e65fb3a",
+   "headline": "Ascendis Pharma (NASDAQ:ASND) Meets High-Growth Momentum and Minervini Trend Template",
+   "summary": "ASCENDIS PHARMA (ASND) pairs High Growth Momentum with a Minervini Stage 2 uptrend screen, showing strong technicals and growth but execution risks.",
+   "url": "https://finnhub.io/api/news?id=1409cba0efa201f97e1bee3b99ce7df63abefa7b555586bc44971fcc16c6c06e",
+   "source": "ChartMill",
+   "published": "2026-12-28T10:11:23+00:00",
+   "tickers": [
+    "ASND"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
   {
    "id": "2b30a15968e2",
    "headline": "Neurocrine Biosciences (NASDAQ:NBIX): Strong Growth Meets High-Quality Technical Setup",
@@ -1594,6 +1613,21 @@
    "tag": "News",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "1ee96e5c7813",
+   "headline": "A $19 Billion Fund Bought These 3 Stocks Last Quarter",
+   "summary": "Key TakeawaysA $19 billion fund\u2019s three biggest additions in the third quarter were Veeva Systems, Yum! Brands and TJX Companies. The fund added most to Veeva, raising its share count 231% and making Veeva its fourth-largest US holding.",
+   "url": "https://finnhub.io/api/news?id=d2783d10e814fd64c5d67d96db34245b38c8d172213aa36dc19d565cc445dc3c",
+   "source": "Yahoo",
+   "published": "2026-12-26T07:08:57+00:00",
+   "tickers": [
+    "VEEV"
+   ],
+   "tag": "News",
+   "sectors": [
+    "healthit"
    ]
   },
   {
@@ -19240,54 +19274,6 @@
     "TGTX"
    ],
    "tag": "Earnings",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "b9d598190935",
-   "headline": "Is Cardinal Health Stock Outperforming the S&P 500?",
-   "summary": "Cardinal Health has outperformed the broader market, supported by earnings growth and strong distribution operations, while analysts remain strongly bullish.",
-   "url": "https://finnhub.io/api/news?id=ddf2845ea9b1bda7cfb5e030d6b8f16314a7c2b99880124eff03f1d2b0219201",
-   "source": "Yahoo",
-   "published": "2026-12-18T10:30:57+00:00",
-   "tickers": [
-    "CAH"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "pharmacy"
-   ]
-  },
-  {
-   "id": "1048b429b4a4",
-   "headline": "Novo\u2019s next-gen obesity drug Glemway gains FDA approval",
-   "summary": "Regulatory clearance was supported by data from Novo's REDEFINE programme, which evaluated around 4,600 overweight or obese participants.",
-   "url": "https://finnhub.io/api/news?id=692c18aadc01be4d15ebaf11a618b78d4de875b8760c83da04fa440c8d275048",
-   "source": "Yahoo",
-   "published": "2026-12-18T10:30:18+00:00",
-   "tickers": [
-    "NVO"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "dcab6920a670",
-   "headline": "Axsome: Data Catalysts In 2027 Merit A Rating Upgrade, But I Remain Skeptical",
-   "summary": "Axsome Therapeutics, Inc. catalysts and $314 million cash extend its runway, while roughly $2 billion peak-sales potential contrasts with management's $18 billion.",
-   "url": "https://finnhub.io/api/news?id=b147052fa8b622af6e9c11da351f99af8146a7d6b4eb8d4db13726a2c80ce1d6",
-   "source": "SeekingAlpha",
-   "published": "2026-12-18T10:24:20+00:00",
-   "tickers": [
-    "ACAD",
-    "AXSM",
-    "JAZZ",
-    "PTCT"
-   ],
-   "tag": "Analyst",
    "sectors": [
     "biotech"
    ]
