@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-29T00:32:35.586294+00:00",
+ "updated": "2026-12-29T00:47:24.419272+00:00",
  "quotes": {
   "A": {
    "price": 184.84,
@@ -41,6 +41,10 @@
   "BMY": {
    "price": 56.93,
    "change_pct": 0.71
+  },
+  "BRKR": {
+   "price": 57.8,
+   "change_pct": -2.04
   },
   "BSX": {
    "price": 47.04,
@@ -928,7 +932,8 @@
    "source": "Yahoo",
    "published": "2026-12-28T22:09:57+00:00",
    "tickers": [
-    "A"
+    "A",
+    "BRKR"
    ],
    "tag": "News",
    "sectors": [
@@ -1269,6 +1274,21 @@
     "UNH"
    ],
    "tag": "News",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
+   "id": "4b68f65e9eb7",
+   "headline": "UnitedHealth And Surgery Partners: The Surgery That May Heal UnitedHealth (Upgrade)",
+   "summary": "The bull case for UnitedHealth Group Incorporated: shares trade at 14.8x estimated 2027 earnings, and a proposed Surgery Partners, Inc. deal could lower costs.",
+   "url": "https://finnhub.io/api/news?id=b87c46400d4e5b8317d47fb4e09dab16f08424b17deae3e477f5bdae6f00cfee",
+   "source": "SeekingAlpha",
+   "published": "2026-12-28T18:29:17+00:00",
+   "tickers": [
+    "UNH"
+   ],
+   "tag": "Earnings",
    "sectors": [
     "payers"
    ]
