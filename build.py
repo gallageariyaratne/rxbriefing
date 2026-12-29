@@ -400,7 +400,10 @@ def write_daily_feed(stories, quotes):
 def write_sitemap():
     urls = [f"<url><loc>{SITE_URL}/</loc><changefreq>hourly</changefreq></url>",
             f"<url><loc>{SITE_URL}/archive/</loc><changefreq>daily</changefreq></url>",
-            f"<url><loc>{SITE_URL}/pipeline/</loc><changefreq>monthly</changefreq></url>"]
+            f"<url><loc>{SITE_URL}/pipeline/</loc><changefreq>monthly</changefreq></url>",
+            f"<url><loc>{SITE_URL}/about/</loc><changefreq>monthly</changefreq></url>",
+            f"<url><loc>{SITE_URL}/privacy/</loc><changefreq>monthly</changefreq></url>",
+            f"<url><loc>{SITE_URL}/contact/</loc><changefreq>monthly</changefreq></url>"]
     for d in sorted((SITE / "company").glob("*/index.html")) if (SITE / "company").exists() else []:
         urls.append(f"<url><loc>{SITE_URL}/company/{d.parent.name}/</loc><changefreq>daily</changefreq></url>")
     (SITE / "sitemap.xml").write_text(
