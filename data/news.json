@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-29T13:02:40.297846+00:00",
+ "updated": "2026-12-29T13:17:30.597343+00:00",
  "quotes": {
   "A": {
    "price": 184.84,
@@ -194,6 +194,10 @@
    "price": 10.94,
    "change_pct": -1.71
   },
+  "RGEN": {
+   "price": 181.19,
+   "change_pct": -1.13
+  },
   "RXRX": {
    "price": 2.86,
    "change_pct": -2.72
@@ -209,10 +213,6 @@
   "TEM": {
    "price": 65.79,
    "change_pct": -1.17
-  },
-  "THC": {
-   "price": 310.89,
-   "change_pct": 0.06
   },
   "TMDX": {
    "price": 98.05,
@@ -874,6 +874,36 @@
  },
  "stories": [
   {
+   "id": "dd4647b008c1",
+   "headline": "Medtronic (NYSE:MDT) Offers Dividend Investors a Durable 3.5% Yield Backed by Top-Tier Profitability",
+   "summary": "Medtronic clears ChartMill\u2019s Best Dividend Stocks screen with a 3.5% yield, durable payout, and strong dividend, profitability, and health ratings.",
+   "url": "https://finnhub.io/api/news?id=f3fee69b86ab7071360d8bcbeddf3ea4ee6ad83d9d0b4b0661839b256c02f290",
+   "source": "ChartMill",
+   "published": "2026-12-29T12:20:42+00:00",
+   "tickers": [
+    "MDT"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
+   "id": "86c95a6b4691",
+   "headline": "Repligen Corporation to Present at J.P. Morgan 2027 Healthcare Conference",
+   "summary": "WALTHAM, Mass., Dec. 29, 2026 (GLOBE NEWSWIRE) -- Repligen Corporation (NASDAQ:RGEN), today announced that it will participate in the J.P. Morgan 2027 Healthcare Conference in San Francisco. Olivier Loeillot, President and Chief Executive\u2026",
+   "url": "https://finnhub.io/api/news?id=62fb2ad89038cc34158bf7817936b53bcf463936cdb638c80ca50ca2ad44dd8b",
+   "source": "Yahoo",
+   "published": "2026-12-29T12:00:00+00:00",
+   "tickers": [
+    "RGEN"
+   ],
+   "tag": "News",
+   "sectors": [
+    "tools"
+   ]
+  },
+  {
    "id": "eb3cc1519ebf",
    "headline": "Is Abbott Stock About To Rebound?",
    "summary": "Abbott Laboratories stock closed at $107.52 on Monday, December 28, well under the roughly $128 it reached in early January. That is a price where it has bounced hard before, so if you own it or are thinking about buying, the question is\u2026",
@@ -1007,6 +1037,7 @@
    "published": "2026-12-29T07:03:00+00:00",
    "tickers": [
     "BMY",
+    "DHR",
     "GEHC",
     "VEEV"
    ],
