@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-29T22:32:16.056718+00:00",
+ "updated": "2026-12-29T22:47:27.321562+00:00",
  "quotes": {
   "A": {
    "price": 185.13,
@@ -153,6 +153,10 @@
   "NTRA": {
    "price": 308.36,
    "change_pct": 0.12
+  },
+  "PEN": {
+   "price": 324.96,
+   "change_pct": -0.23
   },
   "PFE": {
    "price": 26.67,
@@ -875,7 +879,8 @@
    "published": "2026-12-29T21:32:12+00:00",
    "tickers": [
     "BMY",
-    "JNJ"
+    "JNJ",
+    "PFE"
    ],
    "tag": "Earnings",
    "sectors": [
@@ -891,7 +896,8 @@
    "published": "2026-12-29T21:30:33+00:00",
    "tickers": [
     "CVS",
-    "THC"
+    "THC",
+    "UNH"
    ],
    "tag": "Legal",
    "sectors": [
@@ -929,6 +935,21 @@
    ]
   },
   {
+   "id": "091e6b31600b",
+   "headline": "Arbutus Biopharma and Genevant Sciences Provide Update on Federal Circuit Decision in Moderna Litigation",
+   "summary": "WARMINSTER, Pa., Dec. 29, 2026 (GLOBE NEWSWIRE) -- Arbutus Biopharma Corporation (Nasdaq: ABUS) and Genevant Sciences, a Roivant (Nasdaq: ROIV) company, today provided an update on today\u2019s decision by the U.S. Court of Appeals for the\u2026",
+   "url": "https://finnhub.io/api/news?id=a8bb16d6c6d06845cf5df518d50bd1adaaafb812b47074e1e9575380a4a35a35",
+   "source": "Yahoo",
+   "published": "2026-12-29T21:15:00+00:00",
+   "tickers": [
+    "ROIV"
+   ],
+   "tag": "Legal",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "ac2547f80210",
    "headline": "Johnson & Johnson to start paying out $5.5 billion settlement over talc cancer claims",
    "summary": "Johnson & Johnson is advancing a $5.5 billion settlement to cover 70,000 lawsuits alleging its talc baby powder caused ovarian cancer.",
@@ -941,6 +962,21 @@
    "tag": "Legal",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "2467c6c54f79",
+   "headline": "2 Stocks With Important Catalysts in 2027. Are They Buys?",
+   "summary": "One awaits a regulatory verdict, while the other could post important clinical data.",
+   "url": "https://finnhub.io/api/news?id=cf95c0d7926914a7616b643ade8bc3761ca719af4d0c6874793d0e8d2502a6da",
+   "source": "Yahoo",
+   "published": "2026-12-29T21:05:01+00:00",
+   "tickers": [
+    "EXEL"
+   ],
+   "tag": "Legal",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -966,11 +1002,27 @@
    "source": "Yahoo",
    "published": "2026-12-29T20:27:40+00:00",
    "tickers": [
+    "AMGN",
     "BMY"
    ],
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "50953e65b76f",
+   "headline": "Top Research Reports for Dell, BHP & Boeing",
+   "summary": "DELL benefits from booming AI infrastructure demand, BHP leverages low-cost mining operations, while BA navigates production bottlenecks and debt pressures.",
+   "url": "https://finnhub.io/api/news?id=60ce31bb3da347379ae4b51cb4d7cace4a0b09dcc43e8772c965dd1c28af103f",
+   "source": "Yahoo",
+   "published": "2026-12-29T20:21:00+00:00",
+   "tickers": [
+    "PEN"
+   ],
+   "tag": "Health AI",
+   "sectors": [
+    "medtech"
    ]
   },
   {
@@ -985,6 +1037,37 @@
     "CVS"
    ],
    "tag": "Health AI",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
+   "id": "fd1dec4ef9c2",
+   "headline": "UnitedHealth Bids $28 For Surgery Partners. The Stock Is Already $27.53. Too Late To Buy?",
+   "summary": "Surgery Partners runs places where you go for a knee or eye operation. A hospital group has a signed deal to buy it for $25 a share in cash. UnitedHealth has made a rival offer of $28, plus up to $2 more if the deal takes long. The stock\u2026",
+   "url": "https://finnhub.io/api/news?id=50f287a885cf319b0aa056c0e539ec270e08deba9fad0c6182461b30f21546df",
+   "source": "Yahoo",
+   "published": "2026-12-29T20:05:19+00:00",
+   "tickers": [
+    "UNH"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
+   "id": "4e72e55ec9ed",
+   "headline": "UnitedHealth's $28 Bid Is Small Change For Its Owners",
+   "summary": "When a company jumps into a bidding war, its shareholders usually worry that they will pay too much. UnitedHealth Group's offer for Surgery Partners, made public on Monday, would hand Surgery Partners' holders about $387 million more than\u2026",
+   "url": "https://finnhub.io/api/news?id=8d640f1ab503622fd8c43c82d30281f7d5b94e2f233d9d2a427983689e312182",
+   "source": "Yahoo",
+   "published": "2026-12-29T19:50:04+00:00",
+   "tickers": [
+    "HUM",
+    "UNH"
+   ],
+   "tag": "News",
    "sectors": [
     "payers"
    ]
@@ -19445,22 +19528,6 @@
    "tag": "News",
    "sectors": [
     "biotech"
-   ]
-  },
-  {
-   "id": "3c5c6e26cae9",
-   "headline": "Novo's newest weapon could shake up its fight with Lilly",
-   "summary": "Novo Nordisk\u2019s new weekly shot costs less than Zepbound, but Lilly has a stronger drug on the way.",
-   "url": "https://finnhub.io/api/news?id=ab5916a16d20f2ff1f4d2cc42876eb5479b8937694855c7b44325292d1339192",
-   "source": "Yahoo",
-   "published": "2026-12-19T22:33:00+00:00",
-   "tickers": [
-    "LLY",
-    "NVO"
-   ],
-   "tag": "GLP-1",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
