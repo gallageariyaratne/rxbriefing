@@ -415,8 +415,6 @@ def write_sitemap():
     (SITE / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n")
 
 
-if __name__ == "__main__":
-    main()
 
 
 # ---------------------------------------------------------------- briefing
@@ -681,3 +679,7 @@ def _briefing_page(day, day_stories, all_stories, quotes, tickers, prev_day, nex
 </body>
 </html>
 """
+
+
+if __name__ == "__main__":
+    main()
