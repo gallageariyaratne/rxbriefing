@@ -1,7 +1,11 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-29T00:17:27.326353+00:00",
+ "updated": "2026-12-29T00:32:35.586294+00:00",
  "quotes": {
+  "A": {
+   "price": 184.84,
+   "change_pct": -0.28
+  },
   "ABBV": {
    "price": 293.21,
    "change_pct": 0.2
@@ -908,7 +912,23 @@
    "source": "Yahoo",
    "published": "2026-12-28T23:09:07+00:00",
    "tickers": [
+    "A",
     "DHR"
+   ],
+   "tag": "News",
+   "sectors": [
+    "tools"
+   ]
+  },
+  {
+   "id": "c439d1d26c55",
+   "headline": "Bruker's Sales Haven't Caught Up With Its Stock",
+   "summary": "When a stock rises about 75% in nine months, as Bruker did by the December 24 close, it's natural to assume the business has started growing again. Yet Bruker's sales over the twelve months to September were only about 2% higher than a\u2026",
+   "url": "https://finnhub.io/api/news?id=256f25c69e7c918e0cc3809a0e24ad78b98aa171ed4ac536017bb44621e625ac",
+   "source": "Yahoo",
+   "published": "2026-12-28T22:09:57+00:00",
+   "tickers": [
+    "A"
    ],
    "tag": "News",
    "sectors": [
