@@ -345,6 +345,7 @@ def main():
     (SITE / "data" / "news.json").write_text(json.dumps(payload))
     write_feed(stories)
     write_daily_feed(stories, quotes)
+    write_briefing(stories, quotes, tickers)
     write_sitemap()
     print(f"Done: {len(stories)} stories kept")
 
@@ -400,10 +401,13 @@ def write_daily_feed(stories, quotes):
 def write_sitemap():
     urls = [f"<url><loc>{SITE_URL}/</loc><changefreq>hourly</changefreq></url>",
             f"<url><loc>{SITE_URL}/archive/</loc><changefreq>daily</changefreq></url>",
+            f"<url><loc>{SITE_URL}/briefing/</loc><changefreq>daily</changefreq></url>",
             f"<url><loc>{SITE_URL}/pipeline/</loc><changefreq>monthly</changefreq></url>",
             f"<url><loc>{SITE_URL}/about/</loc><changefreq>monthly</changefreq></url>",
             f"<url><loc>{SITE_URL}/privacy/</loc><changefreq>monthly</changefreq></url>",
             f"<url><loc>{SITE_URL}/contact/</loc><changefreq>monthly</changefreq></url>"]
+    for d in sorted((SITE / "briefing").glob("*/index.html")) if (SITE / "briefing").exists() else []:
+        urls.append(f"<url><loc>{SITE_URL}/briefing/{d.parent.name}/</loc><changefreq>weekly</changefreq></url>")
     for d in sorted((SITE / "company").glob("*/index.html")) if (SITE / "company").exists() else []:
         urls.append(f"<url><loc>{SITE_URL}/company/{d.parent.name}/</loc><changefreq>daily</changefreq></url>")
     (SITE / "sitemap.xml").write_text(
@@ -413,3 +417,267 @@ def write_sitemap():
 
 if __name__ == "__main__":
     main()
+
+
+# ---------------------------------------------------------------- briefing
+# Original daily analysis, generated from our own story data: counts, mix,
+# most-covered companies and price movers, with the day's notable items
+# linked to their sources. This is RxBriefing's own editorial layer on top
+# of the wire, regenerated every run for the last 14 days from the story
+# window, so dated pages stay stable without extra storage.
+
+BRIEFING_DAYS = 14
+TAG_PHRASES = {
+    "FDA": "regulatory decisions and FDA actions",
+    "Clinical": "clinical trial readouts",
+    "M&A": "mergers, acquisitions and licensing deals",
+    "Earnings": "earnings and guidance",
+    "Analyst": "analyst rating changes",
+    "GLP-1": "GLP-1 and obesity-drug news",
+    "Policy": "health policy and pricing",
+    "Legal": "legal and patent disputes",
+    "Financing": "financings and offerings",
+    "Health AI": "health AI announcements",
+    "News": "general company news",
+}
+
+def _briefing_stats(day_stories, all_stories):
+    from collections import Counter
+    tags = Counter(s["tag"] for s in day_stories)
+    tickers_c = Counter(t for s in day_stories for t in s["tickers"])
+    sectors = Counter(sec for s in day_stories for sec in s["sectors"])
+    sources = Counter(s["source"] for s in day_stories)
+    base_tags = Counter(s["tag"] for s in all_stories)
+    base_total = max(len(all_stories), 1)
+    return tags, tickers_c, sectors, sources, base_tags, base_total
+
+def _stories(n):
+    return f"{n} story" if n == 1 else f"{n} stories"
+
+def _pct(n, total):
+    return f"{100 * n / total:.0f}%" if total else "0%"
+
+def write_briefing(stories, quotes, tickers):
+    et = ZoneInfo("America/New_York")
+    today = datetime.now(et).date()
+    out_dir = SITE / "briefing"
+    out_dir.mkdir(exist_ok=True)
+    pages = []
+    for offset in range(BRIEFING_DAYS):
+        day = today - timedelta(days=offset)
+        day_stories = [s for s in stories
+                       if datetime.fromisoformat(s["published"]).astimezone(et).date() == day]
+        if len(day_stories) < 5:
+            continue
+        pages.append((day, day_stories))
+    for i, (day, day_stories) in enumerate(pages):
+        prev_day = pages[i + 1][0] if i + 1 < len(pages) else None
+        next_day = pages[i - 1][0] if i > 0 else None
+        page_html = _briefing_page(day, day_stories, stories, quotes if i == 0 else {},
+                                   tickers, prev_day, next_day, is_latest=(i == 0))
+        dated = out_dir / day.isoformat()
+        dated.mkdir(exist_ok=True)
+        (dated / "index.html").write_text(page_html)
+        if i == 0:
+            (out_dir / "index.html").write_text(page_html)
+    full = [(d, ds) for d, ds in pages if len(ds) >= 30]
+    if pages and len(pages[0][1]) < 30 and full:
+        d, ds = full[0]
+        idx = pages.index((d, ds))
+        prev_day = pages[idx + 1][0] if idx + 1 < len(pages) else None
+        (out_dir / "index.html").write_text(
+            _briefing_page(d, ds, stories, quotes, tickers, prev_day, pages[idx - 1][0] if idx else None, True))
+    print(f"Briefing: {len(pages)} daily pages")
+
+def _briefing_page(day, day_stories, all_stories, quotes, tickers, prev_day, next_day, is_latest):
+    tags, tickers_c, sectors, sources, base_tags, base_total = _briefing_stats(day_stories, all_stories)
+    total = len(day_stories)
+    day_label = day.strftime("%A, %B %d, %Y")
+    top_tag, top_tag_n = tags.most_common(1)[0]
+    ranked_tags = [(t, n) for t, n in tags.most_common() if t != "News"]
+    lead_tag, lead_n = ranked_tags[0] if ranked_tags else (top_tag, top_tag_n)
+    second = ranked_tags[1] if len(ranked_tags) > 1 else None
+    top_tickers = tickers_c.most_common(8)
+    top_sectors = sectors.most_common(4)
+    fda = [s for s in day_stories if s["tag"] == "FDA"][:5]
+    clinical = [s for s in day_stories if s["tag"] == "Clinical"][:5]
+    deals = [s for s in day_stories if s["tag"] in ("M&A", "Financing")][:5]
+    movers = sorted(((k, v["change_pct"]) for k, v in quotes.items() if v.get("change_pct") is not None),
+                    key=lambda kv: -abs(kv[1]))[:8]
+
+    def name(t):
+        return tickers.get(t, {}).get("name", t)
+
+    lead = (f"RxBriefing tracked {total} healthcare stories on {day_label}, drawn from "
+            f"{len(sources)} sources. The day's centre of gravity was "
+            f"{TAG_PHRASES.get(lead_tag, lead_tag.lower())}, with {_stories(lead_n)} "
+            f"({_pct(lead_n, total)} of the wire)")
+    if second:
+        lead += (f", followed by {TAG_PHRASES.get(second[0], second[0].lower())} "
+                 f"at {_stories(second[1])}")
+    lead += "."
+
+    base_share = 100 * base_tags.get(lead_tag, 0) / base_total
+    day_share = 100 * lead_n / total
+    if day_share >= base_share + 3:
+        mix_note = (f"That is a heavier {lead_tag} day than usual: {lead_tag} stories are "
+                    f"{day_share:.0f}% of today's wire against {base_share:.0f}% across the "
+                    f"last {KEEP_DAYS} days, which usually means a cluster of scheduled "
+                    f"events landing together rather than one company dominating.")
+    elif day_share <= base_share - 3:
+        mix_note = (f"That is a lighter {lead_tag} share than the recent run rate "
+                    f"({day_share:.0f}% today against {base_share:.0f}% over {KEEP_DAYS} days), "
+                    f"so the day's news was spread across topics rather than driven by one theme.")
+    else:
+        mix_note = (f"The mix is close to the recent run rate, with {lead_tag} at "
+                    f"{day_share:.0f}% of the wire against {base_share:.0f}% over the last "
+                    f"{KEEP_DAYS} days. No single theme ran away with the day.")
+
+    if top_tickers:
+        t0, n0 = top_tickers[0]
+        coverage = (f"{name(t0)} ({t0}) was the most covered company on the wire with {_stories(n0)}")
+        if len(top_tickers) > 1:
+            t1, n1 = top_tickers[1]
+            coverage += f", ahead of {name(t1)} ({t1}) at {n1}"
+        coverage += (". Heavy coverage usually tracks a live catalyst, an earnings print, a "
+                     "regulatory date or an analyst cycle, so the company pages linked below "
+                     "are the fastest way to see what is driving each name.")
+    else:
+        coverage = "No single company dominated coverage today."
+
+    if top_sectors:
+        s0, sn0 = top_sectors[0]
+        sector_note = (f"By sector, {SECTOR_LABELS.get(s0, s0)} produced the most news "
+                       f"({sn0} tagged stories)")
+        if len(top_sectors) > 1:
+            s1, sn1 = top_sectors[1]
+            sector_note += f", with {SECTOR_LABELS.get(s1, s1)} next at {sn1}"
+        sector_note += ". Sector counts overlap, since one story can sit in two sectors."
+    else:
+        sector_note = ""
+
+    def story_list(items):
+        if not items:
+            return "<p>Nothing material in this category today.</p>"
+        lis = "".join(
+            f'<li><a href="{html.escape(s["url"])}" rel="noopener">{html.escape(s["headline"])}</a>'
+            f' <span class="src">{html.escape(s["source"])}{" · " + ", ".join(s["tickers"]) if s["tickers"] else ""}</span></li>'
+            for s in items)
+        return f"<ul class='items'>{lis}</ul>"
+
+    tag_rows = "".join(
+        f"<tr><td>{html.escape(t)}</td><td>{n}</td><td>{_pct(n, total)}</td></tr>"
+        for t, n in tags.most_common())
+    ticker_rows = "".join(
+        f'<tr><td><a href="/company/{t.lower()}/">{t}</a></td><td>{html.escape(name(t))}</td><td>{n}</td></tr>'
+        for t, n in top_tickers)
+    mover_rows = "".join(
+        f'<tr><td><a href="/company/{k.lower()}/">{k}</a></td><td>{html.escape(name(k))}</td>'
+        f'<td class="{"up" if v >= 0 else "down"}">{v:+.2f}%</td></tr>'
+        for k, v in movers)
+    movers_block = (f"<h2>Biggest price moves among covered names</h2>"
+                    f"<p>Delayed prices for companies in today's news, ranked by the size of the move. "
+                    f"A big move on heavy coverage usually marks the day's real catalyst.</p>"
+                    f"<table><tr><th>Ticker</th><th>Company</th><th>Change</th></tr>{mover_rows}</table>"
+                    if movers else "")
+
+    nav_prev = f'<a href="/briefing/{prev_day.isoformat()}/">Previous day</a>' if prev_day else ""
+    nav_next = f'<a href="/briefing/{next_day.isoformat()}/">Next day</a>' if next_day else ""
+    canonical = f"{SITE_URL}/briefing/" if is_latest else f"{SITE_URL}/briefing/{day.isoformat()}/"
+    title = f"Daily Briefing, {day_label} - RxBriefing"
+    desc = (f"RxBriefing's own analysis of {day_label}: {total} healthcare stories, "
+            f"led by {TAG_PHRASES.get(lead_tag, lead_tag.lower())}, with the most covered "
+            f"companies, sector mix and notable FDA, clinical and deal news.")
+
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta name="google-adsense-account" content="ca-pub-9469327083408350">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{html.escape(title)}</title>
+<meta name="description" content="{html.escape(desc)}">
+<link rel="canonical" href="{canonical}">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23141414'/><text x='16' y='23' font-size='18' text-anchor='middle' fill='white' font-family='Georgia,serif' font-weight='700'>Rx</text></svg>">
+<style>
+  :root {{ --paper:#FAF9F6; --paper2:#F1EFE9; --ink:#141414; --ink2:#3A3A38; --mute:#6B6B66; --rule:#D9D6CF; --rule2:#EAE7E0;
+    --red:#B42318; --green:#137A3A; box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px); }}
+  :root[data-theme="dark"] {{ --paper:#121212; --paper2:#1B1B1B; --ink:#EDEBE6; --ink2:#CFCCC4; --mute:#9A978F; --rule:#2E2E2C; --rule2:#232321; --red:#E5604F; --green:#4CC77A; }}
+  * {{ box-sizing:border-box; }}
+  body {{ margin:0; background:var(--paper); color:var(--ink); font-family:Arial,Helvetica,sans-serif; font-size:15px; line-height:1.55; -webkit-font-smoothing:antialiased; }}
+  a {{ color:inherit; text-decoration:underline; text-underline-offset:2px; }}
+  .wrap {{ max-width:820px; margin:0 auto; padding:0 18px; }}
+  .dateline {{ display:flex; justify-content:space-between; align-items:center; font-size:12px; color:var(--mute); padding:8px 0; border-bottom:1px solid var(--rule); }}
+  .dateline button {{ background:none; border:0; padding:0; color:var(--mute); cursor:pointer; text-decoration:underline; text-underline-offset:2px; font:inherit; }}
+  .mast {{ padding:16px 0 12px; }}
+  .logo {{ display:flex; align-items:center; gap:12px; text-decoration:none; }}
+  .logo .mark {{ width:44px; height:44px; background:var(--ink); color:var(--paper); display:grid; place-items:center; font-weight:700; font-size:22px; letter-spacing:-.03em; }}
+  .logo .name {{ font-weight:700; font-size:34px; letter-spacing:-.02em; line-height:1; }}
+  .logo .sub {{ font-size:12px; color:var(--mute); margin-top:4px; }}
+  nav.sections {{ border-top:2px solid var(--ink); border-bottom:1px solid var(--rule); }}
+  nav.sections ul {{ list-style:none; margin:0; padding:0; display:flex; gap:22px; overflow-x:auto; scrollbar-width:none; font-size:13px; font-weight:600; letter-spacing:.02em; text-transform:uppercase; }}
+  nav.sections a {{ display:block; padding:10px 0; white-space:nowrap; text-decoration:none; }}
+  h1 {{ font-size:clamp(24px,3vw,32px); line-height:1.15; letter-spacing:-.01em; margin:22px 0 6px; }}
+  h2 {{ font-size:18px; margin:24px 0 6px; }}
+  p, li {{ color:var(--ink2); }}
+  .lede {{ font-size:16px; }}
+  .byline {{ font-size:13px; color:var(--mute); margin:0 0 14px; }}
+  table {{ border-collapse:collapse; width:100%; margin:8px 0 4px; font-size:14px; }}
+  th, td {{ text-align:left; padding:6px 10px 6px 0; border-bottom:1px solid var(--rule2); }}
+  th {{ color:var(--mute); font-weight:600; font-size:12px; text-transform:uppercase; letter-spacing:.04em; }}
+  .up {{ color:var(--green); }} .down {{ color:var(--red); }}
+  ul.items {{ padding-left:18px; }} ul.items li {{ margin:6px 0; }}
+  .src {{ color:var(--mute); font-size:13px; }}
+  .daynav {{ display:flex; justify-content:space-between; margin:26px 0 0; font-size:14px; }}
+  footer {{ border-top:1px solid var(--rule); padding:16px 0 30px; color:var(--mute); font-size:12px; line-height:1.6; margin-top:28px; }}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="dateline"><span>{day_label}</span><button id="theme" type="button">Dark mode</button></div>
+  <header class="mast">
+    <a class="logo" href="/"><span class="mark">Rx</span><span><span class="name">RxBriefing</span><div class="sub">Healthcare stock news · pharma, biotech, medtech, payers, health IT &amp; AI</div></span></a>
+  </header>
+  <nav class="sections"><ul>
+    <li><a href="/">News</a></li><li><a href="/briefing/">Daily Briefing</a></li><li><a href="/companies/">Companies</a></li><li><a href="/archive/">Archive</a></li><li><a href="/pipeline/">Pipeline 101</a></li>
+  </ul></nav>
+
+  <h1>Daily Briefing: {day_label}</h1>
+  <p class="byline">By Gallage Ariyaratne, RxBriefing. Original analysis of the day's wire, updated through the day. Not investment advice.</p>
+  <p class="lede">{html.escape(lead)}</p>
+  <p>{html.escape(mix_note)}</p>
+  <p>{html.escape(coverage)}</p>
+  <p>{html.escape(sector_note)}</p>
+
+  <h2>The day by topic</h2>
+  <table><tr><th>Topic</th><th>Stories</th><th>Share</th></tr>{tag_rows}</table>
+
+  <h2>Most covered companies</h2>
+  <table><tr><th>Ticker</th><th>Company</th><th>Stories</th></tr>{ticker_rows}</table>
+
+  {movers_block}
+
+  <h2>Regulatory and FDA</h2>
+  {story_list(fda)}
+  <h2>Clinical data</h2>
+  {story_list(clinical)}
+  <h2>Deals and financings</h2>
+  {story_list(deals)}
+
+  <h2>How this briefing is made</h2>
+  <p>This page is RxBriefing's own analysis. Every story on the wire is tagged by company, sector and topic as it arrives from company releases, the FDA, SEC filings and trade publications. The counts, shares, rankings and comparisons above are computed from that tagged data, and the commentary is written from those numbers. Headlines link to the original source, which remains the authoritative version. See <a href="/about/">About</a> for sources and selection, and <a href="/archive/">the archive</a> for every story we have run.</p>
+
+  <div class="daynav"><span>{nav_prev}</span><span>{nav_next}</span></div>
+
+  <footer>RxBriefing is a news service, not a financial adviser. Nothing here is investment advice. Prices are delayed and may be inaccurate.<br>
+  <a href="/about/">About</a> · <a href="/briefing/">Daily Briefing</a> · <a href="/privacy/">Privacy</a> · <a href="/contact/">Contact</a></footer>
+</div>
+<script>
+  const root=document.documentElement, btn=document.getElementById('theme');
+  function apply(t){{ if(t) root.dataset.theme=t; btn.textContent = root.dataset.theme==='dark' ? 'Light mode' : 'Dark mode'; }}
+  apply(localStorage.getItem('rx-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : ''));
+  btn.onclick=()=>{{ const t=root.dataset.theme==='dark'?'light':'dark'; localStorage.setItem('rx-theme',t); apply(t); }};
+</script>
+</body>
+</html>
+"""
