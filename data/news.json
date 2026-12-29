@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-29T01:17:36.389651+00:00",
+ "updated": "2026-12-29T01:32:44.569529+00:00",
  "quotes": {
   "A": {
    "price": 184.84,
@@ -202,6 +202,10 @@
    "price": 40.55,
    "change_pct": 2.37
   },
+  "NVS": {
+   "price": 151.92,
+   "change_pct": -0.41
+  },
   "PEN": {
    "price": 325.7,
    "change_pct": -0.47
@@ -265,6 +269,10 @@
   "VEEV": {
    "price": 277.66,
    "change_pct": 1.2
+  },
+  "VKTX": {
+   "price": 28.36,
+   "change_pct": -1.43
   },
   "WAT": {
    "price": 485.06,
@@ -1120,7 +1128,8 @@
    "published": "2026-12-28T20:50:02+00:00",
    "tickers": [
     "LLY",
-    "PFE"
+    "PFE",
+    "VKTX"
    ],
    "tag": "GLP-1",
    "sectors": [
@@ -1140,6 +1149,21 @@
    "tag": "M&A",
    "sectors": [
     "payers"
+   ]
+  },
+  {
+   "id": "a739a1dd2426",
+   "headline": "Top Analyst Reports for Apple, Visa & Cisco",
+   "summary": "Apple, Visa and Cisco benefit from AI innovation, digital payments and networking demand, despite rising costs and regulatory challenges.",
+   "url": "https://finnhub.io/api/news?id=6896a9716ac9970958cad31ab5657371ddadf4bf1adbc6494e1a21739343ed93",
+   "source": "Yahoo",
+   "published": "2026-12-28T20:25:00+00:00",
+   "tickers": [
+    "NVS"
+   ],
+   "tag": "Analyst",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -1906,6 +1930,21 @@
     "MRK"
    ],
    "tag": "GLP-1",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "772b59d862d3",
+   "headline": "Metlen to sell PPC full ownership of 1,000 MW of energy storage projects",
+   "summary": "Investing.com -- Metlen Energy & Metals (LON: MTLN) and Greece\u2019s PPC Group (ATH: PPC) have revised their energy storage agreement, with PPC now set to take full ownership of about 1,000 megawatts of projects instead of a 50% stake through\u2026",
+   "url": "https://finnhub.io/api/news?id=892afdfb2a23f8645b35b463f4be7d7c1b94427c6ece40d11eb53cad044bbc43",
+   "source": "Yahoo",
+   "published": "2026-12-28T14:01:31+00:00",
+   "tickers": [
+    "NVS"
+   ],
+   "tag": "News",
    "sectors": [
     "pharma"
    ]
@@ -18319,21 +18358,6 @@
     "PFE"
    ],
    "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "9dab63843d40",
-   "headline": "FDA Approves Novo Nordisk A/S Glemway Which Demonstrated 22.7% Mean Weight Loss in REDEFINE 1",
-   "summary": "",
-   "url": "https://finnhub.io/api/news?id=eff98aae0639ad7a980d7e2a1cf84fdeceb1a658244f223dbf3e66cf22b362a7",
-   "source": "Fintel",
-   "published": "2026-12-19T01:29:45+00:00",
-   "tickers": [
-    "NVO"
-   ],
-   "tag": "FDA",
    "sectors": [
     "pharma"
    ]
