@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-30T00:47:22.878826+00:00",
+ "updated": "2026-12-30T01:02:49.881073+00:00",
  "quotes": {
   "ABBV": {
    "price": 295.04,
@@ -66,6 +66,10 @@
    "price": 30.27,
    "change_pct": 0.77
   },
+  "DVA": {
+   "price": 162.81,
+   "change_pct": -1.6
+  },
   "ELV": {
    "price": 394.92,
    "change_pct": 1.23
@@ -93,6 +97,10 @@
   "GKOS": {
    "price": 275.97,
    "change_pct": -0.86
+  },
+  "HIMS": {
+   "price": 12.6,
+   "change_pct": -1.79
   },
   "HSIC": {
    "price": 85.23,
@@ -181,6 +189,10 @@
   "RXRX": {
    "price": 3.03,
    "change_pct": 5.94
+  },
+  "SNY": {
+   "price": 53.69,
+   "change_pct": 0.39
   },
   "SRPT": {
    "price": 13.89,
@@ -826,6 +838,21 @@
  },
  "stories": [
   {
+   "id": "ec532ac7a96c",
+   "headline": "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise",
+   "summary": "Geopolitical tensions and renewed pressure on technology stocks rattled Wall Street as investors reassessed the outlook for equities heading into 2027.",
+   "url": "https://finnhub.io/api/news?id=dbdda3dd99da1154b0ed7a61931c9aed5a351e421698e7b2e0e1966ca5ff2564",
+   "source": "Yahoo",
+   "published": "2026-12-29T23:40:08+00:00",
+   "tickers": [
+    "MRNA"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "cc518b3a374e",
    "headline": "Own Cooper Companies? You Own A Contact Lens Business",
    "summary": "If you own Cooper Companies, the end of its review of the surgical business can look like a closed chapter. Management announced a formal strategic review on its December 2025 call, said in September that it had concluded, and on its\u2026",
@@ -871,6 +898,21 @@
    ]
   },
   {
+   "id": "6de0a77c5ad9",
+   "headline": "DaVita HealthCare (DVA) Registers a Bigger Fall Than the Market: Important Facts to Note",
+   "summary": "In the closing of the recent trading day, DaVita HealthCare (DVA) stood at $162.81, denoting a -1.6% move from the preceding trading day.",
+   "url": "https://finnhub.io/api/news?id=e051a0e7e35e578673acdead6041db5bd8a13230455cd4f787aa42a609eb0ff6",
+   "source": "Yahoo",
+   "published": "2026-12-29T22:00:06+00:00",
+   "tickers": [
+    "DVA"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
    "id": "78a5dbbad624",
    "headline": "Why Boston Scientific (BSX) Dipped More Than Broader Market Today",
    "summary": "The latest trading day saw Boston Scientific (BSX) settling at $46.01, representing a -2.19% change from its previous close.",
@@ -895,6 +937,21 @@
    "tickers": [],
    "tag": "Legal",
    "sectors": []
+  },
+  {
+   "id": "19b1ee281a8e",
+   "headline": "Here's Why Hims & Hers Health, Inc. (HIMS) Fell More Than Broader Market",
+   "summary": "The latest trading day saw Hims & Hers Health, Inc. (HIMS) settling at $12.6, representing a -1.79% change from its previous close.",
+   "url": "https://finnhub.io/api/news?id=6f2113a22240a5c999b6ed759d4b0e0ef8d6c890c51e367f447e8186514f72f7",
+   "source": "Yahoo",
+   "published": "2026-12-29T21:45:02+00:00",
+   "tickers": [
+    "HIMS"
+   ],
+   "tag": "News",
+   "sectors": [
+    "healthit"
+   ]
   },
   {
    "id": "b0c55b22020c",
@@ -1219,7 +1276,8 @@
    "published": "2026-12-29T18:45:36+00:00",
    "tickers": [
     "AMGN",
-    "REGN"
+    "REGN",
+    "SNY"
    ],
    "tag": "News",
    "sectors": [
@@ -2526,7 +2584,8 @@
    "source": "Yahoo",
    "published": "2026-12-29T01:05:35+00:00",
    "tickers": [
-    "RXRX"
+    "RXRX",
+    "SNY"
    ],
    "tag": "Health AI",
    "sectors": [
