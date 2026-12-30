@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-30T01:02:49.881073+00:00",
+ "updated": "2026-12-30T01:17:17.964070+00:00",
  "quotes": {
   "ABBV": {
    "price": 295.04,
@@ -13,6 +13,10 @@
   "AMGN": {
    "price": 476.59,
    "change_pct": 0.37
+  },
+  "AZN": {
+   "price": 176.7,
+   "change_pct": -0.83
   },
   "BDX": {
    "price": 214.39,
@@ -186,10 +190,6 @@
    "price": 173.67,
    "change_pct": -4.04
   },
-  "RXRX": {
-   "price": 3.03,
-   "change_pct": 5.94
-  },
   "SNY": {
    "price": 53.69,
    "change_pct": 0.39
@@ -205,6 +205,10 @@
   "TMO": {
    "price": 729.65,
    "change_pct": 0.33
+  },
+  "TXG": {
+   "price": 72.69,
+   "change_pct": 2.68
   },
   "UNH": {
    "price": 353.85,
@@ -837,6 +841,21 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "ab2bb6a8e8c9",
+   "headline": "Summit Therapeutics (SMMT) Stock Sees Modest Fair Value Lift After HARMONi 3 Reactions",
+   "summary": "Summit Therapeutics\u2019 updated fair value target has shifted from US$29.50 to US$30.98, reflecting a modest reset in how analysts frame the stock today. Much of this adjustment links back to fresh reactions to HARMONi-3 data, the recent FDA\u2026",
+   "url": "https://finnhub.io/api/news?id=13d87ba6d12c4fe43acf40ab027db1088312805bfecc28c7dd33e2e0884f1e83",
+   "source": "Yahoo",
+   "published": "2026-12-30T00:11:34+00:00",
+   "tickers": [
+    "AZN"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "pharma"
+   ]
+  },
   {
    "id": "ec532ac7a96c",
    "headline": "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise",
@@ -1603,6 +1622,7 @@
    "source": "Yahoo",
    "published": "2026-12-29T15:45:03+00:00",
    "tickers": [
+    "AZN",
     "MRK"
    ],
    "tag": "News",
@@ -1735,6 +1755,21 @@
    "tag": "Policy",
    "sectors": [
     "biotech"
+   ]
+  },
+  {
+   "id": "cb705f68763f",
+   "headline": "Cathie Wood\u2019s Forgotten Fund Is Crushing the Nasdaq",
+   "summary": "While Cathie Wood's flagship fund sputters, a smaller genomics sibling has quietly outrun the market on the back of a few tiny AI-driven stocks. Its past, its valuation, and its biggest winners now tell a more complicated story.",
+   "url": "https://finnhub.io/api/news?id=c2684e733283903ed313c032660b60b2597de3ace571cbc195a6d82f949d12be",
+   "source": "Yahoo",
+   "published": "2026-12-29T14:33:37+00:00",
+   "tickers": [
+    "TXG"
+   ],
+   "tag": "Health AI",
+   "sectors": [
+    "tools"
    ]
   },
   {
@@ -19590,36 +19625,6 @@
    "tag": "Earnings",
    "sectors": [
     "healthai"
-   ]
-  },
-  {
-   "id": "8232da23f19b",
-   "headline": "What Does Sanofi (ENXTPA:SAN) Partnership Mean For Its Portfolio And Revenue Mix?",
-   "summary": "Sanofi (ENXTPA:SAN) has agreed to transfer 20 mature medicines and three industrial sites to Cheplapharm as part of a new partnership. As part of the transaction, Sanofi will receive a significant equity stake in privately held\u2026",
-   "url": "https://finnhub.io/api/news?id=a337665dd7acebbcba1d0eff8f7f19e79ea372e7c43289d4673bd6f2d940ffab",
-   "source": "Yahoo",
-   "published": "2026-12-20T01:08:54+00:00",
-   "tickers": [
-    "SNY"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "5f147ebd286f",
-   "headline": "Why Is Roivant Sciences (ROIV) Joining The S&P 500 Such A Big Deal?",
-   "summary": "Roivant Sciences (NasdaqGS: ROIV) is being added to the S&P 500 index, marking a new phase of index inclusion. The move is expected to trigger passive fund buying from index trackers that mirror the S&P 500 benchmark. Index entry can\u2026",
-   "url": "https://finnhub.io/api/news?id=9d54bf013e38c388ba09b97183d181ee78101d5ef1f194db78331650e2ed730b",
-   "source": "Yahoo",
-   "published": "2026-12-20T01:08:16+00:00",
-   "tickers": [
-    "ROIV"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
    ]
   }
  ]
