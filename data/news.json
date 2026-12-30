@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-30T12:02:26.046479+00:00",
+ "updated": "2026-12-30T12:17:20.864426+00:00",
  "quotes": {
   "ABBV": {
    "price": 295.04,
@@ -82,17 +82,9 @@
    "price": 394.92,
    "change_pct": 1.23
   },
-  "ENSG": {
-   "price": 200.14,
-   "change_pct": -0.33
-  },
   "EXEL": {
    "price": 67.35,
    "change_pct": -0.07
-  },
-  "GEHC": {
-   "price": 79.96,
-   "change_pct": -0.55
   },
   "GILD": {
    "price": 165.89,
@@ -161,6 +153,10 @@
   "NTRA": {
    "price": 308.36,
    "change_pct": 0.12
+  },
+  "NVO": {
+   "price": 40.31,
+   "change_pct": -0.59
   },
   "OPCH": {
    "price": 31.53,
@@ -846,6 +842,21 @@
  },
  "stories": [
   {
+   "id": "add56ab8665c",
+   "headline": "AstraZeneca (NYSE:AZN) Stands Out for Dividend Investors With Quality Income and Strong Profitability",
+   "summary": "Best Dividend screen highlights AstraZeneca as a dividend stock with strong profitability and adequate health, meeting ChartMill rating filters.",
+   "url": "https://finnhub.io/api/news?id=ee5a96cee8f4a21ed7e45043d18bb2bd4ff492effd2742fa66ba5ece4fd593ba",
+   "source": "ChartMill",
+   "published": "2026-12-30T11:31:02+00:00",
+   "tickers": [
+    "AZN"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "63ded0f43150",
    "headline": "Stock Market Today: Alphabet Hack (GOOGL), Micron Slide (MU) and a Death Cross (SPY) Weigh on Wall Street",
    "summary": "Wall Street fell for a second day on December 29. Alphabet disclosed a hack of its Gemini code, Micron lost ground for a seventh session and a weak Treasury auction pushed yields up. Moderna and cybersecurity stocks went the other way.",
@@ -872,6 +883,21 @@
     "ZTS"
    ],
    "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "1b9da314e738",
+   "headline": "Hims & Hers Is Down 16% in a Month. What Will It Take to Get HIMS Stock Back to $15?",
+   "summary": "Key TakeawaysHims & Hers Health (HIMS) fell 16% in a month as five brokerages lowered their price targets. Eli Lilly (LLY) grew U.",
+   "url": "https://finnhub.io/api/news?id=026757783ff1105ce251348460538fb9ceb4bf32e3fa9586745258c2376852db",
+   "source": "Yahoo",
+   "published": "2026-12-30T09:30:48+00:00",
+   "tickers": [
+    "NVO"
+   ],
+   "tag": "Analyst",
    "sectors": [
     "pharma"
    ]
