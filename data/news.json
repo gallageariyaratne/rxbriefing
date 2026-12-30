@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-30T12:32:25.017643+00:00",
+ "updated": "2026-12-30T12:47:14.725781+00:00",
  "quotes": {
   "ABBV": {
    "price": 295.04,
@@ -85,6 +85,10 @@
   "EXEL": {
    "price": 67.35,
    "change_pct": -0.07
+  },
+  "GEHC": {
+   "price": 79.96,
+   "change_pct": -0.55
   },
   "GILD": {
    "price": 165.89,
@@ -854,6 +858,51 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "2e8b9df5ca94",
+   "headline": "Stock of the Day: Why Moderna (MRNA) Stock Jumped After Its $1.3 Billion Court Win",
+   "summary": "Moderna rose 6.89% on December 29 after an appeals court ruling that spares it a patent payment of up to $1.3 billion. About half of the gain seems to have come before the news, and the stock only recovered what it lost the day before.",
+   "url": "https://finnhub.io/api/news?id=e3ab540cfe37ceb132a5db550df795474d62be39202d8abcf18e1e005d6938c5",
+   "source": "ChartMill",
+   "published": "2026-12-30T11:21:30+00:00",
+   "tickers": [
+    "ROIV"
+   ],
+   "tag": "Legal",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
+   "id": "58fcff5ebb16",
+   "headline": "Update: Moderna Receives Favorable Federal Circuit Decision in Covid Vaccine Patent Case With Arbutus, Genevant Sciences",
+   "summary": "(Updates the headline and adds information from companies' statements.) Moderna (MRNA) received a",
+   "url": "https://finnhub.io/api/news?id=083f52a2a358fc98d042e322eb6a8caffb05c7d9e70aa4128afc72ae0acad8b9",
+   "source": "Yahoo",
+   "published": "2026-12-30T11:14:41+00:00",
+   "tickers": [
+    "ROIV"
+   ],
+   "tag": "Legal",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
+   "id": "68758913ae5c",
+   "headline": "Prediction: GE Vernova Will Be Worth More Than GE Aerospace by 2030",
+   "summary": "Two years after General Electric\u2019s breakup, the jet engine business is still the larger company. Here\u2019s why the power business could close a $157 billion gap.",
+   "url": "https://finnhub.io/api/news?id=4dd5763ee61922f7ab7ea400fa824378a31639047e959560aa13579933b2e598",
+   "source": "Yahoo",
+   "published": "2026-12-30T10:55:02+00:00",
+   "tickers": [
+    "GEHC"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
    ]
   },
   {
@@ -19805,23 +19854,6 @@
     "GILD"
    ],
    "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "cc3c1369a6ac",
-   "headline": "Eli Lilly's Next Weight-Loss Drug Just Beat Its Current Best Seller. Here's What It Means for Novo Nordisk, Viking, and Pfizer.",
-   "summary": "Eli Lilly's retatrutide threatens to dominate the weight-loss market, but there's still plenty to play for the rest of the industry.",
-   "url": "https://finnhub.io/api/news?id=ebc8735133c26edde8420f123b034d2dc529c1d7e8dee0f0577cff8864016154",
-   "source": "Yahoo",
-   "published": "2026-12-20T12:40:02+00:00",
-   "tickers": [
-    "LLY",
-    "NVO",
-    "PFE"
-   ],
-   "tag": "GLP-1",
    "sectors": [
     "pharma"
    ]
