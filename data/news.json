@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-30T10:17:23.290319+00:00",
+ "updated": "2026-12-30T10:32:23.008895+00:00",
  "quotes": {
   "ABBV": {
    "price": 295.04,
@@ -105,6 +105,10 @@
   "GKOS": {
    "price": 275.97,
    "change_pct": -0.86
+  },
+  "HALO": {
+   "price": 103.17,
+   "change_pct": 0.79
   },
   "HIMS": {
    "price": 12.6,
@@ -935,7 +939,9 @@
    "source": "SeekingAlpha",
    "published": "2026-12-30T04:30:00+00:00",
    "tickers": [
-    "DVA"
+    "DVA",
+    "HALO",
+    "THC"
    ],
    "tag": "News",
    "sectors": [
@@ -1471,6 +1477,7 @@
    "published": "2026-12-29T20:05:34+00:00",
    "tickers": [
     "MRNA",
+    "PODD",
     "ROIV"
    ],
    "tag": "News",
@@ -1923,7 +1930,8 @@
    "source": "ChartMill",
    "published": "2026-12-29T15:35:35+00:00",
    "tickers": [
-    "BSX"
+    "BSX",
+    "PODD"
    ],
    "tag": "News",
    "sectors": [
@@ -19786,36 +19794,6 @@
     "NVO"
    ],
    "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "95900f067402",
-   "headline": "Investors need to stop chasing the next hot stock in 2027",
-   "summary": "It's back-to-basics time for investors in 2027!",
-   "url": "https://finnhub.io/api/news?id=862fa53caa1664313602afdcba71c8abcdfeb950abea0b62291e72117d2f7857",
-   "source": "Yahoo",
-   "published": "2026-12-20T10:30:00+00:00",
-   "tickers": [
-    "LLY"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "d9a2c32248fd",
-   "headline": "Pfizer Just Issued Its 2027 Forecast. Here's What It Means for Its 6.6%-Yielding Dividend",
-   "summary": "Pfizer's 2027 outlook isn't pretty, but its dividend appears capable of weathering the storm.",
-   "url": "https://finnhub.io/api/news?id=e0ee4b4ef044ae11f8840a352f10f6de339b8b39ae6f5f9cf40beec8e1eead43",
-   "source": "Yahoo",
-   "published": "2026-12-20T10:25:01+00:00",
-   "tickers": [
-    "PFE"
-   ],
-   "tag": "News",
    "sectors": [
     "pharma"
    ]
