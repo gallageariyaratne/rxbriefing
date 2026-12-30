@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-30T06:32:22.757982+00:00",
+ "updated": "2026-12-30T06:47:25.136869+00:00",
  "quotes": {
   "ABBV": {
    "price": 295.04,
@@ -9,6 +9,10 @@
   "ABT": {
    "price": 106.98,
    "change_pct": -0.5
+  },
+  "ALHC": {
+   "price": 6.97,
+   "change_pct": 0.29
   },
   "AMGN": {
    "price": 476.59,
@@ -29,6 +33,10 @@
   "BMY": {
    "price": 56.41,
    "change_pct": -0.91
+  },
+  "BRKR": {
+   "price": 57.5,
+   "change_pct": -0.51
   },
   "BSX": {
    "price": 46.01,
@@ -121,6 +129,10 @@
   "ILMN": {
    "price": 234.54,
    "change_pct": 0.15
+  },
+  "INCY": {
+   "price": 114.51,
+   "change_pct": 0.39
   },
   "IONS": {
    "price": 26.69,
@@ -927,9 +939,15 @@
    "source": "SeekingAlpha",
    "published": "2026-12-30T00:50:00+00:00",
    "tickers": [
+    "ALHC",
+    "AMGN",
+    "BRKR",
     "DXCM",
+    "HUM",
+    "INCY",
     "LFST",
-    "TEM"
+    "TEM",
+    "UNH"
    ],
    "tag": "Earnings",
    "sectors": [
@@ -19722,21 +19740,6 @@
    "tag": "Health AI",
    "sectors": [
     "healthit"
-   ]
-  },
-  {
-   "id": "64cbbf1dac09",
-   "headline": "Wall Street Week Ahead",
-   "summary": "Investors face a holiday-shortened week with November core PCE data due Wednesday, a potentially historic SpaceX launch and Nasdaq 100 changes.",
-   "url": "https://finnhub.io/api/news?id=d0bcd4a61278df4eb999c68a9ca978d835443d1cac9cba352f562af37e1a1a32",
-   "source": "SeekingAlpha",
-   "published": "2026-12-20T06:32:20+00:00",
-   "tickers": [
-    "DXCM"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
    ]
   }
  ]
