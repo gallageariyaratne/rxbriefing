@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-30T06:02:29.722665+00:00",
+ "updated": "2026-12-30T06:17:13.446574+00:00",
  "quotes": {
   "ABBV": {
    "price": 295.04,
@@ -74,6 +74,10 @@
    "price": 162.81,
    "change_pct": -1.6
   },
+  "DXCM": {
+   "price": 82.13,
+   "change_pct": 0.45
+  },
   "ELV": {
    "price": 394.92,
    "change_pct": 1.23
@@ -81,10 +85,6 @@
   "ENSG": {
    "price": 200.14,
    "change_pct": -0.33
-  },
-  "EW": {
-   "price": 105.3,
-   "change_pct": -0.09
   },
   "EXEL": {
    "price": 67.35,
@@ -133,6 +133,10 @@
   "JNJ": {
    "price": 259.8,
    "change_pct": 0.26
+  },
+  "LFST": {
+   "price": 14.7,
+   "change_pct": 1.24
   },
   "LLY": {
    "price": 1350.39,
@@ -205,6 +209,10 @@
   "SRPT": {
    "price": 13.89,
    "change_pct": -0.71
+  },
+  "TEM": {
+   "price": 64.84,
+   "change_pct": -1.44
   },
   "THC": {
    "price": 308.05,
@@ -909,6 +917,23 @@
    "tag": "Earnings",
    "sectors": [
     "pharmacy"
+   ]
+  },
+  {
+   "id": "05c069d9d3f2",
+   "headline": "Invesco Health Care Fund Q3 2026 Portfolio Update",
+   "summary": "At quarter end, Invesco Health Care Fund's largest industry weights were in pharmaceuticals and biotechnology.",
+   "url": "https://finnhub.io/api/news?id=d31f81329b8c4e9d87774dee25c8b8d2bc2e9254a013945370d22daa4e62c9f7",
+   "source": "SeekingAlpha",
+   "published": "2026-12-30T00:50:00+00:00",
+   "tickers": [
+    "DXCM",
+    "LFST",
+    "TEM"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "medtech"
    ]
   },
   {
