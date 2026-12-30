@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-30T10:32:23.008895+00:00",
+ "updated": "2026-12-30T10:47:16.213316+00:00",
  "quotes": {
   "ABBV": {
    "price": 295.04,
@@ -225,6 +225,10 @@
   "TXG": {
    "price": 72.69,
    "change_pct": 2.68
+  },
+  "UHS": {
+   "price": 198.31,
+   "change_pct": -0.05
   },
   "UNH": {
    "price": 353.85,
@@ -858,6 +862,21 @@
  },
  "stories": [
   {
+   "id": "47233c6f44f7",
+   "headline": "Zoetis (NYSE:ZTS): A Quality Investing Candidate With Strong Returns and a Growth Caveat",
+   "summary": "Zoetis is a quality-investing candidate with high ROIC, strong cash generation and fair valuation, but growth lags the Caviar Cruise screen threshold.",
+   "url": "https://finnhub.io/api/news?id=f4742b3d3b9a29c2b72b18eaf8006c6f610e1a00f1fbc7c1b572d1963dfe6b15",
+   "source": "ChartMill",
+   "published": "2026-12-30T09:50:43+00:00",
+   "tickers": [
+    "ZTS"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "c739d14fb574",
    "headline": "STAT+: 3 key issues to watch at the FDA in 2027",
    "summary": "Bernie Sanders is in charge of a crucial funding bill. And the rise of AI presents major challenges.",
@@ -902,6 +921,51 @@
    "sectors": []
   },
   {
+   "id": "1f12411799f9",
+   "headline": "Is Rising Competition Altering The Investment Case For Zoetis Stock?",
+   "summary": "Zoetis currently trades at about 14x forward earnings, far below its 10 year average, after increased competition and two cuts to its profit forecast, with analysts expecting consensus EPS around $6.30 through 2027 and $6.67 in 2028.\u2026",
+   "url": "https://finnhub.io/api/news?id=8c067f9d1af9284da46b79d565d455df5dab58f1cf2d9a4ff2d0ca3e443e1b47",
+   "source": "Yahoo",
+   "published": "2026-12-30T08:09:27+00:00",
+   "tickers": [
+    "ZTS"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "fa03558d02dd",
+   "headline": "Reckitt agrees to pay up to $425 million to settle baby formula claims",
+   "summary": "Reckitt Benckiser Group PLC (LSE:RKT, OTCQX:RBGLY), the consumer goods giant behind Dettol and Durex, has agreed to pay up to $425 million to settle more than 15,000 baby formula claims in the United States. The agreement covers more than\u2026",
+   "url": "https://finnhub.io/api/news?id=3dcb24130587302f32a05f1dd0d511d5582017b6b1bf9d5d8e00b639c27d32cf",
+   "source": "Yahoo",
+   "published": "2026-12-30T08:00:00+00:00",
+   "tickers": [
+    "ABT"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
+   "id": "672b6a680225",
+   "headline": "The Zacks Analyst Blog Highlights Exelixis, Aura and Iovance",
+   "summary": "Exelixis, Aura and Iovance are included in this Analyst Blog.",
+   "url": "https://finnhub.io/api/news?id=995f7641b3e7fe59d7e8bc844d15d11a34afd8e042ce3b18e15f16dbab0ef723",
+   "source": "Yahoo",
+   "published": "2026-12-30T07:17:00+00:00",
+   "tickers": [
+    "EXEL"
+   ],
+   "tag": "Analyst",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "bbd434e08e0f",
    "headline": "Zoetis (ZTS) Faces Competitive Pressure As Fair Value Debate Stays Open",
    "summary": "Competitive pressures and profit forecast cuts put Zoetis in focus Zoetis (ZTS) has moved back into the spotlight after management reduced its profit outlook twice, while rivals such as Elanco gained share and US dermatology revenue faced\u2026",
@@ -941,7 +1005,8 @@
    "tickers": [
     "DVA",
     "HALO",
-    "THC"
+    "THC",
+    "UHS"
    ],
    "tag": "News",
    "sectors": [
