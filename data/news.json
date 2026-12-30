@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-30T22:17:48.382918+00:00",
+ "updated": "2026-12-30T22:32:32.427928+00:00",
  "quotes": {
   "A": {
    "price": 183.71,
@@ -21,6 +21,10 @@
   "AMGN": {
    "price": 472.89,
    "change_pct": -0.78
+  },
+  "ARWR": {
+   "price": 43.48,
+   "change_pct": -0.46
   },
   "AZN": {
    "price": 175.66,
@@ -97,6 +101,10 @@
   "GKOS": {
    "price": 274.43,
    "change_pct": -0.56
+  },
+  "GMED": {
+   "price": 79.38,
+   "change_pct": 0.8
   },
   "GSK": {
    "price": 48.64,
@@ -862,6 +870,66 @@
  },
  "stories": [
   {
+   "id": "5877cf8d25b3",
+   "headline": "Globus Medical to Participate in the J.P. Morgan 2027 Healthcare Conference",
+   "summary": "AUDUBON, Pa., Dec. 30, 2026 (GLOBE NEWSWIRE) -- Globus Medical, Inc. (NYSE: GMED), a leading musculoskeletal technology company, today announced it is scheduled to participate in the J.P. Morgan 2027 Healthcare Conference. Management is\u2026",
+   "url": "https://finnhub.io/api/news?id=0dc339aa48425fc2492e5c2d01f544c8d7df152648e6e86eb94c738a64fa9f35",
+   "source": "Yahoo",
+   "published": "2026-12-30T21:03:00+00:00",
+   "tickers": [
+    "GMED"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
+   "id": "ec8027ffb569",
+   "headline": "Sector Update: Healthcare Stocks Softer Late Afternoon",
+   "summary": "Healthcare stocks declined late Wednesday afternoon, with the NYSE Healthcare Index and the State St",
+   "url": "https://finnhub.io/api/news?id=8c8ce52f7c43b91a175a0a66f925be34ed5c269241b0ab6719f05492e2f0afd6",
+   "source": "Yahoo",
+   "published": "2026-12-30T20:57:18+00:00",
+   "tickers": [
+    "BSX"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
+   "id": "b4b4531c8d69",
+   "headline": "Arrowhead (ARWR) Cut Triglycerides by About 80%. Can It Turn Data Into Sales?",
+   "summary": "Arrowhead Pharmaceuticals, Inc. (NASDAQ:ARWR) comes in ninth on our list of Beyond AI: Billionaires Are Backing These 10 Biotech Stocks. AI has been the sole obsession of the smartest money on Wall Street for the better part of the last\u2026",
+   "url": "https://finnhub.io/api/news?id=34d492131b17cb4174dde076e12e425edaa74e7636836234ca1207ba9b2378f6",
+   "source": "Yahoo",
+   "published": "2026-12-30T20:38:40+00:00",
+   "tickers": [
+    "ARWR"
+   ],
+   "tag": "Health AI",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
+   "id": "6da24f403214",
+   "headline": "Enterprise Products or Johnson & Johnson: The One Dividend Stock I\u2019d Hold for the Next 20 Years",
+   "summary": "Key TakeawaysEnterprise Products Partners yields 5. 9% and Johnson & Johnson yields 2.",
+   "url": "https://finnhub.io/api/news?id=eee4286444f98070d6e8026eae7c1660fc06b48fd1907f0dba7ed8b11499a54b",
+   "source": "Yahoo",
+   "published": "2026-12-30T20:37:15+00:00",
+   "tickers": [
+    "JNJ"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "4a76e0c8ee7f",
    "headline": "Billionaire Stephen Mandel\u2019s Firm Grew a $43 Million Investment Into a $648 Million Position in This Healthcare Giant",
    "summary": "While its overall portfolio shrank by a billion dollars, Lone Pine Capital piled into a drug distributor with a thin-margin model and a stock up more than 35% this year. What does the fund see, and what does its quarterly snapshot leave\u2026",
@@ -869,11 +937,27 @@
    "source": "Yahoo",
    "published": "2026-12-30T20:36:10+00:00",
    "tickers": [
+    "CVS",
     "MCK"
    ],
    "tag": "News",
    "sectors": [
     "pharmacy"
+   ]
+  },
+  {
+   "id": "c784136f54c2",
+   "headline": "Beyond AI: Billionaires Are Backing These 5 Biotech Stocks",
+   "summary": "AI has been the sole obsession of the smartest money on Wall Street for the better part of the last two years. That obsession has loosened a bit in recent days. A sell-off that began in chip and memory stocks this fall had a reach that\u2026",
+   "url": "https://finnhub.io/api/news?id=44a600a1e3c6bb11969b028e5af5f3faaf1b118f433c89abceae34f916b53217",
+   "source": "Yahoo",
+   "published": "2026-12-30T20:34:15+00:00",
+   "tickers": [
+    "VRTX"
+   ],
+   "tag": "Health AI",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -21079,21 +21163,6 @@
    "tag": "FDA",
    "sectors": [
     "medtech"
-   ]
-  },
-  {
-   "id": "bba8ea9fb214",
-   "headline": "Eli Lilly\u2019s CEO, David Ricks, Just Announced Great News for Investors",
-   "summary": "The untapped anti-obesity drug market makes for a strong bull case for the stock.",
-   "url": "https://finnhub.io/api/news?id=dbf0cef8e612ade518c501999dfd8440b3dc0a7b559c862d758fa68372aabfab",
-   "source": "Yahoo",
-   "published": "2026-12-20T22:20:02+00:00",
-   "tickers": [
-    "LLY"
-   ],
-   "tag": "GLP-1",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
