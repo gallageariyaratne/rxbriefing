@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-31T03:03:04.803258+00:00",
+ "updated": "2026-12-31T03:17:40.290079+00:00",
  "quotes": {
   "A": {
    "price": 183.71,
@@ -173,6 +173,10 @@
   "MDT": {
    "price": 92.99,
    "change_pct": -0.4
+  },
+  "MEDP": {
+   "price": 646.57,
+   "change_pct": -0.05
   },
   "MOH": {
    "price": 232.5,
@@ -1076,6 +1080,21 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "5e3b649cd67f",
+   "headline": "Tracking Francois Rochon's Giverny Capital 13F Portfolio - Q3 2026 Update",
+   "summary": "",
+   "url": "https://finnhub.io/api/news?id=715574e0811d3f163e384bc97735f92f4b8b9d01b40002799f02a51c4ed09045",
+   "source": "SeekingAlpha",
+   "published": "2026-12-30T21:36:35+00:00",
+   "tickers": [
+    "MEDP"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "tools"
    ]
   },
   {
@@ -2021,6 +2040,7 @@
    "source": "Yahoo",
    "published": "2026-12-30T13:50:24+00:00",
    "tickers": [
+    "AZN",
     "MRK",
     "PFE",
     "SMMT"
