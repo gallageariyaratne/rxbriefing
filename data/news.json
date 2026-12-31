@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-31T01:47:17.259344+00:00",
+ "updated": "2026-12-31T02:02:39.705559+00:00",
  "quotes": {
   "A": {
    "price": 183.71,
@@ -61,6 +61,10 @@
   "CRL": {
    "price": 360.53,
    "change_pct": -0.29
+  },
+  "CRSP": {
+   "price": 39.2,
+   "change_pct": -1.66
   },
   "CVS": {
    "price": 79.69,
@@ -130,6 +134,14 @@
    "price": 233.26,
    "change_pct": -0.55
   },
+  "IONS": {
+   "price": 26.27,
+   "change_pct": -1.57
+  },
+  "IRTC": {
+   "price": 120.16,
+   "change_pct": 0.62
+  },
   "ISRG": {
    "price": 429.76,
    "change_pct": -0.63
@@ -145,6 +157,10 @@
   "MCK": {
    "price": 1105.25,
    "change_pct": -0.14
+  },
+  "MDGL": {
+   "price": 440.9,
+   "change_pct": -0.85
   },
   "MDT": {
    "price": 92.99,
@@ -956,6 +972,21 @@
    ]
   },
   {
+   "id": "7442d4a52904",
+   "headline": "CRISPR Therapeutics AG (CRSP) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
+   "summary": "In the most recent trading session, CRISPR Therapeutics AG (CRSP) closed at $39.03, indicating a -2.07% shift from the previous trading day.",
+   "url": "https://finnhub.io/api/news?id=73e8a2dd091ae0688f4f11229fb44fff96f3ca1f4cd5d29327d668d6d109ce05",
+   "source": "Yahoo",
+   "published": "2026-12-30T22:00:03+00:00",
+   "tickers": [
+    "CRSP"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "810f0b97ef2b",
    "headline": "UnitedHealth Group (UNH) Dips More Than Broader Market: What You Should Know",
    "summary": "In the most recent trading session, UnitedHealth Group (UNH) closed at $349.5, indicating a -1.23% shift from the previous trading day.",
@@ -968,6 +999,21 @@
    "tag": "News",
    "sectors": [
     "payers"
+   ]
+  },
+  {
+   "id": "0c1038e323c9",
+   "headline": "iRhythm Holdings to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+   "summary": "SAN FRANCISCO, Dec. 30, 2026 (GLOBE NEWSWIRE) -- iRhythm Holdings, Inc. (NASDAQ: IRTC), a leading digital health care company with a mission to create trusted solutions that detect, predict, and prevent disease, announced today that the\u2026",
+   "url": "https://finnhub.io/api/news?id=a1bcd3c56a84ff6442f7d1295fc7405e9c37fb542490b661034e95bdd0da8e4f",
+   "source": "Yahoo",
+   "published": "2026-12-30T21:05:00+00:00",
+   "tickers": [
+    "IRTC"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
    ]
   },
   {
@@ -1059,6 +1105,21 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "08e256cb033e",
+   "headline": "Ionis (IONS) Has Lost Two-Thirds of Its Value. Why Did Billionaires Pile In?",
+   "summary": "Ionis Pharmaceuticals, Inc. (NASDAQ:IONS) takes the seventh spot on our list of Beyond AI: Billionaires Are Backing These 10 Biotech Stocks. AI has been the sole obsession of the smartest money on Wall Street for the better part of the\u2026",
+   "url": "https://finnhub.io/api/news?id=5b9533c936ea2922f3ef5c2d60eb9c8c94cc8c517cd8579b9f6c4f900acd36d9",
+   "source": "Yahoo",
+   "published": "2026-12-30T20:36:58+00:00",
+   "tickers": [
+    "IONS"
+   ],
+   "tag": "Health AI",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -2286,7 +2347,8 @@
    "source": "Yahoo",
    "published": "2026-12-30T12:35:34+00:00",
    "tickers": [
-    "ABBV"
+    "ABBV",
+    "MDGL"
    ],
    "tag": "News",
    "sectors": [
