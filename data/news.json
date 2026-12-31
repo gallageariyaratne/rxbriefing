@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-31T12:32:35.890516+00:00",
+ "updated": "2026-12-31T12:47:21.554664+00:00",
  "quotes": {
   "A": {
    "price": 183.71,
@@ -173,10 +173,6 @@
   "MCK": {
    "price": 1105.25,
    "change_pct": -0.14
-  },
-  "MDGL": {
-   "price": 440.9,
-   "change_pct": -0.85
   },
   "MDT": {
    "price": 92.99,
@@ -894,6 +890,21 @@
  },
  "stories": [
   {
+   "id": "f03ae99d0a8d",
+   "headline": "Your GE HealthCare Gain Has To Come From Sales",
+   "summary": "GE HealthCare Technologies stock has returned about 21% since the end of September, a run that included a jump of about 7% on October 28. After that, it's easy to assume the shares are no longer cheap. Yet they trade at 16.6 times\u2026",
+   "url": "https://finnhub.io/api/news?id=c60aac1e77144e8f0b92ebd0286726290f407736e303864e7d4f930668dd785a",
+   "source": "Yahoo",
+   "published": "2026-12-31T11:45:43+00:00",
+   "tickers": [
+    "GEHC"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
    "id": "74e1e4c26fc9",
    "headline": "This New Year, Lilly introduces new Zepbound (tirzepatide) savings offer to support healthy weight resolutions",
    "summary": "Concern about cost should not keep the conversations with a healthcare provider from happening Eligible new and returning self-pay patients can save $100 on each of their first two monthly fills of Zepbound from January 1 through March\u2026",
@@ -931,9 +942,25 @@
    "source": "Yahoo",
    "published": "2026-12-31T11:35:28+00:00",
    "tickers": [
+    "ABT",
     "JNJ"
    ],
    "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "8da15c617d07",
+   "headline": "Hims Sales Tripled. The Stock Is Back Below $15",
+   "summary": "Image from Unsplash In short * So what: Hims stock gained $54 in the nine months after it began selling copied weight-loss shots. All of that is gone, though yearly sales have tripled since.",
+   "url": "https://finnhub.io/api/news?id=1ef2b872c7e418ff5b6948ef56fb241156c5082772e4f835611ddd9b65088655",
+   "source": "Yahoo",
+   "published": "2026-12-31T11:35:28+00:00",
+   "tickers": [
+    "ZTS"
+   ],
+   "tag": "GLP-1",
    "sectors": [
     "pharma"
    ]
@@ -21057,54 +21084,6 @@
    "tag": "News",
    "sectors": [
     "healthai"
-   ]
-  },
-  {
-   "id": "83d1b710d720",
-   "headline": "Eli Lilly Likely to Move Patients to Newer Therapies Ahead of Tirzepatide Patent Expiry, Truist Says",
-   "summary": "Eli Lilly (LLY) is expected to encourage patients to switch to newer therapies to sustain branded dr",
-   "url": "https://finnhub.io/api/news?id=3b4a0ba6900eea05223688b76d706cea9c7d78d44d4d894a23be3dbdfc958c4d",
-   "source": "Yahoo",
-   "published": "2026-12-21T12:38:30+00:00",
-   "tickers": [
-    "LLY",
-    "NVO"
-   ],
-   "tag": "GLP-1",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "a06c187819b9",
-   "headline": "3 Obesity Drug Stocks for 2027 as Oral Treatments Reshape the Market",
-   "summary": "VKTX, GPCR and KLRA are advancing oral obesity candidates as NVO and LLY lead the market with approved pills. Key clinical milestones await the trio in 2027.",
-   "url": "https://finnhub.io/api/news?id=3326a0070e8334a7b43dc84cfc4c2a510ee93d4a5cc676bc8969f4860e47e47e",
-   "source": "Yahoo",
-   "published": "2026-12-21T12:34:00+00:00",
-   "tickers": [
-    "LLY",
-    "NVO",
-    "VKTX"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "f65d1bd903ae",
-   "headline": "Altimmune Shares Surge After FDA Designation for Alcohol Use Disorder Drug",
-   "summary": "Altimmune shares surge Monday after the FDA grants Breakthrough Therapy designation to pemvidutide for treating alcohol use disorder.",
-   "url": "https://finnhub.io/api/news?id=69fd1bb00d23d1dd05befbcd745343a00fabc25d84ad6b456e8db5299c7244c5",
-   "source": "Benzinga",
-   "published": "2026-12-21T12:31:47+00:00",
-   "tickers": [
-    "ALT"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "biotech"
    ]
   }
  ]
