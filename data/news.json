@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-31T10:32:34.315944+00:00",
+ "updated": "2026-12-31T10:47:29.191251+00:00",
  "quotes": {
   "A": {
    "price": 183.71,
@@ -90,6 +90,10 @@
    "price": 198.96,
    "change_pct": -0.59
   },
+  "EXEL": {
+   "price": 67.08,
+   "change_pct": -0.4
+  },
   "GEHC": {
    "price": 79.27,
    "change_pct": -0.86
@@ -137,6 +141,10 @@
   "ILMN": {
    "price": 233.26,
    "change_pct": -0.55
+  },
+  "INCY": {
+   "price": 113.21,
+   "change_pct": -1.14
   },
   "INSM": {
    "price": 170.34,
@@ -898,6 +906,21 @@
  },
  "stories": [
   {
+   "id": "d426027d5ea7",
+   "headline": "Humana (NYSE:HUM) Sets Up for Breakout With Strong Technicals",
+   "summary": "Humana (HUM) scores 9/10 on technical strength and setup quality, showing a tight breakout pattern with clear support and a defined trade plan.",
+   "url": "https://finnhub.io/api/news?id=5fd6818be89677470654632b2165041a64a410d3bf9224aca6a5b60b514ca94a",
+   "source": "ChartMill",
+   "published": "2026-12-31T09:40:20+00:00",
+   "tickers": [
+    "HUM"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
    "id": "7bf8f3cecc1a",
    "headline": "STAT+: Inside one doctor\u2019s efforts to preserve the lost art of breech births",
    "summary": "One of the last doctors in the U.S. to offer women with breech babies an alternative to a C-section is planning to retire. Who will take her place?",
@@ -1054,6 +1077,9 @@
    "source": "SeekingAlpha",
    "published": "2026-12-31T04:54:10+00:00",
    "tickers": [
+    "BIIB",
+    "EXEL",
+    "INCY",
     "JAZZ",
     "REGN",
     "VRTX"
@@ -21350,55 +21376,6 @@
    "tag": "M&A",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "79e8824bba30",
-   "headline": "Dupixent secures Japan approval for paediatric CSU",
-   "summary": "Regulatory clearance was supported by results from the LIBERTY-CUPID clinical trial programme.",
-   "url": "https://finnhub.io/api/news?id=8048b21a4c89586e4698b60776a4744bae06fc2ac25738e6099c474cf34c58a9",
-   "source": "Yahoo",
-   "published": "2026-12-21T10:45:23+00:00",
-   "tickers": [
-    "REGN",
-    "SNY"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "3377b4896f39",
-   "headline": "Healthcare Will Be \u201cCompletely Upended by AI,\u201d Says Tempus AI\u2019s CEO. It\u2019s Up 15% in 2026: Time to Buy?",
-   "summary": "Key TakeawaysTempus AI is up 15% in 2026. It fell to a July low around its Personalis deal, then more than doubled by September after Merck and Moderna\u2019s cancer-therapy trial win.",
-   "url": "https://finnhub.io/api/news?id=f52df265cde1b7e876b86ffc42e15efc6147e6533e974bebcc5074601e675437",
-   "source": "Yahoo",
-   "published": "2026-12-21T10:42:08+00:00",
-   "tickers": [
-    "MRK",
-    "MRNA",
-    "NTRA",
-    "TEM"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "de738459efbc",
-   "headline": "RBC Capital Maintains Outperform on Tenet Healthcare, Raises Price Target to $342",
-   "summary": "RBC Capital analyst Ben Hendrix maintains Tenet Healthcare (NYSE:THC) with a Outperform and raises the price target from $304 to $342.",
-   "url": "https://finnhub.io/api/news?id=ef4825bc7d0d75f6188760d7facb71d4cb2af83ac8aed980081a68e5abf317c2",
-   "source": "Benzinga",
-   "published": "2026-12-21T10:42:01+00:00",
-   "tickers": [
-    "THC"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "payers"
    ]
   }
  ]
