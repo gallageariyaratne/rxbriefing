@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-31T22:02:23.296991+00:00",
+ "updated": "2026-12-31T22:17:08.671009+00:00",
  "quotes": {
   "ABBV": {
    "price": 290.78,
@@ -49,6 +49,10 @@
   "DHR": {
    "price": 236.33,
    "change_pct": -0.38
+  },
+  "DOCS": {
+   "price": 30.5,
+   "change_pct": -0.49
   },
   "DVA": {
    "price": 160.98,
@@ -153,10 +157,6 @@
   "NVO": {
    "price": 39.7,
    "change_pct": -0.33
-  },
-  "OSCR": {
-   "price": 24.11,
-   "change_pct": -1.11
   },
   "PEN": {
    "price": 326.17,
@@ -834,6 +834,21 @@
  },
  "stories": [
   {
+   "id": "46374316705c",
+   "headline": "Doximity, Wolters Kluwer expand Ask, UpToDate integration",
+   "summary": "The expansion brings context from medical journals to Ask\u2019s answers, and expands UpToDate access to all Ask users.",
+   "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/doximity-wolters-kluwer-ink-expanded-partnership-ask-uptodate-integration",
+   "source": "Fierce Healthcare",
+   "published": "2026-12-31T22:15:23.490001+00:00",
+   "tickers": [
+    "DOCS"
+   ],
+   "tag": "News",
+   "sectors": [
+    "healthit"
+   ]
+  },
+  {
    "id": "f4e971282859",
    "headline": "25,000-nurse Kaiser Permanente union launches 2-day strike over AI",
    "summary": "The California Nurses Association said its demands for AI liability and data security protections were not being addressed in ongoing contract negotiations. Kaiser Permanente said its use of the technology is being mischaracterized, and\u2026",
@@ -854,6 +869,36 @@
    "tickers": [],
    "tag": "News",
    "sectors": []
+  },
+  {
+   "id": "1fed12f34b71",
+   "headline": "Own Abbott? Its Sensor Price Cuts Are The Risk",
+   "summary": "Most owners of Abbott Laboratories see a spread-out health care company that no single problem can hurt much, with its glucose sensors for people with diabetes among the parts that keep growing. Yet on its October 21 earnings call,\u2026",
+   "url": "https://finnhub.io/api/news?id=88a5dba10cd277aef93703a7d878c88ebe11be49f2c0a8bb750b18c8643de05f",
+   "source": "Yahoo",
+   "published": "2026-12-31T20:15:06+00:00",
+   "tickers": [
+    "MDT"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "medtech"
+   ]
+  },
+  {
+   "id": "fd2a83a79c9c",
+   "headline": "My Top 3 Dividend Stocks to Buy for 2027 and Hold Forever",
+   "summary": "These Dividend Kings are built to reward patient investors for decades.",
+   "url": "https://finnhub.io/api/news?id=84fdc8beea1cf62708a38ef47438290ec046a2a4be14e35ad24f5acc40828b58",
+   "source": "Yahoo",
+   "published": "2026-12-31T20:08:02+00:00",
+   "tickers": [
+    "ABBV"
+   ],
+   "tag": "M&A",
+   "sectors": [
+    "pharma"
+   ]
   },
   {
    "id": "f47e40030031",
