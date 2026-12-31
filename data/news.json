@@ -1,10 +1,10 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-31T21:02:33.640865+00:00",
+ "updated": "2026-12-31T21:17:22.249545+00:00",
  "quotes": {
   "ABBV": {
-   "price": 290.67,
-   "change_pct": -0.45
+   "price": 290.78,
+   "change_pct": -0.41
   },
   "ABT": {
    "price": 110.01,
@@ -47,12 +47,12 @@
    "change_pct": -0.08
   },
   "DGX": {
-   "price": 273.5,
-   "change_pct": -0.05
+   "price": 273.58,
+   "change_pct": -0.02
   },
   "DHR": {
-   "price": 236.29,
-   "change_pct": -0.4
+   "price": 236.33,
+   "change_pct": -0.38
   },
   "DVA": {
    "price": 160.98,
@@ -103,8 +103,8 @@
    "change_pct": -1.21
   },
   "HUM": {
-   "price": 439.47,
-   "change_pct": -0.62
+   "price": 439.6,
+   "change_pct": -0.59
   },
   "IDXX": {
    "price": 721.82,
@@ -113,10 +113,6 @@
   "INCY": {
    "price": 112.74,
    "change_pct": -0.42
-  },
-  "IRTC": {
-   "price": 120.66,
-   "change_pct": 0.42
   },
   "ISRG": {
    "price": 430.44,
@@ -151,8 +147,8 @@
    "change_pct": -0.04
   },
   "MRK": {
-   "price": 137.33,
-   "change_pct": 0.09
+   "price": 137.39,
+   "change_pct": 0.14
   },
   "MRNA": {
    "price": 255.01,
@@ -176,7 +172,7 @@
   },
   "PFE": {
    "price": 26.41,
-   "change_pct": -0.55
+   "change_pct": -0.53
   },
   "PODD": {
    "price": 139.16,
@@ -195,8 +191,8 @@
    "change_pct": -4.61
   },
   "SYK": {
-   "price": 289.69,
-   "change_pct": -0.93
+   "price": 289.61,
+   "change_pct": -0.96
   },
   "TAK": {
    "price": 21.56,
@@ -219,8 +215,8 @@
    "change_pct": -0.06
   },
   "VEEV": {
-   "price": 277.39,
-   "change_pct": -0.2
+   "price": 277.59,
+   "change_pct": -0.13
   },
   "VKTX": {
    "price": 27.37,
@@ -1242,7 +1238,9 @@
    "source": "SeekingAlpha",
    "published": "2026-12-31T14:58:33+00:00",
    "tickers": [
-    "LLY"
+    "ABBV",
+    "LLY",
+    "NVO"
    ],
    "tag": "Earnings",
    "sectors": [
@@ -19720,81 +19718,6 @@
     "VKTX"
    ],
    "tag": "GLP-1",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "05fb34d36aac",
-   "headline": "SpaceX, Vistra, AST SpaceMobile, Viking Therapeutics and Roblox: Why These 5 Stocks Are on Investors' Radar Today",
-   "summary": "The Dow Jones Industrial Average rose 0.45% to 49,799.83, while the S&P 500 gained 0.66% to 7,349.16.",
-   "url": "https://finnhub.io/api/news?id=835c26459f1be2e93e9254734ccfeaf8f78d2fe60146b9b27bef55b2af19245d",
-   "source": "Benzinga",
-   "published": "2026-12-21T21:06:19+00:00",
-   "tickers": [
-    "VKTX"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "a996aeab29e2",
-   "headline": "Jazz Pharmaceuticals to Present at the 45th Annual J.P. Morgan Healthcare Conference",
-   "summary": "Jazz Pharmaceuticals plc (NASDAQ: JAZZ) today announced that company management will participate in the 45th Annual J.P. Morgan Healthcare Conference. Renee Gala, president and chief executive officer of Jazz Pharmaceuticals, will provide\u2026",
-   "url": "https://finnhub.io/api/news?id=faa6baf4bebbbac168724c34508bc7af4310ac17c8dce2ebded9f86ca1711e46",
-   "source": "Yahoo",
-   "published": "2026-12-21T21:05:00+00:00",
-   "tickers": [
-    "JAZZ"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "4ad63e94fcdf",
-   "headline": "UnitedHealth Group Announces Earnings Release Date",
-   "summary": "December 21, 2026--UnitedHealth Group (NYSE: UNH) will release its fourth quarter and full year 2026 financial results on Friday, January 15, 2027, before the market opens, and will host a teleconference at 8:00 a.m. ET with analysts and\u2026",
-   "url": "https://finnhub.io/api/news?id=96054e05123e1353a139dbd92ec8ddfdf0514358a885115e75c66dc95456cdc7",
-   "source": "Yahoo",
-   "published": "2026-12-21T21:05:00+00:00",
-   "tickers": [
-    "UNH"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "9db17c6b5d9e",
-   "headline": "Top Stock Reports for NVIDIA, Walmart & Merck",
-   "summary": "NVIDIA's AI growth, Walmart's digital expansion and Merck's strong drug portfolio support their prospects despite mounting industry-specific risks.",
-   "url": "https://finnhub.io/api/news?id=13487f726839711a4388e898eda0fc8fc4b25c7948689e1eaa75b489747d8f04",
-   "source": "Yahoo",
-   "published": "2026-12-21T21:05:00+00:00",
-   "tickers": [
-    "MRK"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "18f04e895f84",
-   "headline": "Vertex Provides Update on Phase 1/2 GALILEO Study of VX-670 in Myotonic Dystrophy Type 1",
-   "summary": "BOSTON, December 21, 2026--Vertex Pharmaceuticals Incorporated (Nasdaq: VRTX) today provided an update on the Phase 1/2 GALILEO study evaluating VX-670, an investigational peptide-conjugated oligonucleotide for the potential treatment of\u2026",
-   "url": "https://finnhub.io/api/news?id=88978d33f7755f51ab29ff378cfd8c30177e62ce5701999de149e4bc5a47be78",
-   "source": "Yahoo",
-   "published": "2026-12-21T21:02:00+00:00",
-   "tickers": [
-    "VRTX"
-   ],
-   "tag": "Clinical",
    "sectors": [
     "pharma"
    ]
