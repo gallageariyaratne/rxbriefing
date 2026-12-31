@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-31T00:32:31.668639+00:00",
+ "updated": "2026-12-31T00:47:21.065256+00:00",
  "quotes": {
   "A": {
    "price": 183.71,
@@ -134,6 +134,10 @@
    "price": 726.3,
    "change_pct": -0.4
   },
+  "ILMN": {
+   "price": 233.26,
+   "change_pct": -0.55
+  },
   "INCY": {
    "price": 113.21,
    "change_pct": -1.14
@@ -209,6 +213,10 @@
   "ROIV": {
    "price": 42.63,
    "change_pct": -0.09
+  },
+  "SMMT": {
+   "price": 21.25,
+   "change_pct": -1.16
   },
   "TAK": {
    "price": 21.58,
@@ -866,6 +874,21 @@
  },
  "stories": [
   {
+   "id": "7ba8c755b6a4",
+   "headline": "AbbVie vs. Bristol Myers Squibb: Which Pharma Giant's Stock Is a Better Buy for 2027?",
+   "summary": "AbbVie's revenue reached about $66 billion over the 12 months ended Sept. 30, up about 11%. Bristol Myers Squibb has a potential blockbuster drug waiting for FDA approval in the spring.",
+   "url": "https://finnhub.io/api/news?id=b09ff417ff733f3c3af79330880ba07ad1df5eb06e6bf6db5130270fa0a8d0c6",
+   "source": "Yahoo",
+   "published": "2026-12-31T00:05:01+00:00",
+   "tickers": [
+    "CAH"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "pharmacy"
+   ]
+  },
+  {
    "id": "d1670baf83fa",
    "headline": "Amgen vs. Eli Lilly: Which Pharmaceutical Stock Is a Better Buy for 2027?",
    "summary": "Amgen's Tavneos has been pulled from shelves in Japan and Europe, while Mounjaro and Zepbound made up about 56% of Eli Lilly's revenue.",
@@ -873,6 +896,8 @@
    "source": "Yahoo",
    "published": "2026-12-30T23:05:02+00:00",
    "tickers": [
+    "AMGN",
+    "CAH",
     "COR"
    ],
    "tag": "GLP-1",
@@ -911,6 +936,21 @@
    ]
   },
   {
+   "id": "810f0b97ef2b",
+   "headline": "UnitedHealth Group (UNH) Dips More Than Broader Market: What You Should Know",
+   "summary": "In the most recent trading session, UnitedHealth Group (UNH) closed at $349.5, indicating a -1.23% shift from the previous trading day.",
+   "url": "https://finnhub.io/api/news?id=fe1c7e3389d4f7466d1651c2c56295e8c8e6b721ef1bb755f499432e3b9d86a1",
+   "source": "Yahoo",
+   "published": "2026-12-30T21:50:05+00:00",
+   "tickers": [
+    "UNH"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
+   ]
+  },
+  {
    "id": "5877cf8d25b3",
    "headline": "Globus Medical to Participate in the J.P. Morgan 2027 Healthcare Conference",
    "summary": "AUDUBON, Pa., Dec. 30, 2026 (GLOBE NEWSWIRE) -- Globus Medical, Inc. (NYSE: GMED), a leading musculoskeletal technology company, today announced it is scheduled to participate in the J.P. Morgan 2027 Healthcare Conference. Management is\u2026",
@@ -923,6 +963,21 @@
    "tag": "News",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "22994715eec1",
+   "headline": "Top Stock Reports for Snowflake, Howmet & UPS",
+   "summary": "Snowflake rides AI-driven demand, Howmet benefits from aerospace growth, and UPS focuses on network transformation to improve profitability.",
+   "url": "https://finnhub.io/api/news?id=05530ab6722760652cbac9783b05fa05188e45187c28c93f09c5a8e9fbbf4191",
+   "source": "Yahoo",
+   "published": "2026-12-30T20:59:00+00:00",
+   "tickers": [
+    "ILMN"
+   ],
+   "tag": "Health AI",
+   "sectors": [
+    "tools"
    ]
   },
   {
@@ -1787,7 +1842,8 @@
    "published": "2026-12-30T13:50:24+00:00",
    "tickers": [
     "MRK",
-    "PFE"
+    "PFE",
+    "SMMT"
    ],
    "tag": "News",
    "sectors": [
