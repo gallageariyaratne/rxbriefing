@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2026-12-31T00:47:21.065256+00:00",
+ "updated": "2026-12-31T01:02:24.045231+00:00",
  "quotes": {
   "A": {
    "price": 183.71,
@@ -13,10 +13,6 @@
   "ABT": {
    "price": 111.44,
    "change_pct": 4.17
-  },
-  "ALHC": {
-   "price": 7.05,
-   "change_pct": 1.15
   },
   "AMGN": {
    "price": 472.89,
@@ -37,10 +33,6 @@
   "BMY": {
    "price": 56.04,
    "change_pct": -0.66
-  },
-  "BRKR": {
-   "price": 56.34,
-   "change_pct": -2.02
   },
   "BSX": {
    "price": 45.33,
@@ -94,10 +86,6 @@
    "price": 79.27,
    "change_pct": -0.86
   },
-  "GILD": {
-   "price": 164.59,
-   "change_pct": -0.78
-  },
   "GKOS": {
    "price": 274.43,
    "change_pct": -0.56
@@ -138,10 +126,6 @@
    "price": 233.26,
    "change_pct": -0.55
   },
-  "INCY": {
-   "price": 113.21,
-   "change_pct": -1.14
-  },
   "ISRG": {
    "price": 429.76,
    "change_pct": -0.63
@@ -149,10 +133,6 @@
   "JNJ": {
    "price": 257.93,
    "change_pct": -0.72
-  },
-  "LFST": {
-   "price": 14.75,
-   "change_pct": 0.34
   },
   "LLY": {
    "price": 1339.25,
@@ -182,10 +162,6 @@
    "price": 160.48,
    "change_pct": -1.7
   },
-  "NTRA": {
-   "price": 310.28,
-   "change_pct": 0.62
-  },
   "NVO": {
    "price": 39.83,
    "change_pct": -1.19
@@ -214,6 +190,10 @@
    "price": 42.63,
    "change_pct": -0.09
   },
+  "RVMD": {
+   "price": 172.54,
+   "change_pct": -0.65
+  },
   "SMMT": {
    "price": 21.25,
    "change_pct": -1.16
@@ -221,10 +201,6 @@
   "TAK": {
    "price": 21.58,
    "change_pct": 0
-  },
-  "TEM": {
-   "price": 64.75,
-   "change_pct": -0.14
   },
   "THC": {
    "price": 306.51,
@@ -898,7 +874,8 @@
    "tickers": [
     "AMGN",
     "CAH",
-    "COR"
+    "COR",
+    "LLY"
    ],
    "tag": "GLP-1",
    "sectors": [
@@ -988,7 +965,8 @@
    "source": "Yahoo",
    "published": "2026-12-30T20:57:18+00:00",
    "tickers": [
-    "BSX"
+    "BSX",
+    "RVMD"
    ],
    "tag": "News",
    "sectors": [
@@ -1082,6 +1060,7 @@
    "tickers": [
     "REGN",
     "ROIV",
+    "RVMD",
     "VRTX"
    ],
    "tag": "Health AI",
@@ -1202,7 +1181,8 @@
    "source": "Yahoo",
    "published": "2026-12-30T18:46:04+00:00",
    "tickers": [
-    "BSX"
+    "BSX",
+    "RVMD"
    ],
    "tag": "News",
    "sectors": [
