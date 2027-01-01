@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2027-01-01T14:46:59.945537+00:00",
+ "updated": "2027-01-01T15:02:21.513238+00:00",
  "quotes": {
   "A": {
    "price": 182.38,
@@ -93,10 +93,6 @@
   "HQY": {
    "price": 103.38,
    "change_pct": 0.33
-  },
-  "HUM": {
-   "price": 439.64,
-   "change_pct": -0.59
   },
   "ILMN": {
    "price": 232.55,
@@ -848,7 +844,9 @@
    "source": "Yahoo",
    "published": "2027-01-01T13:31:45+00:00",
    "tickers": [
-    "ABBV"
+    "ABBV",
+    "LLY",
+    "MRK"
    ],
    "tag": "News",
    "sectors": [
@@ -864,6 +862,7 @@
    "published": "2027-01-01T13:31:45+00:00",
    "tickers": [
     "BMY",
+    "MRNA",
     "PFE"
    ],
    "tag": "News",
@@ -896,7 +895,8 @@
    "source": "Yahoo",
    "published": "2027-01-01T13:30:48+00:00",
    "tickers": [
-    "JNJ"
+    "JNJ",
+    "MRK"
    ],
    "tag": "News",
    "sectors": [
@@ -931,6 +931,21 @@
    "tag": "News",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "30a066c21262",
+   "headline": "Hims & Hers Is Down 69% From Its July High. What Will It Take to Get Back to $39?",
+   "summary": "Key TakeawaysHims & Hers stock is down 69% from its July high after an FTC lawsuit, a third quarter that cut its profit outlook and five analyst target cuts. Branded weight-loss drugs from Eli Lilly and Novo Nordisk lifted third-quarter\u2026",
+   "url": "https://finnhub.io/api/news?id=b0a1f36543e21a68b6e6f466bdbeb169f9ace5c36c16b023539a456ba2861baf",
+   "source": "Yahoo",
+   "published": "2027-01-01T13:08:21+00:00",
+   "tickers": [
+    "HIMS"
+   ],
+   "tag": "GLP-1",
+   "sectors": [
+    "healthit"
    ]
   },
   {
@@ -1056,6 +1071,7 @@
    "source": "Yahoo",
    "published": "2027-01-01T12:07:01+00:00",
    "tickers": [
+    "MRK",
     "MRNA"
    ],
    "tag": "FDA",
@@ -18220,148 +18236,6 @@
    "tag": "GLP-1",
    "sectors": [
     "medtech"
-   ]
-  },
-  {
-   "id": "dc078319c544",
-   "headline": "Hernia Mesh Repair Devices Market Forecast to Grow from $3.88 Billion (2026) to $4.54 Billion by 2030, Profiling Medtronic, Becton Dickinson, Boston Scientific & 21 Other Key Players",
-   "summary": "Minimally invasive and robotic-assisted repair, bioresorbable and biologic meshes and the shift to ambulatory surgical centers are shaping demand, with North America the leading region in 2025.Dublin, Dec. 22, 2026 (GLOBE NEWSWIRE) --\u2026",
-   "url": "https://finnhub.io/api/news?id=17d9a7f1872473fd2b6440dd8dfa779f14ce8458af25dc85e00d5415a3f7758a",
-   "source": "Yahoo",
-   "published": "2026-12-22T15:01:00+00:00",
-   "tickers": [
-    "BDX",
-    "BSX",
-    "MDT"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "36058bd21692",
-   "headline": "Humana study links use of mail-order pharmacy to improved medication adherence and health outcomes for patients with systolic heart failure",
-   "summary": "LOUISVILLE, Ky., December 22, 2026--A new study published in the American Journal of Managed Care\u00ae (AJMC\u00ae) finds that mail-order prescription fulfillment is associated with improved medication adherence and health outcomes for patients\u2026",
-   "url": "https://finnhub.io/api/news?id=ebad65e46a07ee4cf2ee73bec5f6cd5f9c69f2be7db6da47508d8116bbbbf6b3",
-   "source": "Yahoo",
-   "published": "2026-12-22T15:00:00+00:00",
-   "tickers": [
-    "HUM"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "db3c16f8b11c",
-   "headline": "Antelope Valley Residents to Receive Help Understanding Changes to Their Medi-Cal Coverage",
-   "summary": "Health Net, one of California's most experienced Medi-Cal managed care health plans and company of Centene Corporation (NYSE: CNC), announced a $1.8 million grant to Antelope Valley Partners for Health (AVPH) to help residents understand\u2026",
-   "url": "https://finnhub.io/api/news?id=6c7434fd78ae7751941594aa9887dfd3a0aa79bad488ba38d6047ca4e2784506",
-   "source": "Yahoo",
-   "published": "2026-12-22T15:00:00+00:00",
-   "tickers": [
-    "CNC"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "9249ca9bca21",
-   "headline": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
-   "summary": "Moderna is up more than 730% this year, posting 13 daily gains of more than 10% along the way.",
-   "url": "https://finnhub.io/api/news?id=e4be77af95cbfe5a68dc54a8b3ee02f788705678b2c98f609b0f6854be663d34",
-   "source": "CNBC",
-   "published": "2026-12-22T14:58:08+00:00",
-   "tickers": [
-    "MRNA"
-   ],
-   "tag": "Health AI",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "59161af5c3a8",
-   "headline": "A Rough 2026 for This Dividend King Could Set Up a Big Comeback in 2027",
-   "summary": "Abbott trails the market by double digits, yet 54 straight years of dividend hikes keep income investors watching. A pricey acquisition, a cooling diabetes business, and one weak link in the story will decide whether the rebound arrives\u2026",
-   "url": "https://finnhub.io/api/news?id=a05c16c8a5ecc55ed6f7859cf8f3577297283edaa956e65a43c55862fc58f721",
-   "source": "Yahoo",
-   "published": "2026-12-22T14:57:33+00:00",
-   "tickers": [
-    "ABT",
-    "DXCM",
-    "MDT"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "8e5ce974e1fa",
-   "headline": "UnitedHealth Group: Discounted Valuation Remains As New Risks Appear",
-   "summary": "We reiterate our \"Buy\" on UnitedHealth Group: Turnaround execution and a discounted valuation support 28% potential total return through 2027.",
-   "url": "https://finnhub.io/api/news?id=6a9e87245a02a24d5cdc3e5a9a4abe0f461ecf8d5b22eff748a2694817377fad",
-   "source": "SeekingAlpha",
-   "published": "2026-12-22T14:56:54+00:00",
-   "tickers": [
-    "UNH"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "6f9934073d14",
-   "headline": "How Julia Spina is playing Moderna after its 700% surge",
-   "summary": "Julia Spina of IG U.S. Holdings discusses a potential trade in Moderna as the stock is on track to be one of the biggest gainers in the S&P 500 this year.",
-   "url": "https://finnhub.io/api/news?id=85f3d59751aaca363bac91359a0910e877134d0b5650523d86a05699b6c262fb",
-   "source": "CNBC",
-   "published": "2026-12-22T14:56:52+00:00",
-   "tickers": [
-    "MRNA"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "05ed8689fcfe",
-   "headline": "AbbVie to Strengthen Obesity Pipeline With Raynovent Deal",
-   "summary": "ABBV's latest deal with Raynovent adds investigational GLP-1/GIP agonist RAY1225 to its obesity pipeline.",
-   "url": "https://finnhub.io/api/news?id=c5304e6d66b7249e7bb40de6c5e144376fae0d7fa88e39cd4eb7b8243ffd39e2",
-   "source": "Yahoo",
-   "published": "2026-12-22T14:54:00+00:00",
-   "tickers": [
-    "ABBV",
-    "AZN",
-    "VKTX"
-   ],
-   "tag": "GLP-1",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "eab7351f7ce8",
-   "headline": "Viking Therapeutics Crashes on AbbVie\u2019s Raynovent Deal -- Time to Buy",
-   "summary": "Shares in Viking Therapeutics, MBX Biosciences, and Structure Therapeutics crashed on recent news unrelated to their progress in clinical trials.",
-   "url": "https://finnhub.io/api/news?id=b99fd6c9d02a0ad1f9721141c6527e474f8e21fa5bbcaa905fe98b99bf3fd14d",
-   "source": "Yahoo",
-   "published": "2026-12-22T14:53:03+00:00",
-   "tickers": [
-    "ABBV",
-    "VKTX"
-   ],
-   "tag": "M&A",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
