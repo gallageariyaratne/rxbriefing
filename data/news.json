@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2027-01-01T19:02:26.880214+00:00",
+ "updated": "2027-01-01T19:17:03.423057+00:00",
  "quotes": {
   "A": {
    "price": 182.38,
@@ -74,6 +74,10 @@
    "price": 273.22,
    "change_pct": -0.44
   },
+  "HCA": {
+   "price": 508.8,
+   "change_pct": -0.66
+  },
   "HIMS": {
    "price": 12.01,
    "change_pct": -2.28
@@ -145,6 +149,10 @@
   "PODD": {
    "price": 139.19,
    "change_pct": 0.22
+  },
+  "REGN": {
+   "price": 1026.77,
+   "change_pct": -1.11
   },
   "RMD": {
    "price": 237.48,
@@ -806,6 +814,21 @@
  },
  "stories": [
   {
+   "id": "6fbcbd3daa9f",
+   "headline": "Consumer telehealth platforms, including Hims & Hers and Ro, roll out Novo\u2019s newly approved weight loss drug",
+   "summary": "Following the FDA's Dec. 17 approval, Hims & Hers, Ro and other companies announced plans to offer Novo's Glemway to eligible members.",
+   "url": "https://www.fiercehealthcare.com/telehealth/consumer-telehealth-platforms-including-hims-hers-and-ro-roll-out-novos-newly-approved",
+   "source": "Fierce Healthcare",
+   "published": "2027-01-01T19:15:23.431583+00:00",
+   "tickers": [
+    "HIMS"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "healthit"
+   ]
+  },
+  {
    "id": "a47f559f9fa5",
    "headline": "Measles update: CDC outlines plan to regain US elimination status; CDC issues health alert amid ongoing outbreaks and holiday travel",
    "summary": "Experts have pointed to sagging vaccination rates and friction between federal health leadership and the broader public health community as contributors to this year\u2019s outbreaks of the vaccine-preventable disease.",
@@ -892,6 +915,21 @@
    ]
   },
   {
+   "id": "83ec9b946ce5",
+   "headline": "Will Regeneron (REGN) Beat Estimates Again in Its Next Earnings Report?",
+   "summary": "Regeneron (REGN) has an impressive earnings surprise history and currently possesses the right combination of the two key ingredients for a likely beat in its next quarterly report.",
+   "url": "https://finnhub.io/api/news?id=fea75196c026bdba16e271efffb9c6f990a55ce34381059a4a93e4e9927732e6",
+   "source": "Yahoo",
+   "published": "2027-01-01T16:10:03+00:00",
+   "tickers": [
+    "REGN"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "e9901154f3bc",
    "headline": "Will UnitedHealth (UNH) Beat Estimates Again in Its Next Earnings Report?",
    "summary": "UnitedHealth (UNH) has an impressive earnings surprise history and currently possesses the right combination of the two key ingredients for a likely beat in its next quarterly report.",
@@ -949,6 +987,22 @@
    "tag": "FDA",
    "sectors": [
     "tools"
+   ]
+  },
+  {
+   "id": "0a76f2809f0d",
+   "headline": "Quality Cash Flow Formula - A Promising Start",
+   "summary": "The bull case for Quality Cash Flow: backtests returned 20.3%-22.79% annualized versus 14.81% for the S&P 500, but its forward test remains early.",
+   "url": "https://finnhub.io/api/news?id=2b23e563acb6be9a29f9558b702936f149a99c5dddeb6c03a780aa36f900b5f4",
+   "source": "SeekingAlpha",
+   "published": "2027-01-01T13:51:15+00:00",
+   "tickers": [
+    "HCA",
+    "MCK"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
    ]
   },
   {
@@ -17208,21 +17262,6 @@
     "JNJ"
    ],
    "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "b14e4e4b9918",
-   "headline": "What Is AstraZeneca (LSE:AZN) Signaling With Its Lupus Win And Pipeline Reset?",
-   "summary": "AstraZeneca (LSE:AZN) reported positive Phase III data for Saphnelo in cutaneous lupus, supporting its use beyond systemic lupus. The business agreed an exclusive global licence with SpliSense for an RNA-based respiratory therapy\u2026",
-   "url": "https://finnhub.io/api/news?id=3a857bfe91f7a35ceb1da6e4d5fb01459cd4c32f25b0cc118e955aee5d354820",
-   "source": "Yahoo",
-   "published": "2026-12-22T19:08:33+00:00",
-   "tickers": [
-    "AZN"
-   ],
-   "tag": "Clinical",
    "sectors": [
     "pharma"
    ]
