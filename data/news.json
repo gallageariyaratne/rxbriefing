@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2027-01-01T20:32:03.563730+00:00",
+ "updated": "2027-01-01T20:47:05.411859+00:00",
  "quotes": {
   "A": {
    "price": 182.38,
@@ -21,6 +21,10 @@
   "ALNY": {
    "price": 170.61,
    "change_pct": -1.33
+  },
+  "AMGN": {
+   "price": 470.37,
+   "change_pct": -0.53
   },
   "BEAM": {
    "price": 26.48,
@@ -818,6 +822,21 @@
  },
  "stories": [
   {
+   "id": "382a9fd03eb7",
+   "headline": "The Dow\u2019s 10 Highest Yielders Beat the Magnificent Seven by 18 Points",
+   "summary": "One brutal Nike collapse nearly sank an old-school Wall Street strategy, yet the boring stocks still humbled the market's most celebrated giants. The real surprise is which megacap dragged the leaders down and what the Dogs' next list\u2026",
+   "url": "https://finnhub.io/api/news?id=5743124d358b8a490535bdd304670cae0a3d3b21d81af9ff1e49e4762c7e28b6",
+   "source": "Yahoo",
+   "published": "2027-01-01T19:32:54+00:00",
+   "tickers": [
+    "AMGN"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "6fbcbd3daa9f",
    "headline": "Consumer telehealth platforms, including Hims & Hers and Ro, roll out Novo\u2019s newly approved weight loss drug",
    "summary": "Following the FDA's Dec. 17 approval, Hims & Hers, Ro and other companies announced plans to offer Novo's Glemway to eligible members.",
@@ -830,6 +849,21 @@
    "tag": "FDA",
    "sectors": [
     "healthit"
+   ]
+  },
+  {
+   "id": "b4403938bb3a",
+   "headline": "UnitedHealth Stock\u2019s First Up Year Since 2022 Ends in a Florida Breakup",
+   "summary": "A Southwest Florida hospital network just walked away from UnitedHealthcare, yet investors barely blinked. The real threat to the stock may be a larger Florida standoff, and a much bigger force shaping its fate sits in Washington.",
+   "url": "https://finnhub.io/api/news?id=17f9bbc8d564f14f65063b063a6518e038f2a95e23382fdd2430314a42fe944d",
+   "source": "Yahoo",
+   "published": "2027-01-01T19:02:20+00:00",
+   "tickers": [
+    "UNH"
+   ],
+   "tag": "News",
+   "sectors": [
+    "payers"
    ]
   },
   {
@@ -17141,38 +17175,6 @@
    "tickers": [
     "AXSM",
     "NVO"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "2604ecc174bb",
-   "headline": "Tracking Lone Pine Capital Portfolio - Q3 2026 Update",
-   "summary": "Lone Pine Capital's Q3 2026 portfolio fell to $15.33B from $16.36B, with holdings down to 31 from 34 and new stakes in Amazon, Danaher, and Meta.",
-   "url": "https://finnhub.io/api/news?id=ab0df457fdd3808210dbf146ad30352e8bb389bb011a69f762c3f80148a673cb",
-   "source": "SeekingAlpha",
-   "published": "2026-12-22T20:37:35+00:00",
-   "tickers": [
-    "DHR",
-    "MCK",
-    "TMO"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "2ff037e37d3d",
-   "headline": "Vanguard VIG or iShares DGRO? Your Mix Matters More",
-   "summary": "The Vanguard Dividend Appreciation ETF (VIG) holds US companies with a long record of raising their dividends, the cash companies pay their shareholders. Over the past week it rose about 2.6%, while an S&P 500 fund, which holds the 500\u2026",
-   "url": "https://finnhub.io/api/news?id=71461899ca8446ff1f3b9801813e772dac600f3c8ab613654540a6bfd4fd2533",
-   "source": "Yahoo",
-   "published": "2026-12-22T20:33:19+00:00",
-   "tickers": [
-    "LLY"
    ],
    "tag": "News",
    "sectors": [
