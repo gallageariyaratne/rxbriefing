@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2027-01-01T00:47:01.968636+00:00",
+ "updated": "2027-01-01T01:02:21.804181+00:00",
  "quotes": {
   "ABBV": {
    "price": 290.78,
@@ -185,6 +185,10 @@
   "RXST": {
    "price": 6.62,
    "change_pct": -4.61
+  },
+  "SRPT": {
+   "price": 13.59,
+   "change_pct": -0.51
   },
   "SYK": {
    "price": 289.61,
@@ -890,6 +894,21 @@
    ]
   },
   {
+   "id": "7a4b71e5b0a4",
+   "headline": "Moderna (MRNA) Suffers a Larger Drop Than the General Market: Key Insights",
+   "summary": "Moderna (MRNA) reached $255.01 at the closing of the latest trading day, reflecting a -1.87% change compared to its last close.",
+   "url": "https://finnhub.io/api/news?id=d92874f608b2deb217669d1b014ce69f4749a77d45f5e8a9e746c1b7d70f4d03",
+   "source": "Yahoo",
+   "published": "2026-12-31T21:50:04+00:00",
+   "tickers": [
+    "MRNA"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "5c0ad4bc2f8e",
    "headline": "Why Bristol Myers Squibb (BMY) Dipped More Than Broader Market Today",
    "summary": "In the most recent trading session, Bristol Myers Squibb (BMY) closed at $55.3, indicating a -1.32% shift from the previous trading day.",
@@ -912,11 +931,27 @@
    "source": "Yahoo",
    "published": "2026-12-31T21:38:42+00:00",
    "tickers": [
+    "MRK",
     "UNH"
    ],
    "tag": "News",
    "sectors": [
     "payers"
+   ]
+  },
+  {
+   "id": "2a49b5df653c",
+   "headline": "Sarepta Therapeutics Announces Inducement Grants Under Nasdaq Listing Rule 5635(c)(4)",
+   "summary": "CAMBRIDGE, Mass., December 31, 2026--Sarepta Therapeutics, Inc. (NASDAQ:SRPT), the leader in precision genetic medicine for rare diseases, granted equity awards on Dec. 31, 2026 that were previously approved by the Compensation Committee\u2026",
+   "url": "https://finnhub.io/api/news?id=4b27712995c78e36618f568590661a589f970a2462557f4bdf792b07d50fcbb6",
+   "source": "Yahoo",
+   "published": "2026-12-31T21:05:00+00:00",
+   "tickers": [
+    "SRPT"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "biotech"
    ]
   },
   {
