@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2027-01-01T14:33:32.656119+00:00",
+ "updated": "2027-01-01T14:46:59.945537+00:00",
  "quotes": {
   "A": {
    "price": 182.38,
@@ -41,6 +41,10 @@
   "BSX": {
    "price": 45.91,
    "change_pct": 1.28
+  },
+  "CAH": {
+   "price": 281,
+   "change_pct": -0.69
   },
   "CI": {
    "price": 264.17,
@@ -93,6 +97,10 @@
   "HUM": {
    "price": 439.64,
    "change_pct": -0.59
+  },
+  "ILMN": {
+   "price": 232.55,
+   "change_pct": -0.3
   },
   "IONS": {
    "price": 26.97,
@@ -855,7 +863,8 @@
    "source": "Yahoo",
    "published": "2027-01-01T13:31:45+00:00",
    "tickers": [
-    "BMY"
+    "BMY",
+    "PFE"
    ],
    "tag": "News",
    "sectors": [
@@ -870,6 +879,7 @@
    "source": "Yahoo",
    "published": "2027-01-01T13:31:45+00:00",
    "tickers": [
+    "CAH",
     "COR",
     "CVS"
    ],
@@ -978,6 +988,21 @@
    "tag": "News",
    "sectors": [
     "payers"
+   ]
+  },
+  {
+   "id": "2ad3df39b62c",
+   "headline": "Is $500,000 In Vanguard's Small-Cap ETF (VB) Too Much?",
+   "summary": "Small-company funds have a reputation for falling hard and taking years to come back. That worry is fair for owners of the Vanguard Small-Cap ETF (VB), because it is still below the high it set in August. VB is an exchange-traded fund\u2026",
+   "url": "https://finnhub.io/api/news?id=5050ca4a57802d3615ad6053434a3636fbe7c821d5fb8eb373bef2008f9b9140",
+   "source": "Yahoo",
+   "published": "2027-01-01T12:50:17+00:00",
+   "tickers": [
+    "ILMN"
+   ],
+   "tag": "News",
+   "sectors": [
+    "tools"
    ]
   },
   {
@@ -18337,205 +18362,6 @@
    "tag": "M&A",
    "sectors": [
     "pharma"
-   ]
-  },
-  {
-   "id": "c30e7649724b",
-   "headline": "INCY Posts Mixed Phase III Hidradenitis Suppurativa Data for Opzelura",
-   "summary": "Incyte's Opzelura posts mixed phase III hidradenitis suppurativa results, with one study meeting its goal and pooled data showing meaningful benefits.",
-   "url": "https://finnhub.io/api/news?id=507c296c85d693df76605908b136b8bfcc0f89b4f98cb80e8df62ac7bd4fbd1d",
-   "source": "Yahoo",
-   "published": "2026-12-22T14:46:00+00:00",
-   "tickers": [
-    "INCY"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "5940174418db",
-   "headline": "6 Top Life Science Tools & Diagnostics Stocks for 2027, According to BofA",
-   "summary": "Investing.com -- Bank of America has named its top stocks in the Life Science Tools and Diagnostics sector heading into 2027, citing a broadening recovery in tools demand, improving biopharma spending and strengthening fundamentals across\u2026",
-   "url": "https://finnhub.io/api/news?id=abbf23453e9f8037f14dd8714264da27e61786808846ce5bbfd9e208a8e58b61",
-   "source": "Yahoo",
-   "published": "2026-12-22T14:45:43+00:00",
-   "tickers": [
-    "A",
-    "DHR"
-   ],
-   "tag": "News",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "811fabf33d31",
-   "headline": "Hinge Health vs. Teladoc: Which Digital Health Stock is the Better Buy?",
-   "summary": "HNGE's faster growth and stronger profitability set it apart from TDOC, whose BetterHelp weakness continues to weigh on revenues.",
-   "url": "https://finnhub.io/api/news?id=8a6e96e13020bdc73516365b29a2ce4c9ee60c6f6f421b51ea11174d1b0c11b3",
-   "source": "Yahoo",
-   "published": "2026-12-22T14:42:00+00:00",
-   "tickers": [
-    "TDOC"
-   ],
-   "tag": "News",
-   "sectors": [
-    "healthit"
-   ]
-  },
-  {
-   "id": "7d9f6a1fabee",
-   "headline": "Krystal Biotech: Paying Upfront For Tomorrow's Breakthroughs",
-   "summary": "Krystal Biotech is rated a Sell, as Vyjuvek launches drove sales growth, while $595 million in 2027 sales requires access and utilization gains.",
-   "url": "https://finnhub.io/api/news?id=77fbcc51b11d7fe3bccf3850e2ef3a2b29ffca650b256af0842aa8c36daf7ea7",
-   "source": "SeekingAlpha",
-   "published": "2026-12-22T14:40:27+00:00",
-   "tickers": [
-    "KRYS"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "6615d9e65d1c",
-   "headline": "miRNA Sequencing and Assays Market Forecast to Grow from $379 Million (2025) to $906.8 Million by 2032, Profiling Illumina, QIAGEN, Takara Bio & Other Key Players",
-   "summary": "Biomarker discovery in oncology and neurology, liquid biopsy and precision medicine are driving demand, with services growing at 15.2% a year and China at 17.2%.Dublin, Dec. 22, 2026 (GLOBE NEWSWIRE) -- \"miRNA Sequencing and Assays -\u2026",
-   "url": "https://finnhub.io/api/news?id=83c5accd36efd35de7be20c6d55b8de8c2847a1c93ec9df9217f9068b60b962b",
-   "source": "Yahoo",
-   "published": "2026-12-22T14:40:00+00:00",
-   "tickers": [
-    "ILMN",
-    "QGEN"
-   ],
-   "tag": "News",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "e5e9773d0ac0",
-   "headline": "Salesforce (CRM): Strongest Net New Order Value Growth in 4 Years Validates AI Agent Strategy",
-   "summary": "Seaside Private Capital, a private equity management company, released its third-quarter 2026 investor letter. The letter can be downloaded here. The portfolio returned 2.19% in Q3, essentially in line with the S&P 500\u2019s 2.30%. Year to\u2026",
-   "url": "https://finnhub.io/api/news?id=93c45c2b8ec4800a5b4615dfa4dd25584aa1d8743cc9787addb6b924637691a0",
-   "source": "Yahoo",
-   "published": "2026-12-22T14:38:18+00:00",
-   "tickers": [
-    "UNH"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "d46ac023d7e3",
-   "headline": "Sequencing Reagents Market Forecast to Grow from $6.3 Billion (2025) to $14.1 Billion by 2032, Profiling Illumina, Thermo Fisher Scientific, Roche & Other Key Players",
-   "summary": "Precision medicine, oncology and population genomics programs are driving reagent demand, with next-generation sequencing forecast to reach $9.2 billion by 2032 and China growing at 16.1% a year.Dublin, Dec. 22, 2026 (GLOBE NEWSWIRE) --\u2026",
-   "url": "https://finnhub.io/api/news?id=645bf07bd98950b2c34a593f7cea3dd13d5df7da9546a2e134fbcf36ac3255c5",
-   "source": "Yahoo",
-   "published": "2026-12-22T14:38:00+00:00",
-   "tickers": [
-    "ILMN",
-    "TMO"
-   ],
-   "tag": "News",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "9d0b597c5a4f",
-   "headline": "Nike downgraded, Affirm upgraded: Wall Street's top analyst calls",
-   "summary": "Nike downgraded, Affirm upgraded: Wall Street's top analyst calls",
-   "url": "https://finnhub.io/api/news?id=6e96303de5f6dad844eb7868427c0bb213472da9938bca4c8df34c62f5d6ac34",
-   "source": "Yahoo",
-   "published": "2026-12-22T14:37:22+00:00",
-   "tickers": [
-    "PODD"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "a52b024908bf",
-   "headline": "Strength in Technology Enabled Products Drives Roper: Can It Sustain?",
-   "summary": "ROP's Technology Enabled Products segment grows 9.8% organically, as medical product demand offset weaker ultrasonic meter demand.",
-   "url": "https://finnhub.io/api/news?id=05863d147220ab8faf7b7ad81968df91c8a46492b3065544f2898c3062cb40a9",
-   "source": "Yahoo",
-   "published": "2026-12-22T14:37:00+00:00",
-   "tickers": [
-    "A",
-    "DHR"
-   ],
-   "tag": "News",
-   "sectors": [
-    "tools"
-   ]
-  },
-  {
-   "id": "908a8ae65370",
-   "headline": "Gilead Sciences rises after FDA grants accelerated approval to Zenddmya",
-   "summary": "Investing.com -- Gilead Sciences Inc (NASDAQ:GILD) shares rose 3.4% in premarket trading Tuesday after the U.S. Food and Drug Administration granted accelerated approval to Zenddmya, its next-generation cell therapy for heavily pretreated\u2026",
-   "url": "https://finnhub.io/api/news?id=21f4636b4bf9988dfc193f9b1b1f15939e89edb0a47cd3ade2b2a3ef744baf46",
-   "source": "Yahoo",
-   "published": "2026-12-22T14:34:11+00:00",
-   "tickers": [
-    "GILD"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "af0c313c5f59",
-   "headline": "Eton Raises 2026 Outlook as Hemangeol Sales Lift Profit Potential",
-   "summary": "ETON lifted its 2026 revenue and adjusted EBITDA margin targets after record sales, but can it sustain the mix and pricing gains?",
-   "url": "https://finnhub.io/api/news?id=ceaf465530561ac96e4ea1c5f07d3f094482933455c79378a4472b52cb47131f",
-   "source": "Yahoo",
-   "published": "2026-12-22T14:34:00+00:00",
-   "tickers": [
-    "NBIX"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "aa956d76610a",
-   "headline": "Eton Gains 19.7% in 1 Week: Can Rising Sales Sustain the Stock Rally?",
-   "summary": "ETON's 19.7% weekly gain has sales growth and widening margins behind it, but valuation and execution risks keep the outlook in focus.",
-   "url": "https://finnhub.io/api/news?id=64588ed1048cdac43529a9cd2420ce087e0f634b94a4ab4be3513e2ec27d802e",
-   "source": "Yahoo",
-   "published": "2026-12-22T14:33:00+00:00",
-   "tickers": [
-    "NBIX"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "72ae87da2717",
-   "headline": "Should You Buy ETON as Rare Disease Growth Meets a Premium Price?",
-   "summary": "Eton's rare disease sales and cash flow are growing fast, but can earnings delivery and new launches justify its premium valuation?",
-   "url": "https://finnhub.io/api/news?id=0576c7a210cf01122b533e2160797de1555a5db20d60bde48f22f7abbcaa94f6",
-   "source": "Yahoo",
-   "published": "2026-12-22T14:33:00+00:00",
-   "tickers": [
-    "NBIX"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "biotech"
    ]
   }
  ]
