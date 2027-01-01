@@ -1,7 +1,11 @@
 {
  "site": "RxBriefing",
- "updated": "2027-01-01T12:32:14.427059+00:00",
+ "updated": "2027-01-01T12:47:05.876195+00:00",
  "quotes": {
+  "A": {
+   "price": 182.35,
+   "change_pct": -0.74
+  },
   "ABBV": {
    "price": 290.78,
    "change_pct": -0.41
@@ -118,10 +122,6 @@
    "price": 257.09,
    "change_pct": -0.33
   },
-  "KRYS": {
-   "price": 347.34,
-   "change_pct": -0.18
-  },
   "LEGN": {
    "price": 15.13,
    "change_pct": -1.18
@@ -145,10 +145,6 @@
   "MRNA": {
    "price": 255.01,
    "change_pct": -1.87
-  },
-  "NBIX": {
-   "price": 160.65,
-   "change_pct": 0.11
   },
   "NVO": {
    "price": 39.7,
@@ -859,6 +855,7 @@
    "source": "Yahoo",
    "published": "2027-01-01T10:12:51+00:00",
    "tickers": [
+    "ABT",
     "MDT"
    ],
    "tag": "News",
@@ -18762,116 +18759,6 @@
     "EW"
    ],
    "tag": "Analyst",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "1494a4dc3912",
-   "headline": "2027 Outlook: Women\u2019s health could see increased investment, research amid new federal attention",
-   "summary": "Women's health leaders anticipate increased investment, consolidation and greater adoption of AI and digital health tools in 2027, particularly in areas such as menopause care, diagnostics and preventive services.",
-   "url": "https://www.fiercehealthcare.com/regulatory/2027-outlook-womens-health-could-see-increased-investment-research-amid-new-federal",
-   "source": "Fierce Healthcare",
-   "published": "2026-12-22T12:45:26.228522+00:00",
-   "tickers": [],
-   "tag": "Health AI",
-   "sectors": []
-  },
-  {
-   "id": "b6c1d5c5d683",
-   "headline": "Bernie Sanders Says Big Pharma CEOs \u2018Made Out Like Bandits\u2019 with Paydays Up to $514 Million While 1 in 4 Americans Can\u2019t Afford Prescription Drugs",
-   "summary": "Regeneron CEO\u2019s $514M stock-fueled compensation spotlights pharma pay gaps as 27% of Americans skip prescriptions due to cost, Sanders says.",
-   "url": "https://finnhub.io/api/news?id=a3311afe386bd62a2e63ffa4a655bef08cf3abfcb08e4d82e839b44d67fc4076",
-   "source": "Benzinga",
-   "published": "2026-12-22T12:45:06+00:00",
-   "tickers": [
-    "ABT",
-    "GILD",
-    "JNJ",
-    "LLY",
-    "REGN"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "0349dfeb3d3f",
-   "headline": "Should You Retain Natera Stock in Your Portfolio Now?",
-   "summary": "NTRA's broadening testing portfolio supports growth, but rising losses and a premium valuation temper the case for adding shares.",
-   "url": "https://finnhub.io/api/news?id=9ce556ce982c5540c02eeb11e97eff9ceee3d17c0f827c3c52f14bb7c092a277",
-   "source": "Yahoo",
-   "published": "2026-12-22T12:44:00+00:00",
-   "tickers": [
-    "GEHC",
-    "NTRA",
-    "PODD"
-   ],
-   "tag": "News",
-   "sectors": [
-    "medtech"
-   ]
-  },
-  {
-   "id": "9a25ebf7c0f4",
-   "headline": "Elevance Health Estimates Rise: Is the Stock a Buy Right Now?",
-   "summary": "ELV's rising earnings estimates and improving Carelon profitability strengthen its investment case. Can the momentum continue?",
-   "url": "https://finnhub.io/api/news?id=c0dee29a71098d987b421d96941f4db4b1e284511395bcd880e8ce6badb952e2",
-   "source": "Yahoo",
-   "published": "2026-12-22T12:41:00+00:00",
-   "tickers": [
-    "CNC",
-    "ELV",
-    "UNH"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "badb652c7020",
-   "headline": "Fed Chair Kevin Warsh Just Said 7 Words That Should Have Dividend Investors Looking at Healthcare Stocks",
-   "summary": "Federal Reserve Chair Warsh nearly repeated himself, and his words are a clue about where he sees rates going.",
-   "url": "https://finnhub.io/api/news?id=18cbf0e1373b948b1debffcd898549870a4e10db2d964d89724da7ab19ef787f",
-   "source": "Yahoo",
-   "published": "2026-12-22T12:35:01+00:00",
-   "tickers": [
-    "ABBV"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "4f92adf3e315",
-   "headline": "Regeneron's Cemdisiran, Pozelimab Combination Therapy Meets Co-Primary Endpoints in Phase 3 Trial",
-   "summary": "Regeneron Pharmaceuticals (REGN) said Tuesday its investigational cemdisiran and pozelimab combinati",
-   "url": "https://finnhub.io/api/news?id=e39ed8a9b29529e1f56b33753fb7488e26ee27b110465cff278670c3aa1e6954",
-   "source": "Yahoo",
-   "published": "2026-12-22T12:33:21+00:00",
-   "tickers": [
-    "REGN"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "b0f6134c9df0",
-   "headline": "Intuitive Surgical vs. Zimmer Biomet: Which Robotics Stock Wins?",
-   "summary": "ISRG's faster growth and recurring revenues give it an edge over ZBH, though the two robotics leaders offer distinct investment cases.",
-   "url": "https://finnhub.io/api/news?id=020eb6573dd8dead9645cde5c7cbd9064e37962033d1d660b6c64389b0fe318e",
-   "source": "Yahoo",
-   "published": "2026-12-22T12:33:00+00:00",
-   "tickers": [
-    "ISRG",
-    "ZBH"
-   ],
-   "tag": "News",
    "sectors": [
     "medtech"
    ]
