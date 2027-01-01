@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2027-01-01T14:02:14.642520+00:00",
+ "updated": "2027-01-01T14:17:11.936621+00:00",
  "quotes": {
   "A": {
    "price": 182.35,
@@ -57,6 +57,10 @@
   "DOCS": {
    "price": 30.5,
    "change_pct": -0.49
+  },
+  "DXCM": {
+   "price": 81.9,
+   "change_pct": -0.13
   },
   "ELV": {
    "price": 391.07,
@@ -802,6 +806,21 @@
  },
  "stories": [
   {
+   "id": "1ee3147e9d69",
+   "headline": "How Much Skyrizi Concentration Risk Is Priced Into ABBV Stock?",
+   "summary": "If you own AbbVie, a large part of your investment rests on one medicine. Skyrizi, AbbVie's treatment for psoriasis and inflammatory bowel disease, brought in nearly $5.8 billion of AbbVie's $17.4 billion in sales in the September\u2026",
+   "url": "https://finnhub.io/api/news?id=c764c2091ca1b47d3a1fbf94f2842551e3c8d93a2c1d3a1a25df4a9b253a0e49",
+   "source": "Yahoo",
+   "published": "2027-01-01T13:31:45+00:00",
+   "tickers": [
+    "ABBV"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "a1221cbebacd",
    "headline": "Death Cross: Should You Sell Your Stocks?",
    "summary": "Many investors saw a scary name in the news this week: the death cross. It only means that stocks' average price over recent months has slipped below their average over about the last 10 months. Should you sell? In most past cases,\u2026",
@@ -814,6 +833,21 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "4eb906f9e75d",
+   "headline": "Worried About a 2027 Crash? This Medtech Giant Has Raised Its Dividend for 49 Straight Years.",
+   "summary": "It's almost certain to declare a dividend during the year, which would make it a Dividend King.",
+   "url": "https://finnhub.io/api/news?id=c460403d287eb7d03c1c46fb9921dc808128e3ad7524372a7e19341bb33f7a1f",
+   "source": "Yahoo",
+   "published": "2027-01-01T13:20:02+00:00",
+   "tickers": [
+    "MDT"
+   ],
+   "tag": "News",
+   "sectors": [
+    "medtech"
    ]
   },
   {
@@ -841,6 +875,21 @@
    "tickers": [],
    "tag": "Health AI",
    "sectors": []
+  },
+  {
+   "id": "6d91c70c3b17",
+   "headline": "ResMed Looks Cheap, But Sales Must Do The Work",
+   "summary": "The case for ResMed stock, which has slipped over the past year, usually starts with its price. The maker of sleep apnea machines and masks trades at about 21 times earnings, well below its average of about 26 at the last 12 quarter ends.\u2026",
+   "url": "https://finnhub.io/api/news?id=dfc2d90ef52415aa2476ed24cdaa2350e59d8174ad87b911ef771d9dd1ee1a0b",
+   "source": "Yahoo",
+   "published": "2027-01-01T13:00:28+00:00",
+   "tickers": [
+    "DXCM"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "medtech"
+   ]
   },
   {
    "id": "3c5626d024f8",
@@ -1003,6 +1052,21 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "d658b665230c",
+   "headline": "Absci (ABSI) Stock Could Be 29% Undervalued As Cash Flow Improves",
+   "summary": "Absci has seen its share price move sharply over the past year, and that kind of swing naturally raises a basic question for you as an investor. Is the current US$7.80 price broadly in line with what the business may be able to generate\u2026",
+   "url": "https://finnhub.io/api/news?id=68f43bdba3683b4b1853501c136ab6f4e0bd7be058b020a91ed365640d9ad585",
+   "source": "Yahoo",
+   "published": "2027-01-01T04:21:43+00:00",
+   "tickers": [
+    "ABSI"
+   ],
+   "tag": "News",
+   "sectors": [
+    "healthai"
    ]
   },
   {
@@ -2299,6 +2363,7 @@
    "source": "Yahoo",
    "published": "2026-12-31T12:27:02+00:00",
    "tickers": [
+    "GDRX",
     "HIMS",
     "TDOC"
    ],
@@ -18501,64 +18566,6 @@
    "tag": "News",
    "sectors": [
     "medtech"
-   ]
-  },
-  {
-   "id": "53c3ba1dd816",
-   "headline": "How healthcare can prepare for Q-Day",
-   "summary": "Harvest-now, decrypt-later attacks put long-lived patient data at risk well before Q-Day arrives.",
-   "url": "https://www.fiercehealthcare.com/sponsored/how-healthcare-can-prepare-q-day",
-   "source": "Fierce Healthcare",
-   "published": "2026-12-22T14:15:31.734560+00:00",
-   "tickers": [],
-   "tag": "News",
-   "sectors": []
-  },
-  {
-   "id": "b7a62436bd5f",
-   "headline": "STAT+: Pharmalittle: We\u2019re reading about a Gilead CAR-T approval, GSK pausing enrollment in ADC trials, and more",
-   "summary": "The FDA greenlighted Gilead\u2019s CAR-T therapy for multiple myeloma, amid a boom of new treatments for the blood cancer",
-   "url": "https://www.statnews.com/pharmalot/2026/12/22/gilead-zenddyma-approved-multiple-myeloma-gsk-pauses-trial-enrollment/?utm_campaign=rss",
-   "source": "STAT",
-   "published": "2026-12-22T14:06:02+00:00",
-   "tickers": [
-    "GILD",
-    "GSK"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "b2a72d8498b6",
-   "headline": "Astrazeneca Gets a Win in Cutaneous Lupus, but It Pulls the Plug on Volrustomig",
-   "summary": "AstraZeneca Plc (NYSE:AZN) shared Tuesday high-level results from its Phase 3 LAVENDER trial, revealing that Saphnelo delivered a statistically significant and clinically meaningful reduction in skin disease activity for adults with\u2026",
-   "url": "https://finnhub.io/api/news?id=4a79fe7b570a0c47a22bb1dc432b5e906b81d28924a92f38503186ffde6523fb",
-   "source": "Yahoo",
-   "published": "2026-12-22T14:05:43+00:00",
-   "tickers": [
-    "AZN"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "14f003bbaadd",
-   "headline": "The Dogs of the Dow Buys the Dow\u2019s 10 Highest Yielders Once a Year and Ignores Everything Else. Would That Pay a Retiree Enough on $300,000?",
-   "summary": "One pencil, one list, one move per year: a $300,000 nest egg gets split across the Dow's fattest dividend payers. But one of those high yields hides a warning sign, and the monthly check may not look like what a retiree expects.",
-   "url": "https://finnhub.io/api/news?id=ff0a1c200495d5bdf4a69a72ea8193be545956bd4fd0e10964c1a8154137179d",
-   "source": "Yahoo",
-   "published": "2026-12-22T14:05:10+00:00",
-   "tickers": [
-    "MRK",
-    "UNH"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
    ]
   }
  ]
