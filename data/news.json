@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2027-01-01T22:16:56.211950+00:00",
+ "updated": "2027-01-01T22:31:59.834378+00:00",
  "quotes": {
   "A": {
    "price": 182.35,
@@ -153,6 +153,10 @@
   "SYK": {
    "price": 289.61,
    "change_pct": -0.96
+  },
+  "TAK": {
+   "price": 21.56,
+   "change_pct": -0.09
   },
   "TGTX": {
    "price": 65.01,
@@ -948,8 +952,10 @@
    "published": "2027-01-01T16:17:18+00:00",
    "tickers": [
     "ABBV",
+    "JNJ",
     "LLY",
-    "PFE"
+    "PFE",
+    "TAK"
    ],
    "tag": "News",
    "sectors": [
@@ -16864,21 +16870,6 @@
    "tag": "News",
    "sectors": [
     "medtech"
-   ]
-  },
-  {
-   "id": "45fc6f55e40d",
-   "headline": "Pfizer\u2019s Six Percent Dividend Pays Investors To Wait",
-   "summary": "Miller Tabak chief market strategist Matt Maley sees room for a deeper market pullback, even as he identifies stocks he would buy.",
-   "url": "https://finnhub.io/api/news?id=de84a89bf67e61904b399afb193ca9d84aa6b5a33c593bd6a03aed57aa1f6aea",
-   "source": "Yahoo",
-   "published": "2026-12-22T22:21:30+00:00",
-   "tickers": [
-    "PFE"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
