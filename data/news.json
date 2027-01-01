@@ -1,10 +1,14 @@
 {
  "site": "RxBriefing",
- "updated": "2027-01-01T00:02:30.644941+00:00",
+ "updated": "2027-01-01T00:17:03.378836+00:00",
  "quotes": {
   "ABBV": {
    "price": 290.78,
    "change_pct": -0.41
+  },
+  "ABSI": {
+   "price": 7.8,
+   "change_pct": 1.43
   },
   "ABT": {
    "price": 110.01,
@@ -25,10 +29,6 @@
   "BSX": {
    "price": 45.9,
    "change_pct": 1.26
-  },
-  "CAH": {
-   "price": 280.96,
-   "change_pct": -0.7
   },
   "COR": {
    "price": 363.84,
@@ -928,6 +928,21 @@
    "tag": "News",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "b910056404b1",
+   "headline": "Ark Invest Launches New Biotech ETF As Sector Hits \u2018Inflection Point\u2019: Here Are The Fund\u2019s Biggest Bets",
+   "summary": "The new ETF's top holdings are AstraZeneca at roughly 4.4%, followed by Vir Biotechnology at 3.7%, Alnylam Pharmaceuticals at 3.7%, Eli Lilly & Co. at 3.6%, and Exelixis at 3.4%.",
+   "url": "https://finnhub.io/api/news?id=f13b9fbb2d4971d7630fd988d033478d58fd037840fd033d3d12467c14786619",
+   "source": "Yahoo",
+   "published": "2026-12-31T18:31:34+00:00",
+   "tickers": [
+    "ABSI"
+   ],
+   "tag": "News",
+   "sectors": [
+    "healthai"
    ]
   },
   {
