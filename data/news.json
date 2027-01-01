@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2027-01-01T00:17:03.378836+00:00",
+ "updated": "2027-01-01T00:32:16.646767+00:00",
  "quotes": {
   "ABBV": {
    "price": 290.78,
@@ -17,6 +17,10 @@
   "AMGN": {
    "price": 470.33,
    "change_pct": -0.54
+  },
+  "AXSM": {
+   "price": 136.37,
+   "change_pct": -1.05
   },
   "BIIB": {
    "price": 302.69,
@@ -854,6 +858,21 @@
    "tickers": [],
    "tag": "Health AI",
    "sectors": []
+  },
+  {
+   "id": "5c0ad4bc2f8e",
+   "headline": "Why Bristol Myers Squibb (BMY) Dipped More Than Broader Market Today",
+   "summary": "In the most recent trading session, Bristol Myers Squibb (BMY) closed at $55.3, indicating a -1.32% shift from the previous trading day.",
+   "url": "https://finnhub.io/api/news?id=5dee6b4ddaa93f1bf815347c3c3cb686f7505b671c26942c65c8d9e4d13e906b",
+   "source": "Yahoo",
+   "published": "2026-12-31T21:45:05+00:00",
+   "tickers": [
+    "BMY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
   },
   {
    "id": "e525ce89fc7e",
@@ -1814,6 +1833,7 @@
    "source": "Yahoo",
    "published": "2026-12-31T11:30:00+00:00",
    "tickers": [
+    "AXSM",
     "JAZZ"
    ],
    "tag": "M&A",
