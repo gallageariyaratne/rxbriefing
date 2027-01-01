@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2027-01-01T13:46:51.298252+00:00",
+ "updated": "2027-01-01T14:02:14.642520+00:00",
  "quotes": {
   "A": {
    "price": 182.35,
@@ -50,10 +50,6 @@
    "price": 363.84,
    "change_pct": -0.52
   },
-  "DGX": {
-   "price": 273.58,
-   "change_pct": -0.02
-  },
   "DHR": {
    "price": 236.33,
    "change_pct": -0.38
@@ -90,10 +86,6 @@
    "price": 439.6,
    "change_pct": -0.59
   },
-  "IDXX": {
-   "price": 721.82,
-   "change_pct": -0.62
-  },
   "IONS": {
    "price": 26.95,
    "change_pct": 2.59
@@ -117,6 +109,10 @@
   "MCK": {
    "price": 1093,
    "change_pct": -1.11
+  },
+  "MDGL": {
+   "price": 440.26,
+   "change_pct": -0.15
   },
   "MDT": {
    "price": 92.6,
@@ -142,17 +138,21 @@
    "price": 24.11,
    "change_pct": -1.11
   },
+  "PACB": {
+   "price": 1.63,
+   "change_pct": -2.4
+  },
   "PFE": {
    "price": 26.41,
    "change_pct": -0.53
   },
-  "PODD": {
-   "price": 139.16,
-   "change_pct": 0.2
-  },
   "RVMD": {
    "price": 172.34,
    "change_pct": -0.12
+  },
+  "RXRX": {
+   "price": 2.88,
+   "change_pct": -1.88
   },
   "SRPT": {
    "price": 13.59,
@@ -802,6 +802,21 @@
  },
  "stories": [
   {
+   "id": "a1221cbebacd",
+   "headline": "Death Cross: Should You Sell Your Stocks?",
+   "summary": "Many investors saw a scary name in the news this week: the death cross. It only means that stocks' average price over recent months has slipped below their average over about the last 10 months. Should you sell? In most past cases,\u2026",
+   "url": "https://finnhub.io/api/news?id=5b0e85b2eb06d74404417ed6bd46e4c6a0108db6a0e0a003a19a3c5482d6b14c",
+   "source": "Yahoo",
+   "published": "2027-01-01T13:20:33+00:00",
+   "tickers": [
+    "LLY"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "ff09e5e3eeb7",
    "headline": "A 70-Year-Old With $750,000 in Broadstone Net Lease, Pfizer and International Paper Collects $4,093 a Month in Dividends. How Safe Is Each Check?",
    "summary": "Key TakeawaysA hypothetical $750,000 portfolio split evenly across Broadstone Net Lease, Pfizer and International Paper pays about $49,100 a year in dividends at today\u2019s prices, or about $4,090 a month. Broadstone\u2019s dividend is well\u2026",
@@ -862,11 +877,27 @@
    "published": "2027-01-01T12:07:16+00:00",
    "tickers": [
     "CI",
+    "ELV",
     "UNH"
    ],
    "tag": "News",
    "sectors": [
     "payers"
+   ]
+  },
+  {
+   "id": "1f291db8dbca",
+   "headline": "Moderna Soared 765% in 2026. Its CEO Thinks It Will \u201cWork in More Cancers Than Melanoma.\u201d Too Late to Buy?",
+   "summary": "Key TakeawaysModerna stock soared 765% in 2026, mostly because the personalized melanoma vaccine it shares with Merck won a Phase 3 trial. A raised revenue outlook, a bladder cancer trial win, FDA priority review and a $1.",
+   "url": "https://finnhub.io/api/news?id=f6dd531ee067c5cd2b3d220cef08f6d6dfb44374dcc5104dd4240ee5bc3587a6",
+   "source": "Yahoo",
+   "published": "2027-01-01T12:07:01+00:00",
+   "tickers": [
+    "MRNA"
+   ],
+   "tag": "FDA",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -877,9 +908,26 @@
    "source": "Yahoo",
    "published": "2027-01-01T12:05:15+00:00",
    "tickers": [
+    "LLY",
+    "MRK",
     "NVO"
    ],
    "tag": "Earnings",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "f7073c27e9e6",
+   "headline": "8 bold AI predictions for 2027",
+   "summary": "2026 was the most insane year in AI, and 2027 could make it look like a blip. Host Ejaaz Ahamadeen lays out eight predictions, from AI that builds AI and SpaceX and Tesla as a top lab to a cancer breakthrough, a bank cyberattack, a\u2026",
+   "url": "https://finnhub.io/api/news?id=cd42790b9498e9b89e8e9454caafb29e9fa19d32481047a45272ab693634b890",
+   "source": "Yahoo",
+   "published": "2027-01-01T12:00:00+00:00",
+   "tickers": [
+    "MRNA"
+   ],
+   "tag": "Health AI",
    "sectors": [
     "pharma"
    ]
@@ -1003,6 +1051,21 @@
    ]
   },
   {
+   "id": "04b47f20cf20",
+   "headline": "Why Madrigal Pharmaceuticals (MDGL) Is Getting Attention Today",
+   "summary": "Madrigal Pharmaceuticals (MDGL) moved back into focus after releasing two year data from its MAESTRO-NAFLD-1 extension study of Rezdiffra in patients with well compensated MASH cirrhosis, highlighting sustained noninvasive liver risk\u2026",
+   "url": "https://finnhub.io/api/news?id=febb6606ed4b2ca48008ec3e61a74950b25cf9238b1b8defa7f0035ae7935b52",
+   "source": "Yahoo",
+   "published": "2027-01-01T03:14:57+00:00",
+   "tickers": [
+    "MDGL"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
+   ]
+  },
+  {
    "id": "e9bf291581dc",
    "headline": "Is Bristol Myers Squibb (BMY) Still A Bargain On Earnings?",
    "summary": "Bristol-Myers Squibb has delivered a 22.4% return over the past three years, even as the share price has recently come under pressure, which raises a straightforward question for you as an investor. Is the current US$55.30 price tag\u2026",
@@ -1015,6 +1078,21 @@
    "tag": "Earnings",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "b065db160cbb",
+   "headline": "Madrigal Pharmaceuticals (MDGL) Stock Looks Below Fair Value On Its 5 Year Run",
+   "summary": "Madrigal Pharmaceuticals has delivered a very large 5 year gain for shareholders, yet recent share price volatility now puts the spotlight on a simpler question. Are investors paying a justified price for Madrigal given what its sales\u2026",
+   "url": "https://finnhub.io/api/news?id=0898c78d9d2957fec4cfeee749590eea158121a5a1989527c112e8f66d16acca",
+   "source": "Yahoo",
+   "published": "2027-01-01T02:08:18+00:00",
+   "tickers": [
+    "MDGL"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -1050,6 +1128,21 @@
    "tag": "News",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "69209d66ad9d",
+   "headline": "Madrigal Pharmaceuticals (MDGL) Publishes Positive Two Year Rezdiffra Cirrhosis Results",
+   "summary": "Madrigal Pharmaceuticals (NasdaqGS:MDGL) reported positive two year data from the MAESTRO-NAFLD-1 open label extension in patients with well compensated MASH cirrhosis. The Rezdiffra study results showed sustained improvements in several\u2026",
+   "url": "https://finnhub.io/api/news?id=576b85763cd13101b97bb023e0c1e8f3ec488e88cec6ccea0fa7719ad89feb46",
+   "source": "Yahoo",
+   "published": "2027-01-01T01:10:22+00:00",
+   "tickers": [
+    "MDGL"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -1142,6 +1235,21 @@
    "tag": "News",
    "sectors": [
     "healthit"
+   ]
+  },
+  {
+   "id": "0aecf8ca6e37",
+   "headline": "Why Pacific Biosciences of California (PACB) Dipped More Than Broader Market Today",
+   "summary": "Pacific Biosciences of California (PACB) reached $1.63 at the closing of the latest trading day, reflecting a -2.4% change compared to its last close.",
+   "url": "https://finnhub.io/api/news?id=0789f3c36b2b66fe5b5ecffa676c8f01fd0302c3f30cd60b3b2c6d009446a85c",
+   "source": "Yahoo",
+   "published": "2026-12-31T22:15:04+00:00",
+   "tickers": [
+    "PACB"
+   ],
+   "tag": "News",
+   "sectors": [
+    "tools"
    ]
   },
   {
@@ -1243,6 +1351,21 @@
    "tag": "News",
    "sectors": [
     "pharma"
+   ]
+  },
+  {
+   "id": "4421e1736dbd",
+   "headline": "Recursion Pharmaceuticals (RXRX) Suffers a Larger Drop Than the General Market: Key Insights",
+   "summary": "In the closing of the recent trading day, Recursion Pharmaceuticals (RXRX) stood at $2.9, denoting a -1.19% move from the preceding trading day.",
+   "url": "https://finnhub.io/api/news?id=608b80528c5589e9030c8de01c65fed1e83ff18808e147518833a4ba4a79887c",
+   "source": "Yahoo",
+   "published": "2026-12-31T21:50:05+00:00",
+   "tickers": [
+    "RXRX"
+   ],
+   "tag": "News",
+   "sectors": [
+    "healthai"
    ]
   },
   {
@@ -2159,7 +2282,9 @@
     "GH",
     "GKOS",
     "KRYS",
-    "NBIX"
+    "MDGL",
+    "NBIX",
+    "NTRA"
    ],
    "tag": "Analyst",
    "sectors": [
@@ -2254,7 +2379,9 @@
    "source": "Yahoo",
    "published": "2026-12-31T11:55:16+00:00",
    "tickers": [
-    "BIIB"
+    "ALNY",
+    "BIIB",
+    "IONS"
    ],
    "tag": "News",
    "sectors": [
@@ -2643,6 +2770,21 @@
    "tag": "News",
    "sectors": [
     "medtech"
+   ]
+  },
+  {
+   "id": "1d0315ae53e8",
+   "headline": "Revolution Medicines (RVMD), Why Is It Getting Attention Now?",
+   "summary": "Revolution Medicines (RVMD) just picked up a favorable reimbursement recommendation in France for its pancreatic cancer drug Rasonque, while the share price slipped around 1% as broader healthcare stocks also softened. That reimbursement\u2026",
+   "url": "https://finnhub.io/api/news?id=330f8accb578e03f568096eef72d1ad7c875a639028ec30d5bd3d7c3b4dbae84",
+   "source": "Yahoo",
+   "published": "2026-12-31T07:07:46+00:00",
+   "tickers": [
+    "RVMD"
+   ],
+   "tag": "News",
+   "sectors": [
+    "biotech"
    ]
   },
   {
@@ -18417,54 +18559,6 @@
    "tag": "News",
    "sectors": [
     "payers"
-   ]
-  },
-  {
-   "id": "f9b6ed9149f1",
-   "headline": "A Carmaker, a Hotel Group and a Household Brands Giant Join the Nasdaq-100",
-   "summary": "The Nasdaq-100 started the holiday week with a new lineup. Five companies entered the index before the open on Monday, December 21, as part of the annual reconstitution that Nasdaq announced on December 11. The newcomers are Anthropic,\u2026",
-   "url": "https://finnhub.io/api/news?id=d3d654bea31d0f031beb7b3f3474b6cc27ff65cb38a9fc80ca4ac03f7140a78c",
-   "source": "Yahoo",
-   "published": "2026-12-22T14:00:00+00:00",
-   "tickers": [
-    "ALNY",
-    "DXCM"
-   ],
-   "tag": "News",
-   "sectors": [
-    "biotech"
-   ]
-  },
-  {
-   "id": "955743afeec1",
-   "headline": "Tuesday\u2019s Biggest Dividend Stock Calls from Wall Street: Accenture, Johnson & Johnson, Verizon and More",
-   "summary": "Tuesday's analyst calls on income stocks were mixed. Verizon (NYSE:VZ), Accenture (NYSE:ACN), Cognizant (NASDAQ:CTSH) and Chubb (NYSE:CB) were downgraded. Hartford Insurance Group (NYSE:HIG) and Innovative Industrial Properties\u2026",
-   "url": "https://finnhub.io/api/news?id=c5d668f68ecdca18fc0745aa30f46d896ea2d8fbfc4d3ae26d7b5acd5d8c49d1",
-   "source": "Yahoo",
-   "published": "2026-12-22T13:54:15+00:00",
-   "tickers": [
-    "JNJ"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "bee034fc9764",
-   "headline": "How Low Could Gilead Stock Go If Markets Turn?",
-   "summary": "Gilead Sciences stock has returned about 31% over the past year, against about 10% for the S&P 500. Since late November, though, the shares have slipped to about 12% below their highest close of the year, even as the S&P 500 rose over the\u2026",
-   "url": "https://finnhub.io/api/news?id=9830f8ca7c5ace376441c0c2e800c209fbe6512eab964a902d4558dd98eb2bc7",
-   "source": "Yahoo",
-   "published": "2026-12-22T13:50:39+00:00",
-   "tickers": [
-    "ABBV",
-    "GILD",
-    "JNJ"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
