@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2027-01-01T02:02:27.209146+00:00",
+ "updated": "2027-01-01T02:17:18.159353+00:00",
  "quotes": {
   "ABBV": {
    "price": 290.78,
@@ -21,6 +21,10 @@
   "AXSM": {
    "price": 136.37,
    "change_pct": -1.05
+  },
+  "AZN": {
+   "price": 175.45,
+   "change_pct": -0.12
   },
   "BEAM": {
    "price": 26.46,
@@ -850,6 +854,21 @@
  },
  "stories": [
   {
+   "id": "0d48b50fe4c6",
+   "headline": "Want $1,000 in Annual Dividend Income? Here's How Much AbbVie Stock You'd Need to Own",
+   "summary": "This Dividend King is still a solid long-term investment.",
+   "url": "https://finnhub.io/api/news?id=403e0ec03ccb77d3715bcc19d1a3df736db425ee54b812efc7ffaddc33cc7d20",
+   "source": "Yahoo",
+   "published": "2027-01-01T01:20:02+00:00",
+   "tickers": [
+    "ABBV"
+   ],
+   "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
    "id": "e561d6a7e72d",
    "headline": "Legend Biotech (LEGN) Stock Sees Fair Value Cut As Analysts Split On Carvykti",
    "summary": "Legend Biotech has just seen its assessed fair value trimmed from US$42.60 to US$40.14, a modest 6% reset that puts fresh attention on the stock\u2019s risk reward trade off. The change lines up with a split analyst narrative, where some see\u2026",
@@ -994,6 +1013,21 @@
    "tag": "News",
    "sectors": [
     "payers"
+   ]
+  },
+  {
+   "id": "49562bef0422",
+   "headline": "What Is Novo Nordisk (NVO) Signaling With Its Higher 2026 Guidance?",
+   "summary": "Novo Nordisk (NYSE:NVO) raised its 2026 guidance, tying the outlook to higher Wegovy sales and planned obesity launches. Management said the new 2026 targets reflect stronger demand trends for Wegovy across key obesity markets. The\u2026",
+   "url": "https://finnhub.io/api/news?id=f21667925fa5fb0781e3188af05b5befdcadf46f68660cffdb8bacb3957e8a68",
+   "source": "Yahoo",
+   "published": "2026-12-31T21:08:36+00:00",
+   "tickers": [
+    "NVO"
+   ],
+   "tag": "GLP-1",
+   "sectors": [
+    "pharma"
    ]
   },
   {
@@ -1200,7 +1234,8 @@
    "published": "2026-12-31T17:39:46+00:00",
    "tickers": [
     "HIMS",
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "Earnings",
    "sectors": [
@@ -1230,10 +1265,26 @@
    "source": "Yahoo",
    "published": "2026-12-31T16:56:00+00:00",
    "tickers": [
+    "AZN",
     "BMY",
     "GILD"
    ],
    "tag": "News",
+   "sectors": [
+    "pharma"
+   ]
+  },
+  {
+   "id": "d5bd560e12a4",
+   "headline": "Here\u2019s Why GreensKeeper Asset Management Exited Novo Nordisk A/S (NVO)",
+   "summary": "GreensKeeper Asset Management\u2019s Q3 2026 scorecard reports that the Value Fund declined 0.9% in Q3, bringing the year-to-date return to 1.0%. A copy of the letter can be downloaded here. Despite stable headline equity indices, the broader\u2026",
+   "url": "https://finnhub.io/api/news?id=3beb6ec3f8c40daba5e5645468dda1d528e93695046bea62c4ea73177307dbe3",
+   "source": "Yahoo",
+   "published": "2026-12-31T16:53:07+00:00",
+   "tickers": [
+    "NVO"
+   ],
+   "tag": "Earnings",
    "sectors": [
     "pharma"
    ]
@@ -1484,6 +1535,7 @@
    "source": "Yahoo",
    "published": "2026-12-31T14:52:26+00:00",
    "tickers": [
+    "AZN",
     "JNJ",
     "LLY"
    ],
@@ -1799,6 +1851,7 @@
    "source": "Yahoo",
    "published": "2026-12-31T12:22:00+00:00",
    "tickers": [
+    "AZN",
     "BMY",
     "MRK",
     "MRNA"
@@ -1954,6 +2007,7 @@
    "published": "2026-12-31T11:35:28+00:00",
    "tickers": [
     "HIMS",
+    "NVO",
     "ZTS"
    ],
    "tag": "GLP-1",
@@ -2184,7 +2238,8 @@
    "published": "2026-12-31T08:23:21+00:00",
    "tickers": [
     "CVS",
-    "LLY"
+    "LLY",
+    "NVO"
    ],
    "tag": "M&A",
    "sectors": [
@@ -19769,21 +19824,6 @@
    "tag": "News",
    "sectors": [
     "medtech"
-   ]
-  },
-  {
-   "id": "77ce42196858",
-   "headline": "BioNTech (BNTX) Stock May Be Pricey As Oncology Filing News Lands",
-   "summary": "BioNTech has gone from pandemic spotlight to a much quieter share price, and the question now is whether today's valuation can still be explained by what the company earns from its products. With the Covid vaccine surge behind it and\u2026",
-   "url": "https://finnhub.io/api/news?id=613df30b6a70b0235c1209740b4b2da9aaae64557c34a4708e3f2b48ef28674a",
-   "source": "Yahoo",
-   "published": "2026-12-22T02:09:23+00:00",
-   "tickers": [
-    "BNTX"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
    ]
   }
  ]
