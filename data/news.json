@@ -1,10 +1,14 @@
 {
  "site": "RxBriefing",
- "updated": "2027-01-02T13:02:21.724913+00:00",
+ "updated": "2027-01-02T13:16:39.132029+00:00",
  "quotes": {
   "ABBV": {
    "price": 290.78,
    "change_pct": -0.41
+  },
+  "ACAD": {
+   "price": 18.42,
+   "change_pct": 0.93
   },
   "AMGN": {
    "price": 470.33,
@@ -57,10 +61,6 @@
   "JNJ": {
    "price": 257.09,
    "change_pct": -0.33
-  },
-  "LFST": {
-   "price": 14.08,
-   "change_pct": -4.54
   },
   "LLY": {
    "price": 1326.73,
@@ -769,6 +769,21 @@
    "tickers": [],
    "tag": "News",
    "sectors": []
+  },
+  {
+   "id": "4181515e6c5c",
+   "headline": "Acadia Pharmaceuticals (ACAD) Stock May Trade At A Discount On Earnings",
+   "summary": "Acadia Pharmaceuticals has seen its share price fall sharply over recent years, which puts fresh focus on a simple question for investors. Is the current US$18.42 stock price properly supported by the earnings power of the business. The\u2026",
+   "url": "https://finnhub.io/api/news?id=45467208ceaa8befc32101a4e3da5cba5b92bd5708ca753ffd188e8763a807f7",
+   "source": "Yahoo",
+   "published": "2027-01-02T11:06:23+00:00",
+   "tickers": [
+    "ACAD"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "biotech"
+   ]
   },
   {
    "id": "887368412173",
@@ -15580,113 +15595,6 @@
     "REGN"
    ],
    "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "7ffc2db9c05d",
-   "headline": "Final Trades: Celestica, Merck and the 2-Year Treasury",
-   "summary": "The Investment Committee give you their top stocks to watch for the second half.",
-   "url": "https://finnhub.io/api/news?id=79c3db852ae99a8c9cc05c6a66b50f158c21035582205177c782336322ce395d",
-   "source": "CNBC",
-   "published": "2026-12-23T13:13:38+00:00",
-   "tickers": [
-    "MRK"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "37c3e11b021b",
-   "headline": "US Stock Market Today: S&P 500 Futures Edge Higher On Core PCE Inflation Test",
-   "summary": "The Morning Bull - US Market Morning Update Wednesday, Dec, 23 2026 US stocks are set for a cautious open, with sentiment pinned to one macro lever, inflation through the Fed\u2019s preferred Core PCE gauge. After yesterday\u2019s tech led drop,\u2026",
-   "url": "https://finnhub.io/api/news?id=1f7c6e9c5290a229c0158118e19a7807c70d3f216ab5b253d5be9624f004f589",
-   "source": "Yahoo",
-   "published": "2026-12-23T13:10:42+00:00",
-   "tickers": [
-    "GILD"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "02415c05f8c5",
-   "headline": "Vertex Pharmaceuticals (VRTX) Stock May Look Reasonable After VX 670 Trial Update",
-   "summary": "Vertex Pharmaceuticals has delivered a strong multi year share run, which naturally puts the focus on whether the current US$517.44 price is still grounded in the cash the business can generate. Recent trial results in myotonic dystrophy\u2026",
-   "url": "https://finnhub.io/api/news?id=c75aa73812c79ff6a004e6d436c9f46b50a84bd20a5d029399dc48a6a98bc8f9",
-   "source": "Yahoo",
-   "published": "2026-12-23T13:10:08+00:00",
-   "tickers": [
-    "VRTX"
-   ],
-   "tag": "Clinical",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "89e9fa5cc530",
-   "headline": "Should You Buy Cheap BMY Stock At This Price?",
-   "summary": "Bristol Myers Squibb stock costs about 12 times the company's earnings over the past year, while the median S&P 500 company costs about 21 times. The shares have also lost about 7% since late September, counting dividends, more than the\u2026",
-   "url": "https://finnhub.io/api/news?id=f8bbac25baf73e3175755cc5d478b8d59d97fe9aabeded865444620b37ab66f5",
-   "source": "Yahoo",
-   "published": "2026-12-23T13:10:04+00:00",
-   "tickers": [
-    "BMY",
-    "PFE"
-   ],
-   "tag": "Earnings",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "dec80678df4b",
-   "headline": "3 ETFs For Owning Moderna After Its FDA Cancer Vaccine Review",
-   "summary": "You can own Moderna directly or through a fund that holds it alongside dozens of other businesses. Holding just Moderna leaves you carrying company specific issues on your own, including what Simply Wall St calls a volatile share price\u2026",
-   "url": "https://finnhub.io/api/news?id=d9eed7f90d7165f21dca42f28e86739b0235640e531a2e5cacf061590947a035",
-   "source": "Yahoo",
-   "published": "2026-12-23T13:09:09+00:00",
-   "tickers": [
-    "MRK",
-    "MRNA"
-   ],
-   "tag": "FDA",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "9ba0b376167f",
-   "headline": "TD Cowen Maintains Buy on Humana, Raises Price Target to $521",
-   "summary": "TD Cowen analyst Ryan Langston maintains Humana (NYSE:HUM) with a Buy and raises the price target from $485 to $521.",
-   "url": "https://finnhub.io/api/news?id=67e3c7d3b00d9d77afead9a64b39804c5c12be27f6534a2bd79cef51acd1e3ac",
-   "source": "Benzinga",
-   "published": "2026-12-23T13:08:53+00:00",
-   "tickers": [
-    "HUM"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "c0e1906491c9",
-   "headline": "Novartis (SWX:NOVN) Just Gave Investors Something To Think About",
-   "summary": "Novartis (SWX:NOVN) is back in focus after its key autoimmune drug candidate ianalumab fell short on the primary goal in the Phase III VAYHIT1 trial for first-line immune thrombocytopenia. The latest ianalumab setback lands after a busy\u2026",
-   "url": "https://finnhub.io/api/news?id=1306f192c713051a82239bc2fbacaefa98f00deb508694c891946e39c37e9e2e",
-   "source": "Yahoo",
-   "published": "2026-12-23T13:08:40+00:00",
-   "tickers": [
-    "NVS"
-   ],
-   "tag": "Clinical",
    "sectors": [
     "pharma"
    ]
