@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2027-01-02T13:16:39.132029+00:00",
+ "updated": "2027-01-02T13:31:49.853721+00:00",
  "quotes": {
   "ABBV": {
    "price": 290.78,
@@ -70,10 +70,6 @@
    "price": 1093,
    "change_pct": -1.11
   },
-  "MDT": {
-   "price": 92.6,
-   "change_pct": -0.42
-  },
   "MRK": {
    "price": 137.39,
    "change_pct": 0.14
@@ -85,6 +81,10 @@
   "NVO": {
    "price": 39.7,
    "change_pct": -0.33
+  },
+  "OSCR": {
+   "price": 24.11,
+   "change_pct": -1.11
   },
   "PFE": {
    "price": 26.41,
@@ -747,6 +747,21 @@
    "tickers": [],
    "tag": "News",
    "sectors": []
+  },
+  {
+   "id": "64e694d6ffb4",
+   "headline": "Oscar Health (NYSE:OSCR): High Growth and Improving Fundamentals",
+   "summary": "Oscar Health (OSCR) clears all eight Little Book growth-investing rules, showing strong revenue, EPS, and cash flow growth despite profitability risks.",
+   "url": "https://finnhub.io/api/news?id=0f98ae2918d4fd479b93f07d305a4f5c52830bae9f8c6b365755cbdcd5dfdc79",
+   "source": "ChartMill",
+   "published": "2027-01-02T12:21:04+00:00",
+   "tickers": [
+    "OSCR"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "payers"
+   ]
   },
   {
    "id": "54d26abcc416",
@@ -15544,57 +15559,6 @@
     "GSK"
    ],
    "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "e459d13cdf93",
-   "headline": "Is Merck (MRK) a Buy as Wall Street Analysts Look Optimistic?",
-   "summary": "According to the average brokerage recommendation (ABR), one should invest in Merck (MRK). It is debatable whether this highly sought-after metric is effective because Wall Street analysts' recommendations tend to be overly optimistic.\u2026",
-   "url": "https://finnhub.io/api/news?id=40f48db7722c17893c3156ee458afa9a1541292965b2151fa42ad2c4c60cad10",
-   "source": "Yahoo",
-   "published": "2026-12-23T13:30:03+00:00",
-   "tickers": [
-    "MRK"
-   ],
-   "tag": "Analyst",
-   "sectors": [
-    "pharma"
-   ]
-  },
-  {
-   "id": "7aa63752dc72",
-   "headline": "Labcorp Holdings Inc. Announces Participation in the 45th Annual J.P. Morgan Healthcare Conference",
-   "summary": "",
-   "url": "https://finnhub.io/api/news?id=c9264360de667c8163c2213f0f45d1709f783526092f732ec8d75bebab12b79d",
-   "source": "Fintel",
-   "published": "2026-12-23T13:28:48+00:00",
-   "tickers": [
-    "LH"
-   ],
-   "tag": "News",
-   "sectors": [
-    "payers"
-   ]
-  },
-  {
-   "id": "6380ab99d922",
-   "headline": "Gilead (GILD) Stock: Can Zenddmya Challenge Carvykti?",
-   "summary": "The FDA granted accelerated approval to Zenddmya (anito-cel), Gilead Sciences' (GILD) single-infusion, BCMA-directed CAR-T therapy, for adults with relapsed or refractory multiple myeloma after three or more prior lines of treatment. GILD\u2026",
-   "url": "https://finnhub.io/api/news?id=07789b015e93dcba329a573a45094d0bf79b6bbeb3365e39d4ebb339aa08a1d0",
-   "source": "Yahoo",
-   "published": "2026-12-23T13:27:05+00:00",
-   "tickers": [
-    "AMGN",
-    "BIIB",
-    "GILD",
-    "JNJ",
-    "LEGN",
-    "PFE",
-    "REGN"
-   ],
-   "tag": "FDA",
    "sectors": [
     "pharma"
    ]
