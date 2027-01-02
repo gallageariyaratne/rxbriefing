@@ -1,6 +1,6 @@
 {
  "site": "RxBriefing",
- "updated": "2027-01-02T10:46:40.925308+00:00",
+ "updated": "2027-01-02T11:01:48.503666+00:00",
  "quotes": {
   "ABBV": {
    "price": 290.78,
@@ -109,6 +109,10 @@
   "RMD": {
    "price": 237.44,
    "change_pct": -0.15
+  },
+  "SYK": {
+   "price": 289.61,
+   "change_pct": -0.96
   },
   "TAK": {
    "price": 21.56,
@@ -749,6 +753,21 @@
   "etf": "ETFs"
  },
  "stories": [
+  {
+   "id": "80cbe0743056",
+   "headline": "Stryker (NYSE:SYK): A Quality Investing Standout in MedTech",
+   "summary": "Stryker clears Caviar Cruise quality screen with durable revenue and EBIT growth, high ROIC, cash-backed profits, strong cash flow and manageable debt.",
+   "url": "https://finnhub.io/api/news?id=1de84ae0c8c49212acb5e2ede9f081b9656e9fb9a1665e42c3c9749bf4382ef5",
+   "source": "ChartMill",
+   "published": "2027-01-02T10:00:59+00:00",
+   "tickers": [
+    "SYK"
+   ],
+   "tag": "Earnings",
+   "sectors": [
+    "medtech"
+   ]
+  },
   {
    "id": "2680921d519d",
    "headline": "CVS Health (CVS) Just Gave Investors Something To Think About",
@@ -16110,21 +16129,6 @@
    "tickers": [],
    "tag": "News",
    "sectors": []
-  },
-  {
-   "id": "8df2fef84a25",
-   "headline": "Company News for Dec 23, 2026",
-   "summary": "Companies In The News Are: PAYX, GILD, SN, FMC.",
-   "url": "https://finnhub.io/api/news?id=ff9eb9657fef73377d3a811159d2cd358976f12fee8162c4fa9666558ab76aee",
-   "source": "Yahoo",
-   "published": "2026-12-23T11:01:00+00:00",
-   "tickers": [
-    "GILD"
-   ],
-   "tag": "News",
-   "sectors": [
-    "pharma"
-   ]
   }
  ]
 }
